@@ -123,6 +123,12 @@
   }
 
   input.value = currentQuery();
+  if (kindSel) {
+    var k = new URLSearchParams(window.location.search).get("kind") || "";
+    for (var i = 0; i < kindSel.options.length; i++) {
+      if (kindSel.options[i].value === k) { kindSel.value = k; break; }
+    }
+  }
 
   var timer = null;
   input.addEventListener("input", function () {
@@ -139,6 +145,7 @@
       var u = new URL(window.location.href);
       u.searchParams.set("q", input.value.trim());
       if (kindSel && kindSel.value) u.searchParams.set("kind", kindSel.value);
+      else u.searchParams.delete("kind");
       window.history.replaceState({}, "", u);
       run(input.value.trim());
     });
