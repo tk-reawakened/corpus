@@ -41,8 +41,10 @@
     return loading;
   }
 
+  // The search page lives at search/, and entries at e/ under the site root,
+  // so a link from here has to climb one level first.
   function entryUrl(path, pid) {
-    var u = "e/" + path.replace(/\.md$/, ".html");
+    var u = "../e/" + path.replace(/\.md$/, ".html");
     return pid ? u + "#p-" + encodeURIComponent(pid) : u;
   }
 

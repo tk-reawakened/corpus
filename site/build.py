@@ -144,8 +144,8 @@ def md_to_html(text, base=None):
         if m:
             lvl = len(m.group(1))
             anchor = ""
-            pm = re.match(r"^###\s+(.+?)\s+·\s+(.+?)\s+·\s+#(\S+)\s*$", m.group(2))
-            if pm:
+            pm = re.match(r"^(.+?)\s+·\s+(.+?)\s+·\s+#(\S+)\s*$", m.group(2))
+            if pm and lvl == 3:
                 anchor = ' id="p-%s"' % esc(pm.group(3))
             out.append("<h%d%s>%s</h%d>" % (lvl, anchor, inline(m.group(2), base), lvl))
             i += 1
