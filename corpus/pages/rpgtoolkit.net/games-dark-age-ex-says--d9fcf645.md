@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/games/dark-age-ex/says/index", captured: "20150429113944", sha256: "2be9cbce8cd889807d7dd8931cb0b4e55ee96d50c9e81800244d9c1cd52699a4", wayback_url: "https://web.archive.org/web/20150429113944/http://rpgtoolkit.net/games/dark-age-ex/says/"}
 ---

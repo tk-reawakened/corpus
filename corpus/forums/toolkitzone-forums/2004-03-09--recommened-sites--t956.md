@@ -11,17 +11,17 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=956"
 written: "2004-03-09T12:21:00"
 last_post: "2005-11-06T10:57:00"
 date_confidence: "exact"
-captured: ["20040923105726", "20041226222655", "20060114160342", "20060114160710", "20060114161204", "20060114161411", "20060114162633", "20060114162929", "20060114163053", "20060114163150", "20060114163516", "20060114165055", "20060114165459", "20060114170500", "20060114171435", "20060114172407", "20060114172452"]
+captured: ["20040923105726", "20041226222655", "20050108024648", "20051018052412", "20051018082541", "20051031011911", "20051103220531", "20060114160342", "20060114160710", "20060114161204", "20060114161411", "20060114162633", "20060114162929", "20060114163053", "20060114163150", "20060114163516", "20060114165055", "20060114165459", "20060114170500", "20060114171435", "20060114172407", "20060114172452", "20060114231801", "20060115020324", "20060115041639", "20060115041727"]
 author: "Xavier"
-repliers: ["OBCT", "Dan", "Marz", "xTransworldx", "Linkin", "Marc", "EB", "Colin", "Ersuis", "gcn_zelda", "cyberpunk_software", "Master Tamer", "Euix", "Akura_TheDragonBlader", "joao_foscarini", "Gnarf", "Darkhope", "triLex", "tacofernandez", "reignofmagic", "Lawck", "Ross L.", "tyrantdragon", "AlienDude", "brandan34"]
-authors: ["Xavier", "OBCT", "Dan", "Marz", "xTransworldx", "Linkin", "Marc", "EB", "Colin", "Ersuis", "gcn_zelda", "cyberpunk_software", "Master Tamer", "Euix", "Akura_TheDragonBlader", "joao_foscarini", "Gnarf", "Darkhope", "triLex", "tacofernandez", "reignofmagic", "Lawck", "Ross L.", "tyrantdragon", "AlienDude", "brandan34"]
-posts_present: 29
+repliers: ["OBCT", "Dan", "Marz", "xTransworldx", "Linkin", "Marc", "EB", "Occasionally_Correct", "Hablethorn", "Colin", "Ersuis", "gcn_zelda", "cyberpunk_software", "Master Tamer", "Euix", "Akura_TheDragonBlader", "joao_foscarini", "Gnarf", "Darkhope", "triLex", "tacofernandez", "reignofmagic", "Lawck", "Ross L.", "tyrantdragon", "AlienDude", "brandan34"]
+authors: ["Xavier", "OBCT", "Dan", "Marz", "xTransworldx", "Linkin", "Marc", "EB", "Occasionally_Correct", "Hablethorn", "Colin", "Ersuis", "gcn_zelda", "cyberpunk_software", "Master Tamer", "Euix", "Akura_TheDragonBlader", "joao_foscarini", "Gnarf", "Darkhope", "triLex", "tacofernandez", "reignofmagic", "Lawck", "Ross L.", "tyrantdragon", "AlienDude", "brandan34"]
+posts_present: 33
 pages_present: [1, 2]
 pages_total: 3
 posts_per_page: 15
 complete: false
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps:
   - {page: 3, start: 31, end: 45, url: "http://toolkitzone.com/forums/viewtopic.php?t=956&start=30", reason: "capture-failed"}
 source_captures:
@@ -42,7 +42,17 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_9128_amp_3Bsid_02de70c7441d15962688d5e9d5ca9acf", captured: "20060114160710", sha256: "dc7ce25aed0bf345d0bf02dbef9089d62d5d4836b845eb7d1a0989fe6f7f1802", wayback_url: "https://web.archive.org/web/20060114160710/http://www.toolkitzone.com/forums/viewtopic.php?p=9128&amp%3Bsid=02de70c7441d15962688d5e9d5ca9acf"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_9820_amp_3Bsid_02de70c7441d15962688d5e9d5ca9acf", captured: "20060114161204", sha256: "dc33fb8a060144aa021c4a344ca8fd2a426a6fecc6c4194e44ef2dd9a6fdf52c", wayback_url: "https://web.archive.org/web/20060114161204/http://www.toolkitzone.com/forums/viewtopic.php?p=9820&amp%3Bsid=02de70c7441d15962688d5e9d5ca9acf"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_9845_amp_3Bsid_d0de8b4c3386b6d4fe44d77426a1feca", captured: "20060114170500", sha256: "32b291c4b40201852ff15a200f3bddc1df1601c6aa5d1d29a1f57fa3204e24b9", wayback_url: "https://web.archive.org/web/20060114170500/http://www.toolkitzone.com/forums/viewtopic.php?p=9845&amp%3Bsid=d0de8b4c3386b6d4fe44d77426a1feca"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_956_amp_", captured: "20050108024648", sha256: "d799927b984d4f56fa38751a44a0bd1dcf114a1b986a5b7fe21f7fa32a3e8c26", wayback_url: "https://web.archive.org/web/20050108024648/http://www.toolkitzone.com/forums/viewtopic.php?t=956&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_956_amp_3Bpostdays_0_amp_3Bpostorder_asc_amp_3Bstart_15_amp_3Bsid_02de70c7441d15962688d5e9d5ca9acf", captured: "20060115041639", sha256: "0a9708087f440bf497a3a4f7ae184a91868f2a3082ce3cb4c233984bf585af56", wayback_url: "https://web.archive.org/web/20060115041639/http://www.toolkitzone.com/forums/viewtopic.php?t=956&amp%3Bpostdays=0&amp%3Bpostorder=asc&amp%3Bstart=15&amp%3Bsid=02de70c7441d15962688d5e9d5ca9acf"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_956_amp_3Bpostdays_0_amp_3Bpostorder_asc_amp_3Bstart_30_amp_3Bsid_02de70c7441d15962688d5e9d5ca9acf", captured: "20060115041727", sha256: "21e31a8ebd6386852fbe787f301eb36978c0889a4e0bc743ac7be01782341ae7", wayback_url: "https://web.archive.org/web/20060115041727/http://www.toolkitzone.com/forums/viewtopic.php?t=956&amp%3Bpostdays=0&amp%3Bpostorder=asc&amp%3Bstart=30&amp%3Bsid=02de70c7441d15962688d5e9d5ca9acf"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_956_amp_3Bsid_9cb115aff7d3b8ba5814f106b2283f26", captured: "20051018052412", sha256: "b777df9a1a57b971a63344b6b0f4dd772f3f8220b2c2fd31d7e452e3f3fbfd84", wayback_url: "https://web.archive.org/web/20051018052412/http://www.toolkitzone.com/forums/viewtopic.php?t=956&amp%3Bsid=9cb115aff7d3b8ba5814f106b2283f26"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_956_amp_3Bstart_0_amp_3Bsid_9cb115aff7d3b8ba5814f106b2283f26", captured: "20051031011911", sha256: "0617afa2332a94dac040cf6bf26472c8ede3f7f25dc6af8a8bb0c9817681f634", wayback_url: "https://web.archive.org/web/20051031011911/http://www.toolkitzone.com/forums/viewtopic.php?t=956&amp%3Bstart=0&amp%3Bsid=9cb115aff7d3b8ba5814f106b2283f26"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_956_amp_3Bstart_15_amp_3Bsid_9cb115aff7d3b8ba5814f106b2283f26", captured: "20051018082541", sha256: "c4ce18b54a2f21097a5e06f48e8045086c86eafcfce20bf88ff2796e7f1c9bfd", wayback_url: "https://web.archive.org/web/20051018082541/http://www.toolkitzone.com/forums/viewtopic.php?t=956&amp%3Bstart=15&amp%3Bsid=9cb115aff7d3b8ba5814f106b2283f26"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_956_amp_3Bstart_30_amp_3Bsid_9cb115aff7d3b8ba5814f106b2283f26", captured: "20051103220531", sha256: "312925fa466f3b8e170762bced11d8bc8fa18e695cdd3a8f10dd1a21fbd3bb69", wayback_url: "https://web.archive.org/web/20051103220531/http://www.toolkitzone.com/forums/viewtopic.php?t=956&amp%3Bstart=30&amp%3Bsid=9cb115aff7d3b8ba5814f106b2283f26"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_956_amp_3Bview_next_amp_3Bsid_02de70c7441d15962688d5e9d5ca9acf", captured: "20060114231801", sha256: "56b5e9488b7c4ba19bd82ff773168a53fb1ddb6e60c701e81980f9842d7f7ac5", wayback_url: "https://web.archive.org/web/20060114231801/http://www.toolkitzone.com/forums/viewtopic.php?t=956&amp%3Bview=next&amp%3Bsid=02de70c7441d15962688d5e9d5ca9acf"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_956_amp_3Bview_previous_amp_3Bsid_02de70c7441d15962688d5e9d5ca9acf", captured: "20060115020324", sha256: "b6b61e78cecdc8ca772619346b5c3c36ba91769767dfae03596616480fe49de0", wayback_url: "https://web.archive.org/web/20060115020324/http://www.toolkitzone.com/forums/viewtopic.php?t=956&amp%3Bview=previous&amp%3Bsid=02de70c7441d15962688d5e9d5ca9acf"}
 links:
+  - {url: "http://cplus.about.com/library/blcplustut.htm", status: "external", local: null}
   - {url: "http://developer.com/java", status: "external", local: null}
   - {url: "http://lab.msdn.microsoft.com/express/", status: "external", local: null}
   - {url: "http://planetsourcecode.com/", status: "external", local: null}
@@ -51,13 +61,16 @@ links:
   - {url: "http://winprog.org/tutorial", status: "external", local: null}
   - {url: "http://www.a1vbcode.com", status: "external", local: null}
   - {url: "http://www.allegro.cc", status: "external", local: null}
+  - {url: "http://www.blitzbasic.com/", status: "external", local: null}
   - {url: "http://www.bloodshed.net", status: "external", local: null}
   - {url: "http://www.c-sharpcorner.com/", status: "external", local: null}
   - {url: "http://www.cprogramming.com", status: "external", local: null}
   - {url: "http://www.csharp-station.com/Tutorial.aspx", status: "external", local: null}
   - {url: "http://www.darkbasic.com/", status: "external", local: null}
   - {url: "http://www.davesite.com", status: "external", local: null}
+  - {url: "http://www.developerfusion.com", status: "external", local: null}
   - {url: "http://www.fifsoft.com/relo/index.php", status: "external", local: null}
+  - {url: "http://www.flashkit.com", status: "external", local: null}
   - {url: "http://www.freeprogrammingresources.com/index.html", status: "external", local: null}
   - {url: "http://www.gamedev.net", status: "external", local: null}
   - {url: "http://www.gametutorials.com/", status: "external", local: null}
@@ -65,6 +78,7 @@ links:
   - {url: "http://www.mingw.org", status: "external", local: null}
   - {url: "http://www.opengl.org", status: "external", local: null}
   - {url: "http://www.php.net", status: "external", local: null}
+  - {url: "http://www.phpbuilder.com", status: "external", local: null}
   - {url: "http://www.phpfreaks.com", status: "external", local: null}
   - {url: "http://www.programmersheaven.com", status: "external", local: null}
   - {url: "http://www.python.org", status: "external", local: null}
@@ -116,6 +130,26 @@ Ill stick with trying to learn C++ and speeking of wich you can get a good one a
 
 <http://www.totally-bullshit.com/bookshelf/>
 O`Reilly Bookshelf.
+
+### Occasionally_Correct · 2004-03-14 18:30 · #B9972
+
+[DeveloperFusion.com](http://www.developerfusion.com). It's pretty good. It has .net, asp/asp.net, C/C++/C#, Java, PHP, Perl, XML, VB/VBA/VB.net, and some other stuff. Very Happy
+
+### Linkin · 2004-03-18 21:01 · #B11677
+
+<http://cplus.about.com/library/blcplustut.htm>
+Another C & C++ site
+EDIT: Actually this is a great site. Great for people who cant grip stuff that well or quickly. I find it much better then any other site ive seen.
+
+### Hablethorn · 2004-03-18 22:13 · #B11717
+
+[www.phpbuilder.com](http://www.phpbuilder.com) ran by a friend of mine who is also the webmaster for [www.flashkit.com](http://www.flashkit.com)
+phpbuilder is a great site for php development, with very active forums.
+
+### xTransworldx · 2004-03-21 03:59 · #B12753
+
+<http://www.blitzbasic.com/>
+Another great programming language. Really powerful.. and easy. But DarkBASIC is still the best (mainly b.c i heard of it 1st and DB users and BB users have been at each others throats forever)
 
 ### Colin · 2004-03-23 23:51 · #B13674
 

@@ -12,12 +12,11 @@ author: "insert name here"
 repliers: []
 authors: ["insert name here"]
 comments_present: 0
-f_description: "There have been some modifications due to programming, so a brand new story line has been made, along with some graphics modifications. Lyonde'er, a care free and adventurous character. Making a living by theivery, You shall journey from town to town, travel the continents,meet fun and mysterious people...except theres one small problem...Lyonde'er, is a gnome."
+f_description: "There have been some modifications due to programming, so a brand new story line has been made, along with some graphics modifications."
 f_led_by: "insert name here"
 f_rating: "12 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_5148", captured: "20060212004902", sha256: "b07a497d3301c3baf05f3852e549535558d3d7210e3dac892101f7710c947a94", wayback_url: "https://web.archive.org/web/20060212004902/http://www.toolkitzone.com/games.php?image=5148"}
 ---
@@ -26,7 +25,8 @@ source_captures:
 
 February 10, 2006, 1:06 am
 Design
-There have been some modifications due to programming, so a brand new story line has been made, along with some graphics modifications. Lyonde'er, a care free and adventurous character. Making a living by theivery, You shall journey from town to town, travel the continents,meet fun and mysterious people...except theres one *small* problem...Lyonde'er, is a gnome.
+There have been some modifications due to programming, so a brand new story line has been made, along with some graphics modifications.
+Lyonde'er, a care free and adventurous character. Making a living by theivery, You shall journey from town to town, travel the continents,meet fun and mysterious people...except theres one *small* problem...Lyonde'er, is a gnome.
 **Lyonde'er : The journey begins**
 December 10 2005, 6:11 pm
 Here, each building resembles a class. Once inside, you will be trained in that class, and given equipment to start your adventure.
@@ -56,5 +56,6 @@ it looks very nice and all but the building in the botton left corner's door loo
 January 19 2006, 5:45 pm
 Amazing! 5/5
 February 1 2006, 8:07 am
-dude thats awsome! when I saw this iI had this very strange feeling lol I really need more! get me more =p 5/5!
+dude thats awsome! when I saw this iI had this very strange feeling lol
+I really need more! get me more =p 5/5!
 [![Menu system](games/phpThumb.php?src=../mygames/images/1674/5559.PNG&w=175)](games.php?image=5559)

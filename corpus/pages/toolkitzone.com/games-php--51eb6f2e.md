@@ -17,9 +17,8 @@ f_led_by: "MrB"
 f_other_members: "Devastation"
 f_rating: "36 votes cast"
 f_status: "Demo"
-f_toolkit_version: "3.x"
 f_website: "Starflare Productions"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_3622_view_cadd", captured: "20051212065936", sha256: "3ab788f6b42a92be057780c16392cceecd52c7372acc99710ecc5d8c231af1f3", wayback_url: "https://web.archive.org/web/20051212065936/http://www.toolkitzone.com/games.php?image=3622&view=cadd"}
 ---
@@ -31,5 +30,6 @@ Demo
 A Starflare Productions project that combines strategic and deep gameplay with an involving story to create an exceptional experience.
 **The Dragoon**
 **Add Feedback - Error(s) Encountered**
-You must login to add a comment. Please wait while you are taken back to the image...
+You must login to add a comment.
+Please wait while you are taken back to the image...
 [![Forest Board](games/phpThumb.php?src=../mygames/images/70/3622.gif&w=175)](games.php?image=3622)

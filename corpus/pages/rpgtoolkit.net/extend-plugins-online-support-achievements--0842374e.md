@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/extend/plugins/online-support/achievements/index", captured: "20141120150832", sha256: "c7445fa64021f97a1f01d93526eeaa6bdbc6fb00b92a7bf50f88243cad121ee8", wayback_url: "https://web.archive.org/web/20141120150832/http://rpgtoolkit.net/extend/plugins/online-support/achievements/"}
 ---
@@ -23,9 +23,9 @@ Trio of Destruction / Khin
 [![William](thumb/80/community/images/avatars/upload/65_1330623596.gif)](member/william/)
 Released
 **June 1st, 2012**
-Viewed times **2,505**
-Downloaded times **525**
-Developed by William
+Viewed **2,505** times
+Downloaded **525** times
 Online Support
+Developed by William
 **Provides a plugin, server and RPG Code to turn your project into a multiplayer game. Supports things like internal chat while you play.**
 Be wary that this is the first release, so may include bugs or other issues. Provide as much feedback as you can if you encounter any.

@@ -21,7 +21,7 @@ f_occupation: "Courtesy Clerk / Student"
 f_rank: "Member"
 f_rankings: "No rankings."
 f_username: "DragnBreth"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/community.php__user_66", captured: "20100101212211", sha256: "42d9638b88d73925893bc92dfb076da29e08d3d953eea8ce2e7566a14f4203db", wayback_url: "https://web.archive.org/web/20100101212211/http://toolkitzone.com/community.php?user=66"}
 ---
@@ -29,7 +29,5 @@ source_captures:
 # DragnBreth
 
 ![Avatar](forum/images/avatars/5073994024a4ad26f515aa.png)
-**Sex:**
-Male
 Posted on Wednesday 4.01am, July 1st, 2009
-Very, very helpful plugin... Only qualm I have with it is there is no method (or none that I can find in the documentation) to determine how many of a specific item there are in the inventory. Keep up the awesome work! [more![More](templates/default/images/icons/more.gif)](files.php?file=1599#c50666)
+Very, very helpful plugin... Only qualm I have with it is there is no method (or none that I can find in the documentation) to determine how many of a specific item there are in the inventory. Keep up the awesome work! [more ![More](templates/default/images/icons/more.gif)](files.php?file=1599#c50666)

@@ -12,12 +12,12 @@ author: "DrakeLord"
 repliers: []
 authors: ["DrakeLord"]
 comments_present: 0
+f_about: "No information added."
 f_description: "The storyline for Crimson Star is currently being fleshed out. I'll have it here as soon as I'm finished."
 f_led_by: "DrakeLord"
 f_rating: "1 vote cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__game_1954", captured: "20060614045723", sha256: "57c87015ba2366187f710b3e40acfacc3ce58e1c2cf207dab6f2ede6f89e4660", wayback_url: "https://web.archive.org/web/20060614045723/http://toolkitzone.com/games.php?game=1954"}
   - {path: "wayback/toolkitzone.com/games.php__game_1954-3bf173", captured: "20060614045723", sha256: "57c87015ba2366187f710b3e40acfacc3ce58e1c2cf207dab6f2ede6f89e4660", wayback_url: "https://web.archive.org/web/20060614045723/http://www.toolkitzone.com/games.php?game=1954"}
@@ -37,13 +37,28 @@ source_captures:
 
 The storyline for Crimson Star is currently being fleshed out. I'll have it here as soon as I'm finished.
 **Crimson Star**
-(3) **News Items**
-results per page
-5 10 20 30 40 50
+**News Items** (3)
 June 16 2006, 4:01 pm
-Damn. I haven't updated this for about a month. And the sad part is I don't really have much to update. Just a sprite. XP So if you're wondering what I've been doing lately, it's just been programming. I've been programming a BS, ...
+Damn. I haven't updated this for about a month. And the sad part is I don't really have much to update. Just a sprite. XP
+So if you're wondering what I've been doing lately, it's just been programming. I've been programming a BS, ...
 April 28 2006, 8:43 am
-This last week I've been trying to dither my sprite, instead of pillowshading. It's turning out somewhat good. Still a little odd looking. Programming wise, I've just completed a Mwin Prompt. Like in the FF games (with bubble mwins)...
+This last week I've been trying to dither my sprite, instead of pillowshading. It's turning out somewhat good. Still a little odd looking.
+Programming wise, I've just completed a Mwin Prompt. Like in the FF games (with bubble mwins)...
 April 24 2006, 10:42 am
-Well, I finally decided to get the profile back up. It was deleted when Xavier did his little Profile Perging. Luckily I only had a pathetic bio and a little news about something that I can't remember. Anyway, I've been working on se...
+Well, I finally decided to get the profile back up. It was deleted when Xavier did his little Profile Perging. Luckily I only had a pathetic bio and a little news about something that I can't remember.
+Anyway, I've been working on se...
 [![Main Character Sprite](games/phpThumb.php?src=../mygames/images/1954/6623.png&w=175)](games.php?image=6623)
+
+## Media
+
+Found a media item for this game? Then click [here](games.php?mode=media&view=report&game=1954) and tell us about it!
+
+## Images
+
+[![Bubble Mwin](games/phpThumb.php?src=../mygames/images/1954/6121.PNG&w=110)](games.php?image=6121)
+April 27, 2006
+June 16, 2006
+
+## Overview
+
+So if you're wondering what I've been doing lately, it's just been programming. I've been programming a BS, ... **[ [more](games.php?news=3456)]**

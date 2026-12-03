@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=6942"
 written: "2004-08-09T20:50:00"
 last_post: "2004-08-12T11:56:00"
 date_confidence: "exact"
-captured: ["20040824065113", "20040915043317"]
+captured: ["20040824065113", "20040831163422", "20040915043317"]
 author: "Doc_Wellsy"
 repliers: ["Cesque", "Moonews", "zzz", "Haraldur", "Kyra", "William", "Browser", "Serge", "KasiTL", "xXPurgatoryXx", "Marz", "khin", "Guest"]
 authors: ["Doc_Wellsy", "Cesque", "Moonews", "zzz", "Haraldur", "Kyra", "William", "Browser", "Serge", "KasiTL", "xXPurgatoryXx", "Marz", "khin", "Guest"]
@@ -20,12 +20,13 @@ pages_present: [1, 2]
 pages_total: 2
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_72844_amp_", captured: "20040824065113", sha256: "47e269878f699b7379767c6f130443e513b9a2a2b73cd1cdf7dc4abb9eac45f7", wayback_url: "https://web.archive.org/web/20040824065113/http://www.toolkitzone.com/forums/viewtopic.php?p=72844&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_73888_amp_", captured: "20040915043317", sha256: "46cc02579e26547039ccdc75c334b17fa1397066e196e24b87279fc2c2ed246c", wayback_url: "https://web.archive.org/web/20040915043317/http://www.toolkitzone.com/forums/viewtopic.php?p=73888&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_6942_amp_", captured: "20040831163422", sha256: "0f846e60d33e34ced6f5a4c5ca550bd040314f0a23561c2405ff7a624dce70ff", wayback_url: "https://web.archive.org/web/20040831163422/http://www.toolkitzone.com/forums/viewtopic.php?t=6942&amp="}
 links:
   - {url: "http://cesque.mysticsoftware.net", status: "captured", local: "wayback/mysticsoftware.net/cesque.mysticsoftware.net/index-8f86c8"}
   - {url: "http://cesque.mysticsoftware.net/sl_logo.gif", status: "never-captured", local: null}
@@ -195,7 +196,7 @@ Fighting for peace is like fucking for virginity.
 
 Your crazy guy, keep at it.
 _________________
-It's a chance to strike back at the critical brotherhood and give each his comeuppance for evaluative sins of the past - Judith
+“It's a chance to strike back at the critical brotherhood and give each his comeuppance for evaluative sins of the past” - Judith
 
 ### Doc_Wellsy · 2004-08-11 18:09 · #B73350
 

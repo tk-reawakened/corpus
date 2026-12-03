@@ -12,9 +12,9 @@ author: "Silverwolf Chronicles by I_Cant_Believe_Its_Me"
 repliers: []
 authors: ["Silverwolf Chronicles by I_Cant_Believe_Its_Me"]
 comments_present: 0
-f_status: "All Design Development Demo Full Game Completed"
+f_status: "AllDesignDevelopmentDemoFull GameCompleted"
 f_username: "Silverwolf Chronicles by I_Cant_Believe_Its_Me"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__user_3770", captured: "20051105125321", sha256: "9b7d0a877449f1d92b6ee79f8d5358c8bd51917ee9564594badf88448da0e637", wayback_url: "https://web.archive.org/web/20051105125321/http://www.toolkitzone.com/games.php?user=3770"}
 ---
@@ -23,28 +23,28 @@ source_captures:
 
 **GAME**
 [![A cave.... What else?](games/phpThumb.php?src=../mygames/images/1159/3549.PNG&w=176&bw=2&bg=000000)](games.php?game=1159)
-E.A.R.T.H Travel through the world of E.A.R.T.H and choose your own path. Meet new people, new lands, and fight hundreds pf enemys. Explore through the deepest caves, swim across he largest oceans, and unlock the gates to Hell. Be what you want to b... [E.A.R.T.H](games.php?game=1159)
+E.A.R.T.H Travel through the world of E.A.R.T.H and choose your own path. Meet new people, new lands, and fight hundreds pf enemys. Explore through the deepest caves, swim across he largest oceans, and unlock the gates to Hell. Be what you want to b... **[ [more](games.php?game=1159)]**
 **IMAGE**
 [![Heraldry: Freija](games/phpThumb.php?src=../mygames/images/69/3500.jpg&w=176&bw=2&bg=000000)](games.php?image=3500)
-Though may still have some updates if there'll be changes on how we want the system flow. As of now, it's complete and be waiting for other parts of the Menu System to be finished and released with the next Demo Release. We're open for suggestions &... [Options Menu Complete](games.php?image=3500)
 Heraldry: Freija
+Though may still have some updates if there'll be changes on how we want the system flow. As of now, it's complete and be waiting for other parts of the Menu System to be finished and released with the next Demo Release. We're open for suggestions &... **[ [more](games.php?image=3500)]**
 **FILE**
 [![Menu - World Map](games/phpThumb.php?src=../mygames/images/706/1703.png&w=176&bw=2&bg=000000)](games.php?file=192)
-This is actually a re-release of the original demo, but it will be the official one until the actual full release of Mortalis. Most importantly, this demo is to show off the sweet original soundtrack Dev has been working on for the last while. How... [Mortalis Demo Re-Release](games.php?file=192)
 Mortalis
+This is actually a re-release of the original demo, but it will be the official one until the actual full release of Mortalis. Most importantly, this demo is to show off the sweet original soundtrack Dev has been working on for the last while. How... **[ [more](games.php?file=192)]**
 **SEARCH > USERNAME**
 **filters**
-All Design Development Demo Full Game Completed
-All 1.x 2.x 3.x
+AllDesignDevelopmentDemoFull GameCompleted
+All1.x2.x3.x
 last update
-All This Week Last Week This Month Last Month
+AllThis WeekLast WeekThis MonthLast Month
 min. rating
-All 4.5 4 3.5 3 2.5 2 1.5
+All4.543.532.521.5
 **extras**
 sort by
-Last Update Rating Name
+Last UpdateRatingName
 results per page
-5 10 15 20
+5101520
 October 23, 2005, 5:22 pm
 status: design - toolkit: 3.x - images: 3 - pages: 2 - news: 2 - files: 0
 A wolf's sole purpose was always to be there for protection...So the wolf will be there. Let it be over his life shall he not let one life go before his. The day the wolf entered was 4 years ago...Little did he know that he was to be caught up in the struggle for others. If clans did not atone from war than the game of UNICHAT would be destroyed yet again but this time forever... The wolf....the wolf will be the one to change us all forever...

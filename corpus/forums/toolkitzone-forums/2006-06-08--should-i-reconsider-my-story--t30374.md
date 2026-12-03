@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=30374"
 written: "2006-06-08T20:54:00"
 last_post: "2006-06-09T00:00:00"
 date_confidence: "exact"
-captured: ["20060628083231"]
+captured: ["20060628081852", "20060628083231"]
 author: "Nick Champagne"
 repliers: ["Icbim"]
 authors: ["Nick Champagne", "Icbim"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_325936_amp_3Bsid_3c64fbe8d7edab80a780b70e61bbd064", captured: "20060628083231", sha256: "3164344723ecdd661e63fff92a7515a1769c7ac372ba20be2cd68b1164c9320b", wayback_url: "https://web.archive.org/web/20060628083231/http://toolkitzone.com/forums/viewtopic.php?p=325936&amp%3Bsid=3c64fbe8d7edab80a780b70e61bbd064"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_30374_amp_3Bsid_3c64fbe8d7edab80a780b70e61bbd064", captured: "20060628081852", sha256: "188569bf98c2e50737a50eb44821b68ae8ec6e3e0d14b7db2509affc43520bd7", wayback_url: "https://web.archive.org/web/20060628081852/http://toolkitzone.com/forums/viewtopic.php?t=30374&amp%3Bsid=3c64fbe8d7edab80a780b70e61bbd064"}
 links:
   - {url: "http://toolkitzone.com/games.php?game=2048", status: "captured", local: "wayback/toolkitzone.com/games.php__game_2048"}
 ---

@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/draw_pregnant_fuzzies"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Draw Pregnant Fuzzies"
 original_url: "http://forums.mysticsoftware.net/art/draw_pregnant_fuzzies"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/draw_pregnant_fuzzies", captured: "20210725063808", sha256: "8b1b0331e80787aeabe88c61a8289e8bc50da532b2c6d9ca49a3a41e052d8076", wayback_url: "https://web.archive.org/web/20210725063808/http://forums.mysticsoftware.net/art/draw_pregnant_fuzzies"}
 ---
 
-# - Menu ☰
+# Draw Pregnant Fuzzies
 
-Draw Pregnant Fuzzies
 [![](/i/standard/draw_pregnant_fuzzies.png)](/art/draw_pregnant_fuzzies?size=big)
-| [Big Version](/art/draw_pregnant_fuzzies?size=big) [Download Hi-Res](/i/full/draw_pregnant_fuzzies.png)
-Draw Pregnant Fuzzies
+[Big Version](/art/draw_pregnant_fuzzies?size=big) | [Download Hi-Res](/i/full/draw_pregnant_fuzzies.png)
 Drawn **November 30th, 2020**
 Needed to get the quota in.
 [url=https://art.by.virmir.com/art/draw_pregnant_fuzzies][img]https://art.by.virmir.com/i/thumb/draw_pregnant_fuzzies.png[/img][/url]

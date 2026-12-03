@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/member/blob-dude/mindmap/index", captured: "20150429114050", sha256: "799e77966674bd4486a3edd1f777b0d1a46603a079ac98751839a7856d320811", wayback_url: "https://web.archive.org/web/20150429114050/http://rpgtoolkit.net/member/blob-dude/mindmap/"}
 ---
@@ -20,4 +20,4 @@ source_captures:
 # Heraldry: Freija / Khin
 
 [![Blob Dude](thumb/80/community/images/avatars/upload/1119860020429725b8f27a7.png)](member/blob-dude/)
-2004 Blob Dude
+Blob Dude

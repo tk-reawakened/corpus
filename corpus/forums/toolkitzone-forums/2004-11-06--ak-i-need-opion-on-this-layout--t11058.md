@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11058"
 written: "2004-11-06T18:35:00"
 last_post: "2004-11-08T23:06:00"
 date_confidence: "exact"
-captured: ["20050110142805"]
+captured: ["20050110142805", "20050122095139"]
 author: "zzz"
 repliers: ["Zepher", "Compugeek", "zyrshnikashnu", "sivart", "Angel of Death"]
 authors: ["zzz", "Zepher", "Compugeek", "zyrshnikashnu", "sivart", "Angel of Death"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_122826_amp_", captured: "20050110142805", sha256: "51e5aa635202a586013142ba69dd0ceb149cb015ec8efb8972b351ddf36bac62", wayback_url: "https://web.archive.org/web/20050110142805/http://www.toolkitzone.com/forums/viewtopic.php?p=122826&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11058_amp_", captured: "20050122095139", sha256: "16d907a456304728e70d0a2b1bbfbe6c2c847d984100a4ed1c4d2680297dea0a", wayback_url: "https://web.archive.org/web/20050122095139/http://www.toolkitzone.com/forums/viewtopic.php?t=11058&amp="}
 links:
   - {url: "http://www.angelfire.com/games5/zzz_site.html", status: "external", local: null}
   - {url: "http://www.toolkitzone.com/stuff/files/428/zzzsite.htm", status: "never-captured", local: null}

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=10624"
 written: "2004-10-25T12:41:00"
 last_post: "2005-03-18T21:53:00"
 date_confidence: "exact"
-captured: ["20050111163207", "20050321160910", "20050321160918", "20050321161038", "20050321161153", "20050321161312", "20050321161443", "20050321161452", "20050321161840", "20050321161859", "20050321161907", "20050321161918", "20050321161935", "20050321161943", "20050321161959", "20050321162007", "20050321231510", "20050321231744"]
+captured: ["20050111163207", "20050121203653", "20050321160910", "20050321160918", "20050321161038", "20050321161153", "20050321161312", "20050321161443", "20050321161452", "20050321161840", "20050321161859", "20050321161907", "20050321161918", "20050321161935", "20050321161943", "20050321161959", "20050321162007", "20050321231510", "20050321231744"]
 author: "Frei"
 repliers: ["Sevat Syvalluis", "machsprinter", "worgfell", "blackpanther6389", "Ross L.", "khin"]
 authors: ["Frei", "Sevat Syvalluis", "machsprinter", "worgfell", "blackpanther6389", "Ross L.", "khin"]
@@ -20,8 +20,8 @@ pages_present: [1, 2]
 pages_total: 2
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_116696_amp_", captured: "20050321161840", sha256: "8eca8645b2fabada3f10c7245447bc86404177adcf27844ba36328890bdd4c3b", wayback_url: "https://web.archive.org/web/20050321161840/http://www.toolkitzone.com:80/forums/viewtopic.php?p=116696&amp"}
@@ -42,6 +42,7 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_128972_amp_", captured: "20050321231744", sha256: "83f0c8faf894849547567e2cbefbb2b2df99796b1f3ca5f1c2fee2696ec1143a", wayback_url: "https://web.archive.org/web/20050321231744/http://www.toolkitzone.com/forums/viewtopic.php?p=128972&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_129268", captured: "20050321231510", sha256: "a1e6a5add3af07767bc1b0ddfbd71964a65e4c59692ed00859f7eb1d7f2265b2", wayback_url: "https://web.archive.org/web/20050321231510/http://www.toolkitzone.com/forums/viewtopic.php?p=129268"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_129268_amp_", captured: "20050111163207", sha256: "075a4e553b1e1cace7d7374bf0dcd6efa9dc7071a85be5265c8d6a5eae4a9c26", wayback_url: "https://web.archive.org/web/20050111163207/http://www.toolkitzone.com/forums/viewtopic.php?p=129268&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_10624_amp_", captured: "20050121203653", sha256: "e0b735933a1a3ff85f1830ee7e3dcb8ba72f52d945808d95a76965748337aab6", wayback_url: "https://web.archive.org/web/20050121203653/http://www.toolkitzone.com/forums/viewtopic.php?t=10624&amp="}
 links:
   - {url: "http://www.icestormcity.com/piarts/heraldry/GD/GD_map_view.jpg", status: "external", local: null}
   - {url: "http://www.icestormcity.com/piarts/heraldry/GD/GDmap_top_grid1.jpg", status: "external", local: null}

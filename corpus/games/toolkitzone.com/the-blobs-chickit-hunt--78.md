@@ -12,13 +12,13 @@ author: "Blob Dude"
 repliers: []
 authors: ["Blob Dude"]
 comments_present: 0
-f_description: "The Chickit has been kidnapped by someone to try and ruin Easter! Play as a police Blob and follow clues to track down the Chickit and save Easter."
+f_about: "No information added."
+f_description: "The Chickit has been kidnapped by someone to try and ruin Easter!"
 f_led_by: "Blob Dude"
 f_rating: "0 votes cast"
 f_status: "Completed"
-f_toolkit_version: "2.x"
 f_website: "Impossible Productions"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__game_78_bm_true_bm_true", captured: "20050306225302", sha256: "96ddf86dae78ee0018b151e02e3869b6735576699fc40e60e1641e1e9ae0902a", wayback_url: "https://web.archive.org/web/20050306225302/http://www.toolkitzone.com/games.php?game=78&bm=true&bm=true"}
   - {path: "wayback/toolkitzone.com/games.php__game_78_bm_true_bm_true_bm_true", captured: "20050307040805", sha256: "b2803b3e0f8a6146a498cc2a7a809a5c06f9a87df803f0c2a6882ab40e6a3b36", wayback_url: "https://web.archive.org/web/20050307040805/http://www.toolkitzone.com/games.php?game=78&bm=true&bm=true&bm=true"}
@@ -69,17 +69,55 @@ source_captures:
 # The Blobs: Chickit Hunt
 
 GAMES
-The Chickit has been kidnapped by someone to try and ruin Easter! Play as a police Blob and follow clues to track down the Chickit and save Easter.
+The Chickit has been kidnapped by someone to try and ruin Easter!
+Play as a police Blob and follow clues to track down the Chickit and save Easter.
 **The Blobs: Chickit Hunt**
 November 25 2004, 8:17 am
-Here is a review by TKGB for this game: ~~~~~~~~~~~~~~~~~ Blobs: Chicket Hunt, The Review by TKGB One of the TK's classic. Chicket Hunt is still an admireble game. With its suspensful music and stor...
-**Latest File**
+Here is a review by TKGB for this game:
+~~~~~~~~~~~~~~~~~
+Blobs: Chicket Hunt, The
+Review by TKGB
+One of the TK's classic. Chicket Hunt is still an admireble game. With its suspensful music and stor... **[ [more](games.php?news=953)]**
 February 11 2005, 9:16 am
-The Chickit has been kidnapped by someone to try and ruin Easter! Play as a police Blob and follow clues to track down the Chickit and save Easter....
+The Chickit has been kidnapped by someone to try and ruin Easter!
+Play as a police Blob and follow clues to track down the Chickit and save Easter.... **[ [more](games.php?file=138)]**
 [![Chickit Hunt pictures 2](games/phpThumb.php?src=../mygames/images/78/91.jpg&w=110)](games.php?image=91)
 [![Chickit Hunt pictures](games/phpThumb.php?src=../mygames/images/78/87.jpg&w=110)](games.php?image=87)
 May 11, 2004
 May 11, 2004
 February 12 2005, 4:18 pm
-A complete walkthrough for the Chickit Hunt game! Written by a community member, can't remember who though (sorry!)
+A complete walkthrough for the Chickit Hunt game!
+Written by a community member, can't remember who though (sorry!)
 [![Chickit Hunt pictures 2](games/phpThumb.php?src=../mygames/images/78/91.jpg&w=175)](games.php?image=91)
+
+## Pages
+
+**Pages** (1)
+Written by a community member, can't remember who though (sorry!)...
+
+## News
+
+**News Items** (1)
+One of the TK's classic. Chicket Hunt is still an admireble game. With its suspensful music and stor...
+
+## Media
+
+Found a media item for this game? Then click [here](games.php?mode=media&view=report&game=78) and tell us about it!
+
+## Feedback
+
+**Feedback** (1)
+**Symphonia**
+March 9 2005, 11:17 am
+Awsome demo two thumbs up!...
+
+## mode=files, view=0
+
+**Full Game Folder** (1)
+Play as a police Blob and follow clues to track down the Chickit and save Easter....
+
+## mode=files, view=5
+
+**Other Folder** (1)
+February 12 2005, 4:35 pm
+Complete game walkthrough, with enemy and item stats all in a nice HTML webpage format....

@@ -13,7 +13,7 @@ repliers: []
 authors: ["Reviewer:"]
 comments_present: 0
 f_author: "Reviewer:"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/reviews/Chimeran_Empire_YoungKnight.htm", captured: "20040419134639", sha256: "3a7a39052f23d95c57f53a8f1bae4fa20f2ba044be8c3e66dc18788557123513", wayback_url: "https://web.archive.org/web/20040419134639/http://mysticsoftware.net/reviews/Chimeran_Empire_YoungKnight.htm"}
 ---
@@ -56,4 +56,5 @@ Resource Section
 New Files
 Updated Files
 ![](../images/statistics.png)
+in 800x600x32 or higher resolution.
 Mystic Software (HTML) v2.0

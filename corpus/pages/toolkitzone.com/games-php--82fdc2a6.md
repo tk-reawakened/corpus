@@ -12,9 +12,9 @@ author: "Golden Cranium Part 1 by Yammy"
 repliers: []
 authors: ["Golden Cranium Part 1 by Yammy"]
 comments_present: 0
-f_status: "All Design Development Demo Full Game Completed"
+f_status: "AllDesignDevelopmentDemoFull GameCompleted"
 f_username: "Golden Cranium Part 1 by Yammy"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__user_6226", captured: "20060110030040", sha256: "fa914839243d56a3b4e64e8b456dd0b5966163ca2b2102fc2799f2b28f6af2e9", wayback_url: "https://web.archive.org/web/20060110030040/http://www.toolkitzone.com/games.php?user=6226"}
 ---
@@ -23,27 +23,27 @@ source_captures:
 
 **GAME**
 [![Another board.](games/phpThumb.php?src=../mygames/images/313/4220.PNG&w=176&bw=2&bg=000000)](games.php?game=313)
-eternal sphere project... [eternal sphere project](games.php?game=313)
+eternal sphere project... **[ [more](games.php?game=313)]**
 **IMAGE**
 [![The Dragoon](games/phpThumb.php?src=../mygames/images/70/4580.gif&w=176&bw=2&bg=000000)](games.php?image=4580)
-Another shot of the brand new battle system. Remember that the BS is still in very early stages.... [Battle System 2](games.php?image=4580)
 The Dragoon
+Another shot of the brand new battle system. Remember that the BS is still in very early stages.... **[ [more](games.php?image=4580)]**
 **FILE**
-We called this a mini-demo because it's a minor upgrade from the first demo. Aside from the fully updated graphics, time system, minigame, and npcs, there's nothing else still. No storyline revealed; no menu system; no battle system; no treasures; no... [Heraldry:Freija mini Demo](games.php?file=196)
 Heraldry: Freija
+We called this a mini-demo because it's a minor upgrade from the first demo. Aside from the fully updated graphics, time system, minigame, and npcs, there's nothing else still. No storyline revealed; no menu system; no battle system; no treasures; no... **[ [more](games.php?file=196)]**
 **SEARCH > USERNAME**
 **filters**
-All Design Development Demo Full Game Completed
-All 1.x 2.x 3.x
+AllDesignDevelopmentDemoFull GameCompleted
+All1.x2.x3.x
 last update
-All This Week Last Week This Month Last Month
+AllThis WeekLast WeekThis MonthLast Month
 min. rating
-All 4.5 4 3.5 3 2.5 2 1.5
+All4.543.532.521.5
 **extras**
 sort by
-Last Update Rating Name
+Last UpdateRatingName
 results per page
-5 10 15 20
+5101520
 December 26, 2005, 10:51 pm
 status: design - toolkit: 3.x - images: 4 - pages: 0 - news: 2 - files: 0
 This is the new version of Golden Cranium and first in a series.

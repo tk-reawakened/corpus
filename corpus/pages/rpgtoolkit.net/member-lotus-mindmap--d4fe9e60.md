@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 f_website: "down"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/member/lotus/mindmap/index", captured: "20150429152814", sha256: "033537198c3e148fa22502aebd14cebb85c63620bf3250989f7fdb9e9328cfb3", wayback_url: "https://web.archive.org/web/20150429152814/http://rpgtoolkit.net/member/lotus/mindmap/"}
 ---
@@ -21,7 +21,8 @@ source_captures:
 # Radian Omen / Star Raven
 
 [![Lotus](thumb/80/community/images/avatars/upload/3630_1403022659.png)](member/lotus/)
-Immortal, Musician Guild 2004 Lotus
+Lotus
+Immortal, Musician Guild
 face
 battle
 great
@@ -33,7 +34,6 @@ challenge
 side
 tutorial
 white
-sin
 others
 actually
 canvas
@@ -52,11 +52,9 @@ canvases
 watch
 replaced
 hard
-guy
 anything
 plus
 nothing
-end
 point
 left
 function
@@ -68,7 +66,6 @@ button
 report
 first
 like
-per
 design
 check
 dead
@@ -108,22 +105,18 @@ system
 khin
 draw
 came
-url
 quot
 collection
 enemies
 developers
 month
-etc
 expo
-hit
 without
 theyll
 typically
 idea
 such
 bottom
-new
 start
 become
 gold
@@ -133,7 +126,6 @@ they
 period
 planning
 money
-www
 three
 half
 slowdown
@@ -143,7 +135,6 @@ never
 sake
 black
 favorite
-lot
 fact
 unless
 trying
@@ -159,17 +150,13 @@ tools
 youve
 giving
 feel
-jpg
 grow
 link
-art
-net
 features
 error
 following
 fmod
 example
-war
 vectors
 during
 theyre
@@ -180,7 +167,6 @@ media
 assuming
 build
 fought
-amp
 element
 mode
 whole
@@ -189,14 +175,9 @@ living
 depth
 youll
 difficulty
-did
 year
 makes
-com
 colors
-fix
-why
-off
 defined
 look
 creating
@@ -205,7 +186,6 @@ specifically
 sound
 text
 particular
-yet
 support
 little
 points
@@ -228,7 +208,6 @@ state
 quite
 looks
 dark
-wed
 enough
 engine
 soapdish
@@ -244,7 +223,6 @@ deal
 practice
 tales
 lighter
-die
 everything
 comes
 even

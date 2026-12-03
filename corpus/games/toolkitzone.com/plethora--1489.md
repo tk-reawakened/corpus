@@ -16,9 +16,8 @@ f_description: "In a world that is industrializing far too quickly for its own g
 f_led_by: "csir"
 f_rating: "5 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
 f_website: "Primary Tech Studios Online"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__game_1489", captured: "20060222074043", sha256: "d7662a9de4148a2766593be4d8a5934b60ff42c61bab9e3550937250a5d14448", wayback_url: "https://web.archive.org/web/20060222074043/http://www.toolkitzone.com/games.php?game=1489"}
 ---
@@ -28,7 +27,9 @@ source_captures:
 In a world that is industrializing far too quickly for its own good a terrible event occurs: War...
 **Plethora**
 January 15 2006, 12:19 am
-Well... After months of saying that I would do it, I did it, and the title screen is done: what will I do next? Options: 1. Tiles 2. Menu 3. Script...
+Well... After months of saying that I would do it, I did it, and the title screen is done: what will I do next?
+1. Tiles
+2. Menu
 [![Sprites and Pictures](games/phpThumb.php?src=../mygames/images/1489/5578.png&w=110)](games.php?image=5578)
 [![Title Screen](games/phpThumb.php?src=../mygames/images/1489/5391.JPG&w=110)](games.php?image=5391)
 [![Gate, Concept Art](games/phpThumb.php?src=../mygames/images/1489/5102.JPG&w=110)](games.php?image=5102)

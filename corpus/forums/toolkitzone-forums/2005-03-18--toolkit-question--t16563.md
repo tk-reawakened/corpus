@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=16563"
 written: "2005-03-18T17:59:00"
 last_post: "2005-03-18T23:56:00"
 date_confidence: "exact"
-captured: ["20050326002813"]
+captured: ["20050326002801", "20050326002813"]
 author: "Japanimanga"
 repliers: ["Delano"]
 authors: ["Japanimanga", "Delano"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_182470_amp_", captured: "20050326002813", sha256: "633283c10eee8a69b54d936d2fad08a92cbe229ac4e0c6e9bf1c558732812d39", wayback_url: "https://web.archive.org/web/20050326002813/http://toolkitzone.com/forums/viewtopic.php?p=182470&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_16563_amp_", captured: "20050326002801", sha256: "8625f7393c34dc359f3376562b343af0410cd131e4c7b48079e2f47e807b2760", wayback_url: "https://web.archive.org/web/20050326002801/http://toolkitzone.com/forums/viewtopic.php?t=16563&amp="}
 links: []
 ---
 

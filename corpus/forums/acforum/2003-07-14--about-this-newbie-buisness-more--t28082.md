@@ -20,8 +20,8 @@ pages_present: []
 pages_total: null
 posts_per_page: null
 complete: null
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/rpgtoolkit.com/cgi-bin/acforum.cgi__forum_1000_mode_1_msg_28082", captured: "20030720080017", sha256: "249fe4f7611e3ce13944c349c28ed99d1ad1246188d7c3ce8b30ae30fe1099c2", wayback_url: "https://web.archive.org/web/20030720080017/http://rpgtoolkit.com/cgi-bin/acforum.cgi?forum=1000&mode=1&msg=28082"}
@@ -89,7 +89,7 @@ is it just me, or are more and more Newbies claiming they're "Newbie Unfriendly"
 
 **Who cares? :P (nt)**
 
-**Öÿê®h** [![](http://www.cywh.com/sites/Oyerth/images/gbbann.jpg)](http://www.cywh.com/disc.php?forum=24)
+**Öÿê®†h** [![](http://www.cywh.com/sites/Oyerth/images/gbbann.jpg)](http://www.cywh.com/disc.php?forum=24)
 
 ### spyder · 2003-07-14 30:55 · #A1000-28090
 

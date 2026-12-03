@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11916"
 written: "2004-11-29T16:04:00"
 last_post: "2004-12-03T05:49:00"
 date_confidence: "exact"
-captured: ["20050114191701"]
+captured: ["20050114191701", "20050124025521"]
 author: "Randy"
 repliers: ["Haraldur", "Dark Paladin", "Spyder", "ForeverNoobish", "Seafroggys"]
 authors: ["Randy", "Haraldur", "Dark Paladin", "Spyder", "ForeverNoobish", "Seafroggys"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_134044_amp_", captured: "20050114191701", sha256: "0524d997747e16f93d1a04edbd3eeef002ab785418686c93eeb0d5d803abce08", wayback_url: "https://web.archive.org/web/20050114191701/http://www.toolkitzone.com/forums/viewtopic.php?p=134044&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11916_amp_", captured: "20050124025521", sha256: "ae00160644946e354dfce823bb657761efec643dbf216a279bb3d005dd40efdd", wayback_url: "https://web.archive.org/web/20050124025521/http://www.toolkitzone.com/forums/viewtopic.php?t=11916&amp="}
 links:
   - {url: "http://story.news.yahoo.com/news?tm...iran_nuclear_13", status: "external", local: null}
 ---
@@ -38,12 +39,12 @@ links:
 **Quote:**
 
 > Iran said Monday a preliminary agreement reached between Iran and the European Union's three big powers may be finalized soon, but hard-liners criticized the deal and called on the government to ignore calls to keep suspending nuclear activities.
-> The head of the U.N. nuclear watchdog praised the deal as a "a step in the right direction" and said he hoped it would be finalized in "the next few days." Mohamed ElBaradei, director of the Vienna-based International Atomic Energy Agency, also said he hopes the agreement will "lead to the desired outcome"  a suspension of Iran's nuclear enrichment activities and "open the way for normalization of Iran's relations with the international community."
+> The head of the U.N. nuclear watchdog praised the deal as a "a step in the right direction" and said he hoped it would be finalized in "the next few days." Mohamed ElBaradei, director of the Vienna-based International Atomic Energy Agency, also said he hopes the agreement will "lead to the desired outcome" — a suspension of Iran's nuclear enrichment activities and "open the way for normalization of Iran's relations with the international community."
 > The preliminary agreement worked out Sunday in Paris with Britain, France and Germany needs to be approved by all four countries involved. If approved, the deal would be a major breakthrough after months of threats and negotiations and could spare Iran from being taken before the U.N. Security Council, where the United States has warned it would seek economic sanctions unless Tehran gives up all uranium enrichment activities, a technology that can produce nuclear fuel or atomic weapons.
 > "The trend of negotiations was a positive trend," Iranian Foreign Minister Kamal Kharrazi told state-run television Monday. "We hope the deal between Iran and Europeans can be finalized and create the necessary confidence."
 > But the hard-line daily Jomhuri-e-Eslami denounced the accord on its front page and urged the government to ignore European demands. "Despite the fact that the Europeans cannot be trusted has been proven to all, unfortunately these people (Iranian negotiators) have again reached agreement with these three traitor European countries," the daily said.
 > Iran's top nuclear negotiator, Hossein Mousavian, said Sunday the agreement included the basic viewpoints of both Iran and the Europeans but didn't provide details. Kharrazi suggested it included a short-term Iranian suspension of nuclear activities. "Today, the talk is about continuing the suspension for a short period to build confidence," the minister said.
-> German Foreign Ministry spokeswoman Antje Leendertse said in Berlin that the "talks were difficult but useful, and over the coming days all the participants will analyze the results." In proposals to Iran last month, Britain, Germany and France had offered a trade deal and peaceful nuclear technology  including a light-water research reactor  if Iran pledged to indefinitely suspend uranium enrichment and related activities such as reprocessing uranium and building centrifuges used to enrich it.
+> German Foreign Ministry spokeswoman Antje Leendertse said in Berlin that the "talks were difficult but useful, and over the coming days all the participants will analyze the results." In proposals to Iran last month, Britain, Germany and France had offered a trade deal and peaceful nuclear technology — including a light-water research reactor — if Iran pledged to indefinitely suspend uranium enrichment and related activities such as reprocessing uranium and building centrifuges used to enrich it.
 > The Europeans had warned Iran they will back Washington's threat to refer the Islamic republic to the U.N. Security Council for possible sanctions unless it gives up all uranium enrichment activities before a Nov. 25 meeting of the International Atomic Energy Agency in Vienna. Iran has resisted any indefinite or long-term suspension, and it wasn't clear if or how that obstacle had been surmounted.
 > Europe and the United States fear Iran is seeking to develop nuclear weapons and argue that steps are needed to prevent it from doing so. Iran is not breaching its Nuclear Nonproliferation Treaty obligations by seeking to enrich uranium, but is under heavy international pressure to drop such plans as a good faith gesture.
 >

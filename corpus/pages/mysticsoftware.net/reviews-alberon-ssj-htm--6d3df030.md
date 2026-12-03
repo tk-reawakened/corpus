@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/reviews/alberon_ssj.htm", captured: "20020512065901", sha256: "a82e76d053e3f74fd5f6ae4e3d2c06673a328048a581b2d21540728bb2def528", wayback_url: "https://web.archive.org/web/20020512065901/http://www.mysticsoftware.net/reviews/alberon_ssj.htm"}
 ---
@@ -32,6 +32,7 @@ source_captures:
 ![](../images/top-ne.gif)
 ![](../images/top-w.gif)
 Plug-ins
+- Savage
 ![](../images/top-e.gif)
 ![](../images/top-sw.gif)
 ![](../images/top-s.gif)
@@ -41,12 +42,14 @@ Plug-ins
 ![](../images/top-ne.gif)
 ![](../images/top-w.gif)
 **Friends and Enemies**
-Reviewer: DoddyUK Game Author: Deadalus
+Reviewer: DoddyUK
+Game Author: Deadalus
 Well then, this is my first TK review, so bear with me if I seem to be too harsh or lean. Are you sitting comfortably? Then I will begin.
 **What's it about?**
 This game focuses on two friends who are training to be agents in the anti-terrorist organisation IPESCO. The game starts in a power plant where the terrorist group GODA have shut off the valves and set a bomb. Recruits Labedo and Vega with Agent Banard are sent out to foil this plan. I will not give much away about what happens inside the plant, but the mission was a success. Now all that stands between the two recruits and the job of official Agent at IPESCO is one final, top secret mission...
 **Is it any good?**
-Suprisingly, yes. This has a very gripping storyline that hooks you by the neck and drags you in head first. The story of spies on their most important mission yet may have been use time and time again, but the plot in this game is very fresh and is seldom boring. Storylines: 5/5
+Suprisingly, yes. This has a very gripping storyline that hooks you by the neck and drags you in head first. The story of spies on their most important mission yet may have been use time and time again, but the plot in this game is very fresh and is seldom boring.
+Storylines: 5/5
 **Does it look good?**
 Well, yes and no. At first I found the Terrence and Philip-type character graphics rather wierd, but after a while I got userd to them and actually started to like those graphics. The overall graphics, however, could be better. They are all drawn from scratch, but some tiles are one-tone and bland. Fairly average overall.
 Graphics: 3/5

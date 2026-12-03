@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=23303"
 written: "2005-09-07T22:25:00"
 last_post: "2005-09-24T13:36:00"
 date_confidence: "exact"
-captured: ["20051231090752"]
+captured: ["20051030231959", "20051231090752", "20051231143430"]
 author: "corim123"
 repliers: ["p90m16mp5a4", "Talyn", "Colin"]
 authors: ["corim123", "p90m16mp5a4", "Talyn", "Colin"]
@@ -20,11 +20,13 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_255114_amp_3Bsid_45355ac42e289003771624a4fbcf2992", captured: "20051231090752", sha256: "a93dc1d0a2cc9794ee12eadf194b80e7a05f6da4ab69d1d62d44c022918d7975", wayback_url: "https://web.archive.org/web/20051231090752/http://www.toolkitzone.com/forums/viewtopic.php?p=255114&amp%3Bsid=45355ac42e289003771624a4fbcf2992"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_23303_amp_3Bsid_3fbefe8bbeb7e326407723096016219a", captured: "20051030231959", sha256: "b94712254cc8cde03181945c6449a890fa2c2794919416ded15ce94c18b28c2b", wayback_url: "https://web.archive.org/web/20051030231959/http://www.toolkitzone.com/forums/viewtopic.php?t=23303&amp%3Bsid=3fbefe8bbeb7e326407723096016219a"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_23303_amp_3Bview_previous_amp_3Bsid_45355ac42e289003771624a4fbcf2992", captured: "20051231143430", sha256: "1fbb9f1924603357f799e0f912cc2f1a3b238df5cb622fdbde9126af9c5243fa", wayback_url: "https://web.archive.org/web/20051231143430/http://www.toolkitzone.com/forums/viewtopic.php?t=23303&amp%3Bview=previous&amp%3Bsid=45355ac42e289003771624a4fbcf2992"}
 links: []
 ---
 

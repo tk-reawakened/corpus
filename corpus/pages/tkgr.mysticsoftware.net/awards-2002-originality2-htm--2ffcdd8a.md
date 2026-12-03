@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 path: "> > Rudolph's Adventure by Sophia"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/tkgr.mysticsoftware.net/awards/2002/originality2.htm", captured: "20031220130545", sha256: "304a6dcf2accf6c7f76a05751ebbadaa5f65c6602e0b58efbbdf739698d64a8c", wayback_url: "https://web.archive.org/web/20031220130545/http://tkgr.mysticsoftware.net/awards/2002/originality2.htm"}
 ---

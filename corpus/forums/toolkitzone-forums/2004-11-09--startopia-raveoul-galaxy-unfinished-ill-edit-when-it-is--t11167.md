@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11167"
 written: "2004-11-09T14:39:00"
 last_post: "2004-11-09T15:30:00"
 date_confidence: "exact"
-captured: ["20050110143014"]
+captured: ["20050110143014", "20050122095247"]
 author: "Sevat Syvalluis"
 repliers: []
 authors: ["Sevat Syvalluis"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_123103_amp_", captured: "20050110143014", sha256: "5b09329d80c7a2e61ea62073a39127607848615d147206dee1ff6da4d9312f88", wayback_url: "https://web.archive.org/web/20050110143014/http://www.toolkitzone.com/forums/viewtopic.php?p=123103&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11167_amp_", captured: "20050122095247", sha256: "aa474ec070918cbff48368e9339addfede8955ebaba3f194fa1d870c09d55294", wayback_url: "https://web.archive.org/web/20050122095247/http://www.toolkitzone.com/forums/viewtopic.php?t=11167&amp="}
 links:
   - {url: "http://www.eidosinteractive.com/gss/legacy/startopia/", status: "external", local: null}
 ---

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11326"
 written: "2004-11-13T21:03:00"
 last_post: "2004-11-15T02:15:00"
 date_confidence: "exact"
-captured: ["20050110143125"]
+captured: ["20050110143125", "20050122222923"]
 author: "jatenate"
 repliers: ["Alex0Xander", "Asimir", "spitfire"]
 authors: ["jatenate", "Alex0Xander", "Asimir", "spitfire"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_125422_amp_", captured: "20050110143125", sha256: "551398b04c25a7e91bcda2d747591d7b4bf3c062e8267b4cb2c98778876a06b6", wayback_url: "https://web.archive.org/web/20050110143125/http://www.toolkitzone.com/forums/viewtopic.php?p=125422&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11326_amp_", captured: "20050122222923", sha256: "cd4a7fd21803561a35309b84173e5a0df4f4b9c8ae654145dff590f354e44309", wayback_url: "https://web.archive.org/web/20050122222923/http://www.toolkitzone.com/forums/viewtopic.php?t=11326&amp="}
 links: []
 ---
 
@@ -42,6 +43,7 @@ The Code
 **Code:**
 
 ```
+
 AutoLocal()
 
 handle$ = TargetHandle()  *This puts the NPC as handle$
@@ -171,6 +173,7 @@ Thanks for the help, and PLEASE dont copy it (not that anyone would want to.....
 **Code:**
 
 ```
+
 AutoLocal()
 
 handle$ = TargetHandle()  *This puts the NPC as handle$
@@ -299,6 +302,7 @@ I still cant see why the NPC does not show up just yet. But some things I found:
 **Code:**
 
 ```
+
 While(Done! == 1) *This while loop has to be here, or it does this
 ```
 
@@ -308,6 +312,7 @@ the double equal sign should only be used when making a variable equal something
 **Code:**
 
 ```
+
    dest! = PathFind(ex!,ey!,px!,py!)
 
    PushItem(num!,dest!) *NPC moves towards, "chases", the player*

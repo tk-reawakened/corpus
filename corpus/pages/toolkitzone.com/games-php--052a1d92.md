@@ -12,13 +12,12 @@ author: "Tao-Kun"
 repliers: []
 authors: ["Tao-Kun"]
 comments_present: 0
-f_description: "What will you do when you live by yourself? What will you do when you have two beautiful girls ask you out? Play Outsets and find out..."
+f_description: "What will you do when you live by yourself?"
 f_led_by: "Tao-Kun"
 f_rating: "22 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
 f_website: "Sakura-Yo Studios"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_4395", captured: "20060215083354", sha256: "6aad74fb42988b9ba0e22fd6e6c0266f4fcb196dee955a3f7a842bc070d1ed99", wayback_url: "https://web.archive.org/web/20060215083354/http://www.toolkitzone.com/games.php?image=4395"}
 ---
@@ -27,7 +26,8 @@ source_captures:
 
 December 18, 2005, 8:14 pm
 Development
-What will you do when you live by yourself? What will you do when you have two beautiful girls ask you out? Play Outsets and find out...
+What will you do when you live by yourself?
+What will you do when you have two beautiful girls ask you out? Play Outsets and find out...
 **Outsets**
 September 11 2005, 10:34 pm
 The first thing you notice when you begin to play is that Naota is a child. How can these be? Naota is in a strange place and has no clue whats going on.

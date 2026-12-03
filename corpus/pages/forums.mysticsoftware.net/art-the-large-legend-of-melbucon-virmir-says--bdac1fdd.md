@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/the_large_legend_of_melbucon_virmir_says"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "The Large Legend of Melbucon: Virmir Says"
 original_url: "http://forums.mysticsoftware.net/art/the_large_legend_of_melbucon_virmir_says"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/the_large_legend_of_melbucon_virmir_says", captured: "20211024095444", sha256: "24280b1a86320e8af0c44c3cfdd6cbc5a5d806e33361fcd536705e0189119d22", wayback_url: "https://web.archive.org/web/20211024095444/http://forums.mysticsoftware.net/art/the_large_legend_of_melbucon_virmir_says"}
 ---
 
-# - Menu ☰
+# The Large Legend of Melbucon: Virmir Says
 
-The Large Legend of Melbucon: Virmir Says
 [![](/i/standard/the_large_legend_of_melbucon_virmir_says.png)](/art/the_large_legend_of_melbucon_virmir_says?size=big)
-| [Big Version](/art/the_large_legend_of_melbucon_virmir_says?size=big) [Download Hi-Res](/i/full/the_large_legend_of_melbucon_virmir_says.png)
-The Large Legend of Melbucon: Virmir Says
+[Big Version](/art/the_large_legend_of_melbucon_virmir_says?size=big) | [Download Hi-Res](/i/full/the_large_legend_of_melbucon_virmir_says.png)
 Drawn **November 3rd, 2019**
 I've seen enough Adventures of Sonic the Hedgehog and Sailor Moon to realize I need to put this at the end of everything I do from now on.
 [url=https://art.by.virmir.com/art/the_large_legend_of_melbucon_virmir_says][img]https://art.by.virmir.com/i/thumb/the_large_legend_of_melbucon_virmir_says.png[/img][/url]

@@ -17,8 +17,7 @@ f_other_members: "Allan@Aljo"
 f_rating: "5 votes cast"
 f_status: "Completed"
 f_title: "serpentine lord"
-f_toolkit_version: "2.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_1735", captured: "20051218213454", sha256: "9a84eb5cdda718516fc71aa4008f392ad314c3dcb9815460cfcd37097d2d29b6", wayback_url: "https://web.archive.org/web/20051218213454/http://toolkitzone.com/games.php?image=1735"}
 ---

@@ -17,8 +17,7 @@ f_led_by: "The_Sleeping_Dragon"
 f_other_members: "Setu_Firestorm"
 f_rating: "8 votes cast"
 f_status: "Demo"
-f_toolkit_version: "2.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_2759", captured: "20051105123810", sha256: "fa374d45441f2a15feb653029720ce630331f71d4c1d4eb4101aa67ea82d4c96", wayback_url: "https://web.archive.org/web/20051105123810/http://www.toolkitzone.com/games.php?image=2759"}
 ---
@@ -30,7 +29,8 @@ Demo
 The First Dragon Alliance Game. Custom Menu. Custom BS. Set in a world where all belief in magic is surpressed allowing you to fully customise characters and freely explore this world
 **Forbidden Beliefs**
 April 30 2005, 10:13 am
-the first time i've shown off one of my 3d cutsences here enjoy(^_^)
+the first time i've shown off one of my 3d cutsences here
+enjoy(^_^)
 No votes cast
 ![Golem cutscene](/mygames/images/11/2759.gif)
 No comments.

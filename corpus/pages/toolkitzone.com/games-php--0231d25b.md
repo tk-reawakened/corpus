@@ -16,8 +16,7 @@ f_description: "Game in progress. Started in 9th grade, as soon as I found a dec
 f_led_by: "Daymor"
 f_rating: "0 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__news_2996_view_cadd", captured: "20060317231801", sha256: "dab1ca8e87e080146357ba63a4054354de6b07856822cf70af7240f45942f3e0", wayback_url: "https://web.archive.org/web/20060317231801/http://toolkitzone.com:80/games.php?news=2996&view=cadd&PHPSESSID=bdcceeefceef8ff863ad82d0d089ece4"}
 ---
@@ -29,4 +28,5 @@ Design
 Game in progress. Started in 9th grade, as soon as I found a decent 3d editing program.
 **Avirus**
 **Add Feedback - Error(s) Encountered**
-You must login to add a comment. Please wait while you are taken back to the news...
+You must login to add a comment.
+Please wait while you are taken back to the news...

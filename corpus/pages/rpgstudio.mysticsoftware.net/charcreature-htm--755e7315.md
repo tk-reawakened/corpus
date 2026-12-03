@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/rpgstudio.mysticsoftware.net/charcreature.htm", captured: "20040902094824", sha256: "f54f3f84b376d097f02f7367929c015daf6e18f91f5ffb3b870730b7dc1053a2", wayback_url: "https://web.archive.org/web/20040902094824/http://www.rpgstudio.mysticsoftware.net/charcreature.htm"}
   - {path: "wayback/mysticsoftware.net/www.rpgstudio.mysticsoftware.net/charcreature.htm", captured: "20040902094824", sha256: "f54f3f84b376d097f02f7367929c015daf6e18f91f5ffb3b870730b7dc1053a2", wayback_url: "https://web.archive.org/web/20040902094824/http://www.rpgstudio.mysticsoftware.net/charcreature.htm"}

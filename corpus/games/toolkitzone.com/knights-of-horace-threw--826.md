@@ -16,8 +16,7 @@ f_description: "Summoned by the ghost of his herioc ancestor, valient knight of 
 f_led_by: "catwhowalksbyhimself"
 f_rating: "1 vote cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__game_826", captured: "20060306211648", sha256: "d2108aea41ed5ce5a680424e0136f3e7639320e123d8e578e6ac36bad9971bae", wayback_url: "https://web.archive.org/web/20060306211648/http://www.toolkitzone.com:80/games.php?game=826&PHPSESSID=08324c50999ce563216639a359033ab8"}
 ---
@@ -26,7 +25,6 @@ source_captures:
 
 Summoned by the ghost of his herioc ancestor, valient knight of the Round Table Oswald Three, Horace sets out on an epic quest to gather a valiant group of knights to overthrow the evil Black Knight. Unfortunately, he can't find any valiant knights, but has to make do with the most incompitent, insane group of warriors the otherwise merry land of England has ever seen!
 **Knights of Horace Threw**
-No images added.
 January 31 2005, 4:37 pm
 Explanation of the unique bs this game will feature.
 January 29 2005, 7:02 pm

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=1208"
 written: "2004-03-17T04:31:00"
 last_post: "2004-09-19T04:42:00"
 date_confidence: "exact"
-captured: ["20040928044314"]
+captured: ["20040928044314", "20040928044423"]
 author: "Dragon"
 repliers: ["Occasionally_Correct", "tacofernandez", "Woozy", "Whist", "Levi", "Gnarf"]
 authors: ["Dragon", "Occasionally_Correct", "tacofernandez", "Woozy", "Whist", "Levi", "Gnarf"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_77041_amp_", captured: "20040928044314", sha256: "7cdc0ad371e6209d20136a7d28abad74777ed2ae721814c1dcc4fe3076e00e00", wayback_url: "https://web.archive.org/web/20040928044314/http://www.toolkitzone.com/forums/viewtopic.php?p=77041&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_1208_amp_", captured: "20040928044423", sha256: "39fce1f2b0b6fa7fca1817856caf792ea3f6a9a245ad8f793ee914aed0625b00", wayback_url: "https://web.archive.org/web/20040928044423/http://www.toolkitzone.com/forums/viewtopic.php?t=1208&amp="}
 links:
   - {url: "http://dontemailmeanycrap.com/avatar.gif", status: "external", local: null}
   - {url: "http://free.hostdepartment.com/t/tk_cafe/", status: "external", local: null}

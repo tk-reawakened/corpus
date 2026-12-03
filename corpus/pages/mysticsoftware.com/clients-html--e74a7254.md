@@ -2,7 +2,7 @@
 kind: page
 id: "mysticsoftware.com/mysticsoftware.com/Clients.html"
 site: "mysticsoftware.com"
-title: "John Dewey President"
+title: "Craig Tovatt"
 original_url: "http://www.mysticsoftware.com/Clients.html"
 written: null
 date_confidence: "unknown"
@@ -12,73 +12,77 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-path: "> > John Dewey President"
-converter_version: "1"
+path: "> > Craig Tovatt"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.com/Clients.html", captured: "20010423085117", sha256: "132dacad8d4604ecbc0b878c186305f70ff922acd2778c61fc13477c1e9e76e9", wayback_url: "https://web.archive.org/web/20010423085117/http://www.mysticsoftware.com/Clients.html"}
 ---
 
-# John Dewey President
+# Craig Tovatt
 
 ![](images/dotCom1.gif)
 ![](images/Clients__List.jpg)
 >
-> **![](images/DiamondSm.gif)** alifornia ssociation of ealtors **C** **A** **R**
+> **![](images/DiamondSm.gif)****C**alifornia **A**ssociation of **R**ealtors
 >
-> lliance maging, nc.![](images/DiamondSm.gif) **A** **I** **I**
+> ![](images/DiamondSm.gif)**A**lliance **I**maging, **I**nc.
 >
-> ilshire ssociates ncorporated![](images/DiamondSm.gif) **W** **A** **I**
+> ![](images/DiamondSm.gif)**W**ilshire **A**ssociates **I**ncorporated
 >
-> onsolidated eprographics, nc.![](images/DiamondSm.gif) **C** **R** **I**
+> ![](images/DiamondSm.gif)**C**onsolidated **R**eprographics, **I**nc.
 >
 > *
 >
-> > Mystic Software developed a driver/delivery dispatch program which interacts and communicates with all 10 of our locations in the South West United States. We had such a good experience with this huge project that we decided to have Mystic Software re-engineer our Accounts Receivable program with awesome results. Mystic Software is staffed with highly technical and competent people who have always been there for immediate support whether it be a networking or programming issue. Thanks Mystic!** Craig Tovatt Director of I.T.
+> > Mystic Software developed a driver/delivery dispatch program which interacts and communicates with all 10 of our locations in the South West United States. We had such a good experience with this huge project that we decided to have Mystic Software re-engineer our Accounts Receivable program with awesome results. Mystic Software is staffed with highly technical and competent people who have always been there for immediate support whether it be a networking or programming issue. Thanks Mystic! **
+> > Craig Tovatt
+> > Director of I.T.
 > >
 >
-> dison nternational nterprises![](images/DiamondSm.gif) **E** **I** **E**
+> ![](images/DiamondSm.gif)**E**dison **I**nternational **E**nterprises
 >
-> os lisos ater istrict![](images/DiamondSm.gif) **L** **A** **W** **D**
+> ![](images/DiamondSm.gif)**L**os **A**lisos **W**ater **D**istrict
 >
-> he rizetto roup![](images/DiamondSm.gif) **T** **T** **G**
+> ![](images/DiamondSm.gif)**T**he **T**rizetto **G**roup
 >
-> xpress. om (formerly GameCave)![](images/DiamondSm.gif) **DVD** **E** **c**
+> ![](images/DiamondSm.gif)**DVD** **E**xpress.**c**om (formerly GameCave)
 >
-> o eads. om![](images/DiamondSm.gif) **G** **2L** **c**
+> ![](images/DiamondSm.gif)**G**o**2L**eads.**c**om
 >
-> egabyte ystems, nc.![](images/DiamondSm.gif) **M** **S** **I**
+> ![](images/DiamondSm.gif)**M**egabyte **S**ystems, **I**nc.
 >
-> PR oftware, nc.![](images/DiamondSm.gif) **A** **S** **I**
+> ![](images/DiamondSm.gif)**A**PR **S**oftware, **I**nc.
 >
-> ankers otor cceptance orp.![](images/DiamondSm.gif) **B** **M** **A** **C**
+> ![](images/DiamondSm.gif)**B**ankers **M**otor **A**cceptance **C**orp.
 >
-> nterprise pplications roup![](images/DiamondSm.gif) **E** **A** **G**
+> ![](images/DiamondSm.gif)**E**nterprise **A**pplications **G**roup
 >
-> ata anagement orp.![](images/DiamondSm.gif) **D** **M** **C**
+> ![](images/DiamondSm.gif)**D**ata **M**anagement **C**orp.
 >
-> ewport laza, LC![](images/DiamondSm.gif) **N** **P** **L**
+> ![](images/DiamondSm.gif)**N**ewport **P**laza, **L**LC
 >
 > *
 >
 > > *
 > >
 > > I have used this consulting firm for many successful applications and robust e-commerce applications over the past 10 years: Mystic Software, and it's principal, Phil Herzfeld, are brilliant application developers and have outshone various other web development firms and consultants that I have employed. Their firm employs developers with tremendous seasoning. If you have a need for outsourcing any of your current projects, I can give you an outstanding endorsement of their abilities.
-> > ** John Dewey President
+> > ** John Dewey
+> > President
 > >
 >
-> outhwest dministrators![](images/DiamondSm.gif) **S** **A**
+> ![](images/DiamondSm.gif)**S**outhwest **A**dministrators
 >
-> ast olutions, nc.![](images/DiamondSm.gif) **F** **S** **I**
+> ![](images/DiamondSm.gif)**F**ast **S**olutions, **I**nc.
 >
-> outhland itle![](images/DiamondSm.gif) **S** **T**
+> ![](images/DiamondSm.gif)**S**outhland **T**itle
 >
-> pina ifida ssociation![](images/DiamondSm.gif) **S** **B** **A**
+> ![](images/DiamondSm.gif)**S**pina **B**ifida **A**ssociation
 >
-> ccess o ailing![](images/DiamondSm.gif) **A** **t** **S**
+> ![](images/DiamondSm.gif)**A**ccess **t**o **S**ailing
 >
-> ersh alent gency![](images/DiamondSm.gif) **G** **T** **A**
+> ![](images/DiamondSm.gif)**G**ersh **T**alent **A**gency
 >
-> range oast anaged are ervices, nc.![](images/DiamondSm.gif) **O** **C** **M** **C** **S** **I**
+> ![](images/DiamondSm.gif)**O**range **C**oast **M**anaged **C**are **S**ervices, **I**nc.
 >
 >
 > (redacted: email)
+> (redacted: phone number)

@@ -16,9 +16,8 @@ f_description: "The first from the the four-volume HERALDRY series. The game pro
 f_led_by: "khin"
 f_rating: "41 votes cast"
 f_status: "Demo"
-f_toolkit_version: "3.x"
 f_website: "Pigments Arts Company"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__post_87", captured: "20050318132911", sha256: "ac4be1d6ae5febb8189c10ce1534b337b426120218fe9a7e569d7a680decc896", wayback_url: "https://web.archive.org/web/20050318132911/http://www.toolkitzone.com:80/games.php?post=87&PHPSESSID=3605250452432953efa1ff97935bec2f"}
 ---
@@ -32,6 +31,7 @@ The first from the the four-volume HERALDRY series. The game promises to raise t
 **Heraldry: Freija**
 **Brad**
 March 11 2005, 3:58 pm
-HAHAHAHAHAHAAH HEHEHEHEHEHEHE! Heraldry: Freija is amazing! Keep up the good work Khin, ashe and Frei!
+HAHAHAHAHAHAAH HEHEHEHEHEHEHE!
+Heraldry: Freija is amazing! Keep up the good work Khin, ashe and Frei!
 No Replies
 [![Temple of Ahrid Khan](games/phpThumb.php?src=../mygames/images/69/2007.jpg&w=175)](games.php?image=2007)

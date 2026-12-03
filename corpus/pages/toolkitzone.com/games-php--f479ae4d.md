@@ -12,9 +12,9 @@ author: "Heraldry: Freija by Khin"
 repliers: []
 authors: ["Heraldry: Freija by Khin"]
 comments_present: 0
-f_status: "All Design Development Demo Full Game Completed"
+f_status: "AllDesignDevelopmentDemoFull GameCompleted"
 f_username: "Heraldry: Freija by Khin"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__user_191", captured: "20051031040131", sha256: "b9b68a49cb4a0d6c72160f6ecf8d991c06448432494276e011dfcf4e2098318b", wayback_url: "https://web.archive.org/web/20051031040131/http://toolkitzone.com/games.php?user=191"}
 ---
@@ -23,28 +23,27 @@ source_captures:
 
 **GAME**
 [![Red Dragon](games/phpThumb.php?src=../mygames/images/1015/2528.jpg&w=176&bw=2&bg=000000)](games.php?game=1015)
-The full featured remake of the original Dark Age. Features a brand new battle and menu system, extra sidequests, many graphical improvements, and high quality MP3s by Rueben.... [Dark Age EX](games.php?game=1015)
+The full featured remake of the original Dark Age. Features a brand new battle and menu system, extra sidequests, many graphical improvements, and high quality MP3s by Rueben.... **[ [more](games.php?game=1015)]**
 **IMAGE**
 [![VII](games/phpThumb.php?src=../mygames/images/121/2400.jpg&w=176&bw=2&bg=000000)](games.php?image=2400)
-A VII playable characters 'group shot'.... [VII](games.php?image=2400)
-VII
+A VII playable characters 'group shot'.... **[ [more](games.php?image=2400)]**
 **FILE**
 [![Aryx Rightwing](games/phpThumb.php?src=../mygames/images/69/4485.jpg&w=176&bw=2&bg=000000)](games.php?file=196)
-We called this a mini-demo because it's a minor upgrade from the first demo. Aside from the fully updated graphics, time system, minigame, and npcs, there's nothing else still. No storyline revealed; no menu system; no battle system; no treasures; no... [Heraldry:Freija mini Demo](games.php?file=196)
 Heraldry: Freija
+We called this a mini-demo because it's a minor upgrade from the first demo. Aside from the fully updated graphics, time system, minigame, and npcs, there's nothing else still. No storyline revealed; no menu system; no battle system; no treasures; no... **[ [more](games.php?file=196)]**
 **SEARCH > USERNAME**
 **filters**
-All Design Development Demo Full Game Completed
-All 1.x 2.x 3.x
+AllDesignDevelopmentDemoFull GameCompleted
+All1.x2.x3.x
 last update
-All This Week Last Week This Month Last Month
+AllThis WeekLast WeekThis MonthLast Month
 min. rating
-All 4.5 4 3.5 3 2.5 2 1.5
+All4.543.532.521.5
 **extras**
 sort by
-Last Update Rating Name
+Last UpdateRatingName
 results per page
-5 10 15 20
+5101520
 September 18, 2005, 10:32 pm
 status: demo - toolkit: 3.x - images: 47 - pages: 2 - news: 13 - files: 4
 The first from the the four-volume HERALDRY series. The game promises to raise the standards of RPG TOOLKIT games--graphically, and gameplay-wise. You play the role of Freija Moonault, a highschool kickout and daughter of the great Moonault carthographers. As Freija, your goal is to rediscover the world and disprove of the historical lies that your government has fed to the people.

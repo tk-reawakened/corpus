@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=30323"
 written: "2006-06-07T01:12:00"
 last_post: "2006-06-07T01:27:00"
 date_confidence: "exact"
-captured: ["20060612031941"]
+captured: ["20060612031941", "20060612032206", "20060612064452"]
 author: "Konpaku"
 repliers: ["THeanimeguy"]
 authors: ["Konpaku", "THeanimeguy"]
@@ -20,11 +20,13 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_325460", captured: "20060612031941", sha256: "f043605dbf5a3caab6007a217e172ca77272518636d7adf7e8a7f6d54257bb8b", wayback_url: "https://web.archive.org/web/20060612031941/http://www.toolkitzone.com/forums/viewtopic.php?p=325460"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_30313_view_previous", captured: "20060612064452", sha256: "791b0d596c1ddee0f4b521f4408d50e22bfc14f731c13f04a7db2a0a33a26f40", wayback_url: "https://web.archive.org/web/20060612064452/http://www.toolkitzone.com/forums/viewtopic.php?t=30313&view=previous"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_30323", captured: "20060612032206", sha256: "b76ba7589625b5ee26577ed90b6fb9b099598a5082f822d8e961564c97ca40ef", wayback_url: "https://web.archive.org/web/20060612032206/http://www.toolkitzone.com/forums/viewtopic.php?t=30323"}
 links: []
 ---
 

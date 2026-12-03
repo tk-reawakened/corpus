@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_190977_amp_", captured: "20050408043909", sha256: "a5097078b67d8a7dbf8e59b96e754e69703887f8066e62760597253b8cb6111d", wayback_url: "https://web.archive.org/web/20050408043909/http://www.toolkitzone.com/forums/viewtopic.php?p=190977&amp="}
@@ -174,6 +174,7 @@ Here's a bouncing ball program from me. It's not as high-level as the one you ha
 **Code:**
 
 ```
+
 import java.awt.*;
 
 import java.applet.*;
@@ -353,6 +354,7 @@ So in short you gotta make a wenpage first then attach the applet there. Here's 
 **Code:**
 
 ```
+
 <HTML>
 
 <HEAD>

@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/devlog/project/dreamquest-rpg", captured: "20150313152225", sha256: "f355346e9f14aa3d405b74e3777644c509223f27845d2a1c59c1de6c1ad25478", wayback_url: "https://web.archive.org/web/20150313152225/http://rpgtoolkit.net/devlog/project/dreamquest-rpg"}
 ---
@@ -22,7 +22,7 @@ source_captures:
 there are no other members currently online
 [
 ![](thumb/80/vault/images/856_thumb.jpg)
-Role-Playing 2006 DreamQuest RPG
+DreamQuest RPG Role-Playing
 This game is based on the fantasy book DreamQuest by Bill Pottle. More information about the book is available at www.dreamqueststory.com
 Lead Developer
 Activity
@@ -32,4 +32,4 @@ Unranked
 no progress data
 [![download](templates/gfx/games/download/dl.png)](download/861/)
 100kb
-Viewed times **7,542**
+Viewed **7,542** times

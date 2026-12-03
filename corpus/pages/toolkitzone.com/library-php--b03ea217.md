@@ -14,7 +14,7 @@ authors: []
 comments_present: 0
 path: "Library > Toolkit 3.x"
 f_about: "The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects."
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/library.php__mode_browse_sec_3_page_5", captured: "20060222131551", sha256: "031cca4b60245daffe03be82265120e2ca47d7e3dd017bb43eb3c2e375129650", wayback_url: "https://web.archive.org/web/20060222131551/http://www.toolkitzone.com:80/library.php?mode=browse&sec=3&page=5&PHPSESSID=ef05e627eb8c2677174592c2e7f83195"}
 ---
@@ -25,11 +25,11 @@ source_captures:
 **Featured Sub-Categories**
 12 documents
 Official news relating to Toolkit 3.x.
-(29) **Documents**
+**Documents** (29)
 results per page
-5 10 20 30 40 50
+51020304050
 sort by
-author date added title type
+authordate addedtitletype
 Library > Toolkit 3.x > TK3 Amelioration
 December 5 2004, 7:00 pm
 As well as outlining and providing an example of the completely overhauled movement system coming in the next release, Colin also answers a few would-be frequently asked questions.
@@ -48,8 +48,8 @@ A bundle of fixes, changes and a couple of additions made available.
 The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects.
 **Single Keyword**
 **Search In**
-keywords author
+keywordsauthor
 **Results per Page**
-5 10 20 30 40 50
+51020304050
 **Sort By**
-author date added title type
+authordate addedtitletype

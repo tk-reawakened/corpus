@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/extend/plugins/fmod-audio/index", captured: "20110504141707", sha256: "1621c7151696b4483f3befa519bacb580bf0efdeef7be1d3cdff56520efceb46", wayback_url: "https://web.archive.org/web/20110504141707/http://rpgtoolkit.net/extend/plugins/fmod-audio/"}
 ---
@@ -22,10 +22,10 @@ source_captures:
 [![Oyerth](thumb/80/community/images/avatars/upload/4443763354d0e69e1c82af.png)](member/oyerth/)
 Released
 **August 8th, 2008**
-Viewed times **1,004**
-Downloaded times **880**
-Developed by Oyerth
+Viewed **1,004** times
+Downloaded **880** times
 FMod Audio
+Developed by Oyerth
 **Massive array of new audio capabilities, such as playing multiple files at the same time and fade effects.**
 1. About
 2. Reference

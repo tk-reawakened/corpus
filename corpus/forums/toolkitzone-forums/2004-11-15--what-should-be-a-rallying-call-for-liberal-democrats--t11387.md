@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11387"
 written: "2004-11-15T18:27:00"
 last_post: "2004-11-17T05:17:00"
 date_confidence: "exact"
-captured: ["20050111163031"]
+captured: ["20050111163031", "20050122222919"]
 author: "Haraldur"
 repliers: ["ForeverNoobish", "QuickCat", "Rueben", "Seafroggys"]
 authors: ["Haraldur", "ForeverNoobish", "QuickCat", "Rueben", "Seafroggys"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_126211_amp_", captured: "20050111163031", sha256: "3904b1040f9971b2ab303c8176f6e78dd23263a2944f0d1fb6b2cd2ab4b2c1b2", wayback_url: "https://web.archive.org/web/20050111163031/http://www.toolkitzone.com/forums/viewtopic.php?p=126211&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11387_amp_", captured: "20050122222919", sha256: "2e65242f2d53f5ddeb311ac6fa9a4fe6c3b2921b4a6e08ccab8e0fada6a8cb38", wayback_url: "https://web.archive.org/web/20050122222919/http://www.toolkitzone.com/forums/viewtopic.php?t=11387&amp="}
 links:
   - {url: "http://www.latimes.com/news/printedition/opinion/la-oe-mickle14nov14,1,2826434.story", status: "external", local: null}
   - {url: "http://www.latimes.com/news/printedition/opinion/la-oe-viguerie15nov15,1,6457409.story", status: "external", local: null}

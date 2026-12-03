@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.com/mailorder.html", captured: "20010419010550", sha256: "d515dd94851b61650f95eca18eddf6110aa67fd1c3505f9bec11d5daa26e32fc", wayback_url: "https://web.archive.org/web/20010419010550/http://rpgtoolkit.com/mailorder.html"}
 ---

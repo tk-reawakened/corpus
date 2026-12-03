@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=6880"
 written: "2004-08-08T05:15:00"
 last_post: "2004-08-12T20:44:00"
 date_confidence: "exact"
-captured: ["20040824065053", "20040915043550"]
+captured: ["20040824065053", "20040831163109", "20040915043550"]
 author: "King Haggard"
 repliers: ["Gnarf", "seveneternal", "soc", "ViperCat", "khaldore", "zzz", "DarkwinterDreams", "Browser", "KasiTL", "Doc_Wellsy - unlogged", "Cesque"]
 authors: ["King Haggard", "Gnarf", "seveneternal", "soc", "ViperCat", "khaldore", "zzz", "DarkwinterDreams", "Browser", "KasiTL", "Doc_Wellsy - unlogged", "Cesque"]
@@ -20,12 +20,13 @@ pages_present: [1, 2]
 pages_total: 2
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_72837_amp_", captured: "20040824065053", sha256: "ac6de85b98137f98670c46271f6cf3771f6388c2ff9ffe5237f88f3649c29d6c", wayback_url: "https://web.archive.org/web/20040824065053/http://www.toolkitzone.com/forums/viewtopic.php?p=72837&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_74201_amp_", captured: "20040915043550", sha256: "0057062a9c08560c67e73619e5e9e595df06d55f26b51c3f31719fd1457bf0c8", wayback_url: "https://web.archive.org/web/20040915043550/http://www.toolkitzone.com/forums/viewtopic.php?p=74201&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_6880_amp_", captured: "20040831163109", sha256: "08fee9a25b3afcf383496fafa8b9b914b6c11c8123e86d7e08ef080328ba6a31", wayback_url: "https://web.archive.org/web/20040831163109/http://www.toolkitzone.com/forums/viewtopic.php?t=6880&amp="}
 links:
   - {url: "http://cesque.mysticsoftware.net", status: "captured", local: "wayback/mysticsoftware.net/cesque.mysticsoftware.net/index-8f86c8"}
   - {url: "http://cesque.mysticsoftware.net/sl_logo.gif", status: "never-captured", local: null}

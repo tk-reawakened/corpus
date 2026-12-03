@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=7244"
 written: "2004-08-16T01:27:00"
 last_post: "2004-08-16T01:27:00"
 date_confidence: "exact"
-captured: ["20040915043426"]
+captured: ["20040915043426", "20040919000007"]
 author: "Grant"
 repliers: []
 authors: ["Grant"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_76246_amp_", captured: "20040915043426", sha256: "60069a8ccc196894ad73d96bacef7b063d420016a9aa5078bff668a3f04ebbaa", wayback_url: "https://web.archive.org/web/20040915043426/http://www.toolkitzone.com:80/forums/viewtopic.php?p=76246&amp"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_7244_amp_", captured: "20040919000007", sha256: "3627cc00afc497b7daa06bf36ad350679d7b8d2a3280b40ad1171b0387785329", wayback_url: "https://web.archive.org/web/20040919000007/http://www.toolkitzone.com/forums/viewtopic.php?t=7244&amp="}
 links:
   - {url: "http://www.silvertidemusic.com/home.html", status: "external", local: null}
 ---

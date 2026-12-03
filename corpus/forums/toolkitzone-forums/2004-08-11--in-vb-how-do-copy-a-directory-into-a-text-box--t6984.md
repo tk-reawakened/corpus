@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_73018_amp_", captured: "20040818050354", sha256: "7784b6e4513088a1c442a1388ac768eb954fd7895f77526bf822c2fbbee57ec6", wayback_url: "https://web.archive.org/web/20040818050354/http://www.toolkitzone.com/forums/viewtopic.php?p=73018&amp="}
@@ -117,6 +117,7 @@ That's not an easy task in VB.NET...
 **Code:**
 
 ```
+
 '==========================================================================================
 
 'YOU MAY NOT REMOVE THIS NOTICE
@@ -355,6 +356,9 @@ MMORPG creation
 > **Code:**
 >
 > ```
+>
+>
+>
 > '==========================================================================================
 >
 >
@@ -818,6 +822,9 @@ Many reasons, Word2.
 > **Code:**
 >
 > ```
+>
+>
+>
 > '==========================================================================================
 >
 >

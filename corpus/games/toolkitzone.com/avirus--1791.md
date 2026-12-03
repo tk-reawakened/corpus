@@ -12,12 +12,12 @@ author: "Daymor"
 repliers: []
 authors: ["Daymor"]
 comments_present: 0
+f_about: "No information added."
 f_description: "Game in progress. Started in 9th grade, as soon as I found a decent 3d editing program."
 f_led_by: "Daymor"
 f_rating: "0 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__mode_about_game_1791", captured: "20060317231616", sha256: "f1707b7c0bcd01537f6cff43c56ba9a09ae5b1a65a97f79157bed8126f20d2ca", wayback_url: "https://web.archive.org/web/20060317231616/http://toolkitzone.com:80/games.php?mode=about&game=1791&PHPSESSID=bdcceeefceef8ff863ad82d0d089ece4"}
   - {path: "wayback/toolkitzone.com/games.php__mode_news_game_1791", captured: "20060317231622", sha256: "bd029033bbcc8ecf6f570d79cdc6f39370f94181a0c409b07576cf36b36ee4ad", wayback_url: "https://web.archive.org/web/20060317231622/http://toolkitzone.com:80/games.php?mode=news&game=1791&PHPSESSID=bdcceeefceef8ff863ad82d0d089ece4"}
@@ -35,12 +35,14 @@ source_captures:
 
 Game in progress. Started in 9th grade, as soon as I found a decent 3d editing program.
 **Avirus**
-Found a media item for this game? Then click and tell us about it! [here](games.php?mode=media&view=report&game=1791)
-**Review Media**
-0 items
-**Preview Media**
-0 items
-**Interview Media**
-0 items
-**Other Media**
-0 items
+Found a media item for this game? Then click [here](games.php?mode=media&view=report&game=1791) and tell us about it!
+
+## News
+
+**News Items** (1)
+February 12 2006, 7:08 pm
+Finally, I have made a profile. The first thing to do was to introduce. My point in making this game was to make a decent 3d rpg, without the common rpg cliches. I am working on this as often as possible, on my father's computer, as I save up for my ...
+
+## Overview
+
+Finally, I have made a profile. The first thing to do was to introduce. My point in making this game was to make a decent 3d rpg, without the common rpg cliches. I am working on this as often as possible, on my father's computer, as I save up for my ... **[ [more](games.php?news=2996)]**

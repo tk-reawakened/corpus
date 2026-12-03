@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/tag/bird"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Tag: bird"
 original_url: "http://forums.mysticsoftware.net/tag/bird"
 written: null
 date_confidence: "unknown"
@@ -12,15 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/tag/bird", captured: "20220626054948", sha256: "cc2ab592bc0763a88eab56be6246787777c26dbaed2ddef436f82b8b57bbdd22", wayback_url: "https://web.archive.org/web/20220626054948/http://forums.mysticsoftware.net/tag/bird"}
 ---
 
-# - Menu ☰
+# Tag: bird
 
-Tag: bird
-Page: 1 2
 [![](/i/thumb/rain_burn,_page_80.png)](/art/rain_burn%2C_page_80)
 [![](/i/thumb/rain_burn,_page_79.png)](/art/rain_burn%2C_page_79)
 [![](/i/thumb/harpy_courier.png)](/art/harpy_courier)
@@ -55,4 +53,3 @@ Page: 1 2
 [![](/i/thumb/whats_in_the_bag.png)](/art/whats_in_the_bag)
 [![](/i/thumb/salad_greens,_part_2.png)](/art/salad_greens%2C_part_2)
 [![](/i/thumb/salad_greens.png)](/art/salad_greens)
-Page: 1 2

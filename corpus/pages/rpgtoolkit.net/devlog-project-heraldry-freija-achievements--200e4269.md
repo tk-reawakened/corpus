@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net-asof2016/devlog/project/heraldry-freija/achievements/index", captured: "20141119165233", sha256: "d566ac304f7a317d320e4279d452d757b372fd8962c5732dd15e93559c7b24fd", wayback_url: "https://web.archive.org/web/20141119165233/http://rpgtoolkit.net/devlog/project/heraldry-freija/achievements/"}
   - {path: "wayback/rpgtoolkit.net/devlog/project/heraldry-freija/achievements/index", captured: "20141119165233", sha256: "d566ac304f7a317d320e4279d452d757b372fd8962c5732dd15e93559c7b24fd", wayback_url: "https://web.archive.org/web/20141119165233/http://rpgtoolkit.net/devlog/project/heraldry-freija/achievements/"}
@@ -23,7 +23,7 @@ source_captures:
 there are no other members currently online
 [
 ![Khin](thumb/80/vault/images/1342_thumb.jpg)
-Role-Playing 2004 Heraldry: Freija
+Heraldry: Freija Role-Playing
 The first from the the four-volume HERALDRY series. The game promises to raise the standards of RPG TOOLKIT games--visually, and gameplay-wise. You play the role of Freija Moonault, a highschool kickout and daughter of the great Moonault cartographers. As Freija, your goal is to rediscover the world and disprove of the historical lies that your government has fed to the people.
 [![Khin](thumb/32/community/images/avatars/upload/157_1297345264.jpg)](member/khin/)
 Lead Developer
@@ -47,4 +47,4 @@ no progress data
 [![TK Game Boy](thumb/32/community/images/avatars/upload/304_1375551747.jpg)](member/tk-game-boy/)
 [![k-hos](thumb/32/community/images/avatars/upload/13905_1314151171.png)](member/k-hos/)
 [![playsoon](thumb/32/community/images/avatars/upload/26757_1410502665.png)](member/playsoon/)
-Viewed times **79,782**
+Viewed **79,782** times

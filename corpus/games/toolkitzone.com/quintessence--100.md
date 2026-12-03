@@ -12,13 +12,13 @@ author: "Delano"
 repliers: []
 authors: ["Delano"]
 comments_present: 0
+f_about: "No information added."
 f_description: "Quintessence is an rpg set in a fantasy world, created with isometrics in TK3. You are a knight who must lead a small band of warriors to retrieve the Quintessence, an ancient object which holds ultimate control over armies and empires..."
 f_led_by: "Delano"
 f_rating: "21 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
 f_website: "Quintessential TK"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__view_file_game_100", captured: "20041117235617", sha256: "87e99c3c6f1e72416bb51def129b5a5db3ae45ce6f7f81e931241ad0055dc350", wayback_url: "https://web.archive.org/web/20041117235617/http://www.toolkitzone.com/games.php?view=file&game=100"}
   - {path: "wayback/toolkitzone.com/games.php__view_news_game_100", captured: "20041117235650", sha256: "35e763360551d4a70333ad3100fcf55150a2f6d582d5e3af28dcc87197cdb49f", wayback_url: "https://web.archive.org/web/20041117235650/http://www.toolkitzone.com/games.php?view=news&game=100"}
@@ -65,23 +65,86 @@ source_captures:
 GAMES
 Quintessence is an rpg set in a fantasy world, created with isometrics in TK3. You are a knight who must lead a small band of warriors to retrieve the Quintessence, an ancient object which holds ultimate control over armies and empires...
 **Quintessence**
-(4) **Feedback**
-feedback per page
-5 10 20 30 40 50
+**Feedback** (4)
 **whitewiz90**
 March 17 2005, 8:28 pm
 ..........i didnt know tk could do that.......im jealous.............
-No Replies
 **HamsterBob**
 February 25 2005, 7:55 am
-OMG Its purdy... ...
-No Replies
+OMG Its purdy...
 **Dominea**
 February 8 2005, 8:14 pm
 I am really looking forward to seeing how this game turns out for you. The graphics look amazing who is your artist? I might want to use them for a 2d RP I am going to be making in SDL and C++. Hook me up with some info mate. (redacted: email)...
-No Replies
 **Night_Elf**
 February 6 2005, 4:36 pm
-*waves arms around* its so wonderful! Graphics esspecially, fabulous!...
-No Replies
+*waves arms around*
+its so wonderful! Graphics esspecially, fabulous!...
 [![Stone bridge](games/phpThumb.php?src=../mygames/images/100/1449.jpg&w=175)](games.php?image=1449)
+
+## Pages
+
+Pages (1)
+Added Title Views Comments
+Posted by [Delano](community.php?user=240) on Wednesday 3.10pm, October 20th, 2004
+Introduction - Features
+![TBD](templates/default/images/icons/more.gif) **[In-Depth](games.php?game=100&mode=pages)**
+Who's Online: [Akura_TheDragonBlader](community.php?user=1204), [Devastation](community.php?user=4234), [DEXTER](community.php?user=109), [Dragen](community.php?user=6447), [EB](community.php?user=84), [Juice](community.php?user=7931), [Night_Elf](community.php?user=69), [Oyerth](community.php?user=37), [roy0007](community.php?user=6218), [rpgmaker2.0](community.php?user=13903), [seveneternal](community.php?user=1377), [Shadowdude7](community.php?user=16156), [TK Game Boy](community.php?user=304), [ViperX](community.php?user=14679), [Zen](community.php?user=16071)
+
+## News
+
+News (3)
+Posted by [Delano](community.php?user=) on Tuesday 9.29pm, October 12th, 2004
+It's been a ridiculously long since I last posted, so I thought I'd better update you on my progress. This is a good opportunity to inform you guys that my website address has changed. Bizarrely, my hosts have swapped their .com address for a .co...
+Posted by [Delano](community.php?user=) on Tuesday 5.42pm, June 1st, 2004
+The Expo is here and I have a couple of new screenshots! I've setup a forum at the Expo, with these new pictures and the basic story. Check it out! I've also updated the main site. As for progress this month, I've been working on the TK3 open sour...
+Posted by [Delano](community.php?user=) on Wednesday 8.49pm, May 12th, 2004
+Here you can find some basic information and images for Quintessence, and this page will be regularly updated with news. The game is progressing well, although I've been working on the TK3 open source project over the last couple of months and that h...
+
+## News
+
+official site address change
+posted on 12 October, 2004 by [Delano](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=240)
+It's been a ridiculously long since I last posted, so I thought I'd better update you on my progress.
+This is a good opportunity to inform you guys that my website address has changed. Bizarrely, my hosts have swapped their .com address for a .co.uk, which means Quintessential TK can now be found at **[www.qtk.ip3.co.uk](http://www.qtk.ip3.co.uk)**.
+As for the game itself, it moves ever slowly onwards. Again, my time is being absorbed by the open source project and my game is suffering, but it's not forgotten.
+I've also added a new screenshot of the Stone Bridge to the images page, which is mirrored on the official site.
+tk summer expo
+posted on 01 June, 2004 by [Delano](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=240)
+The Expo is here and I have a couple of new screenshots! I've setup a forum at the Expo, with these new pictures and the basic story. Check it out! I've also updated the main site.
+As for progress this month, I've been working on the TK3 open source project again, and along with exams I haven't had much time to work on the game.
+welcome to quintessence!
+posted on 12 May, 2004 by [Delano](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=240)
+Here you can find some basic information and images for Quintessence, and this page will be regularly updated with news. The game is progressing well, although I've been working on the TK3 open source project over the last couple of months and that has taken priority. I'm not going to upload any new images just yet, as I'm planning to showcase some new work at the TKExpo on June 1st.
+If you have any questions or comments, please post them here or on the forum, and please check out the official site, [Quintessential TK](http://www.qtk.ip3.com), which has a lot more information.
+Many thanks to Vampz and the tkz staff for setting up the games section!
+Delano
+
+## Images
+
+[![Thumb](thumb.php?src=vault/games/images/1449.jpg&iar=1&aoe=1&bw=1&w=60&h=60)](games.php?image=1449) [Stone bridge](games.php?image=1449) (October 12th, 2004) - This shot encapsulates a couple of new elements - water and rock. I'm not entirely happy with the water, but if it looks like water, that's good enoug...
+[![Thumb](thumb.php?src=vault/games/images/327.jpg&iar=1&aoe=1&bw=1&w=60&h=60)](games.php?image=327) [Thatched Cottage](games.php?image=327) (October 12th, 2004) - A screen from the first village, demonstrating the use of the message window. The textures and components are all original except for the roof at the ...
+[![Thumb](thumb.php?src=vault/games/images/328.jpg&iar=1&aoe=1&bw=1&w=60&h=60)](games.php?image=328) [Castle Gateway](games.php?image=328) (October 12th, 2004) - The gateway in the castle courtyard of the first town. The walls and roof are made from real textures, the cobbles are original and the doors and wind...
+Categories (5 images)
+[![Thumb](thumb.php?src=vault/games/images/327.jpg&iar=1&aoe=1&bw=1&w=80&h=80)](games.php?game=100&mode=images&type=1)
+[![Thumb](thumb.php?src=vault/games/images/3584.jpg&iar=1&aoe=1&bw=1&w=80&h=80)](games.php?game=100&mode=images&type=3)
+Who's Online: [Akura_TheDragonBlader](community.php?user=1204), [Devastation](community.php?user=4234), [DEXTER](community.php?user=109), [Dragen](community.php?user=6447), [EB](community.php?user=84), [Juice](community.php?user=7931), [Moonews](community.php?user=19), [Night_Elf](community.php?user=69), [Oyerth](community.php?user=37), [roy0007](community.php?user=6218), [rpgmaker2.0](community.php?user=13903), [seveneternal](community.php?user=1377), [Shadowdude7](community.php?user=16156), [TK Game Boy](community.php?user=304), [ViperX](community.php?user=14679), [Zen](community.php?user=16071)
+
+## Images
+
+In Game (3)
+October 12th, 2004
+![User Rating](../templates/default/images/icons/rating_blue_5.gif) (4)
+![User Rating](../templates/default/images/icons/rating_blue_5.gif) (1)
+
+## Overview
+
+October 12 2004, 4:29 pm
+This is a good opportunity to inform you guys that my website address has changed. Bizarrely, my hosts have swapped their .com addre... **[ [more](games.php?news=793)]**
+October 12, 2004
+October 20 2004, 10:10 am
+
+## mode=images, view=0
+
+**In-Game Gallery** (3)
+[![Thatched Cottage](games/phpThumb.php?src=../mygames/images/100/327.jpg&w=110)](games.php?image=327)
+[![Castle Gateway](games/phpThumb.php?src=../mygames/images/100/328.jpg&w=110)](games.php?image=328)

@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 duplicate_of: "mysticsoftware.com/mysticsoftware.com/Login?returnurl=/"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.com/Login__returnurl__2FProducts", captured: "20190821203227", sha256: "bb85915985f716648534b01bc8df52d4af479dccf5defabe4f14cb7d3e230c42", wayback_url: "https://web.archive.org/web/20190821203227/http://mysticsoftware.com/Login?returnurl=%2FProducts"}
 ---

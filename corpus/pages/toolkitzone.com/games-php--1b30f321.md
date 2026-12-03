@@ -16,9 +16,8 @@ f_description: "The red prof.blob has gone slightly insane and has made plans to
 f_led_by: "Blob Dude"
 f_rating: "18 votes cast"
 f_status: "Full Game"
-f_toolkit_version: "2.x"
 f_website: "Impossible Productions"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_105_bm_true", captured: "20060305155600", sha256: "ca48639fb57d10f288470ecdeb04b903a8e5cd96b5eedbcd13b8d8edd74ca750", wayback_url: "https://web.archive.org/web/20060305155600/http://www.toolkitzone.com/games.php?image=105&bm=true"}
 ---
@@ -30,7 +29,8 @@ Full Game
 The red prof.blob has gone slightly insane and has made plans to create a super blob. The orange prof. blob finds out about this and, as you are the closest person to him at the time, asks you to go and destroy the plans before they are put to use!
 **The Blobs: Annihilation**
 May 23 2005, 9:37 am
-A big war scene picture. [Large File]
+A big war scene picture.
+[Large File]
 ![War Scene](/mygames/images/84/105.jpg)
 August 16 2004, 7:16 pm
 the building at the bottom, third wall from the left needs to be darker if it's facing away from the light, otherwise very good for home made tiles!

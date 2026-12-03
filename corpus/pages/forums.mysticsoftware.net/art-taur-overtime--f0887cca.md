@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/taur_overtime"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Taur Overtime"
 original_url: "http://forums.mysticsoftware.net/art/taur_overtime"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/taur_overtime", captured: "20211024093446", sha256: "d07c60fa54bd649ae8ae8073954edcc21cbd71f9c7f93ba8cfc115edd6e36d11", wayback_url: "https://web.archive.org/web/20211024093446/http://forums.mysticsoftware.net/art/taur_overtime"}
 ---
 
-# - Menu ☰
+# Taur Overtime
 
-Taur Overtime
 [![](/i/standard/taur_overtime.png)](/art/taur_overtime?size=big)
-| [Big Version](/art/taur_overtime?size=big) [Download Hi-Res](/i/full/taur_overtime.png)
-Taur Overtime
+[Big Version](/art/taur_overtime?size=big) | [Download Hi-Res](/i/full/taur_overtime.png)
 Drawn **June 14th, 2020**
 Sierra has been selected to put in extra hours.
 [url=https://art.by.virmir.com/art/taur_overtime][img]https://art.by.virmir.com/i/thumb/taur_overtime.png[/img][/url]

@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_77119_amp_", captured: "20040928044342", sha256: "ac5ce3691a844804d0cd23c97a837f9576a0fdf7861dafb53779c298e3726c1d", wayback_url: "https://web.archive.org/web/20040928044342/http://www.toolkitzone.com/forums/viewtopic.php?p=77119&amp="}
@@ -72,7 +72,7 @@ Website <http://setu.castleparadox.com>
 
 Wow, a sniper game?! Can I see it?
 _________________
-It's a chance to strike back at the critical brotherhood and give each his comeuppance for evaluative sins of the past - Judith
+“It's a chance to strike back at the critical brotherhood and give each his comeuppance for evaluative sins of the past” - Judith
 
 ### The_Sleeping_Dragon · 2004-08-17 12:17 · #B77057
 
@@ -93,7 +93,7 @@ Website <http://setu.castleparadox.com>
 
 You said you could show the code for it?
 _________________
-It's a chance to strike back at the critical brotherhood and give each his comeuppance for evaluative sins of the past - Judith
+“It's a chance to strike back at the critical brotherhood and give each his comeuppance for evaluative sins of the past” - Judith
 
 ### Mark_of_the_Dragon · 2004-08-18 15:28 · #B77645
 

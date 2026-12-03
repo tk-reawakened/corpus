@@ -12,12 +12,12 @@ author: "Aurimux"
 repliers: []
 authors: ["Aurimux"]
 comments_present: 0
+f_about: "No information added."
 f_description: "I just started creating it."
 f_led_by: "Aurimux"
 f_rating: "6 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__mode_media_game_1709", captured: "20060327044540", sha256: "58fab3f9b6a77cc012dfb7cd838382f82412df36a79314a269ace78fea6c9fde", wayback_url: "https://web.archive.org/web/20060327044540/http://toolkitzone.com:80/games.php?mode=media&game=1709&PHPSESSID=bdcceeefceef8ff863ad82d0d089ece4"}
   - {path: "wayback/toolkitzone.com/games.php__game_1709", captured: "20060327044552", sha256: "67e7a1776ed90d089b5148912be91c700208011af9323d027d22252565390a17", wayback_url: "https://web.archive.org/web/20060327044552/http://toolkitzone.com:80/games.php?game=1709&PHPSESSID=bdcceeefceef8ff863ad82d0d089ece4"}
@@ -37,10 +37,11 @@ source_captures:
 I just started creating it.
 **Kingdom of Shadows**
 January 5 2006, 10:17 am
-I created more items , 1 boss , 1 char for first map. First map crated 86% Finished item dropping system. Now enemies drop items. Swords , daggers, potions , GP and nothing....
-**Latest File**
+I created more items , 1 boss , 1 char for first map.
+First map crated 86%
+Finished item dropping system. Now enemies drop items. Swords , daggers, potions , GP and nothing.... **[ [more](games.php?news=2845)]**
 January 14 2006, 3:03 am
-This is second mini demo. I added 1 boss 1 character and some items , and mini menu. To open mini menu press M. To open cheats menu press C.... **[ ] [more](games.php?file=354)**
+This is second mini demo. I added 1 boss 1 character and some items , and mini menu. To open mini menu press M. To open cheats menu press C.... **[ [more](games.php?file=354)]**
 [![fps](games/phpThumb.php?src=../mygames/images/1709/5387.PNG&w=110)](games.php?image=5387)
 [![Mini menu](games/phpThumb.php?src=../mygames/images/1709/5386.PNG&w=110)](games.php?image=5386)
 [![Mwin testing](games/phpThumb.php?src=../mygames/images/1709/5280.PNG&w=110)](games.php?image=5280)
@@ -52,3 +53,19 @@ January 2, 2006
 January 1 2006, 1:54 pm
 About first character
 [![fps](games/phpThumb.php?src=../mygames/images/1709/5387.PNG&w=175)](games.php?image=5387)
+
+## News
+
+**News Items** (2)
+Finished item dropping system. Now enemies drop items. Swords , daggers, potions , GP and nothing....
+January 1 2006, 11:13 am
+I get new computer, so I can create games again. And I starting KoS (Kingdom of Shadows)....
+
+## Media
+
+Found a media item for this game? Then click [here](games.php?mode=media&view=report&game=1709) and tell us about it!
+
+## mode=files, view=1
+
+**Demo Folder** (1)
+This is second mini demo. I added 1 boss 1 character and some items , and mini menu. To open mini menu press M. To open cheats menu press C....

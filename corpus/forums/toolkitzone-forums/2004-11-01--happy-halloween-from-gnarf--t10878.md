@@ -3,7 +3,7 @@ kind: forum-thread
 id: "toolkitzone-forums/10878"
 site: "toolkitzone.com"
 board: "toolkitzone.com forums (phpBB2)"
-forum: "Toolkit Universe"
+forum: "Art"
 skin: "phpbb2"
 thread_id: "10878"
 title: "Happy Halloween from Gnarf"
@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=10878"
 written: "2004-11-01T06:03:00"
 last_post: "2004-11-20T20:42:00"
 date_confidence: "exact"
-captured: ["20050408224134", "20050412125541", "20050412131654", "20051018062019", "20051018062045", "20051018062106", "20051029103201", "20051030010111", "20051030233223", "20051030233253", "20051030233405", "20051031072205", "20051031072230", "20051031072350", "20051103224212", "20051107041859", "20051107124602", "20051231080941", "20060113012901", "20060113021233"]
+captured: ["20050121203900", "20050408224134", "20050412125541", "20050412131654", "20051018062019", "20051018062045", "20051018062106", "20051029103201", "20051030010111", "20051030225519", "20051030233223", "20051030233253", "20051030233405", "20051031072205", "20051031072230", "20051031072350", "20051103224212", "20051107041859", "20051107055715", "20051107124602", "20051112115839", "20051231080941", "20051231121723", "20060113012901", "20060113021233", "20060113091930"]
 author: "Gnarf"
 repliers: ["Ross L.", "seveneternal", "BlackPanther", "Penguin", "nova11", "marcos", "Rabbi May Cry"]
 authors: ["Gnarf", "Ross L.", "seveneternal", "BlackPanther", "Penguin", "nova11", "marcos", "Rabbi May Cry"]
@@ -20,8 +20,8 @@ pages_present: [1, 2]
 pages_total: 2
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_119895_amp_3Bsid_2ee9c9f35d317c5aa0a98a93582de220", captured: "20051031072205", sha256: "9c51ad880f4a3cab61a052f8065188b9359b5608465f3202e0a1503a4682e302", wayback_url: "https://web.archive.org/web/20051031072205/http://www.toolkitzone.com/forums/viewtopic.php?p=119895&amp%3Bsid=2ee9c9f35d317c5aa0a98a93582de220"}
@@ -44,6 +44,12 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_127647_amp_", captured: "20050412125541", sha256: "35ec0c59bd568c012dce39d500b7e4844864d4d386f811b7af4d1167131ced26", wayback_url: "https://web.archive.org/web/20050412125541/http://www.toolkitzone.com/forums/viewtopic.php?p=127647&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_127693", captured: "20050412131654", sha256: "5574a3c24c93a460c48fd0b8afa63322ab61f1f3c325172b6fdfd071a181e6fd", wayback_url: "https://web.archive.org/web/20050412131654/http://www.toolkitzone.com/forums/viewtopic.php?p=127693"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_127693_amp_", captured: "20050408224134", sha256: "b19e2687ae8d3da991b05b54b997b40290adf13101a6cdc86cd88fe597532a81", wayback_url: "https://web.archive.org/web/20050408224134/http://www.toolkitzone.com/forums/viewtopic.php?p=127693&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_10878_amp_", captured: "20050121203900", sha256: "99c072be7643ab8591af37894160b493590b29793fca4e10d5221ccaaa420235", wayback_url: "https://web.archive.org/web/20050121203900/http://www.toolkitzone.com/forums/viewtopic.php?t=10878&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_10878_amp_3Bpostdays_0_amp_3Bpostorder_asc_amp_3Bstart_0_amp_3Bsid_1aa14ad53b8dc044585a1417f3839cba", captured: "20051107055715", sha256: "0dc7eb6e5e261a87a0a0437d5faa3aae406846ee0e988f9b05fcc9634c2f1036", wayback_url: "https://web.archive.org/web/20051107055715/http://www.toolkitzone.com/forums/viewtopic.php?t=10878&amp%3Bpostdays=0&amp%3Bpostorder=asc&amp%3Bstart=0&amp%3Bsid=1aa14ad53b8dc044585a1417f3839cba"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_10878_amp_3Bpostdays_0_amp_3Bpostorder_asc_amp_3Bstart_15_amp_3Bsid_2ee9c9f35d317c5aa0a98a93582de220", captured: "20051112115839", sha256: "d7357f73dda98d34297dd36cf6773cad2f5beba4febd855b9947e6d71ce54f56", wayback_url: "https://web.archive.org/web/20051112115839/http://www.toolkitzone.com/forums/viewtopic.php?t=10878&amp%3Bpostdays=0&amp%3Bpostorder=asc&amp%3Bstart=15&amp%3Bsid=2ee9c9f35d317c5aa0a98a93582de220"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_10878_amp_3Bsid_2ee9c9f35d317c5aa0a98a93582de220", captured: "20051030225519", sha256: "c26d59ee2b501a9446ecf4519cd5e7214f0ce5e6f403620c942e5ff2a1611fbd", wayback_url: "https://web.archive.org/web/20051030225519/http://www.toolkitzone.com/forums/viewtopic.php?t=10878&amp%3Bsid=2ee9c9f35d317c5aa0a98a93582de220"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_10878_amp_3Bview_next_amp_3Bsid_d5fe8840c3a3d2428016290c83ac1dad", captured: "20051231121723", sha256: "abade5c642d1715993f330d59434f4f7b68cac451dba6319dc471f2872a8cf2a", wayback_url: "https://web.archive.org/web/20051231121723/http://www.toolkitzone.com/forums/viewtopic.php?t=10878&amp%3Bview=next&amp%3Bsid=d5fe8840c3a3d2428016290c83ac1dad"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_10878_amp_3Bview_previous_amp_3Bsid_c20e4577770b83f6c31dfe033f1388ae", captured: "20060113091930", sha256: "319335318105fa91303bc21c271a1d5f92debf36c6cfe89a536293f0d1a12941", wayback_url: "https://web.archive.org/web/20060113091930/http://www.toolkitzone.com/forums/viewtopic.php?t=10878&amp%3Bview=previous&amp%3Bsid=c20e4577770b83f6c31dfe033f1388ae"}
 links:
   - {url: "http://home.comcast.net/~gulstine/evans/page3.JPG", status: "external", local: null}
   - {url: "http://img86.exs.cx/img86/8613/tkzhalloween.jpg", status: "external", local: null}

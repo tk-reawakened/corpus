@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 f_size: "Stars:"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/rpgstudio.mysticsoftware.net/tiles.htm", captured: "20040712030516", sha256: "adc3257b30df97b91b3758ada1cd441db9cdedd6944992edb3646ef82a04ba52", wayback_url: "https://web.archive.org/web/20040712030516/http://www.rpgstudio.mysticsoftware.net/tiles.htm"}
   - {path: "wayback/mysticsoftware.net/www.rpgstudio.mysticsoftware.net/tiles.htm", captured: "20040712030516", sha256: "adc3257b30df97b91b3758ada1cd441db9cdedd6944992edb3646ef82a04ba52", wayback_url: "https://web.archive.org/web/20040712030516/http://www.rpgstudio.mysticsoftware.net/tiles.htm"}

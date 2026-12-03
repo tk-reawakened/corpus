@@ -20,8 +20,8 @@ pages_present: []
 pages_total: null
 posts_per_page: null
 complete: false
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps:
   - {page: null, start: null, end: null, url: "http://rpgtoolkit.com/cgi-bin/acforum.cgi?forum=1002&mode=1&msg=11135", reason: "never-captured", note: "earlier post in this thread (msg 11135)"}
 source_captures:
@@ -55,4 +55,4 @@ Less crack. More milk.
 **LOL (nt)**
 
 I like this guy! :D
-**Öÿê®h** [![](http://www.cywh.com/sites/Oyerth/images/gbbann.jpg)](http://www.cywh.com/disc.php?forum=24)
+**Öÿê®†h** [![](http://www.cywh.com/sites/Oyerth/images/gbbann.jpg)](http://www.cywh.com/disc.php?forum=24)

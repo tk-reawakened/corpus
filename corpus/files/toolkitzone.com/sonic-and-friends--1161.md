@@ -14,7 +14,7 @@ authors: ["Sega"]
 comments_present: 0
 f_author_source: "Sega"
 f_name: "Sonic and Friends"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/fileman.php__id_3_file_1161", captured: "20051107033439", sha256: "221d4cf5db023f8f584deac59e18e00fb93eaf9a4410bdb1e0a3c640f6d948c3", wayback_url: "https://web.archive.org/web/20051107033439/http://www.toolkitzone.com:80/fileman.php?id=3&file=1161&PHPSESSID=e70a6775813e1d7d1f5f34ce74e884e3"}
   - {path: "wayback/toolkitzone.com/fileman.php__id_5_file_1161", captured: "20060311074148", sha256: "527551476f591f5eab123dc5e28a1fe412fd046428e2f7cac26d2b2481463240", wayback_url: "https://web.archive.org/web/20060311074148/http://www.toolkitzone.com:80/fileman.php?id=5&file=1161&PHPSESSID=76e8c6897647fa274a69a21d86f6e238"}
@@ -34,11 +34,10 @@ No, that was an old version of Sonic, but now it's gone.
 04 July, 2005
 Sweet! these are great!!
 08 July, 2005
-The new Shadow tiles are** FREAKIN AWESOME!!!!!!!!
+The new Shadow tiles are **FREAKIN AWESOME!!!!!!!!
 24 July, 2005
 these tilesets are good and i can actually use them and not be ashamed. You could add tails though.
 03 August, 2005
 Yeah I'm trying to make him but its hard on account of his tail when facing East or West.
 09 August, 2005
 you need a good set of sonic animations, so we can use em a characters
-**Browse Sections**

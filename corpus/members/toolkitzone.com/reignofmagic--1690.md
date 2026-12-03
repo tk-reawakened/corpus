@@ -19,7 +19,7 @@ f_last_visit: "December 16th 2006"
 f_rank: "Member"
 f_rankings: "No rankings."
 f_username: "reignofmagic"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/community.php__user_1690", captured: "20070320200321", sha256: "9ce306facc0ae6226a543d7c8820fe5ef09524a2db5adce0491aefe8b029984f", wayback_url: "https://web.archive.org/web/20070320200321/http://toolkitzone.com/community.php?user=1690"}
 ---
@@ -27,8 +27,7 @@ source_captures:
 # reignofmagic
 
 ![Avatar](forum/images/avatars/609371655443c7ac7289bd.png)
-Recent Blog Entries
 Added on Saturday 8.17pm, December 25th, 2004
-My first entry to my blog saying....MERRY CHRISTMAS and HAPPY NEW YEAR!!! Here are different language saying MERRY CHRISTMAS and HAPPY NEW YEAR!!! Andorra (AD) Merry Christmas Bon Nadal United Arab Emirates (AE) Merry Christmas I'd miilad said oua sana saida Afghanistan (AF) Merry Chris... [more![More](templates/default/images/icons/more.gif)](community.php?blog=1935)
+My first entry to my blog saying....MERRY CHRISTMAS and HAPPY NEW YEAR!!! Here are different language saying MERRY CHRISTMAS and HAPPY NEW YEAR!!! Andorra (AD) Merry Christmas Bon Nadal United Arab Emirates (AE) Merry Christmas I'd miilad said oua sana saida Afghanistan (AF) Merry Chris... [more ![More](templates/default/images/icons/more.gif)](community.php?blog=1935)
 Added on Sunday 7.08pm, May 9th, 2004
-Who's Online: , , , , , , , , , , [7LegionArmy](community.php?user=7614) [Bad Kids](community.php?user=335) [cloud13](community.php?user=16110) [Desh](community.php?user=11101) [Icbim](community.php?user=3770) [kainismine](community.php?user=15078) [Night_Elf](community.php?user=69) [OBCT](community.php?user=412) [Piper730](community.php?user=15602) [Reck](community.php?user=536) [William](community.php?user=65)
+Who's Online: [7LegionArmy](community.php?user=7614), [Bad Kids](community.php?user=335), [cloud13](community.php?user=16110), [Desh](community.php?user=11101), [Icbim](community.php?user=3770), [kainismine](community.php?user=15078), [Night_Elf](community.php?user=69), [OBCT](community.php?user=412), [Piper730](community.php?user=15602), [Reck](community.php?user=536), [William](community.php?user=65)

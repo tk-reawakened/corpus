@@ -16,7 +16,7 @@ f_author_source: "tr|ex"
 f_name: "Steps to Starting a BS"
 f_submitted_by: "Mick"
 f_version: "1.9b"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/fileman.php__id_3_file_1022", captured: "20060304162148", sha256: "e3c6dfc24eac0cde25f720fc738c09aaa308987f51663d71dff8d8d322fb9690", wayback_url: "https://web.archive.org/web/20060304162148/http://www.toolkitzone.com:80/fileman.php?id=3&file=1022&PHPSESSID=9e94a0bfd739af13980670d1e820a329"}
   - {path: "wayback/toolkitzone.com/fileman.php__id_5_file_1022", captured: "20060322050414", sha256: "c4843bb82ccae8def30b9c3976c6930a72d480b1410e783369d61fa9abe334b1", wayback_url: "https://web.archive.org/web/20060322050414/http://www.toolkitzone.com:80/fileman.php?id=5&file=1022&PHPSESSID=56960325ea1b48eb3bf121ef4207b37f"}
@@ -32,4 +32,3 @@ Damn...why is everthing I submit underrated. Anyways I'll try and fix the bugs a
 3/5 is not under-rated for a resource. 1/5 is but not 3/5.
 25 May, 2005
 Don't blame others for your failures. 3 is average, 4 is above average, 5 is... well, best...
-**Browse Sections**

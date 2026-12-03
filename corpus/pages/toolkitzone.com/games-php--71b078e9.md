@@ -12,13 +12,12 @@ author: "Tao-Kun"
 repliers: []
 authors: ["Tao-Kun"]
 comments_present: 0
-f_description: "A unusally group of people sets out on a journy to bring peace to the world of New Earth. The problem is, neither of them have a clue where to start. - Game Pending -"
+f_description: "A unusally group of people sets out on a journy to bring peace to the world of New Earth. The problem is, neither of them have a clue where to start."
 f_led_by: "Tao-Kun"
 f_rating: "0 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
 f_website: "Dream Towers"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_5181_bm_true", captured: "20060327055918", sha256: "1471d02614682d37c7a0242558c4f08fae324e49ec631e5a120cea317cdccbef", wayback_url: "https://web.archive.org/web/20060327055918/http://www.toolkitzone.com/games.php?image=5181&bm=true"}
 ---
@@ -27,7 +26,8 @@ source_captures:
 
 December 18, 2005, 8:46 am
 Design
-A unusally group of people sets out on a journy to bring peace to the world of New Earth. The problem is, neither of them have a clue where to start. - Game Pending -
+A unusally group of people sets out on a journy to bring peace to the world of New Earth. The problem is, neither of them have a clue where to start.
+- Game Pending -
 **The Advent Adventure**
 December 18 2005, 8:46 am
 Prehaps the only sane one in the party.

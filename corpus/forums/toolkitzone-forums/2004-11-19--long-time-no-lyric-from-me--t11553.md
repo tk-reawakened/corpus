@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11553"
 written: "2004-11-19T23:01:00"
 last_post: "2004-11-30T14:12:00"
 date_confidence: "exact"
-captured: ["20050113181630"]
+captured: ["20050113181630", "20050122223158"]
 author: "Willy Wonka"
 repliers: ["Sevat Syvalluis"]
 authors: ["Willy Wonka", "Sevat Syvalluis"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_132072_amp_", captured: "20050113181630", sha256: "8f6057902917a27ee0e28098e6aad5a70fead5ffda2d2d793519f07b95c3c720", wayback_url: "https://web.archive.org/web/20050113181630/http://www.toolkitzone.com/forums/viewtopic.php?p=132072&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11553_amp_", captured: "20050122223158", sha256: "7d4bb091624d0010d6d5957001b24d6e079824a4a3eea5587e9580962f35d62e", wayback_url: "https://web.archive.org/web/20050122223158/http://www.toolkitzone.com/forums/viewtopic.php?t=11553&amp="}
 links: []
 ---
 

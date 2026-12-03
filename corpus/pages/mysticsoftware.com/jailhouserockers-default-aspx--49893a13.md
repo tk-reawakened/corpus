@@ -2,7 +2,7 @@
 kind: page
 id: "mysticsoftware.com/mysticsoftware.com/jailhouserockers/Default.aspx?amp=&tabid=54"
 site: "mysticsoftware.com"
-title: "Bios"
+title: "Russ"
 original_url: "http://www.mysticsoftware.com/jailhouserockers/Default.aspx?tabid=54&amp="
 written: null
 date_confidence: "unknown"
@@ -13,14 +13,14 @@ repliers: []
 authors: []
 comments_present: 0
 duplicate_of: "mysticsoftware.com/mysticsoftware.com/jailhouserockers/"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.com/jailhouserockers/Default.aspx__tabid_54_amp_", captured: "20040831100307", sha256: "b3e809362e3e91a3ec28f501b91a051db3151b6bbbed44feecfbf49baf0913be", wayback_url: "https://web.archive.org/web/20040831100307/http://www.mysticsoftware.com:80/jailhouserockers/Default.aspx?tabid=54&amp"}
 ---
 
-# Bios
+# Russ
 
-[Home![*](/jailhouserockers/images/breadcrumb.gif)](/jailhouserockers/Default.aspx?tabid=54)
+[![*](/jailhouserockers/images/breadcrumb.gif)Home](/jailhouserockers/Default.aspx?tabid=54)
 Events
 Band Showcase
 Tuesday, August 10, 2004
@@ -29,7 +29,9 @@ Coconuts
 Wednesday, August 11, 2004
 JHR is booked at Coconuts Cafe of Capo Beach on Friday, October first from 9PM-1:30AM. More details to follow.
 Welcome to JailHouseRockers.net
-For those that have been waiting, and for those that couldn't care less, the official Jail House Rockers website is up and running. To join the e-mail list just register and you will get updates and news from time to time, and a chance to win free tickets to concerts, T-shirts, and other other cool stuff. Join today! Check out the bio's of the band, cool pix, lyrics, and more. Thanx, *Russ*
+For those that have been waiting, and for those that couldn't care less, the official Jail House Rockers website is up and running. To join the e-mail list just register and you will get updates and news from time to time, and a chance to win free tickets to concerts, T-shirts, and other other cool stuff. Join today! Check out the bio's of the band, cool pix, lyrics, and more.
+Thanx,
+*Russ*
 Announcements
 News - Tuesday, August 03, 2004
 Pictures page has been updated. A sample from the much anticipated demo will be available soon. Thanx.

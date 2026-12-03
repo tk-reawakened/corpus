@@ -2,7 +2,7 @@
 kind: page
 id: "rpgtoolkit.net/rpgtoolkit.net/member/mtxworld/mindmap/"
 site: "rpgtoolkit.net"
-title: "Immortal, Scholar Guild 2009 MTXworld"
+title: "MTXworld"
 original_url: "http://rpgtoolkit.net/member/mtxworld/mindmap/"
 written: null
 date_confidence: "unknown"
@@ -14,15 +14,16 @@ authors: []
 comments_present: 0
 f_about: "want"
 f_type: "thanks"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/member/mtxworld/mindmap/index", captured: "20110506001121", sha256: "32bb7bcdcdba9d3196b0c3167caf2e299f33d1ce33dda1f8186f3294244232db", wayback_url: "https://web.archive.org/web/20110506001121/http://rpgtoolkit.net/member/mtxworld/mindmap/"}
 ---
 
-# Immortal, Scholar Guild 2009 MTXworld
+# MTXworld
 
 [![MTXworld](thumb/80/community/images/avatars/upload/7840128164d0fd3d9e65fe.png)](member/mtxworld/)
-Immortal, Scholar Guild 2009 MTXworld
+MTXworld
+Immortal, Scholar Guild
 topic
 item
 trying
@@ -37,8 +38,6 @@ focuses
 make
 cool
 something
-art
-why
 tank
 useful
 turn
@@ -46,20 +45,16 @@ died
 worth
 best
 time
-she
 thing
 photoshop
 computer
 around
 doing
-job
 like
-out
 know
 question
 magic
 arent
-end
 wacom
 where
 rather
@@ -68,9 +63,7 @@ quot
 next
 want
 idea
-one
 attack
-pay
 extremely
 result
 different
@@ -80,7 +73,6 @@ marcus
 gives
 years
 tell
-let
 guys
 thinking
 things
@@ -89,15 +81,12 @@ saying
 easy
 rushed
 placement
-fun
 feel
 music
 first
 wouldnt
 good
-any
 play
-did
 been
 didnt
 quite
@@ -107,8 +96,6 @@ going
 than
 okay
 huge
-but
-try
 everything
 help
 hone
@@ -132,13 +119,10 @@ setting
 would
 stats
 what
-yet
 games
 care
 control
-bad
 definitely
-mac
 keep
 still
 same
@@ -152,7 +136,6 @@ effects
 france
 team
 haha
-max
 professional
 here
 done
@@ -161,7 +144,6 @@ functionable
 plugin
 more
 plus
-say
 story
 look
 blah
@@ -182,19 +164,14 @@ need
 likes
 video
 symbolic
-off
 please
 yeah
 face
 takes
 waiting
-how
-lot
-key
 when
 leader
 whats
-see
 work
 little
 should
@@ -202,16 +179,13 @@ right
 example
 obvious
 sorry
-bit
 acras
 piece
-way
 having
 however
 most
 freak
 without
-lol
 since
 game
 note
@@ -221,13 +195,11 @@ unlike
 looking
 getting
 rune
-add
 weapons
 carry
 system
 another
 nexus
-cap
 looks
 really
 characters
@@ -237,7 +209,6 @@ software
 find
 instead
 great
-fan
 teammates
 other
 character

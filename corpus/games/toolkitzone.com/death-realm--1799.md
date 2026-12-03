@@ -16,8 +16,7 @@ f_description: "One minute your minding your own business, leading your troop of
 f_led_by: "jkfd"
 f_rating: "0 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__game_1799", captured: "20060223004816", sha256: "06d40a432132ce6c76b9e365f8c9654d58ee66d1b6f4a216d226cf7b5dd4f7ec", wayback_url: "https://web.archive.org/web/20060223004816/http://www.toolkitzone.com:80/games.php?game=1799&PHPSESSID=4f9de47f615cdf7ab322fff0e26afc0c"}
 ---

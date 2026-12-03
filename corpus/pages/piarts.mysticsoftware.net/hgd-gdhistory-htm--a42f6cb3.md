@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/piarts.mysticsoftware.net/HGD/GDHistory.htm", captured: "20050318000056", sha256: "0d3220682dc45da67b40596d724d572cb571e8541a10f863c2e92fe188612de6", wayback_url: "https://web.archive.org/web/20050318000056/http://piarts.mysticsoftware.net/HGD/GDHistory.htm"}
 ---
@@ -55,7 +55,6 @@ Rewards:
 - -10 dymnos for HP healing price
 - HP/MP regeneration (+1 per day)
 Penalties:
-- N/A
 To be a member:
 - Name
 - Occupation

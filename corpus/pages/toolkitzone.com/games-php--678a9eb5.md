@@ -17,8 +17,7 @@ f_led_by: "CyberWolf"
 f_other_members: "Insanity"
 f_rating: "3 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_4654", captured: "20051212022132", sha256: "cab4450405e1e46ff96840ec610f865e8d4d27430d22b384240ffb9cb7c88acf", wayback_url: "https://web.archive.org/web/20051212022132/http://www.toolkitzone.com/games.php?image=4654"}
 ---

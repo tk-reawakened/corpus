@@ -12,13 +12,12 @@ author: "Tao-Kun"
 repliers: []
 authors: ["Tao-Kun"]
 comments_present: 0
-f_description: "What will you do when you live by yourself? What will you do when you have two beautiful girls ask you out? Play Outsets and find out..."
+f_description: "What will you do when you live by yourself?"
 f_led_by: "Tao-Kun"
 f_rating: "22 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
 f_website: "Sakura-Yo Studios"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_4609", captured: "20060213121935", sha256: "28400f4299d0f8318949333dcce36fa8422ac309a29d5785a5a67fac3d55558b", wayback_url: "https://web.archive.org/web/20060213121935/http://www.toolkitzone.com/games.php?image=4609"}
 ---
@@ -27,7 +26,8 @@ source_captures:
 
 December 18, 2005, 8:14 pm
 Development
-What will you do when you live by yourself? What will you do when you have two beautiful girls ask you out? Play Outsets and find out...
+What will you do when you live by yourself?
+What will you do when you have two beautiful girls ask you out? Play Outsets and find out...
 **Outsets**
 September 29 2005, 11:42 pm
 Ok, finshed it. It works perfectly and I myself acutally enjoy playing it. I might release the blackjack game later so that people who feel like testing it out can.

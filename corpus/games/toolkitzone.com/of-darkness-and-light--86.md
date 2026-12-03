@@ -16,8 +16,7 @@ f_description: "With the constant struggle between dark and light which side wil
 f_led_by: "Dragonmaster"
 f_rating: "3 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__game_86", captured: "20051223182530", sha256: "af29fd4638ba9078736df62d20c324312695f3a9e986bed1dde8dc858631bc74", wayback_url: "https://web.archive.org/web/20051223182530/http://www.toolkitzone.com/games.php?game=86"}
 ---
@@ -27,8 +26,7 @@ source_captures:
 With the constant struggle between dark and light which side will you choose? Or will you choose at all.
 **Of Darkness And Light**
 March 8 2005, 1:41 pm
-I know its been a very long time since I have updated the game. I havent been able to get posture or playerstance to work for my character. I might have to attack it another way. I have been thinking of ways to possibly make a unique overworld. I... **[ ] [more](games.php?news=1454)**
-**Latest File**
+I know its been a very long time since I have updated the game. I havent been able to get posture or playerstance to work for my character. I might have to attack it another way. I have been thinking of ways to possibly make a unique overworld. I... **[ [more](games.php?news=1454)]**
 March 11 2005, 3:14 pm
 [![Pick the Lock](games/phpThumb.php?src=../mygames/images/86/3380.PNG&w=110)](games.php?image=3380)
 [![4 Main Characters](games/phpThumb.php?src=../mygames/images/86/860.png&w=110)](games.php?image=860)

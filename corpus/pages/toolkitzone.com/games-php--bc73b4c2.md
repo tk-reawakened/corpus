@@ -16,8 +16,7 @@ f_description: "The ancient legends have come true. The lost continent of Perser
 f_led_by: "Brad"
 f_rating: "9 votes cast"
 f_status: "Development"
-f_toolkit_version: "2.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_2577", captured: "20051030214903", sha256: "c5b25de7a364eabee36032855a64429cd5b30605d02f02b5f8a06a0e78b39806", wayback_url: "https://web.archive.org/web/20051030214903/http://www.toolkitzone.com/games.php?image=2577"}
 ---
@@ -36,7 +35,8 @@ Wow that's exellent!
 April 11 2005, 9:16 pm
 wooooooooooohhhh *drools* Brad you made that!?
 April 15 2005, 12:07 pm
-Dang! That's sooooooo cooool!!!! No word(s) can explain how cool it is!
+Dang! That's sooooooo cooool!!!!
+No word(s) can explain how cool it is!
 April 19 2005, 5:08 pm
 *gasp* how beautiful! I love it
 April 20 2005, 12:37 am

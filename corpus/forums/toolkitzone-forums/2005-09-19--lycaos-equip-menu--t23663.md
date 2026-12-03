@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=23663"
 written: "2005-09-19T22:38:00"
 last_post: "2005-10-18T07:10:00"
 date_confidence: "exact"
-captured: ["20060114221254", "20060114222922"]
+captured: ["20051030005842", "20060114221254", "20060114222922"]
 author: "Doc_Wellsy"
 repliers: ["Marz", "Bad Kids", "Ryukenshen", "William", "Khin", "Kiren", "Delano", "phishit", "Dredogol"]
 authors: ["Doc_Wellsy", "Marz", "Bad Kids", "Ryukenshen", "William", "Khin", "Kiren", "Delano", "phishit", "Dredogol"]
@@ -20,12 +20,13 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_261478_amp_3Bsid_b8cb3c393588897972981af1568a59d6", captured: "20060114221254", sha256: "5167a0e9759e646ed7fb4b4906a4ec008acad7fe2c7854635b504bb0a12354f9", wayback_url: "https://web.archive.org/web/20060114221254/http://www.toolkitzone.com/forums/viewtopic.php?p=261478&amp%3Bsid=b8cb3c393588897972981af1568a59d6"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_265226_amp_3Bsid_8db438acaec4d8f7978cf7240c271565", captured: "20060114222922", sha256: "41f5bc264adba6cf7fbd92664b7812c6d11b0c7401a9c66448f663c572025bd6", wayback_url: "https://web.archive.org/web/20060114222922/http://www.toolkitzone.com/forums/viewtopic.php?p=265226&amp%3Bsid=8db438acaec4d8f7978cf7240c271565"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_23663_amp_3Bsid_1c851afe37ccbb9fb1374d4ef5cd908a", captured: "20051030005842", sha256: "5f9f65f11157aed513d5784c908abaddbb535be421a5b598084a00a78e09814d", wayback_url: "https://web.archive.org/web/20051030005842/http://www.toolkitzone.com/forums/viewtopic.php?t=23663&amp%3Bsid=1c851afe37ccbb9fb1374d4ef5cd908a"}
 links:
   - {url: "http://www.toolkitzone.com/games.php?image=4512", status: "captured", local: "wayback/toolkitzone.com/games.php__image_4512"}
   - {url: "http://www.toolkitzone.com/games/phpThumb.php?src=../mygames/images/1136/4512.png&w=200&bw=2&bg=000000", status: "never-captured", local: null}

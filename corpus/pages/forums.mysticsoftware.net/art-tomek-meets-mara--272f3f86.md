@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/tomek_meets_mara"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Tomek Meets Mara"
 original_url: "http://forums.mysticsoftware.net/art/tomek_meets_mara"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/tomek_meets_mara", captured: "20220123124448", sha256: "bc41129e9b7927e811519b454ebd4f121c7423dfaeb99299d43e0f9ba05bc0ce", wayback_url: "https://web.archive.org/web/20220123124448/http://forums.mysticsoftware.net/art/tomek_meets_mara"}
 ---
 
-# - Menu ☰
+# Tomek Meets Mara
 
-Tomek Meets Mara
 [![](/i/standard/tomek_meets_mara.png)](/art/tomek_meets_mara?size=big)
-| [Big Version](/art/tomek_meets_mara?size=big) [Download Hi-Res](/i/full/tomek_meets_mara.png)
-Tomek Meets Mara
+[Big Version](/art/tomek_meets_mara?size=big) | [Download Hi-Res](/i/full/tomek_meets_mara.png)
 Drawn **November 14th, 2021**
 Tomek-- I mean Mara-- meets Mara.
 [url=https://art.by.virmir.com/art/tomek_meets_mara][img]https://art.by.virmir.com/i/thumb/tomek_meets_mara.png[/img][/url]

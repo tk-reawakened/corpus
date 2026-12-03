@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/reviews/dustball_blackdragon.htm", captured: "20020816115450", sha256: "9d01d4e7e89e084adf0aed09539833c48137b7c0a2ba4868d1ed2a32854c394c", wayback_url: "https://web.archive.org/web/20020816115450/http://www.mysticsoftware.net/reviews/dustball_blackdragon.htm"}
 ---
@@ -32,6 +32,7 @@ source_captures:
 ![](../images/top-ne.gif)
 ![](../images/top-w.gif)
 Plug-ins
+- Savage
 ![](../images/top-e.gif)
 ![](../images/top-sw.gif)
 ![](../images/top-s.gif)
@@ -41,7 +42,8 @@ Plug-ins
 ![](../images/top-ne.gif)
 ![](../images/top-w.gif)
 **Dustball**
-Reviewer: BlackDragon Game Author: Sophia
+Reviewer: BlackDragon
+Game Author: Sophia
 **Brief Intro**
 As a small cat, DustBall used to live with a person. Being DustBall's first word, "Sausage!!" got the cat kicked out, for being a talkign cat. Everywhere DustBall couldn't seem to fit in, and got booted out. One day DustBall got booted off a ship and was found by a bow, who eventually knocks over the princess accidently and gets a noble mad... In an attempt to win the boy love from the princess, DustBall begins a couragous adventure dressed as a person..........
 **Atmosphere 10/10**
@@ -61,9 +63,12 @@ This game was very, very fun and so interesting, I didn't really leave my seat u
 Over all
 **90/100**
 Additional comments:
-For the players: The start may seem a little strange, killing worms and all, but the story gets quite interesting. Don't get put off by constantly walking from cabin to maze and make sure you complete the demo before making comment.
-For Sophia: That bug I mentioned on your message board needs to be fixed. Otherwise, great game and I think a classic of tk cause its unique, more ppl have to play it. I can't wait for demo 2, and i hope its out soon. Oh by the way, cool comics..
-BlackDragon This Review is written by BlackDragon, dated May 22, 2002
+For the players:
+The start may seem a little strange, killing worms and all, but the story gets quite interesting. Don't get put off by constantly walking from cabin to maze and make sure you complete the demo before making comment.
+For Sophia:
+That bug I mentioned on your message board needs to be fixed. Otherwise, great game and I think a classic of tk cause its unique, more ppl have to play it. I can't wait for demo 2, and i hope its out soon. Oh by the way, cool comics..
+BlackDragon
+This Review is written by BlackDragon, dated May 22, 2002
 ![](../images/top-e.gif)
 ![](../images/top-sw.gif)
 ![](../images/top-s.gif)

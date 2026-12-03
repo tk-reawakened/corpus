@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/druidsoft.mysticsoftware.net/artwork.htm", captured: "20031217123523", sha256: "446a813bdb50976420bf3fd02cbd97fd7ee5f8a541717e208be81718c5258187", wayback_url: "https://web.archive.org/web/20031217123523/http://druidsoft.mysticsoftware.net/artwork.htm"}
 ---

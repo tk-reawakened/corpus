@@ -2,7 +2,7 @@
 kind: page
 id: "tkcommunity.mysticsoftware.net/tkcommunity.mysticsoftware.net/?rid=3&uid=11"
 site: "tkcommunity.mysticsoftware.net"
-title: "AIM"
+title: "kronical"
 original_url: "http://tkcommunity.mysticsoftware.net/?rid=3&uid=11"
 written: null
 date_confidence: "unknown"
@@ -12,15 +12,14 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-f_location: "(redacted: location)"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/tkcommunity.mysticsoftware.net/__rid_3_uid_11", captured: "20030211215404", sha256: "82ed1e457275b0701af3e644cfead5b566f641669aeb46ba98db7f83b1a22cf8", wayback_url: "https://web.archive.org/web/20030211215404/http://tkcommunity.mysticsoftware.net/?rid=3&uid=11"}
 ---
 
-# AIM
+# kronical
 
-kronical
-" " blah blah blah
+"blah blah blah"
 ![](http://www.boomspeed.com/coolkido/ava.jpg)
-: : : kronspik : (redacted: email) : NY **Private Message** [kronical](?rid=9&uid=11)
+**AIM**: kronspik
+**Location**: NY

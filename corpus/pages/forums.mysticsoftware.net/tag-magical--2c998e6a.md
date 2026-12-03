@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/tag/magical"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Tag: magical"
 original_url: "http://forums.mysticsoftware.net/tag/magical"
 written: null
 date_confidence: "unknown"
@@ -12,15 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/tag/magical", captured: "20210922081541", sha256: "a618870f8e641d836f4950056f2a8de13243076a13ceba01977f9ef85c4970d9", wayback_url: "https://web.archive.org/web/20210922081541/http://forums.mysticsoftware.net/tag/magical"}
 ---
 
-# - Menu ☰
+# Tag: magical
 
-Tag: magical
-Page: 1 2
 [![](/i/thumb/super_pretty_magical_recruitment.png)](/art/super_pretty_magical_recruitment)
 [![](/i/thumb/charisma_sword_afterthoughts.png)](/art/charisma_sword_afterthoughts)
 [![](/i/thumb/charisma_sword,_page_8.png)](/art/charisma_sword%2C_page_8)
@@ -52,4 +50,3 @@ Page: 1 2
 [![](/i/thumb/magical_shrug.png)](/art/magical_shrug)
 [![](/i/thumb/anti-valentines_2016.png)](/art/anti-valentines_2016)
 [![](/i/thumb/magical_arya.png)](/art/magical_arya)
-Page: 1 2

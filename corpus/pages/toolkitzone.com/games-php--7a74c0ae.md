@@ -17,8 +17,7 @@ f_led_by: "Allan@Aljo"
 f_other_members: "John@aljo"
 f_rating: "5 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_2473", captured: "20051228140950", sha256: "71bdc01f39f66c652b091d7f36e430020a06bb2829dafd393a5c950ef930d5e6", wayback_url: "https://web.archive.org/web/20051228140950/http://toolkitzone.com/games.php?image=2473"}
 ---

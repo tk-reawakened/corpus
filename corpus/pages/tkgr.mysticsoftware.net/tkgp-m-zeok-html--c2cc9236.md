@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/tkgr.mysticsoftware.net/tkgp/m/zeok.html", captured: "20040215154527", sha256: "2ca4cf6ff8a5214fd660d8545573025b9ab7255114f1a762a1c6aee1c73580ad", wayback_url: "https://web.archive.org/web/20040215154527/http://tkgr.mysticsoftware.net/tkgp/m/zeok.html"}
 ---

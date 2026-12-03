@@ -16,8 +16,7 @@ f_description: "You live near a haunted house and somehow find yourself trapped 
 f_led_by: "RayIsMe"
 f_rating: "1 vote cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__game_1926", captured: "20060618150911", sha256: "4a7114e2afc9cea50bb4570fee30433e62f34c0e8f362cb3ba64bb4e13145cb6", wayback_url: "https://web.archive.org/web/20060618150911/http://toolkitzone.com:80/games.php?game=1926&PHPSESSID=5d0feafc02c8748ae098ef7ca315944c"}
 ---

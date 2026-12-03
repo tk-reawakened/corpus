@@ -12,13 +12,12 @@ author: "Blob Dude"
 repliers: []
 authors: ["Blob Dude"]
 comments_present: 0
-f_description: "The Chickit has been kidnapped by someone to try and ruin Easter! Play as a police Blob and follow clues to track down the Chickit and save Easter."
+f_description: "The Chickit has been kidnapped by someone to try and ruin Easter!"
 f_led_by: "Blob Dude"
 f_rating: "4 votes cast"
 f_status: "Full Game"
-f_toolkit_version: "2.x"
 f_website: "Impossible Productions"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_87_bm_true", captured: "20060305231949", sha256: "2c2aa839bcdedd40bf5a0a7b7076d277506fae646bc5cd270977227027b08fae", wayback_url: "https://web.archive.org/web/20060305231949/http://www.toolkitzone.com/games.php?image=87&bm=true"}
 ---
@@ -27,7 +26,8 @@ source_captures:
 
 May 24, 2005, 11:33 am
 Full Game
-The Chickit has been kidnapped by someone to try and ruin Easter! Play as a police Blob and follow clues to track down the Chickit and save Easter.
+The Chickit has been kidnapped by someone to try and ruin Easter!
+Play as a police Blob and follow clues to track down the Chickit and save Easter.
 **The Blobs: Chickit Hunt**
 May 11 2004, 11:11 am
 Screenshot from the game.

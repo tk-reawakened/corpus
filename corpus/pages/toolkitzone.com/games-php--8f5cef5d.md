@@ -12,13 +12,12 @@ author: "RDemusX"
 repliers: []
 authors: ["RDemusX"]
 comments_present: 0
-f_description: "An advanced civillization from the future, is searching for a planet that can sustain life, since they destroyed thier home planet Earth. The people of Earth want to know what exactly went wrong the first time. RDX"
+f_description: "An advanced civillization from the future, is searching for a planet that can sustain life, since they destroyed thier home planet Earth. The people of Earth want to know what exactly went wrong the first time."
 f_led_by: "RDemusX"
 f_other_members: "gargamel"
 f_rating: "73 votes cast"
 f_status: "Demo"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_2240", captured: "20060216044149", sha256: "f165e6bc0c7b650aa775e5d7f808cad54d41380d4a8987f15c18be5da6086265", wayback_url: "https://web.archive.org/web/20060216044149/http://www.toolkitzone.com/games.php?image=2240"}
 ---
@@ -27,15 +26,20 @@ source_captures:
 
 February 15, 2006, 3:02 am
 Demo
-An advanced civillization from the future, is searching for a planet that can sustain life, since they destroyed thier home planet Earth. The people of Earth want to know what exactly went wrong the first time. RDX
+An advanced civillization from the future, is searching for a planet that can sustain life, since they destroyed thier home planet Earth. The people of Earth want to know what exactly went wrong the first time.
+RDX
 **Mansions Of The Moon**
 March 2 2005, 4:30 pm
 This is a Bridge into the Dark Realm...
 ![Bridge](/mygames/images/897/2240.gif)
 March 2 2005, 9:12 pm
-Very good, especially the attention to the reflections in the water. The sculptures are good, too: the flat faces suggest that they were actually carved, not just drawn onto a board. Very nice. Is the bridge underwater? The entire image looks like it's been through a water effect.,,
+Very good, especially the attention to the reflections in the water. The sculptures are good, too: the flat faces suggest that they were actually carved, not just drawn onto a board. Very nice.
+Is the bridge underwater? The entire image looks like it's been through a water effect.,,
 March 2 2005, 9:21 pm
-Well thank you very much ... as far as the water effect ... I used a twilight timed sky with a light source about 30 degrees from full noon. This is how the dark realm will look. It is just the Bridge to the entrance of the Forsakened Dark Realm. Thanx RDX
+Well thank you very much ... as far as the water effect ... I used a twilight timed sky with a light source about 30 degrees from full noon.
+This is how the dark realm will look. It is just the Bridge to the entrance of the Forsakened Dark Realm.
+Thanx
+RDX
 March 22 2005, 4:00 pm
 WOW.
 April 11 2005, 10:08 am

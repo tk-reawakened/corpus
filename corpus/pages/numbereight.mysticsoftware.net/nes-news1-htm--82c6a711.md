@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/numbereight.mysticsoftware.net/nes_news1.htm", captured: "20050405043607", sha256: "36ba8b89a52b6383d7333307651bf7fd05594a85fe1d3a773063d928fcf0acb6", wayback_url: "https://web.archive.org/web/20050405043607/http://numbereight.mysticsoftware.net/nes_news1.htm"}
 ---

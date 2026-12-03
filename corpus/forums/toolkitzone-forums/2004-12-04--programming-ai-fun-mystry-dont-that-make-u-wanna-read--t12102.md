@@ -3,7 +3,7 @@ kind: forum-thread
 id: "toolkitzone-forums/12102"
 site: "toolkitzone.com"
 board: "toolkitzone.com forums (phpBB2)"
-forum: "advanced rpg code"
+forum: "advanced"
 skin: "phpbb2"
 thread_id: "12102"
 title: "Programming AI (fun) Mystry! (dont that make u wanna read?)"
@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12102"
 written: "2004-12-04T02:51:00"
 last_post: "2004-12-11T22:03:00"
 date_confidence: "exact"
-captured: ["20041226222213", "20041227095846", "20041227095921", "20041227215005", "20041227215419", "20041227215426"]
+captured: ["20041226222213", "20041227095846", "20041227095921", "20041227215005", "20041227215419", "20041227215426", "20050102201124"]
 author: "p90m16mp5a4"
 repliers: ["Angel of Death", "Bad Kids"]
 authors: ["p90m16mp5a4", "Angel of Death", "Bad Kids"]
@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_134384_amp_", captured: "20041226222213", sha256: "25d9da75a862d8b2a34dd9fd0566ecc4fbe06b46027f6b3937e4da61a364d703", wayback_url: "https://web.archive.org/web/20041226222213/http://www.toolkitzone.com/forums/viewtopic.php?p=134384&amp="}
@@ -30,6 +30,7 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_137872_amp_", captured: "20041227215426", sha256: "e99266a3ffab175015109838c783b808a53f99de3e60148f8465181a819fc641", wayback_url: "https://web.archive.org/web/20041227215426/http://www.toolkitzone.com/forums/viewtopic.php?p=137872&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_137902_amp_", captured: "20041227215419", sha256: "1b0f96df58e87694090abc302ea427b6ff8a27a4a26d8ebc960f8dc112202a14", wayback_url: "https://web.archive.org/web/20041227215419/http://www.toolkitzone.com/forums/viewtopic.php?p=137902&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_138151_amp_", captured: "20041227215005", sha256: "21277f7b51227bc35c29e179ef5be21ba9e2eb6dd8b53f069d841ad951ef58e6", wayback_url: "https://web.archive.org/web/20041227215005/http://www.toolkitzone.com:80/forums/viewtopic.php?p=138151&amp"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12102_amp_", captured: "20050102201124", sha256: "772d3d94e8e14b8550865d54ce8964c97ef0a71bbeec7a9aa740e37414e676ab", wayback_url: "https://web.archive.org/web/20050102201124/http://www.toolkitzone.com/forums/viewtopic.php?t=12102&amp="}
 links: []
 ---
 

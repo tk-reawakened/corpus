@@ -14,7 +14,7 @@ authors: []
 comments_present: 0
 path: "Library > Art & Graphics"
 f_about: "The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects."
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/library.php__mode_browse_sec_21_page_2", captured: "20060612053003", sha256: "f3eec6ddc03657127b54b3e79339e55a4b8ea097dcfafd29c9c0c5e5fdff1522", wayback_url: "https://web.archive.org/web/20060612053003/http://toolkitzone.com/library.php?mode=browse&sec=21&page=2"}
   - {path: "wayback/toolkitzone.com/library.php__mode_browse_sec_21_page_2-60d7e2", captured: "20060612053003", sha256: "f3eec6ddc03657127b54b3e79339e55a4b8ea097dcfafd29c9c0c5e5fdff1522", wayback_url: "https://web.archive.org/web/20060612053003/http://www.toolkitzone.com/library.php?mode=browse&sec=21&page=2"}
@@ -24,11 +24,11 @@ source_captures:
 
 **Library > Art & Graphics**
 **Sub-Categories**
-(11) **Documents**
+**Documents** (11)
 results per page
-5 10 20 30 40 50
+51020304050
 sort by
-author date added title type
+authordate addedtitletype
 Library > Art & Graphics
 August 7 2005, 5:30 pm
 Step-by-step tutorial from Venstor on pixel art, with stages of design, outline, colour, shading and polishing all detailed. Working example is a wolf sprite, with progression of the sprite shown throughout.
@@ -47,8 +47,8 @@ Flicky presents his four step guide for turning a basic sprite template to a ful
 The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects.
 **Single Keyword**
 **Search In**
-keywords author
+keywordsauthor
 **Results per Page**
-5 10 20 30 40 50
+51020304050
 **Sort By**
-author date added title type
+authordate addedtitletype

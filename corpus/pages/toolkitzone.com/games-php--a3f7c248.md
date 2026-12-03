@@ -12,14 +12,13 @@ author: "Talyn"
 repliers: []
 authors: ["Talyn"]
 comments_present: 0
-f_description: "Everyone has a pair of wings inside them. Just waiting to be set free..."
+f_description: "Everyone has a pair of wings inside them."
 f_led_by: "Talyn"
 f_other_members: "Asimir"
 f_rating: "24 votes cast"
 f_status: "Demo"
-f_toolkit_version: "2.x"
 f_website: "Keiras Castle"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_1762", captured: "20060622155140", sha256: "1b3c05bf0faf836e772b56ad8a91c7e77da239d96ccea3867d21c49c8a386a3e", wayback_url: "https://web.archive.org/web/20060622155140/http://www.toolkitzone.com/games.php?image=1762"}
 ---
@@ -28,13 +27,15 @@ source_captures:
 
 January 14, 2006, 8:01 am
 Demo
-Everyone has a pair of wings inside them. Just waiting to be set free...
+Everyone has a pair of wings inside them.
+Just waiting to be set free...
 **Andromeda Sky - Angel Tears**
 February 2 2005, 8:44 am
 If you played the game you'll know of the first little Airship Dock that you encounter in like the first five minutes of gameplay. Well this is the upgraded version! Expect all the crappy little previous boards to become much more like this one.
 ![Airship Dock](/mygames/images/404/1762.png)
 January 22 2005, 7:07 pm
-n-n BRIGHT!! I would suggest a little bit of a very light blue hue to some parts in the snow to give some type of shading... Just doesn't have any depth... looks blank there... BUT the rest looks VERY good.
+n-n BRIGHT!!
+I would suggest a little bit of a very light blue hue to some parts in the snow to give some type of shading... Just doesn't have any depth... looks blank there... BUT the rest looks VERY good.
 January 23 2005, 5:17 pm
 The brightness has been dealt with, this image was just an early mock up. Thanks for the comment!
 February 2 2005, 4:10 pm

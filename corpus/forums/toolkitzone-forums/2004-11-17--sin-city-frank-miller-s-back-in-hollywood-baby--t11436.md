@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11436"
 written: "2004-11-17T03:16:00"
 last_post: "2004-11-29T00:24:00"
 date_confidence: "exact"
-captured: ["20050112162055"]
+captured: ["20050112162055", "20050122223034"]
 author: "Moonews"
 repliers: ["rpgmaster24", "Spyder", "RPGLand2000"]
 authors: ["Moonews", "rpgmaster24", "Spyder", "RPGLand2000"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_131333_amp_", captured: "20050112162055", sha256: "d59bed7959bc960ca11ee3f946255867f3797bde4ffae9b3e403ac804e6fb49d", wayback_url: "https://web.archive.org/web/20050112162055/http://www.toolkitzone.com/forums/viewtopic.php?p=131333&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11436_amp_", captured: "20050122223034", sha256: "31f971cd43254a6b8e292e7c18936b459f5e9820c4e9646791c86d3d69650143", wayback_url: "https://web.archive.org/web/20050122223034/http://www.toolkitzone.com/forums/viewtopic.php?t=11436&amp="}
 links:
   - {url: "http://aintitcool.com/image/sincity1.jpg", status: "external", local: null}
   - {url: "http://aintitcool.com/image/sincity2.jpg", status: "external", local: null}

@@ -13,7 +13,7 @@ repliers: []
 authors: ["Reviewer:"]
 comments_present: 0
 f_author: "Reviewer:"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/reviews/Matter_of_Criminal_Justice_Hyren.htm", captured: "20040420071949", sha256: "c3b61f9e68ae41269827bc822ef63a2e29444f641b10c854b43e898cd9c9ef0b", wayback_url: "https://web.archive.org/web/20040420071949/http://mysticsoftware.net/reviews/Matter_of_Criminal_Justice_Hyren.htm"}
 ---
@@ -69,4 +69,5 @@ Resource Section
 New Files
 Updated Files
 ![](../images/statistics.png)
+in 800x600x32 or higher resolution.
 Mystic Software (HTML) v2.0

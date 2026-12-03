@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11585"
 written: "2004-11-20T21:43:00"
 last_post: "2004-11-22T23:46:00"
 date_confidence: "exact"
-captured: ["20041226222507", "20041226222518", "20041226222549", "20041226222726", "20041226222740", "20041226222744", "20041226222906"]
+captured: ["20041226222507", "20041226222518", "20041226222549", "20041226222726", "20041226222740", "20041226222744", "20041226222906", "20050102201216"]
 author: "motar"
 repliers: ["Gnarf", "motooss maniac", "William", "spitfire"]
 authors: ["motar", "Gnarf", "motooss maniac", "William", "spitfire"]
@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_127719_amp_", captured: "20041226222726", sha256: "9472c813663b172fc4c1864769958b168936e34c175ce1fb029c83aab5c317ee", wayback_url: "https://web.archive.org/web/20041226222726/http://www.toolkitzone.com/forums/viewtopic.php?p=127719&amp="}
@@ -31,6 +31,7 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_127976_amp_", captured: "20041226222744", sha256: "abd12ba84715556608e3618703676bd866e0472234d31bad0287d808982f6bad", wayback_url: "https://web.archive.org/web/20041226222744/http://www.toolkitzone.com/forums/viewtopic.php?p=127976&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_128062_amp_", captured: "20041226222906", sha256: "e3d20f1fa7e5bf89a492179e4a32503578b457aed82acd956a83be4a3e23420a", wayback_url: "https://web.archive.org/web/20041226222906/http://www.toolkitzone.com/forums/viewtopic.php?p=128062&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_128663_amp_", captured: "20041226222507", sha256: "4e23c1f54373b5bb794441b5355797a2f9fe0a1e3de7d98f73fc1a1c131c4fe4", wayback_url: "https://web.archive.org/web/20041226222507/http://www.toolkitzone.com/forums/viewtopic.php?p=128663&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11585_amp_", captured: "20050102201216", sha256: "cf9058429f5445dbde5063c2a53a845eb19e4478c186331dfc78ab5d01608716", wayback_url: "https://web.archive.org/web/20050102201216/http://www.toolkitzone.com/forums/viewtopic.php?t=11585&amp="}
 links:
   - {url: "http://www.toolkitzone.com/mygames/images/569/1604.JPG", status: "captured", local: "wayback/toolkitzone.com/mygames/images/569/1604.JPG"}
 ---

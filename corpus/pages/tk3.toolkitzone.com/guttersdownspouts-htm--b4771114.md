@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/tk3.toolkitzone.com/guttersdownspouts.htm", captured: "20191030003311", sha256: "ddd37aea1f6a7ff91c86c34c72dfd7e06687ab64b3e747c43b9a39035f65372c", wayback_url: "https://web.archive.org/web/20191030003311/http://tk3.toolkitzone.com/guttersdownspouts.htm"}
 ---
@@ -26,7 +26,7 @@ Why Does A House Need Gutters?
 The core question that most homeowners do not understand is why gutters are so important to their home. When it rains, the rainwater will naturally pour off the roof, as you would expect. But the constant torrent of rainwater falling from your roof and onto your home's foundation will eventually weaken that foundation and cost you thousands of dollars in repairs.
 A gutter and downspout system moves that water safely away from your home's foundation and deposits it in your yard, where it mixes with the natural water table of your area. If your home does not have gutters, then you may eventually see your homes foundations become damaged and unsafe.
 The Dangers of Improperly Maintained Gutters
-While gutters are necessary for transporting water away from the home, they can create a whole series of problems if they are . For example, gutters without downspouts are essentially useless and not accomplishing the job they were intended to accomplish. If your downspouts are missing or not attached to your gutters, then you need to have them repaired or replaced immediately. [not properly maintained](http://www.esfs.org/gutter-cleaning)
+While gutters are necessary for transporting water away from the home, they can create a whole series of problems if they are [not properly maintained](http://www.esfs.org/gutter-cleaning). For example, gutters without downspouts are essentially useless and not accomplishing the job they were intended to accomplish. If your downspouts are missing or not attached to your gutters, then you need to have them repaired or replaced immediately.
 Gutters and downspouts that are not cleaned cannot properly transport water away from the home. When this happens, water builds up and can cause a leaking problem inside the house. If gutters are not cleaned just prior to the winter, then ice can build up in those gutters and cause even more problems.
 Types of Gutters
 The two main types of gutter materials are aluminum and vinyl. Aluminum is easy to work with, while vinyl will last for a very long time. Gutters are sometimes hung from the roof edge, or they are nailed into place using long spikes. The downspouts are either riveted into place, or they are part of a kit that snaps into place with the vinyl gutters.

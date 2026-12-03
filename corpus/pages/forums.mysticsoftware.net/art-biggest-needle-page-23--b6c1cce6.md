@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/biggest_needle,_page_23"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Biggest Needle, page 2/3"
 original_url: "http://forums.mysticsoftware.net/art/biggest_needle,_page_23"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/biggest_needle,_page_23", captured: "20220812114548", sha256: "a9fbbec9821c934a46c4e78a2718378a74ad00e47b764e96b0db829ab73b0270", wayback_url: "https://web.archive.org/web/20220812114548/http://forums.mysticsoftware.net/art/biggest_needle,_page_23"}
 ---
 
-# - Menu ☰
+# Biggest Needle, page 2/3
 
-Biggest Needle, page 2/3
 [![](/i/standard/biggest_needle,_page_23.png)](/art/biggest_needle%2C_page_23?size=big)
-| [Big Version](/art/biggest_needle%2C_page_23?size=big) [Download Hi-Res](/i/full/biggest_needle,_page_23.png)
-Biggest Needle, page 2/3
+[Big Version](/art/biggest_needle%2C_page_23?size=big) | [Download Hi-Res](/i/full/biggest_needle,_page_23.png)
 Drawn **February 22nd, 2014**
 Page 2 of 3! Commission for Foxgamer01, featuring Trask.
 [url=https://art.by.virmir.com/art/biggest_needle,_page_23][img]https://art.by.virmir.com/i/thumb/biggest_needle,_page_23.png[/img][/url]

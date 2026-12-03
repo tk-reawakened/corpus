@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11762"
 written: "2004-11-25T10:05:00"
 last_post: "2004-12-01T23:48:00"
 date_confidence: "exact"
-captured: ["20050113181810"]
+captured: ["20050113181810", "20050123145428"]
 author: "Levi"
 repliers: ["Colosseus", "Buzzkill2000", "seveneternal", "eternal gladiator", "Perdition", "angelis", "zzz"]
 authors: ["Levi", "Colosseus", "Buzzkill2000", "seveneternal", "eternal gladiator", "Perdition", "angelis", "zzz"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_133198_amp_", captured: "20050113181810", sha256: "d78420dac6b817947d5f4d691b4873f3ad0399400f03010cc2e6fb84d7692685", wayback_url: "https://web.archive.org/web/20050113181810/http://www.toolkitzone.com/forums/viewtopic.php?p=133198&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11762_amp_", captured: "20050123145428", sha256: "1fdc0b4ffeccf021c6040686eb5f5c1ebce2681308e1a24ec8d27311ebd7338b", wayback_url: "https://web.archive.org/web/20050123145428/http://www.toolkitzone.com:80/forums/viewtopic.php?t=11762&amp"}
 links:
   - {url: "http://img110.exs.cx/img110/8301/ether.jpg", status: "external", local: null}
   - {url: "http://img75.exs.cx/img75/6676/sword0000.jpg", status: "external", local: null}

@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/gamestudio43.mysticsoftware.net/innerres.htm", captured: "20031217073343", sha256: "4a4bdfdcfb05dd9d493cdd1a8476bb00d8aa02405ad1a2e2527393aa15a578a1", wayback_url: "https://web.archive.org/web/20031217073343/http://gamestudio43.mysticsoftware.net/innerres.htm"}
 ---

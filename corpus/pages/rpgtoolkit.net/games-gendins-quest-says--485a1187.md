@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/games/gendins-quest/says/index", captured: "20111128192145", sha256: "c3c6a61d0d07472a0dafb9e93ca90d8fd1362817186479264e2d3b6150373c6a", wayback_url: "https://web.archive.org/web/20111128192145/http://rpgtoolkit.net/games/gendins-quest/says/"}
 ---

@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/community/guilds/artist/index", captured: "20110504063746", sha256: "2b6697115123b804bddad60270adcf63b1fca38b6975bec0ceddaa6db669c3eb", wayback_url: "https://web.archive.org/web/20110504063746/http://rpgtoolkit.net/community/guilds/artist/"}
 ---

@@ -16,8 +16,7 @@ f_description: "Description coming soon, coding custom menu and battle systems f
 f_led_by: "Masx"
 f_rating: "16 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_2465_bm_true", captured: "20060312212555", sha256: "d91fbe78b1c5b3761cea8cd52fd159331a7a065b10425f2faabbaa0c8c8bfe90", wayback_url: "https://web.archive.org/web/20060312212555/http://www.toolkitzone.com/games.php?image=2465&bm=true"}
 ---

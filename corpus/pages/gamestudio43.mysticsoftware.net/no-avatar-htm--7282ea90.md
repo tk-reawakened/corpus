@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/gamestudio43.mysticsoftware.net/no_avatar.htm", captured: "20030215221748", sha256: "50a2da00b339db23625dad5d8fcf424b68e9e28c1d862a6bae13fae9d1d10ddb", wayback_url: "https://web.archive.org/web/20030215221748/http://gamestudio43.mysticsoftware.net/no_avatar.htm"}
 ---

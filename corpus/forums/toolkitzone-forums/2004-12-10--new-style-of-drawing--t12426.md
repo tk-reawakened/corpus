@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12426"
 written: "2004-12-10T23:52:00"
 last_post: "2005-01-01T23:51:00"
 date_confidence: "exact"
-captured: ["20050117154918"]
+captured: ["20050117154918", "20050125194728"]
 author: "Demon Bane"
 repliers: ["seveneternal", "phishit", "JuanK_CorP", "G_Dragon", "alex0xander_unlogged", "stanleywuu", "EvilguymakinRPGs"]
 authors: ["Demon Bane", "seveneternal", "phishit", "JuanK_CorP", "G_Dragon", "alex0xander_unlogged", "stanleywuu", "EvilguymakinRPGs"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_138081_amp_", captured: "20050117154918", sha256: "f5b39558b90abee22441f3a765ba2e4d0f3740f649491db37884b5ff13085fd1", wayback_url: "https://web.archive.org/web/20050117154918/http://www.toolkitzone.com:80/forums/viewtopic.php?p=138081&amp"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12426_amp_", captured: "20050125194728", sha256: "717b97545e8b9086bc42878b5446dba5bfbc4aa1059429cf2ab4df3457a2d7f1", wayback_url: "https://web.archive.org/web/20050125194728/http://www.toolkitzone.com/forums/viewtopic.php?t=12426&amp="}
 links:
   - {url: "http://img.photobucket.com/albums/v606/Slyk/signpost.jpg", status: "external", local: null}
   - {url: "http://img.photobucket.com/albums/v606/Slyk/signpost1.jpg", status: "external", local: null}

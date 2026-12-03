@@ -15,9 +15,8 @@ comments_present: 0
 f_led_by: "subliminalman"
 f_rating: "1 vote cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
 f_website: "Problem of Life and Death game"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_7530", captured: "20061004232322", sha256: "19e75b2fba7b218f18ca7d4cee71e3b6a03bd1d02edc23190b33686fbb6711cc", wayback_url: "https://web.archive.org/web/20061004232322/http://toolkitzone.com/games.php?image=7530"}
 ---
@@ -36,7 +35,8 @@ hmm...Like the idea bunches....but the font is a tad' bit too hard to read. Of c
 September 30 2006, 9:57 pm
 I moved down the letters so people can read better, and yeah its the JPEG compression mostly, it looks better in game.
 October 1 2006, 4:08 pm
-I think it's more that the G's look like S's. The font is a bit too fancy. Another thing, the bright red seems to clash with the tan background. I think the color is too saturated.
+I think it's more that the G's look like S's. The font is a bit too fancy.
+Another thing, the bright red seems to clash with the tan background. I think the color is too saturated.
 October 1 2006, 5:15 pm
 Maybe changing the font color to the color of the kanji letter would help.
 October 1 2006, 5:18 pm

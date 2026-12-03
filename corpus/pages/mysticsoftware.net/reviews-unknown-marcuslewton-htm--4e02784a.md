@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/reviews/unknown_marcuslewton.htm", captured: "20020820031912", sha256: "b00c000fb4915f5a6c5817bf9713b2cb18a73901bc5806db32bbaab37e88d1e5", wayback_url: "https://web.archive.org/web/20020820031912/http://www.mysticsoftware.net/reviews/unknown_marcuslewton.htm"}
 ---
@@ -32,6 +32,7 @@ source_captures:
 ![](../images/top-ne.gif)
 ![](../images/top-w.gif)
 Plug-ins
+- Savage
 ![](../images/top-e.gif)
 ![](../images/top-sw.gif)
 ![](../images/top-s.gif)
@@ -41,11 +42,13 @@ Plug-ins
 ![](../images/top-ne.gif)
 ![](../images/top-w.gif)
 **The Unknown**
-Reviewer: Marcus Lewton Game Author: Jordaan Mylonas
+Reviewer: Marcus Lewton
+Game Author: Jordaan Mylonas
 **Story, What's it all about? (1/10)**
 Well, umm this is going to sound pretty pathetic but frankly I'm not quite sure. The font size is set as default, which is so small; I couldn't read it at all! I tried to change it but it was made using the Powerhouse Edition. The dialog was also very long and some of the words went of the screen! I was about to give up at this point but the game was dedicated to someone who had died so for respect I thought I play the game straight through despite the horrible font size. So for a mark out of 10, I'm not really sure… Some people may disagree with this comment but if I can't read the writing how can I say anything about the story so I'm afraid I give it 1/10
 **Boards (6/10)**
-Not that bad some tiles are actually made up which takes a lot of time and effort so I give the producer some extra credit for that. The boards scroll nicely and nearly every house you see, you can enter. Unfortunately some tiles are just slapped together and Most houses are pretty poor….
+Not that bad some tiles are actually made up which takes a lot of time and effort so I give the producer some extra credit for that. The boards scroll nicely and nearly every house you see, you can enter. Unfortunately some tiles are just slapped together and
+Most houses are pretty poor….
 **Graphics (5/10)**
 Nothing special here just the basic default graphics. Some are original but mostly default.
 **Items (8/10)**

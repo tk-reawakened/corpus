@@ -12,9 +12,9 @@ author: "Little Man Classic by John@aljo"
 repliers: []
 authors: ["Little Man Classic by John@aljo"]
 comments_present: 0
-f_status: "All Design Development Demo Full Game Completed"
+f_status: "AllDesignDevelopmentDemoFull GameCompleted"
 f_username: "Little Man Classic by John@aljo"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__user_585", captured: "20051112082838", sha256: "806838cd8ef6b8b6495e8f69b3493423cad4d61fe89003f75528d448f685eaba", wayback_url: "https://web.archive.org/web/20051112082838/http://www.toolkitzone.com/games.php?user=585"}
 ---
@@ -23,28 +23,28 @@ source_captures:
 
 **GAME**
 [![Starting Board](games/phpThumb.php?src=../mygames/images/1449/4395.gif&w=176&bw=2&bg=000000)](games.php?game=1449)
-What will you do when you live by yourself? What will you do when you have two beautiful girls ask you out? Play Outsets and find out...... [Outsets](games.php?game=1449)
+What will you do when you live by yourself? What will you do when you have two beautiful girls ask you out? Play Outsets and find out...... **[ [more](games.php?game=1449)]**
 **IMAGE**
 [![Heraldry: Freija](games/phpThumb.php?src=../mygames/images/69/2711.jpg&w=176&bw=2&bg=000000)](games.php?image=2711)
-A planned layout of a sample menu. More information about the BS will be posted soon... [H:F Battle System w/ Menu](games.php?image=2711)
 Heraldry: Freija
+A planned layout of a sample menu. More information about the BS will be posted soon... **[ [more](games.php?image=2711)]**
 **FILE**
 [![Forest 01](games/phpThumb.php?src=../mygames/images/897/2406.gif&w=176&bw=2&bg=000000)](games.php?file=183)
-Now I have updated with two boards instead of one. Just thought more right now would be a little better. RDX... [MOTM_menu_build](games.php?file=183)
 Mansions Of The Moon
+Now I have updated with two boards instead of one. Just thought more right now would be a little better. RDX... **[ [more](games.php?file=183)]**
 **SEARCH > USERNAME**
 **filters**
-All Design Development Demo Full Game Completed
-All 1.x 2.x 3.x
+AllDesignDevelopmentDemoFull GameCompleted
+All1.x2.x3.x
 last update
-All This Week Last Week This Month Last Month
+AllThis WeekLast WeekThis MonthLast Month
 min. rating
-All 4.5 4 3.5 3 2.5 2 1.5
+All4.543.532.521.5
 **extras**
 sort by
-Last Update Rating Name
+Last UpdateRatingName
 results per page
-5 10 15 20
+5101520
 October 23, 2005, 8:49 am
 status: completed - toolkit: 2.x - images: 2 - pages: 0 - news: 5 - files: 3
 Little Man Classic is the Original Little Man With a Pea Shooter that was featured in MrG's Shack Challenge with a few modifications to appeal to the general TK User. This includes a small variety of original graphics, musical score, and game play.The object of the game is to effectivly manuver Little Man, locate the Pea, and shoot it across the level without Little Man or the Pea being lost down a bottomless pit.

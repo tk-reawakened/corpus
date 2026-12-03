@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/games/sprite-wars/says/5721/index", captured: "20150920231159", sha256: "b128cb33b69efd95eb362c07c4061ec4abc0337591d54d443f8b974eb70b69ae", wayback_url: "https://web.archive.org/web/20150920231159/http://rpgtoolkit.net/games/sprite-wars/says/5721/"}
 ---

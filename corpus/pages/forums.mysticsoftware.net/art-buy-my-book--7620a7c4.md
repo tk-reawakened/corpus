@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/buy_my_book"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "BUY MY BOOK"
 original_url: "http://forums.mysticsoftware.net/art/buy_my_book"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/buy_my_book", captured: "20210922085041", sha256: "3bb3f49377cfff30df58e874bc00cec0a3d7db33b916893bbc3a2a10db6702f7", wayback_url: "https://web.archive.org/web/20210922085041/http://forums.mysticsoftware.net/art/buy_my_book"}
 ---
 
-# - Menu ☰
+# BUY MY BOOK
 
-BUY MY BOOK
 [![](/i/standard/buy_my_book.png)](/art/buy_my_book?size=big)
-| [Big Version](/art/buy_my_book?size=big) [Download Hi-Res](/i/full/buy_my_book.png)
-BUY MY BOOK
+[Big Version](/art/buy_my_book?size=big) | [Download Hi-Res](/i/full/buy_my_book.png)
 Drawn **March 10th, 2021**
 Come and get it! <https://crimsonflagcomic.com/book.php>
 [url=https://art.by.virmir.com/art/buy_my_book][img]https://art.by.virmir.com/i/thumb/buy_my_book.png[/img][/url]

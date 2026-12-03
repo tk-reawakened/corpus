@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=23779"
 written: "2005-09-24T14:10:00"
 last_post: "2005-10-22T02:51:00"
 date_confidence: "exact"
-captured: ["20060112040048"]
+captured: ["20060112015333", "20060112040048"]
 author: "corim123"
 repliers: ["Shapechanger", "Z", "ddl2829", "Hamster", "drcrazy4", "Mr Picso"]
 authors: ["corim123", "Shapechanger", "Z", "ddl2829", "Hamster", "drcrazy4", "Mr Picso"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "utf-8"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_264990_amp_3Bsid_676513d1a6980aeb9bf37b2b4364333e", captured: "20060112040048", sha256: "009a0b6907ed174bd35769566592ff31ffbd00ddaa4dd4ec572c29bea1a6260e", wayback_url: "https://web.archive.org/web/20060112040048/http://www.toolkitzone.com/forums/viewtopic.php?p=264990&amp%3Bsid=676513d1a6980aeb9bf37b2b4364333e"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_23779_amp_3Bsid_676513d1a6980aeb9bf37b2b4364333e", captured: "20060112015333", sha256: "980e690aaa5754e37496217efa93c6cd77744f677bf6f2214bdaa909d94f9051", wayback_url: "https://web.archive.org/web/20060112015333/http://www.toolkitzone.com/forums/viewtopic.php?t=23779&amp%3Bsid=676513d1a6980aeb9bf37b2b4364333e"}
 links: []
 ---
 
@@ -54,6 +55,7 @@ how about this, there is a plugin creator in the tk downloads section. make one 
 **Code:**
 
 ```
+
 if(gametime!>=2500) *or another number for time limit
 
 {

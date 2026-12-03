@@ -2,7 +2,7 @@
 kind: page
 id: "mysticsoftware.net/mysticsoftware.net/code.php?mode=1&type=bs"
 site: "mysticsoftware.net"
-title: "Mystic Software"
+title: "Battle Systems"
 original_url: "http://www.mysticsoftware.net/code.php?mode=1&type=bs"
 written: null
 date_confidence: "unknown"
@@ -12,14 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/code.php__mode_1_type_bs", captured: "20040615072012", sha256: "c57523d144f2c9db3c54be291366d382fd846083c4cb0e69d25c85562791928f", wayback_url: "https://web.archive.org/web/20040615072012/http://www.mysticsoftware.net/code.php?mode=1&type=bs"}
 ---
 
-# Mystic Software
+# Battle Systems
 
-Battle Systems
 > ![](images/smallbronze.gif) [Atomic Realtime](code.php?mode=2&type=bs&sort=0&id=1)
 > ![](images/smallsilver.gif) [BlackMagic](code.php?mode=2&type=bs&sort=0&id=2)
 > ![](images/smallsilver.gif) [CGX Battle System](code.php?mode=2&type=bs&sort=0&id=3)

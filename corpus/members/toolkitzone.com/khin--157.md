@@ -21,7 +21,7 @@ f_name: "(redacted: name)"
 f_occupation: "Computer Engineer/ Software Developer"
 f_rank: "Member"
 f_username: "Khin"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/community.php__user_157", captured: "20070118073002", sha256: "b56ef905790c66045adaffde81fedfb3e6793909bf4c5e9d915cd4f42fb491aa", wayback_url: "https://web.archive.org/web/20070118073002/http://www.toolkitzone.com/community.php?user=157"}
 ---
@@ -29,27 +29,16 @@ source_captures:
 # Khin
 
 ![Avatar](forum/images/avatars/42619274844250d6db4794.jpg)
-**Sex:**
-Male
-**About Me:**
-It's all about me... me me me me me and me!
-**Awards:**
+It's all about me...
+me me me me me and me!
 Total of 15 places and 38 users.
-**E-Mail:**
-**AIM:**
-**YIM:**
-**MSN:**
-(redacted: email)
 ![Box](templates/default/images/icons/more.gif) **Awards (6)**
-My Awards
 [![Thumb](../thumb.php?src=vault/contests/9.jpg&iar=1&aoe=1&bw=1&h=80)](../community.php?award=8)
 Runner-Up
 [![Thumb](../thumb.php?src=vault/contests/6.jpg&iar=1&aoe=1&bw=1&h=80)](../community.php?award=5)
 Runner-Up
 [![Thumb](../thumb.php?src=vault/contests/33.png&iar=1&aoe=1&bw=1&h=80)](../community.php?award=12)
-Winner
 [![Thumb](../thumb.php?src=vault/contests/35.png&iar=1&aoe=1&bw=1&h=80)](../community.php?award=14)
 Runner-Up
 [![Thumb](../thumb.php?src=vault/contests/17.png&iar=1&aoe=1&bw=1&h=80)](../community.php?award=22)
-Winner
 Runner-Up

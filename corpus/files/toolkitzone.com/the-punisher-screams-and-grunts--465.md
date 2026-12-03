@@ -17,7 +17,7 @@ f_description: "written by Vampz"
 f_name: "The Punisher Screams and Grunts"
 f_size: "785.4 kb"
 f_submitted_by: "TK Game Boy"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/fileman.php__id_3_file_465", captured: "20040416214915", sha256: "256526ca4f4cf7b589df911bf4930cc597c87154523324a6ac86170d36c78a0a", wayback_url: "https://web.archive.org/web/20040416214915/http://toolkitzone.com/fileman.php?id=3&file=465"}
   - {path: "wayback/toolkitzone.com/fileman.php__id_3_file_465-a1dca1", captured: "20040416214915", sha256: "256526ca4f4cf7b589df911bf4930cc597c87154523324a6ac86170d36c78a0a", wayback_url: "https://web.archive.org/web/20040416214915/http://www.toolkitzone.com/fileman.php?id=3&file=465"}
@@ -28,8 +28,6 @@ source_captures:
 
 # The Punisher Screams and Grunts
 
-**site version 5.2.53 - [ ] [history](history.txt)**
-**password**
+**site version 5.2.53 - [ [history](history.txt) ]**
 **The Punisher Screams and Grunts**
 Collection of 41 effects from Capcom game The Punisher, including human speech.
-no comments

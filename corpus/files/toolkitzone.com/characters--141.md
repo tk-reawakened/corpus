@@ -3,23 +3,22 @@ kind: file
 id: "toolkitzone.com/141"
 site: "toolkitzone.com"
 title: "Characters"
-original_url: "http://toolkitzone.com/fileman.php?id=3&file=141"
+original_url: "http://www.toolkitzone.com/fileman.php?id=3&file=141"
 written: null
 date_confidence: "unknown"
 updated: null
 captured: ["20040627133001", "20040627133001", "20040719140129", "20060319121720"]
-author: "Vampz"
+author: "Xavier"
 repliers: []
-authors: ["Vampz"]
+authors: ["Xavier"]
 comments_present: 0
 f_author_source: "Ripped by Triuken"
 f_description: "Loads of character graphics ripped from a popular Super Famicon game. I have no clue as to which game these are from, but they're well-designed."
-f_downloads: "681"
+f_downloads: "1033"
 f_name: "Characters"
 f_size: "92.0 kb"
-f_submitted_by: "Vampz"
-f_tkz_rating: "screenshots"
-converter_version: "1"
+f_submitted_by: "Xavier"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/fileman.php__id_3_file_141", captured: "20040627133001", sha256: "6611ff069359663e63c011b31949040f70364ef166b50662fe30ddaf6c95f7c5", wayback_url: "https://web.archive.org/web/20040627133001/http://toolkitzone.com/fileman.php?id=3&file=141"}
   - {path: "wayback/toolkitzone.com/fileman.php__id_3_file_141-85e719", captured: "20040627133001", sha256: "6611ff069359663e63c011b31949040f70364ef166b50662fe30ddaf6c95f7c5", wayback_url: "https://web.archive.org/web/20040627133001/http://toolkitzone.com/fileman.php?id=3&file=141"}
@@ -29,10 +28,8 @@ source_captures:
 
 # Characters
 
-**password**
-**Characters**
 Loads of character graphics ripped from a popular Super Famicon game. I have no clue as to which game these are from, but they're well-designed.
-tiles
-724
-posted by on 2004-04-16 03:09:05 [Stevo75](forums/profile.php?mode=viewprofile&u=1421)
+posted by [Stevo75](forums/profile.php?mode=viewprofile&u=1421) on 2004-04-16 03:09:05
 its from rpg dante for super nintendo in japan.
+posted by [Travis Barker](forums/profile.php?mode=viewprofile&u=3337) on 2004-07-21 00:51:38
+its good but it looks the same as all the other tilesets

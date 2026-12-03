@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=4889"
 written: "2004-06-24T14:25:00"
 last_post: "2004-06-29T21:22:00"
 date_confidence: "exact"
-captured: ["20040919005722"]
+captured: ["20040716052659", "20040919005722"]
 author: "Haraldur"
 repliers: ["Archlord Zerato"]
 authors: ["Haraldur", "Archlord Zerato"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_52124_amp_", captured: "20040919005722", sha256: "b95f5e74c84396850668bf85c26b0c24c9b23a7b3df788b75209c2de3673d497", wayback_url: "https://web.archive.org/web/20040919005722/http://www.toolkitzone.com/forums/viewtopic.php?p=52124&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_4889_amp_", captured: "20040716052659", sha256: "c34dc0b6f9826badf0f4afe5eaf4f065c6d311cfce5d8d02a1733e6af38e1c55", wayback_url: "https://web.archive.org/web/20040716052659/http://toolkitzone.com/forums/viewtopic.php?t=4889&amp="}
 links:
   - {url: "http://gamestudio43.mysticsoftware.net/general/innerres486.gif", status: "captured", local: "wayback/mysticsoftware.net/gamestudio43.mysticsoftware.net/general/innerres486.gif"}
   - {url: "http://haraldur.mysticsoftware.net", status: "captured", local: "wayback/mysticsoftware.net/haraldur.mysticsoftware.net/index-3d87e9"}

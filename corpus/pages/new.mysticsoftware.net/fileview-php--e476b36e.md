@@ -15,7 +15,7 @@ comments_present: 0
 f_author: "Filesize:"
 f_title: "adgame"
 f_type: "Game"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/new.mysticsoftware.net/fileview.php__file_adgame_type_Game", captured: "20040218061125", sha256: "640bfd9115265a26de817d303982c028974c806560eac12a9fd390440d068fd8", wayback_url: "https://web.archive.org/web/20040218061125/http://new.mysticsoftware.net/fileview.php?file=adgame&type=Game"}
 ---

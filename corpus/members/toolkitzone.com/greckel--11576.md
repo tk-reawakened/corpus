@@ -18,7 +18,7 @@ f_last_visit: "February 17th 2007"
 f_rank: "Member"
 f_rankings: "No rankings."
 f_username: "greckel"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/community.php__user_11576", captured: "20070218093602", sha256: "b25dcba053e573203d5697cc614921a3c69b9c8b72277eaa6b2aacc1b204e1ac", wayback_url: "https://web.archive.org/web/20070218093602/http://www.toolkitzone.com/community.php?user=11576"}
 ---
@@ -30,5 +30,5 @@ Posted on Saturday 1.53pm, February 17th, 2007
 Posted on Saturday 3.01am, February 17th, 2007
 Posted on Saturday 1.45am, February 17th, 2007
 Posted on Wednesday 12.33pm, February 14th, 2007
-If this is what you have been working on I forgive you for not updating for a while [more![More](templates/default/images/icons/more.gif)](games.php?image=8522#c34227)
+If this is what you have been working on I forgive you for not updating for a while [more ![More](templates/default/images/icons/more.gif)](games.php?image=8522#c34227)
 Posted on Monday 12.39am, February 12th, 2007

@@ -12,12 +12,11 @@ author: "Zio"
 repliers: []
 authors: ["Zio"]
 comments_present: 0
-f_description: "Short game, demonstrateing my game design skills. Every thing will be custom made."
+f_description: "Short game, demonstrateing my game design skills."
 f_led_by: "Zio"
 f_rating: "31 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_1748", captured: "20060612030726", sha256: "dcaf5286d8feed109a900f650243539b06a66befd5cf2aa57b129bab7304f76a", wayback_url: "https://web.archive.org/web/20060612030726/http://www.toolkitzone.com/games.php?image=1748"}
 ---
@@ -26,7 +25,8 @@ source_captures:
 
 March 22, 2006, 10:52 pm
 Design
-Short game, demonstrateing my game design skills. Every thing will be custom made.
+Short game, demonstrateing my game design skills.
+Every thing will be custom made.
 **Zio's Fight**
 April 22 2005, 6:15 pm
 All Item Icons for my game

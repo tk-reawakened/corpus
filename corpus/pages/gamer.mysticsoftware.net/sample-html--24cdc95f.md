@@ -12,8 +12,8 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-f_links: "The game designer is currently making a game using the rpgtoolkit. The game is the first game of a three game saga. It follows the adventures of a young boy from the port city of Dagnor in the fantasy world of Ganor. Click the download link to try out the demo. The compilation instructions are contained under the instructions link."
-converter_version: "1"
+f_links: "Download"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/gamer.mysticsoftware.net/Sample.html", captured: "20040613012346", sha256: "da363a3afb65b98cf413ff8cc41f32e40c294430342475c2b57612f062cb0a3e", wayback_url: "https://web.archive.org/web/20040613012346/http://www.gamer.mysticsoftware.net/Sample.html"}
   - {path: "wayback/mysticsoftware.net/www.gamer.mysticsoftware.net/Sample.html", captured: "20040613012346", sha256: "da363a3afb65b98cf413ff8cc41f32e40c294430342475c2b57612f062cb0a3e", wayback_url: "https://web.archive.org/web/20040613012346/http://www.gamer.mysticsoftware.net/Sample.html"}

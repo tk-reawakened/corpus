@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=15576"
 written: "2005-02-22T09:34:00"
 last_post: "2005-02-26T13:08:00"
 date_confidence: "exact"
-captured: ["20050328001701", "20050328001705", "20050328001710", "20050328001713", "20050328001717", "20050328001722", "20050328001726", "20050328001743", "20050328001746", "20050328001749"]
+captured: ["20050320051250", "20050328001701", "20050328001705", "20050328001710", "20050328001713", "20050328001717", "20050328001722", "20050328001726", "20050328001743", "20050328001746", "20050328001749", "20050330235717"]
 author: "khin"
 repliers: ["Gnarf", "Tetsuo", "Slasher", "ashe", "Ross L.", "I_Cant_Beleive_Its_Me", "Grandpa", "Colosseus", "joao_foscarini"]
 authors: ["khin", "Gnarf", "Tetsuo", "Slasher", "ashe", "Ross L.", "I_Cant_Beleive_Its_Me", "Grandpa", "Colosseus", "joao_foscarini"]
@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 2
 posts_per_page: 15
 complete: false
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps:
   - {page: 2, start: 16, end: 30, url: "http://toolkitzone.com/forums/viewtopic.php?t=15576&start=15", reason: "never-captured"}
 source_captures:
@@ -35,6 +35,8 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_172465_amp_", captured: "20050328001743", sha256: "13ac00c50253bd24156e1e26d88e14e59b501a2c092f5854f00f95174662256e", wayback_url: "https://web.archive.org/web/20050328001743/http://www.toolkitzone.com/forums/viewtopic.php?p=172465&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_172480_amp_", captured: "20050328001746", sha256: "0ff1d03ddde16a12d7a519dd3e6d93812f7bcce2831d447d871ebfb9c214bd82", wayback_url: "https://web.archive.org/web/20050328001746/http://www.toolkitzone.com/forums/viewtopic.php?p=172480&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_172485_amp_", captured: "20050328001749", sha256: "eb3ff428db9357f491730f89e2ee8eb116446286f54afc1a60e700b0d3c0a0f6", wayback_url: "https://web.archive.org/web/20050328001749/http://www.toolkitzone.com/forums/viewtopic.php?p=172485&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_15576", captured: "20050320051250", sha256: "6ad951ba34a02ab4dfd34a0c51a2293fb8738172d0891a4af575fdccbbf5a2bd", wayback_url: "https://web.archive.org/web/20050320051250/http://www.toolkitzone.com/forums/viewtopic.php?t=15576"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_15576_amp_", captured: "20050330235717", sha256: "bf9c9ea9ffd0e6ca4b5bdaebd527791567247227a50c42896e42208ec5fae391", wayback_url: "https://web.archive.org/web/20050330235717/http://www.toolkitzone.com/forums/viewtopic.php?t=15576&amp="}
 links:
   - {url: "http://www.geocities.com/piartsco/Phanterum_XL.jpg", status: "external", local: null}
   - {url: "http://www.geocities.com/piartsco/dynamo_mobile.jpg", status: "external", local: null}

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12151"
 written: "2004-12-05T05:57:00"
 last_post: "2004-12-06T17:51:00"
 date_confidence: "exact"
-captured: ["20050115140356"]
+captured: ["20050115140356", "20050125050321"]
 author: "khin"
 repliers: ["Koh Wei Zane", "DarkwinterDreams"]
 authors: ["khin", "Koh Wei Zane", "DarkwinterDreams"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_135570_amp_", captured: "20050115140356", sha256: "787f68d88a583d852913e2ea280f14065765f0c46935369610b6e9b28afe9ebd", wayback_url: "https://web.archive.org/web/20050115140356/http://www.toolkitzone.com:80/forums/viewtopic.php?p=135570&amp"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12151_amp_", captured: "20050125050321", sha256: "770b9f54aed2ce8ed4fc6c4fcf85420a0460566413740a3146c97c387863911b", wayback_url: "https://web.archive.org/web/20050125050321/http://www.toolkitzone.com/forums/viewtopic.php?t=12151&amp="}
 links:
   - {url: "http://www.geocities.com/piartsco/expo_bgm.zip", status: "external", local: null}
 ---

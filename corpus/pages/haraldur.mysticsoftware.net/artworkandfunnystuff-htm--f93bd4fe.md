@@ -12,14 +12,14 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/haraldur.mysticsoftware.net/artworkandfunnystuff.htm", captured: "20040211114239", sha256: "853ae78173aa82b2158f70a8da3f68ba83a5b5787c614119c59d62d68a82e23b", wayback_url: "https://web.archive.org/web/20040211114239/http://haraldur.mysticsoftware.net/artworkandfunnystuff.htm"}
 ---
 
 # My artwork... believe me you do not want to see this...
 
-Branch Off Yggdrasil logo:
+Branch Off Yggdrasil logo:![](logo2.jpg)
 Old Branch Off Yggdrasil logo:![](logo1.jpg)
 Sophia hitting ButterEvil with her hammer:![](Sophia.JPG)
 OK, are you ready for this?

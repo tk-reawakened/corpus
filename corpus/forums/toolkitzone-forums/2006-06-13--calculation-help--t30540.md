@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 2
 posts_per_page: 15
 complete: false
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps:
   - {page: 2, start: 16, end: 30, url: "http://toolkitzone.com/forums/viewtopic.php?t=30540&start=15", reason: "never-captured"}
 source_captures:
@@ -163,6 +163,7 @@ this code should work:
 **Code:**
 
 ```
+
 exp! = 20
 
 for(i!=1; i!<100; i!++)
@@ -216,6 +217,9 @@ Anyways, there is your math lesson for the day!! Wink
 > **Code:**
 >
 > ```
+>
+>
+>
 > exp! = 20
 >
 >
@@ -334,6 +338,7 @@ so...
 **Code:**
 
 ```
+
 expneeded!=1000
 
 x!=level

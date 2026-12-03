@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/devlog/project/heroes-of-gaia/feed/index", captured: "20130923025638", sha256: "eb25dc80c4a0576ed6fcf949d0db5498ee6c6de094849f8e9c9643ead3447226", wayback_url: "https://web.archive.org/web/20130923025638/http://rpgtoolkit.net/devlog/project/heroes-of-gaia/feed/"}
 ---
@@ -22,4 +22,4 @@ source_captures:
 there are no other members currently online
 [
 ![Kungfu4](thumb/80/community/images/avatars/upload/30019_1376840921.png)
-Role-Playing 2012 Heroes of Gaia
+Heroes of Gaia Role-Playing

@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/virmare_fact_sheet"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Virmare Fact Sheet"
 original_url: "http://forums.mysticsoftware.net/art/virmare_fact_sheet"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/virmare_fact_sheet", captured: "20210725070805", sha256: "1a67c100200b3ae3c82aac9a3d428469713d9ddb34ad4d463064508dc681e364", wayback_url: "https://web.archive.org/web/20210725070805/http://forums.mysticsoftware.net/art/virmare_fact_sheet"}
 ---
 
-# - Menu ☰
+# Virmare Fact Sheet
 
-Virmare Fact Sheet
 [![](/i/standard/virmare_fact_sheet.png)](/art/virmare_fact_sheet?size=big)
-| [Big Version](/art/virmare_fact_sheet?size=big) [Download Hi-Res](/i/full/virmare_fact_sheet.png)
-Virmare Fact Sheet
+[Big Version](/art/virmare_fact_sheet?size=big) | [Download Hi-Res](/i/full/virmare_fact_sheet.png)
 Drawn **December 11th, 2017**
 I tried to make a simple Virmare reference, but then it turned into this.
 [url=https://art.by.virmir.com/art/virmare_fact_sheet][img]https://art.by.virmir.com/i/thumb/virmare_fact_sheet.png[/img][/url]

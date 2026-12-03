@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.com/cgi-bin/tkforum.cgi__mode_4", captured: "20020131210301", sha256: "47a67f29a3e0740249545effa01c6a2f94d168db4d46810b8240e407397825d3", wayback_url: "https://web.archive.org/web/20020131210301/http://rpgtoolkit.com/cgi-bin/tkforum.cgi?mode=4"}
 ---

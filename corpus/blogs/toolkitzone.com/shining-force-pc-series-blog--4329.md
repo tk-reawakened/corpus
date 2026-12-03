@@ -13,8 +13,7 @@ repliers: []
 authors: ["Mig"]
 comments_present: 0
 f_joined: "February 14, 2006"
-f_username: "Mig"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/blog.php__mode_view_entry_4329", captured: "20060517193232", sha256: "dcc44397b2704d91a171e8dbdf06fbffd53b8262908f840f021b1061a1ff043c", wayback_url: "https://web.archive.org/web/20060517193232/http://www.toolkitzone.com:80/blog.php?mode=view&entry=4329&PHPSESSID=ac3f85c25607dc8e7520991b5dda131f"}
 ---

@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/dalpedia.mysticsoftware.net/index.php__title_Rules", captured: "20100719035125", sha256: "e32ebc7b0bd68075fb43de1dd04663a315e8438c60b588ff459f3b36a321ca74", wayback_url: "https://web.archive.org/web/20100719035125/http://dalpedia.mysticsoftware.net/index.php?title=Rules"}
 ---
@@ -20,32 +20,8 @@ source_captures:
 # Gender:
 
 Rules
-Items marked have changed since the last chapter's rule set. (New)
+Items marked (New) have changed since the last chapter's rule set.
 Contents
-- 1 Theme
-- 2 Dark Age Legends Rules v1.8
-- 2.1 Characters
-- 2.2 NPCs
-- 2.2.1 NPC Groups
-- 2.2.2 Rule of Numbers
-- 2.3 Actions
-- 2.4 Charging Techniques
-- 2.5 Rule of Proportional Effects / Proportional Posts
-- 2.6 Story events and nature of actions
-- 2.7 Travel
-- 2.8 Posting
-- 2.8.1 No one-liners
-- 2.8.2 Three day rule
-- 2.8.3 Location (New)
-- 2.8.4 Comments
-- 2.9 Limitations
-- 2.10 Story Integrity Guidelines
-- 2.10.1 Dimensions
-- 2.10.2 Dimensional Travel
-- 2.11 Reading
-- 3 Character Signup
-- 3.1 Specializations
-- 3.2 Bio
 Theme
 A fantasy medieval type deal. Magic is encouraged. Technology should be low (but a few weird inventions are okay). Guns are permitted if you really want them, but they shouldn't be too effective.
 Dark Age Legends Rules v1.8
@@ -53,7 +29,7 @@ There are two types of people in the RP: characters and NPCs.
 Characters
 You can now have any number of active characters, just don't go overboard (or I'll do more amending!). These are your characters and your characters alone. No one can control them but you. Guidelines for creating your characters are at the end of this rule set.
 NPCs
-NPCs are more flexible. Often youâll see some soldiers, villagers, monsters, or other non important characters. Generally, anyone can create and use these characters. But if someone is using a NPC in a character like fashion, itâs probably best not to control it for them. Generally NPCs die off or leave the story in some way after a few posts, so posting a bio for them isnât necessary, although there is a page if you think an NPC has done enought to deserve to be listed. [Notable NPCs](/index.php?title=Notable_NPCs)
+NPCs are more flexible. Often you’ll see some soldiers, villagers, monsters, or other non important characters. Generally, anyone can create and use these characters. But if someone is using a NPC in a character like fashion, it’s probably best not to control it for them. Generally NPCs die off or leave the story in some way after a few posts, so posting a bio for them isn’t necessary, although there is a [Notable NPCs](/index.php?title=Notable_NPCs) page if you think an NPC has done enought to deserve to be listed.
 NPC Groups
 Large bands of NPCs with similar interests are "Groups". Some examples include the villagers of a particular town or the soldiers of an army.
 Groups can be controlled en mass much like a single NPC, however much more description is expected.
@@ -81,19 +57,22 @@ Story events and nature of actions
 As far as the story goes, anything can happen as long as it's in good taste and doesn't disrupt the flow of the RP or its medieval setting. The only restriction is that you don't control other players' characters. i.e. If you throw a fireball at someone, you let them decide whether they get hit by it or not.
 Travel
 Try and be realistic in the amount of time it takes to get to one place from another. You should never leave one area and arrive in the next in the same post. Places that are farther away should take more posts to get to. I'm not going to spell out the distances between each place we've been to so far, so use your own judgment.
-Be descriptive! Especially when you're entering a place of your own design. Try and build off of other posters' descriptions as well. This is important, as itâs easier to tell whatâs going on if you know where youâre at.
+Be descriptive! Especially when you're entering a place of your own design. Try and build off of other posters' descriptions as well. This is important, as it’s easier to tell what’s going on if you know where you’re at.
 Posting
-There is a limit of two âupdatesâ per day. An update is a post that contains any actions for any of your characters. The only exception is a post that contains only dialogue, i.e. if your character is just talking to another character.
+There is a limit of two ’updates’ per day. An update is a post that contains any actions for any of your characters. The only exception is a post that contains only dialogue, i.e. if your character is just talking to another character.
 On the other hand, try and stop in to update at least once a day!
 No one-liners
 No more lame one line "Character A followed Character B" posts... I mean come on. (Heh...) Let us know what they're thinking, what scenery they're looking at, or something.
 Three day rule
-If you are fighting someone and your opponent doesnât post for three days, assume they were hit by your attack and knocked unconscious. (Hehâ¦)
+If you are fighting someone and your opponent doesn’t post for three days, assume they were hit by your attack and knocked unconscious. (Heh…)
 Location (New)
 Most posts should have the location name at the top of each group of characters you are updating like this:
 ```
+- Location name A -
 Update for character A here.
----- Update for character B here. - Location name A - - Location name B -
+----
+- Location name B -
+Update for character B here.
 ```
 Exceptions include times where you would like to keep the location of the events a secret. But for the most part, please put your characters' location at the top of you post. This helps keep track of where everyone is at.
 Comments not part of the flow of the RP should be made obvious by placing them in between parentheses or slashes, etc. Try and keep commenting to a minimum. Major questions should be asked in the current chapter's signup topic, rather than in the middle of the RP.
@@ -101,38 +80,37 @@ Try and refrain from quoting other posts unless absolutely necessary, since they
 Comment-only posts are discouraged. If you want to discuss something, post in the signup topic.
 Limitations
 No unbounded instant teleportation. If they have the ability, characters can only teleport for short distances, and even that should be used sparingly. No instant transmission from one place to a totally different one. And traveling at the speed of light is the same thing... so don't!
-No character is allowed an off-the-wall "sensing" ability. E.g. no one is allowed to tell where another character is by simply "sensing" his/her aura. Limited sensing is allowed. E.g. sensing that a character within a few feet has a lot of power stored up for an attack is perfectly fine. Just keep things reasonable and you should be okay. **(New)**
+**(New)** No character is allowed an off-the-wall "sensing" ability. E.g. no one is allowed to tell where another character is by simply "sensing" his/her aura. Limited sensing is allowed. E.g. sensing that a character within a few feet has a lot of power stored up for an attack is perfectly fine. Just keep things reasonable and you should be okay.
 Story Integrity Guidelines
 The following amendments are added to keep the basic story and RP world on track. These are mainly laws and limitations placed on the DAL universe to keep things from getting too out of hand.
 Dimensions
-A "dimension" is defined as any place that cannot be reached on through normal means of travel (e.g. walking, flying, etc.). Gaian itself is a dimension. [Gaian](/index.php?title=Gaian)
+A "dimension" is defined as any place that cannot be reached on [Gaian](/index.php?title=Gaian) through normal means of travel (e.g. walking, flying, etc.). Gaian itself is a dimension.
 Characters cannot "control" dimensions. Dimensions cannot be destroyed, time flow cannot be changed, the fate of a dimension cannot be linked with character's life, etc.
 DAL does not operate on the "infinite number of possible dimensions" idea. You know, where there's a multitude of dimensions in which random key events occurred differently in their individual timelines, so each world is slightly different from the others, but have mostly the same people in them. I just hate those kind of stories... (Heh...) There can be multiple dimensions in DAL, but each one is unique.
 The "real world" doesn't exist in DAL. There's no "real world dimension", no dimension that (largely) resembles it, and no way to reference it. (Past references to the real world can simply be forgotten. I don't expect anyone to go back and change anything.)
 Dimensional Travel
-Each player may have his/her characters cross into another dimension . There can only be one crossing, and the number of characters involved does not matter. Once the crossing occurs, none of that player's characters can change dimensions until the next chapter, even if they didn't take part in the crossing. (Exceptions can be set up if need be.) **only once per chapter**
+Each player may have his/her characters cross into another dimension **only once per chapter**. There can only be one crossing, and the number of characters involved does not matter. Once the crossing occurs, none of that player's characters can change dimensions until the next chapter, even if they didn't take part in the crossing. (Exceptions can be set up if need be.)
 Reading
-It is important to , and perhaps a page or two before the current point if you're just signing up. In order to create a coherent world, we all need to know what is going on with everyone else, even if what other characters are doing on the other side of the world donât immediately affect your own. *read every post of the RP since your last post*
-If you get totally lost, just ask in the and one of us will be happy to give you a short summary of what's going on. [signup topic](http://ibforums.mysticsoftware.net/index.php?showforum=11)
-Though the rules are long, they are probably not as long as the collective posts the RP receives on a good day. **Chances are if youâve just skimmed though the above rules and jumped to this line you are not cut out for this RP.**
+It is important to *read every post of the RP since your last post*, and perhaps a page or two before the current point if you're just signing up. In order to create a coherent world, we all need to know what is going on with everyone else, even if what other characters are doing on the other side of the world don’t immediately affect your own.
+If you get totally lost, just ask in the [signup topic](http://ibforums.mysticsoftware.net/index.php?showforum=11) and one of us will be happy to give you a short summary of what's going on.
+Though the rules are long, they are probably not as long as the collective posts the RP receives on a good day. **Chances are if you’ve just skimmed though the above rules and jumped to this line you are not cut out for this RP.**
 (Heh...)
 Character Signup
 Specializations
 Characters only are allowed to have a specialization in a few areas, which will be described in the character's bio. Specializations can be very specific (e.g. "Fire Elemental Magic", "Sword Techniques"), or more broad (e.g. "Elemental Magic", "Bladed Weapons"). The broader the specialization, the less effective the character's talents should be in that area, but on the other hand, the character will have a wider variety of skills. Think of this as sort of a "class".
 This is to prevent characters from suddenly using uncharacteristic abilities out of nowhere. This does not mean that characters cannot have hidden abilities, just that those abilities need to be added to the character's specialization once they come out. Try not to make the list of specializations too long or unreasonable, though.
-Bio
-If you've participated in the RP before, update/make an article for your character right here in DALpedia and post the link to it in the current chapter's signup topic. Add your character to the page. **Continuing players:** [Characters](/index.php?title=Characters)
-If this is your first time playing, post your character signup right in the signup topic. Xorlak or Dude Man will look it over and then give you the okay to post it in DALpedia. **New players:**
-Note that you need to PM or email Xorlak to request an account on DALpedia. Simply send him your desired username/password and he will set it up for you. **(New)**
+**Continuing players:** If you've participated in the RP before, update/make an article for your character right here in DALpedia and post the link to it in the current chapter's signup topic. Add your character to the [Characters](/index.php?title=Characters) page.
+**New players:** If this is your first time playing, post your character signup right in the signup topic. Xorlak or Dude Man will look it over and then give you the okay to post it in DALpedia.
+**(New)** Note that you need to PM or email Xorlak to request an account on DALpedia. Simply send him your desired username/password and he will set it up for you.
 Include the following information in your DALpedia article/signup post:
-Can be pretty much anything See above plus a description, if necessary Could be a kingdom, tribe, cult, etc. (or no one at all!) Physical appearance A short background. Perhaps just his/her immediate past, but can be more in depth if you want. (Optional) If your character was in any previous chapters, give a short description of what he/she did in each. You can also describe what your character did during the interludes between chapters 3-4, 5-6, 10-11 and 15-16 if you want. **Name:**
 **Gender:**
-**Race:**
-**Specialization(s):**
+**Race:** Can be pretty much anything
+**Specialization(s):** See above
 **Job:**
-**Weapon(s):**
-**Alliance:**
-**Bio:**
-**Previous Chapter Bios:**
-Retrieved from " " <http://dalpedia.mysticsoftware.net/index.php?title=Rules>
+**Weapon(s):** plus a description, if necessary
+**Alliance:** Could be a kingdom, tribe, cult, etc. (or no one at all!)
+**Description:** Physical appearance
+**Bio:** A short background. Perhaps just his/her immediate past, but can be more in depth if you want.
+**Previous Chapter Bios:** (Optional) If your character was in any previous chapters, give a short description of what he/she did in each. You can also describe what your character did during the interludes between chapters 3-4, 5-6, 10-11 and 15-16 if you want.
+Retrieved from " <http://dalpedia.mysticsoftware.net/index.php?title=Rules>"
 - This page was last modified 21:49, 31 December 2007.

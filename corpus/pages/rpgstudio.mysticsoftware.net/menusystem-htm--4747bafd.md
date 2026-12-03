@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 f_size: "Stars:"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/rpgstudio.mysticsoftware.net/menusystem.htm", captured: "20040710020137", sha256: "30726be88fcd7c9ba245dcecc7c94a1d7e3a2b6fe941841059a3d17e79621013", wayback_url: "https://web.archive.org/web/20040710020137/http://www.rpgstudio.mysticsoftware.net/menusystem.htm"}
   - {path: "wayback/mysticsoftware.net/www.rpgstudio.mysticsoftware.net/menusystem.htm", captured: "20040710020137", sha256: "30726be88fcd7c9ba245dcecc7c94a1d7e3a2b6fe941841059a3d17e79621013", wayback_url: "https://web.archive.org/web/20040710020137/http://www.rpgstudio.mysticsoftware.net/menusystem.htm"}

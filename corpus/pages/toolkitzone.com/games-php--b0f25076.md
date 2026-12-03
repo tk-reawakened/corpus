@@ -16,8 +16,7 @@ f_description: "History tells of an ancient artifact if ended up in the wrong ha
 f_led_by: "BlackPanther"
 f_rating: "0 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__file_238", captured: "20051218063324", sha256: "d0f8f99cfab38eba338f38f7ecd101043ec0bd932affc17b528217fa8acdbfb3", wayback_url: "https://web.archive.org/web/20051218063324/http://toolkitzone.com:80/games.php?file=238&PHPSESSID=29fe2ca1b175da5bc19521db70e08fab"}
 ---
@@ -31,7 +30,7 @@ History tells of an ancient artifact if ended up in the wrong hands could mean d
 June 14 2005, 5:18 pm
 Uh, boss battle song, that's about it.
 No votes cast
-(5) **Download Tracker**
+**Download Tracker** (5)
 v = has voted on file | f = given project feedback | c = commented on file
 No comments.
 [![PortTown](games/phpThumb.php?src=../mygames/images/1240/3252.PNG&w=175)](games.php?image=3252)

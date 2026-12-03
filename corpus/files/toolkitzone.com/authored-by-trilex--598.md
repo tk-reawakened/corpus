@@ -7,16 +7,17 @@ original_url: "http://www.toolkitzone.com/fileman.php?id=10&file=598"
 written: null
 date_confidence: "unknown"
 updated: null
-captured: ["20041031232226", "20041103132510", "20041106041337"]
+captured: ["20041031232226", "20041103132510", "20041106041337", "20041106123711"]
 author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/fileman.php__id_3_file_598", captured: "20041031232226", sha256: "95bc67bb3bc0c31a078086c5ccc987f97814f5a3c70172a4e1b3b71548a0b082", wayback_url: "https://web.archive.org/web/20041031232226/http://www.toolkitzone.com/fileman.php?id=3&file=598"}
   - {path: "wayback/toolkitzone.com/fileman.php__id_5_file_598", captured: "20041103132510", sha256: "e05ed652c6f4b7dd68aa491d5455b7cdd1ae90126e2a007d38088bdcc50bcec4", wayback_url: "https://web.archive.org/web/20041103132510/http://www.toolkitzone.com/fileman.php?id=5&file=598"}
   - {path: "wayback/toolkitzone.com/fileman.php__id_10_file_598", captured: "20041106041337", sha256: "b63c43b3fd955ae8b6c89531ff54780dd4aa40a996a0a9ed91cab19494d112c8", wayback_url: "https://web.archive.org/web/20041106041337/http://www.toolkitzone.com/fileman.php?id=10&file=598"}
+  - {path: "wayback/toolkitzone.com/fileman.php__id_7_file_598", captured: "20041106123711", sha256: "ecc3785cdcbc47100c8f563062191a712a5f542ca12a0530d46cbaf23e840b58", wayback_url: "https://web.archive.org/web/20041106123711/http://www.toolkitzone.com/fileman.php?id=7&file=598"}
 ---
 
 # Authored by: TriLex
@@ -210,14 +211,14 @@ source_captures:
 ***#text(17.9,10.9,"Special")***
 ***#text(18.4,12.1,"Item")***
 ***#fontsize(22)***
-***#text(1.2,11.7,"")***
-***#text(1.2,12.9,"")***
-***#text(1.2,14.2,"")***
+***#text(1.2,11.7,"<enemy1$>")***
+***#text(1.2,12.9,"<enemy2$>")***
+***#text(1.2,14.2,"<enemy3$>")***
 ***#fontsize(14)***
-***#text(1.2,24.1,"HP:")***
-***#text(1.2,25.1,"SP:")***
-***#text(9.2,24.1,"MP:")***
-***#text(9.2,25.1,"LP:")***
+***#text(1.2,24.1,"HP:<health0!>")***
+***#text(1.2,25.1,"SP:<special0!>")***
+***#text(9.2,24.1,"MP:<orionmp!>")***
+***#text(9.2,25.1,"LP:<orionlp!>")***
 ***#bold("on")***
 ***#text(18.2,24.1,"Orion")***
 ***#bold("off")***
@@ -247,14 +248,14 @@ source_captures:
 ***#text(17.9,10.9,"Special") *7) An user picked menu option in this case special***
 ***#text(18.4,12.1,"Item") *7) An user picked menu option in this case item***
 ***#fontsize(22) *8) Chooses the font size***
-***#text(1.2,11.7,"") *9) Shows the first enemy's name in a subsection box***
-***#text(1.2,12.9,"") *9) Shows the second enemy's name in a subsection box***
-***#text(1.2,14.2,"") *9) Shows the third enemy's name in a subsection box***
+***#text(1.2,11.7,"<enemy1$>") *9) Shows the first enemy's name in a subsection box***
+***#text(1.2,12.9,"<enemy2$>") *9) Shows the second enemy's name in a subsection box***
+***#text(1.2,14.2,"<enemy3$>") *9) Shows the third enemy's name in a subsection box***
 ***#fontsize(14) *10) Chooses the font size***
-***#text(1.2,24.1,"HP:") *11) Shows the users remaining health***
-***#text(1.2,25.1,"SP:") *11) Shows the users remaining special power***
-***#text(9.2,24.1,"MP:") *11) Shows the users remaining magic points***
-***#text(9.2,25.1,"LP:") *11) Shows the users remaining life points***
+***#text(1.2,24.1,"HP:<health0!>") *11) Shows the users remaining health***
+***#text(1.2,25.1,"SP:<special0!>") *11) Shows the users remaining special power***
+***#text(9.2,24.1,"MP:<orionmp!>") *11) Shows the users remaining magic points***
+***#text(9.2,25.1,"LP:<orionlp!>") *11) Shows the users remaining life points***
 ***#bold("on") *12) Turns bold on***
 ***#text(18.2,24.1,"Orion") *13)Displays the player's name in a subsection box***
 ***#bold("off") *12) Turns bold off***
@@ -387,7 +388,6 @@ source_captures:
 ***-------------- END ------------------------**
 ***Here are the explanations.***
 ***** The first line just declares the method "#main()". Remember, "#main()" is the graphical part of the menu. It has nothing to do with user input. It displays all of your options eg. attack, defend, magic, etc., some of your stats, and even your enemy's names.***
-*********
 ***1) Uses colorrgb() to select the backround color. In this case "40,40,160" is a darkish-blue color.***
 ***2) This makes the backround rectangle of the menu.***
 ***3) Uses the command "#color" to select the color "0" (which is black)***
@@ -416,9 +416,7 @@ source_captures:
 ***25) Creates a branch label name ":defend"***
 ***26) Runs "cover()" which was declared ealier.***
 ***27) Draws a rectangle on the screen***
-*********
 ***The rest of the file is almost exactly the same. It just contains modified versions of what you have just read. So, if you had already read the above you do not need any further explanations.***
-*********
 ***Alright, good job you have made it this far. The above is what you need to get player input. The next section will explain menu sections; What happenes when the player presses enter?***
 **s2.3 Menu Sections**
 **Now that you could accept user input and animate the selector box...what happens when the user presses enter and wants to attack? This section will cover that. It is basically accepting user input like the above, but in this case it will allow the player to go to different sections of the bs. Allowing the user to analize his or her options. So, you could call these mini menus or sub menus, but whatever you call it, here is my way of programming it.**
@@ -429,24 +427,24 @@ source_captures:
 ***#adraw()***
 ***#adraw2()***
 ***#color(0)***
-***#text(1,2,"")***
-***#text(1,3,"")***
-***#text(1,4,"")***
-***#text(1,5,"")***
-***#text(1,6,"")***
+***#text(1,2,"<enemy1hp!>")***
+***#text(1,3,"<enemy1mp!>")***
+***#text(1,4,"<enemy1sp!>")***
+***#text(1,5,"<enemy1fp!>")***
+***#text(1,6,"<enemy1dp!>")***
 ***#colorrgb(255,255,255)***
 ***#fontsize(22)***
-***#text(1.2,11.7,"")***
-***#text(1.2,12.9,"")***
-***#text(1.2,14.2,"")***
+***#text(1.2,11.7,"<enemy1$>")***
+***#text(1.2,12.9,"<enemy2$>")***
+***#text(1.2,14.2,"<enemy3$>")***
 ***#fontsize(28)***
 ***#colorrgb(255,255,255)***
 ***#text(12.3,9.34,"Back")***
 ***#fontsize(14)***
-***#text(1.2,24.1,"HP:")***
-***#text(1.2,25.1,"SP:")***
-***#text(9.2,24.1,"MP:")***
-***#text(9.2,25.1,"LP:")***
+***#text(1.2,24.1,"HP:<Orion[health]!>")***
+***#text(1.2,25.1,"SP:<Orion[smpower]!>")***
+***#text(9.2,24.1,"MP:<orionmp!>")***
+***#text(9.2,25.1,"LP:<orionlp!>")***
 ***#bold("on")***
 ***#text(18.2,24.1,"Orion")***
 ***#bold("off")***
@@ -510,7 +508,6 @@ source_captures:
 ***#ad!==ah!+1***
 ***#ahy!==245***
 ***#ahyl!==ahy!***
-***:jj***
 ***#drawrect(ah!,ahy!,ah!,244)***
 ***#drawrect(ah!,ahyl!,ah!,244)***
 ***#color(0)***
@@ -527,7 +524,6 @@ source_captures:
 ***#if(ah!<2)***
 ***#branch(:ll)***
 ***#branch(:seri)***
-***:ll***
 ***#sel!==1***
 ***#command!==1***
 ***#killav()***
@@ -656,13 +652,13 @@ source_captures:
 ***#colorrgb(170,20,20)***
 ***#fontsize(19)***
 ***#if(command!==2)***
-***#text(11.5,8,"")***
+***#text(11.5,8,"<damage!>")***
 ***#if(super!==15)***
 ***#text(16,10,"Effective Strike!")***
 ***#delay(1)***
 ***#branch(:hgfh)***
 ***#branch(:hgfh)***
-***#text(7.5,5,"")***
+***#text(7.5,5,"<damage!>")***
 ***#if(super!==15)***
 ***#text(12,7,"Effective Strike!")***
 ***#delay(1)***
@@ -672,7 +668,7 @@ source_captures:
 ***#fontsize(22)***
 ***#zzz.attackb***
 ***#fontsize(14)***
-****#text(16.4,8,"")***
+****#text(16.4,8,"<damage!>")***
 ***#delay(1)***
 ***#restorescreen()***
 ***#if(enemy1hp!<.01)***

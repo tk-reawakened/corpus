@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=15096"
 written: "2005-02-11T01:20:00"
 last_post: "2005-02-11T01:20:00"
 date_confidence: "exact"
-captured: ["20050325132013"]
+captured: ["20050325132013", "20050326002753"]
 author: "Xavier"
 repliers: []
 authors: ["Xavier"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_165803_amp_", captured: "20050325132013", sha256: "9a4748a8604dcad3447843eb37e4e3ad2befe5a4c92f353c1b032bc27657fdbb", wayback_url: "https://web.archive.org/web/20050325132013/http://toolkitzone.com/forums/viewtopic.php?p=165803&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_15096_amp_", captured: "20050326002753", sha256: "ad32eeab48d6d885cc43886d637b0803ef5020c340959eeb860fa98b83373288", wayback_url: "https://web.archive.org/web/20050326002753/http://toolkitzone.com/forums/viewtopic.php?t=15096&amp="}
 links:
   - {url: "http://sourceforge.net/projects/rpgtoolkit/", status: "external", local: null}
 ---

@@ -2,7 +2,7 @@
 kind: page
 id: "big-poppa.mysticsoftware.net/big-poppa.mysticsoftware.net/games_html/d_1_games.htm"
 site: "big-poppa.mysticsoftware.net"
-title: "Games"
+title: "Moonews"
 original_url: "http://big-poppa.mysticsoftware.net/games_html/d_1_games.htm"
 written: null
 date_confidence: "unknown"
@@ -13,14 +13,14 @@ repliers: []
 authors: ["Moonews"]
 comments_present: 0
 f_author: "Moonews"
-f_rating: "N/A"
+f_rating: "87/100 (3 Reviews)"
 f_title: "Danger the Dingo"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/big-poppa.mysticsoftware.net/games_html/d_1_games.htm", captured: "20031226212317", sha256: "0557c94b82f9acef659851e57041d12c87622a670d69e780bdcff163d7e81bd2", wayback_url: "https://web.archive.org/web/20031226212317/http://big-poppa.mysticsoftware.net/games_html/d_1_games.htm"}
 ---
 
-# Games
+# Moonews
 
 [Danger the Dingo](http://msgames.rackhost.net/games/dangerthedingo.zip)
 Moonews
@@ -39,3 +39,4 @@ Company:
 Release:
 Beta 1.1 (2.59 MB)
 36/100 (1 Review)
+*Rating is based on public feedback and not the sole opinion of MS.

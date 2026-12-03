@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=7461"
 written: "2004-08-19T22:21:00"
 last_post: "2004-09-22T05:46:00"
 date_confidence: "exact"
-captured: ["20050121023713"]
+captured: ["20050121023713", "20050130235657"]
 author: "Brad"
 repliers: ["fireemblempridex", "Buzzkill2000", "Perdition", "Dark Paladin", "tacofernandez", "WizardOfTheCDrive", "Spyder"]
 authors: ["Brad", "fireemblempridex", "Buzzkill2000", "Perdition", "Dark Paladin", "tacofernandez", "WizardOfTheCDrive", "Spyder"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_98639_amp_", captured: "20050121023713", sha256: "552868e6e729f2dee55edc2a2c3be62fb8724430189c906d4c859a4097599b8d", wayback_url: "https://web.archive.org/web/20050121023713/http://www.toolkitzone.com/forums/viewtopic.php?p=98639&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_7461_amp_", captured: "20050130235657", sha256: "2f4a70bf3f7c29345f7ffa3b279da6f19b380b5940dcd37befee615c385b419b", wayback_url: "https://web.archive.org/web/20050130235657/http://www.toolkitzone.com/forums/viewtopic.php?t=7461&amp="}
 links:
   - {url: "http://www.american-dad.com/newsite/index.php", status: "external", local: null}
   - {url: "http://www.fox.com/familyguy/", status: "external", local: null}

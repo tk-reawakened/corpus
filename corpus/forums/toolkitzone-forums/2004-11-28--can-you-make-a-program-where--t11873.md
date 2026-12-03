@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11873"
 written: "2004-11-28T20:15:00"
 last_post: "2004-12-02T02:56:00"
 date_confidence: "exact"
-captured: ["20050113181436"]
+captured: ["20050113181436", "20050124025409"]
 author: "Tetsuo"
 repliers: ["Metallic Ego", "Unelemented", "zeno", "Bad Kids"]
 authors: ["Tetsuo", "Metallic Ego", "Unelemented", "zeno", "Bad Kids"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_133386_amp_", captured: "20050113181436", sha256: "5ae2e3aeac9e8d02827c692ad911914abc47341d4e10da6c70ddbc9446550a12", wayback_url: "https://web.archive.org/web/20050113181436/http://www.toolkitzone.com/forums/viewtopic.php?p=133386&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11873_amp_", captured: "20050124025409", sha256: "6e8cc49bbebf34859f57882d5ff12cd3d4056c95c804cb7753e6a43425fb13b6", wayback_url: "https://web.archive.org/web/20050124025409/http://www.toolkitzone.com/forums/viewtopic.php?t=11873&amp="}
 links:
   - {url: "http://www.mysticsoftware.net", status: "captured", local: "wayback/mysticsoftware.net/index-572c95"}
 ---

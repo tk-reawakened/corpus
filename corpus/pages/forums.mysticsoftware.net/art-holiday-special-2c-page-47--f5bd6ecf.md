@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/holiday_special%2C_page_47"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Holiday Special, page 47"
 original_url: "http://forums.mysticsoftware.net/art/holiday_special%2C_page_47"
 written: null
 date_confidence: "unknown"
@@ -12,15 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/holiday_special%2C_page_47", captured: "20210725072224", sha256: "10d7635d7a6e1e7ed82f99c120069d9d7c57f2cd36227692423cfd06f9c1558e", wayback_url: "https://web.archive.org/web/20210725072224/http://forums.mysticsoftware.net/art/holiday_special%2C_page_47"}
 ---
 
-# - Menu ☰
+# Holiday Special, page 47
 
-Holiday Special, page 47
-Holiday Special, page 47
 Drawn **May 23rd, 2021**
 It could have been worse.
 [url=https://art.by.virmir.com/art/holiday_special,_page_47][img]https://art.by.virmir.com/i/thumb/holiday_special,_page_47.png[/img][/url]

@@ -12,12 +12,12 @@ author: "Masx"
 repliers: []
 authors: ["Masx"]
 comments_present: 0
+f_about: "No information added."
 f_description: "Description coming soon, coding custom menu and battle systems first"
 f_led_by: "Masx"
 f_rating: "16 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__game_959", captured: "20051230115938", sha256: "0f0ba9a69b0740e7066d2b588644837e2c6037d77d22b1186858dfb0531ddff9", wayback_url: "https://web.archive.org/web/20051230115938/http://www.toolkitzone.com:80/games.php?game=959&PHPSESSID=548b7df4548782d2da095b0ed7ab4772"}
   - {path: "wayback/toolkitzone.com/games.php__game_959_bm_true", captured: "20060304211725", sha256: "fa2d0430629d82767a9d4f9b6ec4d6e3f592b592564b2a0bb3dd7aa1dc32beed", wayback_url: "https://web.archive.org/web/20060304211725/http://www.toolkitzone.com/games.php?game=959&bm=true"}
@@ -36,7 +36,6 @@ source_captures:
 
 Description coming soon, coding custom menu and battle systems first
 **The New Age**
-4 images
 [![Save screen](games/phpThumb.php?src=../mygames/images/959/2467.JPG&w=110)](games.php?image=2467)
 [![Battle screen v2 - 2](games/phpThumb.php?src=../mygames/images/959/2466.JPG&w=110)](games.php?image=2466)
 [![Battle screen v2 - 1](games/phpThumb.php?src=../mygames/images/959/2465.JPG&w=110)](games.php?image=2465)
@@ -45,15 +44,18 @@ March 31, 2005
 March 31, 2005
 March 31, 2005
 March 17, 2005
-0 images
-No images in this gallery.
-1 images
 [![Message window Version 2](games/phpThumb.php?src=../mygames/images/959/2378.gif&w=110)](games.php?image=2378)
 March 21, 2005
-0 images
-No images in this gallery.
-0 images
-No images in this gallery.
-0 images
-No images in this gallery.
 [![Message window Version 2](games/phpThumb.php?src=../mygames/images/959/2378.gif&w=175)](games.php?image=2378)
+
+## Media
+
+Found a media item for this game? Then click [here](games.php?mode=media&view=report&game=959) and tell us about it!
+
+## Feedback
+
+**Feedback** (1)
+**Serge**
+March 17 2005, 6:43 pm
+I think it's pretty sweet how your doing the hard parts first (the menu and battle system). If you're able to sit down and get that stuff out of the way first, and you actually learn RPGCode, then that's absolutely great; your game has a lot of poten...
+1 Reply

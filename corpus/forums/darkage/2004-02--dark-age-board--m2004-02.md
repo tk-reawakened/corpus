@@ -20,8 +20,8 @@ pages_present: []
 pages_total: null
 posts_per_page: null
 complete: null
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/mysticsoftware.net/darkage.mysticsoftware.net/viewmessage.php__id_25", captured: "20040207204254", sha256: "5a6cb7c5b78608bd1a0cfafe2251a7cbde8b468851a22095f3bf2c421157e830", wayback_url: "https://web.archive.org/web/20040207204254/http://darkage.mysticsoftware.net/viewmessage.php?id=25"}
@@ -35,7 +35,10 @@ source_captures:
   - {path: "wayback/mysticsoftware.net/darkage.mysticsoftware.net/viewmessage.php__id_46", captured: "20040401072506", sha256: "49f0d7641e930b1ec7a7ecf37e06c72abdd2d3d5f773e559327176ba16e6c8cb", wayback_url: "https://web.archive.org/web/20040401072506/http://darkage.mysticsoftware.net/viewmessage.php?id=46"}
   - {path: "wayback/mysticsoftware.net/darkage.mysticsoftware.net/viewmessage.php__id_67", captured: "20050315175830", sha256: "1ba3a1a6fce4df5ba1d4d98270b1be447406fcde461c56ff33682d397fa5f12d", wayback_url: "https://web.archive.org/web/20050315175830/http://darkage.mysticsoftware.net/viewmessage.php?id=67"}
   - {path: "wayback/mysticsoftware.net/darkage.mysticsoftware.net/viewmessage.php__id_70", captured: "20050315175847", sha256: "2c4cb857ca2ac43be906c6b50c7cb40547caaf5609cb457fbc28d433fb1c106d", wayback_url: "https://web.archive.org/web/20050315175847/http://darkage.mysticsoftware.net/viewmessage.php?id=70"}
-links: []
+links:
+  - {url: "http://darkage.mysticsoftware.net/DA2_battle_system.htm", status: "captured", local: "wayback/mysticsoftware.net/darkage.mysticsoftware.net/DA2_battle_system.htm"}
+  - {url: "http://darkage.mysticsoftware.net/DA2_gameplay.htm", status: "captured", local: "wayback/mysticsoftware.net/darkage.mysticsoftware.net/DA2_gameplay.htm"}
+  - {url: "http://hotwired.lycos.com/webmonkey/programming/php/tutorials/tutorial4.html", status: "external", local: null}
 ---
 
 # Dark Age Message Board, 2004-02
@@ -44,7 +47,8 @@ links: []
 
 **cool...**
 
-Hmmm, seems to work. Even the editing works.
+Hmmm, seems to work.
+Even the editing works.
 
 ### Haraldur · 2004-02-01 06:29 · #M-26
 
@@ -68,19 +72,20 @@ Heh, I'll have that cleaned up soon.
 
 **Well...**
 
-If your host allows exteral linking it's okay. His PHP probably sees if it has a domain in the URL. If not it treats it as a relative path. But that's just a guess... If you don't have a place to host images, register a geocities account and upload the images with a .txt extension. You'll be able to like to them and they will appear as images.
+If your host allows exteral linking it's okay. His PHP probably sees if it has a domain in the URL. If not it treats it as a relative path. But that's just a guess...
+If you don't have a place to host images, register a geocities account and upload the images with a .txt extension. You'll be able to like to them and they will appear as images.
 
 ### KSNiloc · 2004-02-01 13:40 · #M-35
 
 **Xorlak...**
 
-*(no text captured)*
+You said you were making a battle system for DAI. Is it active time battle or turn based?
 
 ### KSNiloc · 2004-02-01 14:08 · #M-37
 
 **Hmm...**
 
-He'd probably have to redo a lot of the bosses because in my opinion most of the game's strategy is based on speed. Including Death Mortis , it's basically how fast can you use Red Dragon , use healing items, and use three focuses for a Level Strike .
+He'd probably have to redo a lot of the bosses because in my opinion most of the game's strategy is based on speed. Including *Death Mortis*, it's basically how fast can you use *Red Dragon*, use healing items, and use three focuses for a *Level Strike*.
 
 ### (unknown) · 2004-02-02 11:22 · #M-43
 
@@ -92,16 +97,18 @@ Told you learning PHP would pay off! ;-)
 
 **Sure**
 
-Here Just took a day or so (heh...)
+[Here](http://hotwired.lycos.com/webmonkey/programming/php/tutorials/tutorial4.html)
+Just took a day or so (heh...)
 
 ### William · 2004-02-06 08:29 · #M-67
 
 **Explain..**
 
-*(no text captured)*
+Can anybody explain how to use earth and air, and that kind of attacks? And how does the menu work?
 
 ### Xorlak · 2004-02-06 14:48 · #M-70
 
 **Well...**
 
-*(no text captured)*
+Once you are able to learn magic (after the test) you can increase each element of magic a little after every battle.  You will learn spells depending on which element you develop.
+Check out the Dark Age 2 [gameplay](http://darkage.mysticsoftware.net/DA2_gameplay.htm) and [battle system](http://darkage.mysticsoftware.net/DA2_battle_system.htm) sections for more details.

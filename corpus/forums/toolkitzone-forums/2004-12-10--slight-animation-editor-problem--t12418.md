@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12418"
 written: "2004-12-10T20:14:00"
 last_post: "2004-12-10T22:27:00"
 date_confidence: "exact"
-captured: ["20050117155202"]
+captured: ["20050117155202", "20050125195131"]
 author: "Horizon"
 repliers: ["Mystinar", "Akura_TheDragonBlader", "Sander", "Colin"]
 authors: ["Horizon", "Mystinar", "Akura_TheDragonBlader", "Sander", "Colin"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_137683_amp_", captured: "20050117155202", sha256: "821db692f448e3007b25ba25ebbdc9d84a7bcfbd6a1654a1459d6d7741f8a37c", wayback_url: "https://web.archive.org/web/20050117155202/http://www.toolkitzone.com/forums/viewtopic.php?p=137683&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12418_amp_", captured: "20050125195131", sha256: "89cd78ca26f5849eae57dfb8358d023b4f53a0504c23efd11222b68f7ad01be2", wayback_url: "https://web.archive.org/web/20050125195131/http://www.toolkitzone.com:80/forums/viewtopic.php?t=12418&amp"}
 links:
   - {url: "http://img75.exs.cx/img75/8227/meep2qq.jpg", status: "external", local: null}
 ---

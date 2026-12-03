@@ -21,7 +21,7 @@ f_occupation: "student"
 f_rank: "Member"
 f_rankings: "No rankings."
 f_username: "Kraiger"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/community.php__user_28294", captured: "20100210141245", sha256: "c98605c6ca7321153e88aeaf6ad7146fb9078f6b2d80ad975e554b5b08e951f2", wayback_url: "https://web.archive.org/web/20100210141245/http://www.toolkitzone.com/community.php?user=28294"}
 ---

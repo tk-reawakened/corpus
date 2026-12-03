@@ -12,9 +12,9 @@ author: "Zio's Fight by Zio"
 repliers: []
 authors: ["Zio's Fight by Zio"]
 comments_present: 0
-f_status: "All Design Development Demo Full Game Completed"
+f_status: "AllDesignDevelopmentDemoFull GameCompleted"
 f_username: "Zio's Fight by Zio"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__user_4756", captured: "20051018033355", sha256: "e8fd852b20db5adebcf6439ea959bcf06970520f3de7393f82877217df683056", wayback_url: "https://web.archive.org/web/20051018033355/http://www.toolkitzone.com/games.php?user=4756"}
 ---
@@ -23,28 +23,28 @@ source_captures:
 
 **GAME**
 [![Shop System](games/phpThumb.php?src=../mygames/images/70/76.gif&w=176&bw=2&bg=000000)](games.php?game=70)
-A Starflare Productions project that combines strategic and deep gameplay with an involving story to create an exceptional experience. ... [The Dragoon](games.php?game=70)
+A Starflare Productions project that combines strategic and deep gameplay with an involving story to create an exceptional experience. ... **[ [more](games.php?game=70)]**
 **IMAGE**
 [![Heraldry: Freija](games/phpThumb.php?src=../mygames/images/69/2058.jpg&w=176&bw=2&bg=000000)](games.php?image=2058)
-Ancient cards widely used before the Great Divide. Their use was forbidden during Queen Increstia's reign. Today, a secret society known as the "Tarot Guild" continues to spread the use of these ancient cards. It is believed that the Major Arcana can... [Heraldry Tarot Cards](games.php?image=2058)
 Heraldry: Freija
+Ancient cards widely used before the Great Divide. Their use was forbidden during Queen Increstia's reign. Today, a secret society known as the "Tarot Guild" continues to spread the use of these ancient cards. It is believed that the Major Arcana can... **[ [more](games.php?image=2058)]**
 **FILE**
 [![Battle System 1](games/phpThumb.php?src=../mygames/images/10/10.jpg&w=176&bw=2&bg=000000)](games.php?file=127)
-Dark Age 2 is a medieval fantasy role playing game filled with wizards, dragons, kings, castles, ogres, and the like. Unlike its predecessor, Dark Age 2 does not contain elements ripped from professional games, but rather is a completely original wor... [Dark Age 2](games.php?file=127)
 Dark Age 2
+Dark Age 2 is a medieval fantasy role playing game filled with wizards, dragons, kings, castles, ogres, and the like. Unlike its predecessor, Dark Age 2 does not contain elements ripped from professional games, but rather is a completely original wor... **[ [more](games.php?file=127)]**
 **SEARCH > USERNAME**
 **filters**
-All Design Development Demo Full Game Completed
-All 1.x 2.x 3.x
+AllDesignDevelopmentDemoFull GameCompleted
+All1.x2.x3.x
 last update
-All This Week Last Week This Month Last Month
+AllThis WeekLast WeekThis MonthLast Month
 min. rating
-All 4.5 4 3.5 3 2.5 2 1.5
+All4.543.532.521.5
 **extras**
 sort by
-Last Update Rating Name
+Last UpdateRatingName
 results per page
-5 10 15 20
+5101520
 October 4, 2005, 11:51 am
 status: design - toolkit: 3.x - images: 57 - pages: 3 - news: 37 - files: 11
 Short game, demonstrateing my game design skills. Every thing will be custom made.

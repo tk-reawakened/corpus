@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11733"
 written: "2004-11-24T19:56:00"
 last_post: "2004-12-27T20:52:00"
 date_confidence: "exact"
-captured: ["20050117155149"]
+captured: ["20041216141146", "20050117155149", "20050123145336"]
 author: "Horizon"
 repliers: ["sivart", "Gnarf", "DarkwinterDreams", "Chamgorie Chanbear", "TK Game Boy", "Z", "Pezzer", "nova11"]
 authors: ["Horizon", "sivart", "Gnarf", "DarkwinterDreams", "Chamgorie Chanbear", "TK Game Boy", "Z", "Pezzer", "nova11"]
@@ -20,11 +20,13 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_137658_amp_", captured: "20050117155149", sha256: "4c8303eb18b2e3c6a2fd51ab5b98b6cfb671ed82c8138c376696cf420fd45c91", wayback_url: "https://web.archive.org/web/20050117155149/http://www.toolkitzone.com/forums/viewtopic.php?p=137658&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11733", captured: "20041216141146", sha256: "d7890327e0491aea99d2257ddc87b8ff2a58afaaa4592be3d72e934397b3359d", wayback_url: "https://web.archive.org/web/20041216141146/http://www.toolkitzone.com/forums/viewtopic.php?t=11733"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11733_amp_", captured: "20050123145336", sha256: "53a5d3340fc8fa5c4b54359194c4250bd67b79b2bc43def9b9e457e6a8a0f77d", wayback_url: "https://web.archive.org/web/20050123145336/http://www.toolkitzone.com/forums/viewtopic.php?t=11733&amp="}
 links:
   - {url: "http://img6.exs.cx/img6/4900/dog6ed.gif", status: "external", local: null}
   - {url: "http://www.toolkitzone.com/games.php?view=image&mode=view&game=553&image=1627", status: "never-captured", local: null}

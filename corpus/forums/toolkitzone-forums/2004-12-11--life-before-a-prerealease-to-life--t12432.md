@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12432"
 written: "2004-12-11T01:53:00"
 last_post: "2004-12-11T09:38:00"
 date_confidence: "exact"
-captured: ["20050117155237"]
+captured: ["20050117155237", "20050125194804"]
 author: "word32"
 repliers: ["Demon Bane", "Dark_sage", "dark"]
 authors: ["word32", "Demon Bane", "Dark_sage", "dark"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_137965_amp_", captured: "20050117155237", sha256: "54b28794b5ce47af8bf2b0e8834694d4594c5f03ebbd3ae8fffa1d78a4e9bc4a", wayback_url: "https://web.archive.org/web/20050117155237/http://www.toolkitzone.com/forums/viewtopic.php?p=137965&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12432_amp_", captured: "20050125194804", sha256: "774809e8352b64a389d4dcab4f58060df8571f0b4b691030ee13ef1e6da8d1bd", wayback_url: "https://web.archive.org/web/20050125194804/http://www.toolkitzone.com:80/forums/viewtopic.php?t=12432&amp"}
 links:
   - {url: "http://inventorhelp.biz.ly/photo.html", status: "external", local: null}
 ---

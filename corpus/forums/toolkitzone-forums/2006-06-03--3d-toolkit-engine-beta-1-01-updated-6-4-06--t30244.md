@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=30244"
 written: "2006-06-03T23:55:00"
 last_post: "2006-06-10T17:11:00"
 date_confidence: "exact"
-captured: ["20060612015755", "20060612015821", "20060612015941", "20060612020227", "20060612020250", "20060612020256", "20060614051506", "20060614051518", "20060614051530", "20060614051542", "20060614051554", "20060614051606", "20060614051622", "20060614051639", "20060614051651", "20060614051705", "20060614051717", "20060614051729", "20060614051741", "20060614051753", "20060614051809", "20060628062112", "20060629043726", "20060629043808", "20060629043832", "20060629043842", "20060629043856", "20060629043938"]
+captured: ["20060612014335", "20060612015737", "20060612015755", "20060612015821", "20060612015941", "20060612020227", "20060612020250", "20060612020256", "20060612064548", "20060614051452", "20060614051506", "20060614051518", "20060614051530", "20060614051542", "20060614051554", "20060614051606", "20060614051622", "20060614051639", "20060614051651", "20060614051705", "20060614051717", "20060614051729", "20060614051741", "20060614051753", "20060614051809", "20060614052544", "20060614052724", "20060614052802", "20060628062112", "20060628062605", "20060628062705", "20060629043726", "20060629043808", "20060629043832", "20060629043842", "20060629043856", "20060629043938"]
 author: "THeanimeguy"
 repliers: ["chaddercheese", "EnvoyRising", "factualpuddle", "comfox", "SuperIsoRPG", "Colin", "UltimaWizard", "phantom_x1986", "Trent"]
 authors: ["THeanimeguy", "chaddercheese", "EnvoyRising", "factualpuddle", "comfox", "SuperIsoRPG", "Colin", "UltimaWizard", "phantom_x1986", "Trent"]
@@ -20,8 +20,8 @@ pages_present: [1, 2]
 pages_total: 2
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_324837_amp_3Bsid_aaeb07320e6401a80608acc476525d4c", captured: "20060614051506", sha256: "bff90e335d2bd69810814ff47156030e3aaec13a044a075f68465a0c4bbd3929", wayback_url: "https://web.archive.org/web/20060614051506/http://toolkitzone.com/forums/viewtopic.php?p=324837&amp%3Bsid=aaeb07320e6401a80608acc476525d4c"}
@@ -52,6 +52,15 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_325321", captured: "20060612020227", sha256: "3ae32fc15e97975010b0ee1db04a8f3e0b57be8fdad687aa69ba49d6e458d052", wayback_url: "https://web.archive.org/web/20060612020227/http://www.toolkitzone.com/forums/viewtopic.php?p=325321"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_325321_amp_3Bsid_aaeb07320e6401a80608acc476525d4c", captured: "20060614051809", sha256: "f182540fa3feaa958c60e6a63bccbf4af9719c5a3c3897ada50130ee428eb6c5", wayback_url: "https://web.archive.org/web/20060614051809/http://toolkitzone.com/forums/viewtopic.php?p=325321&amp%3Bsid=aaeb07320e6401a80608acc476525d4c"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_326328_amp_3Bsid_7d08da24988c57a13ad3b528728759c8", captured: "20060628062112", sha256: "36398e3259ab1da87e7528744630747a97d5216fe8c6f70011faba4dbbcb8d97", wayback_url: "https://web.archive.org/web/20060628062112/http://toolkitzone.com/forums/viewtopic.php?p=326328&amp%3Bsid=7d08da24988c57a13ad3b528728759c8"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_30244", captured: "20060612014335", sha256: "f2e1391748aea9473ea0e995241e26ca10ea1c8370181266293e8c6fef9defcb", wayback_url: "https://web.archive.org/web/20060612014335/http://www.toolkitzone.com/forums/viewtopic.php?t=30244"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_30244_amp_3Bpostdays_0_amp_3Bpostorder_asc_amp_3Bstart_15_amp_3Bsid_aaeb07320e6401a80608acc476525d4c", captured: "20060614052802", sha256: "667118787c9074af6b83f327dce6eff0bd27e002349e7a6becf6fed106aa1bab", wayback_url: "https://web.archive.org/web/20060614052802/http://toolkitzone.com/forums/viewtopic.php?t=30244&amp%3Bpostdays=0&amp%3Bpostorder=asc&amp%3Bstart=15&amp%3Bsid=aaeb07320e6401a80608acc476525d4c"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_30244_amp_3Bsid_aaeb07320e6401a80608acc476525d4c", captured: "20060614051452", sha256: "250299a6746e3b61d153aed557657e67e62de25d31740e72be5c3958e5c8e425", wayback_url: "https://web.archive.org/web/20060614051452/http://toolkitzone.com/forums/viewtopic.php?t=30244&amp%3Bsid=aaeb07320e6401a80608acc476525d4c"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_30244_amp_3Bstart_0_amp_3Bsid_7d08da24988c57a13ad3b528728759c8", captured: "20060628062605", sha256: "71396c97ffd73b14cd77242eb6a27487bcf44093910fe3521fae97d0f3dab500", wayback_url: "https://web.archive.org/web/20060628062605/http://toolkitzone.com/forums/viewtopic.php?t=30244&amp%3Bstart=0&amp%3Bsid=7d08da24988c57a13ad3b528728759c8"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_30244_amp_3Bstart_15_amp_3Bsid_7d08da24988c57a13ad3b528728759c8", captured: "20060628062705", sha256: "5ff6d2662a3d64275ff076f61697aa5b9acd7a977fd1d45b173b43ac813d5711", wayback_url: "https://web.archive.org/web/20060628062705/http://toolkitzone.com/forums/viewtopic.php?t=30244&amp%3Bstart=15&amp%3Bsid=7d08da24988c57a13ad3b528728759c8"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_30244_amp_3Bview_next_amp_3Bsid_aaeb07320e6401a80608acc476525d4c", captured: "20060614052544", sha256: "c6048097b2336456a4f0ff7dc9190566b34a4c473497ec9772a803d27d0ec211", wayback_url: "https://web.archive.org/web/20060614052544/http://toolkitzone.com/forums/viewtopic.php?t=30244&amp%3Bview=next&amp%3Bsid=aaeb07320e6401a80608acc476525d4c"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_30244_amp_3Bview_previous_amp_3Bsid_aaeb07320e6401a80608acc476525d4c", captured: "20060614052724", sha256: "f15877eb7bce83c7b6c5831bc9bf0cb5b056ec5e326249c7f496962a68bf8958", wayback_url: "https://web.archive.org/web/20060614052724/http://toolkitzone.com/forums/viewtopic.php?t=30244&amp%3Bview=previous&amp%3Bsid=aaeb07320e6401a80608acc476525d4c"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_30244_postdays_0_postorder_asc_start_15", captured: "20060612015737", sha256: "ed5ad7e913277753f9f65ce2f5104691bb1dbb1b6b3e7c4a6f45a330452b4b03", wayback_url: "https://web.archive.org/web/20060612015737/http://www.toolkitzone.com/forums/viewtopic.php?t=30244&postdays=0&postorder=asc&start=15"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_30419_view_next", captured: "20060612064548", sha256: "b715c610ceb67d65d2caab72393476d208f7ef86cd25fd8bec57cf2b13dcf49f", wayback_url: "https://web.archive.org/web/20060612064548/http://www.toolkitzone.com/forums/viewtopic.php?t=30419&view=next"}
 links:
   - {url: "http://img112.imageshack.us/img112/9896/reaction5oy.png", status: "external", local: null}
 ---
@@ -146,6 +155,7 @@ This is your basic 3d rendering file. I've added the command "ef" or "execute fi
 **Code:**
 
 ```
+
 /basic .tk3d file:
 
 area("Sample Area"){

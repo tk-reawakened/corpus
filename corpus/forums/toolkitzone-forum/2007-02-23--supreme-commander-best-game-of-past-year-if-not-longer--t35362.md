@@ -20,8 +20,8 @@ pages_present: [2, 3]
 pages_total: 4
 posts_per_page: 10
 complete: false
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps:
   - {page: 1, start: 1, end: 10, url: "http://toolkitzone.com/forum/viewtopic.php?t=35362", reason: "never-captured"}
   - {page: 4, start: 31, end: 40, url: "http://toolkitzone.com/forum/viewtopic.php?t=35362&start=30", reason: "never-captured"}

@@ -3,7 +3,7 @@ kind: forum-thread
 id: "toolkitzone-forums/9284"
 site: "toolkitzone.com"
 board: "toolkitzone.com forums (phpBB2)"
-forum: "Cubic"
+forum: "OT Republic embassy"
 skin: "phpbb2"
 thread_id: "9284"
 title: "Donkeys...Diddums...it's starting to come together...."
@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=9284"
 written: "2004-09-24T03:21:00"
 last_post: "2004-09-26T10:30:00"
 date_confidence: "exact"
-captured: ["20041226085849"]
+captured: ["20041226085849", "20050108024739"]
 author: "the_slasher07"
 repliers: ["Gnarf", "Dark Paladin", "R043482", "Deathy", "YSayianZ IIXII", "Mr. Diddums", "joao_foscarini"]
 authors: ["the_slasher07", "Gnarf", "Dark Paladin", "R043482", "Deathy", "YSayianZ IIXII", "Mr. Diddums", "joao_foscarini"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_100875_amp_", captured: "20041226085849", sha256: "8fa45108ee2f40dc9be8f5bb19911dc9b7bedc763291e628e245879e79b78523", wayback_url: "https://web.archive.org/web/20041226085849/http://www.toolkitzone.com/forums/viewtopic.php?p=100875&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_9284_amp_", captured: "20050108024739", sha256: "e909c6c123e7799094935ccf120c7ce96bc9fcb38d7095c881552570662a42b0", wayback_url: "https://web.archive.org/web/20050108024739/http://www.toolkitzone.com/forums/viewtopic.php?t=9284&amp="}
 links:
   - {url: "http://www.toolkitzone.com/forums/viewtopic.php?t=8567", status: "never-captured", local: null}
 ---

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12457"
 written: "2004-12-11T17:02:00"
 last_post: "2004-12-14T02:31:00"
 date_confidence: "exact"
-captured: ["20041228072549"]
+captured: ["20041228072549", "20050106135211"]
 author: "Chaos"
 repliers: ["spitfire", "Akura_TheDragonBlader", "Angel of Death", "Eternal EoN"]
 authors: ["Chaos", "spitfire", "Akura_TheDragonBlader", "Angel of Death", "Eternal EoN"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_139309_amp_", captured: "20041228072549", sha256: "594dd1d8649eea388dabff8397338ddd818ddc1fffdde9c8e52648348618b49f", wayback_url: "https://web.archive.org/web/20041228072549/http://www.toolkitzone.com/forums/viewtopic.php?p=139309&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12457_amp_", captured: "20050106135211", sha256: "bc170a2988d63554d4eeac40efc1e7ae9c374512c0f430d0cdea6bd7114be518", wayback_url: "https://web.archive.org/web/20050106135211/http://www.toolkitzone.com/forums/viewtopic.php?t=12457&amp="}
 links: []
 ---
 

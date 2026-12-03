@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/darkforces.mysticsoftware.net/df_screenshots.html", captured: "20040609174533", sha256: "94fee1ca9f3e6bccd5c1cd34bb22a350da1c56a6e8369243804b73e68f3c99eb", wayback_url: "https://web.archive.org/web/20040609174533/http://darkforces.mysticsoftware.net/df_screenshots.html"}
 ---
@@ -43,5 +43,7 @@ source_captures:
 [Sunken](Sunken.mid)
 [Terren Summit](TerrenSummit.mid)
 [Winners](Winners.mid)
-Note from Dark Forces Author- Please do not steal any of my material that is on this page. I have worked very hard, and do not with for others to take the work from me without my concent. Thanks!
+Note from Dark Forces Author- Please do not steal any of my material that is on this page.
+I have worked very hard, and do not with for others to take the work from me
+without my concent. Thanks!
 **

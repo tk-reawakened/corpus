@@ -12,9 +12,9 @@ author: "Akane RPG by greybara"
 repliers: []
 authors: ["Akane RPG by greybara"]
 comments_present: 0
-f_status: "All Design Development Demo Full Game Completed"
+f_status: "AllDesignDevelopmentDemoFull GameCompleted"
 f_username: "Akane RPG by greybara"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__user_11376", captured: "20060614030411", sha256: "f0dbf048919a1ea4e71cefdd2258f24e171f1a31e8e0b0b42025dc37e29e67c0", wayback_url: "https://web.archive.org/web/20060614030411/http://toolkitzone.com/games.php?user=11376"}
 ---
@@ -23,28 +23,28 @@ source_captures:
 
 **GAME**
 [![At the Farm](games/phpThumb.php?src=../mygames/images/58/2095.gif&w=176&bw=2&bg=000000)](games.php?game=58)
-A young woman awakens in the untamed forest world of Kalahan, unsure of her origin or purpose. Along with a band of fast friends, she'll embark on a mission of self-discovery, and indeed, discover the very nature of the cosmos.... [Illicit Soul](games.php?game=58)
+A young woman awakens in the untamed forest world of Kalahan, unsure of her origin or purpose. Along with a band of fast friends, she'll embark on a mission of self-discovery, and indeed, discover the very nature of the cosmos.... **[ [more](games.php?game=58)]**
 **IMAGE**
 [![The City Life](games/phpThumb.php?src=../mygames/images/857/5422.PNG&w=176&bw=2&bg=000000)](games.php?image=5422)
-Here Is the second board for the game.Featureing Freds pub,Purple Frog Cafe, A pharmacy and a small park.There Will be shadow but they willl be added in the game.All of this was made in MS Paint.... [Board 2](games.php?image=5422)
 The City Life
+Here Is the second board for the game.Featureing Freds pub,Purple Frog Cafe, A pharmacy and a small park.There Will be shadow but they willl be added in the game.All of this was made in MS Paint.... **[ [more](games.php?image=5422)]**
 **FILE**
 [![Battle](games/phpThumb.php?src=../mygames/images/7/17.jpg&w=176&bw=2&bg=000000)](games.php?file=126)
-Dark Age is a Medieval type RPG filled with magic, swordplay, deception, surprises, mini games, and plenty of extra secrets to discover. Game play lasts for approximately 9 - 12 hours, depending on how explorative you are (or how much you like to gam... [Dark Age](games.php?file=126)
 Dark Age
+Dark Age is a Medieval type RPG filled with magic, swordplay, deception, surprises, mini games, and plenty of extra secrets to discover. Game play lasts for approximately 9 - 12 hours, depending on how explorative you are (or how much you like to gam... **[ [more](games.php?file=126)]**
 **SEARCH > USERNAME**
 **filters**
-All Design Development Demo Full Game Completed
-All 1.x 2.x 3.x
+AllDesignDevelopmentDemoFull GameCompleted
+All1.x2.x3.x
 last update
-All This Week Last Week This Month Last Month
+AllThis WeekLast WeekThis MonthLast Month
 min. rating
-All 4.5 4 3.5 3 2.5 2 1.5
+All4.543.532.521.5
 **extras**
 sort by
-Last Update Rating Name
+Last UpdateRatingName
 results per page
-5 10 15 20
+5101520
 June 13, 2006, 7:55 pm
 status: design - toolkit: 3.x - images: 1 - pages: 0 - news: 0 - files: 0
 This Game involves the Ranma 1/2 series,

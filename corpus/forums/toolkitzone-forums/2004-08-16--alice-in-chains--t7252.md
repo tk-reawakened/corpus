@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=7252"
 written: "2004-08-16T03:06:00"
 last_post: "2004-08-19T05:03:00"
 date_confidence: "exact"
-captured: ["20040917184951"]
+captured: ["20040917184951", "20040918235830"]
 author: "herbular dopeness"
 repliers: ["Seafroggys", "Deathy"]
 authors: ["herbular dopeness", "Seafroggys", "Deathy"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_76340_amp_", captured: "20040917184951", sha256: "196037902d1556fb9066ad1305071468fb9ae4c05f38661430f85c927be11ceb", wayback_url: "https://web.archive.org/web/20040917184951/http://www.toolkitzone.com/forums/viewtopic.php?p=76340&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_7252_amp_", captured: "20040918235830", sha256: "0ec6ad623fc2d7f7afa33532d4c0a5e3fd67dd82b5a1c89cf2232c76d826d4b6", wayback_url: "https://web.archive.org/web/20040918235830/http://www.toolkitzone.com/forums/viewtopic.php?t=7252&amp="}
 links:
   - {url: "http://img.photobucket.com/albums/v207/funeral6/ShadowsFall1.gif", status: "external", local: null}
   - {url: "http://img.photobucket.com/albums/v491/Diddums/banner.png", status: "external", local: null}

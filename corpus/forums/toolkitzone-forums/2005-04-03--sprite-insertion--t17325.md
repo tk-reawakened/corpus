@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=17325"
 written: "2005-04-03T22:17:00"
 last_post: "2005-04-10T21:20:00"
 date_confidence: "exact"
-captured: ["20050407220847", "20050415094926", "20050415094930", "20050415095006", "20050415095058", "20050415095102", "20050415095106", "20050415095110", "20051018041052", "20051030001347", "20051030204459", "20051031043242", "20051105132431", "20051107034648", "20051107041335", "20051107045247", "20051112090738", "20051212114815", "20051212114928", "20051212115056", "20051212115212", "20051212115302", "20051212115332", "20060108144457"]
+captured: ["20050407220847", "20050415094926", "20050415094930", "20050415095006", "20050415095058", "20050415095102", "20050415095106", "20050415095110", "20051018041052", "20051018105123", "20051030001347", "20051030204459", "20051031043242", "20051105132431", "20051105141946", "20051107034648", "20051107041335", "20051107045247", "20051112090738", "20051212114815", "20051212114928", "20051212115056", "20051212115212", "20051212115302", "20051212115332", "20060108144457", "20060108160229"]
 author: "Metallic"
 repliers: ["Delano"]
 authors: ["Metallic", "Delano"]
@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_189955", captured: "20051018041052", sha256: "8afdc363838a13c017350f31d472c781b8d716657d1b7285babbe2499bc8164f", wayback_url: "https://web.archive.org/web/20051018041052/http://www.toolkitzone.com/forums/viewtopic.php?p=189955"}
@@ -48,6 +48,9 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_191508_amp_3Bsid_03022e5037a80e51975826cab2518fed", captured: "20051112090738", sha256: "ced54de5996687144f984b8967b74f24999d92dbb625e9693305db2638116817", wayback_url: "https://web.archive.org/web/20051112090738/http://www.toolkitzone.com/forums/viewtopic.php?p=191508&amp%3Bsid=03022e5037a80e51975826cab2518fed"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_192287_amp_3Bsid_03022e5037a80e51975826cab2518fed", captured: "20051107041335", sha256: "9ee4077328ca6a178f6b9b1873b7cdda4686a9e9ed667827eb48092d0ee2a33b", wayback_url: "https://web.archive.org/web/20051107041335/http://www.toolkitzone.com/forums/viewtopic.php?p=192287&amp%3Bsid=03022e5037a80e51975826cab2518fed"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_192905_amp_3Bsid_03022e5037a80e51975826cab2518fed", captured: "20051105132431", sha256: "db69c65b5dc8a7a3ae3b71afb4a5a5a9d61e89af0334922112142bc81ca38b4e", wayback_url: "https://web.archive.org/web/20051105132431/http://www.toolkitzone.com/forums/viewtopic.php?p=192905&amp%3Bsid=03022e5037a80e51975826cab2518fed"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_17325_amp_3Bsid_91607c19e855a9249d3eb9f8b76746dd", captured: "20060108160229", sha256: "fb16bc12b697699f51ac92833f204721f45d519b981d65231d8f765ac8f633b2", wayback_url: "https://web.archive.org/web/20060108160229/http://www.toolkitzone.com/forums/viewtopic.php?t=17325&amp%3Bsid=91607c19e855a9249d3eb9f8b76746dd"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_17325_amp_3Bview_next_amp_3Bsid_03022e5037a80e51975826cab2518fed", captured: "20051105141946", sha256: "b4d559e5378bb72be932bcf8d17021b817781a6d6f38c87d0f980d934b15b34e", wayback_url: "https://web.archive.org/web/20051105141946/http://www.toolkitzone.com/forums/viewtopic.php?t=17325&amp%3Bview=next&amp%3Bsid=03022e5037a80e51975826cab2518fed"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_17325_amp_3Bview_previous_amp_3Bsid_03022e5037a80e51975826cab2518fed", captured: "20051018105123", sha256: "8eee9751d95ce85c44311e875230cf32ab97c0c0be7948486c7b656532c4be71", wayback_url: "https://web.archive.org/web/20051018105123/http://www.toolkitzone.com/forums/viewtopic.php?t=17325&amp%3Bview=previous&amp%3Bsid=03022e5037a80e51975826cab2518fed"}
 links:
   - {url: "http://tk3.toolkitzone.com/help/", status: "captured", local: "wayback/toolkitzone.com/tk3.toolkitzone.com/help/index"}
   - {url: "http://tk3.toolkitzone.com/help/?page=5#tile_grabber", status: "captured", local: "wayback/toolkitzone.com/tk3.toolkitzone.com/help__page_5"}

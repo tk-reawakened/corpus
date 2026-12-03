@@ -3,7 +3,7 @@ kind: forum-thread
 id: "toolkitzone-forums/1521"
 site: "toolkitzone.com"
 board: "toolkitzone.com forums (phpBB2)"
-forum: "rpg code"
+forum: "general help"
 skin: "phpbb2"
 thread_id: "1521"
 title: "when i try to start game error 339 comes up?? wot is it"
@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=1521"
 written: "2004-03-27T20:47:00"
 last_post: "2004-08-17T01:54:00"
 date_confidence: "exact"
-captured: ["20040823003748", "20040925162341"]
+captured: ["20040823003748", "20040824065129", "20040925162341"]
 author: "guest"
 repliers: ["WeekendRonso", "Mizumon", "Himself", "RPGFan", "Akura_TheDragonBlader", "KSNiloc", "Marc", "Terry Nutkins", "Sean77771", "pixelated", "nova11"]
 authors: ["guest", "WeekendRonso", "Mizumon", "Himself", "RPGFan", "Akura_TheDragonBlader", "KSNiloc", "Marc", "Terry Nutkins", "Sean77771", "pixelated", "nova11"]
@@ -20,12 +20,13 @@ pages_present: [1, 2]
 pages_total: 2
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_72207_amp_", captured: "20040823003748", sha256: "80fb9686cfaa8b19812d736e10d692df85572ce5a153ab33dc675705d7a24e90", wayback_url: "https://web.archive.org/web/20040823003748/http://www.toolkitzone.com/forums/viewtopic.php?p=72207&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_76845_amp_", captured: "20040925162341", sha256: "e4999d819868ed9acc0576e51aeaccc15a1d77359869197159dc304f78a6bd82", wayback_url: "https://web.archive.org/web/20040925162341/http://www.toolkitzone.com/forums/viewtopic.php?p=76845&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_1521_amp_", captured: "20040824065129", sha256: "421d28160e92bb132660f7378e124ae5fb0c9860948a63d39126a50fe2f9d631", wayback_url: "https://web.archive.org/web/20040824065129/http://www.toolkitzone.com/forums/viewtopic.php?t=1521&amp="}
 links:
   - {url: "http://music.download.com/nova11/3600-8362_32-100403622.html?tag=list", status: "external", local: null}
   - {url: "http://www.danasoft.com/sig/LH21222.jpg", status: "external", local: null}

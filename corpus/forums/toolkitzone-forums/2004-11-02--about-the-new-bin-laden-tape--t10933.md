@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=10933"
 written: "2004-11-02T22:29:00"
 last_post: "2004-11-02T23:13:00"
 date_confidence: "exact"
-captured: ["20050109194312"]
+captured: ["20050109194312", "20050121203922"]
 author: "Angel of Death"
 repliers: ["Xavier", "Spyder"]
 authors: ["Angel of Death", "Xavier", "Spyder"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_120549_amp_", captured: "20050109194312", sha256: "4a963fd181adb0a2bb8d1cd8d2eeeb526c80bf8327e21224f67b084d803b64eb", wayback_url: "https://web.archive.org/web/20050109194312/http://www.toolkitzone.com/forums/viewtopic.php?p=120549&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_10933_amp_", captured: "20050121203922", sha256: "d6de5ec9d09eed2e8a86f4d225f112e3a2fc76b8f6fdb113b6af616b29b42ab7", wayback_url: "https://web.archive.org/web/20050121203922/http://www.toolkitzone.com/forums/viewtopic.php?t=10933&amp="}
 links:
   - {url: "http://www.cnn.com/2004/WORLD/meast/10/29/bin.laden.transcript/", status: "external", local: null}
 ---

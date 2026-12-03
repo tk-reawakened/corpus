@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/nature_walk%2C_page_5"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Nature Walk, page 5"
 original_url: "http://forums.mysticsoftware.net/art/nature_walk%2C_page_5"
 written: null
 date_confidence: "unknown"
@@ -12,19 +12,17 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/nature_walk%2C_page_5", captured: "20211024085638", sha256: "6047bbb2b74943e20aa9bac77d2fb3303933178ec4bfb9cac61a890dea8d703a", wayback_url: "https://web.archive.org/web/20211024085638/http://forums.mysticsoftware.net/art/nature_walk%2C_page_5"}
 ---
 
-# - Menu ☰
+# Nature Walk, page 5
 
-Nature Walk, page 5
 [![](/i/standard/nature_walk,_page_5.png)](/art/nature_walk%2C_page_5?size=big)
-| [Big Version](/art/nature_walk%2C_page_5?size=big) [Download Hi-Res](/i/full/nature_walk,_page_5.png)
-Nature Walk, page 5
+[Big Version](/art/nature_walk%2C_page_5?size=big) | [Download Hi-Res](/i/full/nature_walk,_page_5.png)
 Drawn **August 26th, 2018**
-These feet are problematic. |
+These feet are problematic.
 [url=https://art.by.virmir.com/art/nature_walk,_page_5][img]https://art.by.virmir.com/i/thumb/nature_walk,_page_5.png[/img][/url]
 <a href="https://art.by.virmir.com/art/nature_walk,_page_5" target="_blank"><img src="https://art.by.virmir.com/i/thumb/nature_walk,_page_5.png" border="0" title="Nature Walk, page 5" /></a>
 [virart]nature_walk,_page_5.png[/virart]

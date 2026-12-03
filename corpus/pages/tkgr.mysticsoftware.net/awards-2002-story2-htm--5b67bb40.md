@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 path: "> > Warrior Legends by EB Productions"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/tkgr.mysticsoftware.net/awards/2002/story2.htm", captured: "20040214115652", sha256: "b1d4110e72f97c5fe0d24686faaa6f3ab1e98e0b0c07f9b269dad620bcc89868", wayback_url: "https://web.archive.org/web/20040214115652/http://tkgr.mysticsoftware.net/awards/2002/story2.htm"}
 ---

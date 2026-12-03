@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12648"
 written: "2004-12-15T05:24:00"
 last_post: "2004-12-20T03:16:00"
 date_confidence: "exact"
-captured: ["20050119211516"]
+captured: ["20050119211516", "20050129185850"]
 author: "Levi"
 repliers: ["Serge", "Occasionally_Correct", "matt72186", "Rueben", "nOObified", "Dont_Think_So"]
 authors: ["Levi", "Serge", "Occasionally_Correct", "matt72186", "Rueben", "nOObified", "Dont_Think_So"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_140068_amp_", captured: "20050119211516", sha256: "88ee24b8fb659002d1f2c219b50db0dc143e63e73057f32c4fbe86a0a0073c2a", wayback_url: "https://web.archive.org/web/20050119211516/http://www.toolkitzone.com/forums/viewtopic.php?p=140068&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12648_amp_", captured: "20050129185850", sha256: "cf8385ec10b3ac937dabcfb075d7aa08c661577795c6ac4f20bed4f25904a2bc", wayback_url: "https://web.archive.org/web/20050129185850/http://www.toolkitzone.com/forums/viewtopic.php?t=12648&amp="}
 links: []
 ---
 
@@ -158,6 +159,7 @@ I see what you mean, yeah this is a problem, here's what I tested
 **Code:**
 
 ```
+
 Fade(1)
 
 ColorRGB(255, 255, 255)

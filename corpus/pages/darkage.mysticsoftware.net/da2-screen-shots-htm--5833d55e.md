@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 f_size: "Preview MP3"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/darkage.mysticsoftware.net/DA2_screen_shots.htm", captured: "20031205140344", sha256: "fc6165306828d9929518d31e6ba0e229f47f473406f637d902ddbce6f207c30d", wayback_url: "https://web.archive.org/web/20031205140344/http://darkage.mysticsoftware.net/DA2_screen_shots.htm"}
 ---
@@ -47,7 +47,6 @@ Click on an image to enlarge it.
 Music
 Dark Age 2 features an original soundtrack composed by the talented Seth Martin (a.k.a. MrX) and Dave "Rueben" Smith. The full version consists entirely of high quality MP3s. Here's a sneak preview:
 [Preview MP3](http://darkage.mysticsoftware.net/DA2_preview.mp3)
-MrX
 658 KB
 [Preview MP3 2](http://darkage.mysticsoftware.net/DA2_preview2.mp3)
 Rueben

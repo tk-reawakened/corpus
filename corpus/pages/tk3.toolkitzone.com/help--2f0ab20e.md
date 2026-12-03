@@ -2,7 +2,7 @@
 kind: page
 id: "tk3.toolkitzone.com/tk3.toolkitzone.com/help/?page=4.1"
 site: "tk3.toolkitzone.com"
-title: "Around The Editor [ | | | | ] Board Basics"
+title: "Around The Editor [ New Board Window | Left-hand Toolbar | Right-hand Toolbar | Properties | Menus ]"
 original_url: "http://tk3.toolkitzone.com/help/?page=4.1"
 written: null
 date_confidence: "unknown"
@@ -12,19 +12,18 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/tk3.toolkitzone.com/help__page_4.1", captured: "20081008233301", sha256: "384240dacb46907c58788126eea773f160006844e0ee63d62b0489e1fbb5aabc", wayback_url: "https://web.archive.org/web/20081008233301/http://tk3.toolkitzone.com/help/?page=4.1"}
 ---
 
-# Around The Editor [ | | | | ] Board Basics
+# Around The Editor [ New Board Window | Left-hand Toolbar | Right-hand Toolbar | Properties | Menus ]
 
-New Board WindowLeft-hand ToolbarRight-hand ToolbarPropertiesMenus
 The board editor may be broken down into a number of sections: the New Board screen, the Board and Properties tabs, the left-hand toolbar, the right-hand toolbar and the menus.
 New Board screen
-After opening the board editor (see for ways to do this), you will be presented with the 'New Board' options window, which allows you to specify the properties of the new board. [Editor Environment](?page=ed_environment)
+After opening the board editor (see [Editor Environment](?page=ed_environment) for ways to do this), you will be presented with the 'New Board' options window, which allows you to specify the properties of the new board.
 - The option buttons allow you to either choose a new set of parameters or to load a pre-existing board - for instance, you could create a template board with a number of common properties and specify it here.
-- The coordinate system choices specify the grid and perspective of the board; see the for a description of the choices. Once the coordinate system is set you cannot alter it, except to upgrade from isometric stacked to rotated, or from tile to pixel (see Menu below). [Board Basics page](?page=4)
+- The coordinate system choices specify the grid and perspective of the board; see the [Board Basics page](?page=4) for a description of the choices. Once the coordinate system is set you cannot alter it, except to upgrade from isometric stacked to rotated, or from tile to pixel (see Menu below).
 - The X and Y dimensions are always specified in tile values, even if the 'Use pixel coordinates' option is ticked. The resulting pixel dimensions of the board are specified below the tile dimensions.
 - The Background Image may be any type of non-tile image file, and is drawn below the first layer of tiles.
 - This window remembers all its settings, so if you tick the 'Do not show this form on startup' box, a new board will be automatically created with the last set of parameters. To reshow the form, choose the relevant option in the Board > Preferences... menu.
@@ -35,10 +34,12 @@ The toolbar on the left-hand side contains the tools used to draw and edit the v
 The first is a set of general tools:
 Grid On/Off (G) - Toggles drawing of the tile grid.
 Undo (Ctrl+Z) - Undoes the last user operation. Only the most relevant operations are undoable; a multiple-undo stack is maintained, so multiple operations up to a particular number can be undone.
-Toggle Auto-Tiler (H) - Auto-Tiling is an option found in some RPG makers that uses specially drawn and arranged tilesets to make the task of creating bounded tile areas simpler. To use this feature you must have an auto-tile tileset open. This option turns auto-tiling on or off - turned off, you can place auto-tiles normally, when turned on any tiles placed form enclosed areas dependent on their neighbouring tiles. Auto-tilesets must either be downloaded or created using the "Auto-Tiler" tool - follow for more information. [this link](http://toolkitzone.com/fileman.php?id=3&file=865)
+Toggle Auto-Tiler (H) - Auto-Tiling is an option found in some RPG makers that uses specially drawn and arranged tilesets to make the task of creating bounded tile areas simpler. To use this feature you must have an auto-tile tileset open. This option turns auto-tiling on or off - turned off, you can place auto-tiles normally, when turned on any tiles placed form enclosed areas dependent on their neighbouring tiles. Auto-tilesets must either be downloaded or created using the "Auto-Tiler" tool - follow [this link](http://toolkitzone.com/fileman.php?id=3&file=865) for more information.
 The second group of tools are associated with creating and editing each particular object type. The buttons are interlinked so that only one can be selected at any one time. The specific action on each object is then determined by the selected button in the third group. When one of the last six buttons is selected (vector to lighting), the currently selected object of that type is highlighted on the board, indicated either by a thick line for vectors or a bounding box for sprites and images.
-Scroll board (Q) - Allows the board to be scrolled using the mouse buttons. Left-click and hold (LMB) on the board and drag the mouse to scroll the board. Tip: Scrolling can also be achieved at any time by using the mouse wheel. Scrolling the wheel causes either horizontal or vertical scrolling; clicking the middle mouse button/wheel (MMB) switches between horizontal or vertical scrolling. The Scroll board tool need not be selected to do this.
-Zoom (W) - Allows the board to be zoomed in or out. LMB zooms in, right-click (RMB) zooms out. A finite number of zoom levels are provided. Tip: Zooming can also be achieved by scrolling the mouse wheel whilst holding the Ctrl key down. The Zoom tool need not be selected to do this.
+Scroll board (Q) - Allows the board to be scrolled using the mouse buttons. Left-click and hold (LMB) on the board and drag the mouse to scroll the board.
+Tip: Scrolling can also be achieved at any time by using the mouse wheel. Scrolling the wheel causes either horizontal or vertical scrolling; clicking the middle mouse button/wheel (MMB) switches between horizontal or vertical scrolling. The Scroll board tool need not be selected to do this.
+Zoom (W) - Allows the board to be zoomed in or out. LMB zooms in, right-click (RMB) zooms out. A finite number of zoom levels are provided.
+Tip: Zooming can also be achieved by scrolling the mouse wheel whilst holding the Ctrl key down. The Zoom tool need not be selected to do this.
 Tile tools (T) - Selects tile editing. Note the current tileset can be opened in a pop-up browser by pressing the 'L' key.
 Vector tools (V) - Selects vector editing (including collision and waypoint, excluding program).
 Program tools (P) - Selects program vector editing (excluding threads).
@@ -52,7 +53,7 @@ Draw (D)
 - LMB - Places the currently selected tile on the selected layer at the location clicked. If a tile bitmap (.tbm) is selected, the tiles of the tbm are placed onto the board, with the top-left tile placed at the location clicked. The tile bitmap itself is not associated with the board in any way.
 - Vector, Program:
 - LMB - Creates a new vector and sets the first point by entering 'drawing mode'. A dashed line extends to the mouse pointer, and subsequent LMB clicks draw new points on the vector. If the coordinate system is not in pixels, vector points are placed at gridpoints.
-- RMB - If in 'drawing mode', a RMB the vector by joining the first and last points and exits drawing mode (a subsequent LMB will start a new vector). A LMB near the first point does not have the same effect. *closes*
+- RMB - If in 'drawing mode', a RMB *closes* the vector by joining the first and last points and exits drawing mode (a subsequent LMB will start a new vector). A LMB near the first point does not have the same effect.
 - RMB+Ctrl - If in 'drawing mode', exits drawing mode without closing the vector.
 - LMB+Ctrl - If in a pixel coordinate system, causes vector points to snap to gridpoints; if in tile coordinate system, prevents snap-to-gridpoints.
 - LMB+Shift - If in drawing mode, aligns the next point to the nearest axis or diagonal.
@@ -91,9 +92,10 @@ Erase (E)
 - Tile, Shading:
 - LMB - Erases the selected tile or shade.
 Rectangle (R)
-- Tile, Shading: Note: Unavailable in Stacked Isometric mode.
+- Tile, Shading:
 - LMB - Draws a hollow rectangle with the selected tile or shade.
 - LMB+Ctrl - Draws a filled rectangle.
+Note: Unavailable in Stacked Isometric mode.
 - Vector, Program:
 - LMB - Creates a new, rectangular closed vector (rotated to align with axes in isometric mode).
 Dropper (O)
@@ -106,31 +108,33 @@ Hide all layers except current (J) - Overrides the visible layers list.
 Show all layers (K) - Overrides the visible layers list.
 Selected tile - Click on the box to change the selected tile. Possible types that can be placed are *.tst, *.iso, *.tan (animated tile) and *.tbm (tile bitmap).
 Right-hand Toolbar
-The right-hand toolbar contains three permanent buttons that are described on the . When the board editor is open, a fourth button appears - this is the , and displays the properties of all the objects on the board. The toolbar has five tabs, one for each object group: vectors, programs, sprites, images and lighting. Selecting one of these tools from the left-hand toolbar causes the matching tab to be shown on the Board Toolbar. The first four tabs contain a drop-down box listing all the current objects of that type on the board. The properties of the selected object are then displayed in the panel below. Each of the first four tabs also contains a checkbox to toggle whether the objects of that type are displayed in the board editor, and a 'Delete' button to erase the currently selected object. The currently selected object is highlighted if the object type's button is selected in the left-hand toolbar. If no objects of the type exist, all controls on the tab are disabled. [Editor Environment page](?page=ed_environment) *Board Toolbar*
+The right-hand toolbar contains three permanent buttons that are described on the [Editor Environment page](?page=ed_environment). When the board editor is open, a fourth button appears - this is the *Board Toolbar*, and displays the properties of all the objects on the board.
+The toolbar has five tabs, one for each object group: vectors, programs, sprites, images and lighting. Selecting one of these tools from the left-hand toolbar causes the matching tab to be shown on the Board Toolbar. The first four tabs contain a drop-down box listing all the current objects of that type on the board. The properties of the selected object are then displayed in the panel below. Each of the first four tabs also contains a checkbox to toggle whether the objects of that type are displayed in the board editor, and a 'Delete' button to erase the currently selected object. The currently selected object is highlighted if the object type's button is selected in the left-hand toolbar. If no objects of the type exist, all controls on the tab are disabled.
 Tip: The Board Toolbar can be hidden or shown using the Ctrl+B shortcut. The tileset toolbar can be hidden or shown using Ctrl+L. A pop-up tileset browser can also be displayed by pressing L when the board has the focus.
 Vectors (Alt+V)
 - The vectors tab displays information for all vector types except programs.
-- The drop-down list displays the and of the each vector. Both index and handle can be used to access a vector in RPGCode. Click the text area of the drop-down list to begin entering a new handle for the current vector (do not enter the index or colon first, these are automatically added). Two vectors cannot share the same index or handle. *index* *handle*
-- Solid, under, stairs and waypoint: valid vector types; see for a full a description of each. [link](?page=4.2)
+- The drop-down list displays the *index* and *handle* of the each vector. Both index and handle can be used to access a vector in RPGCode. Click the text area of the drop-down list to begin entering a new handle for the current vector (do not enter the index or colon first, these are automatically added). Two vectors cannot share the same index or handle.
+- Solid, under, stairs and waypoint: valid vector types; see [link](?page=4.2) for a full a description of each.
 - Closed vector: Determines whether the vector forms a closed loop or not.
 - Include background: A sprite standing on an under-vector on any layer will appear 'behind' the background image, if one exists.
 - Include all layers below: A sprite will appear behind any tiles or images on any layers below an under-vector, in addition to those on the current layer.
-- Trigger on frame intersect: The sprite will appear behind an under-vector area when its intersects the vector, rather than its collision vector. See for an example of its usage. *image frame* [this link](?page=4.2)
+- Trigger on frame intersect: The sprite will appear behind an under-vector area when its *image frame* intersects the vector, rather than its collision vector. See [this link](?page=4.2) for an example of its usage.
 - Layer: layer the vector is located upon; sprites will only interact with a vector if it is on the same layer as the sprite.
 - Stairs to layer: Layer to move sprites to when they intersect a stair-vector.
 - Slot index: The numeric index of the vector on the board, as shown in the drop-down list. Use the buttons to move the current vector up or down in the list.
-- Points list: a list of the vector's points in pixel coordinates. In order to change a point's coordinates: To delete a point, click the point's index in the first column and press the Delete or Backspace key. Vector points are always stored in pixel coordinates regardless of the board's coordinate system.
+- Points list: a list of the vector's points in pixel coordinates. In order to change a point's coordinates:
 - click the value to be changed;
 - press the Delete or Backspace key;
 - enter the new coordinate;
 - press the Enter key.
+To delete a point, click the point's index in the first column and press the Delete or Backspace key. Vector points are always stored in pixel coordinates regardless of the board's coordinate system.
 Programs (Alt+P)
 - Once a program's vector has been drawn, it becomes listed in the program tab's drop-down list.
-- The drop-down box lists the program index and filename/inline RPGCode of each program. It cannot be edited via the drop-down box. If no filename/code is given '' is displayed, and the program will not be loaded in the engine.
+- The drop-down box lists the program index and filename/inline RPGCode of each program. It cannot be edited via the drop-down box. If no filename/code is given '<program>' is displayed, and the program will not be loaded in the engine.
 - Program filename/inline RPGCode: Specify a program's filename or a line of RPGCode to run when the program is activated. Use the '...' button to the right to browse for programs, and the blank button below to open the program, if the file exists. When specifying a program, it must exist within the game's 'Prg\' folder or subfolders within it. If the program is in a subfolder then subfolder's name must also appear in the textbox (e.g., for the file 'Prg\system\pause.prg', the text 'system\pause.prg' should be written). When specifying subfolders, only the '\' slash is valid; the '/' is not. These principles apply when choosing any files in subfolders throughout the Toolkit.
 - Layer: layer the program is located upon; players will only interact with a program if it is on the same layer as the player.
 - Activation by step-on: The program will run as soon as a player walks onto (intersects with) the program's vector.
-- Activation by key-press: The program will run only when the player is standing on or in the program's vector and the user presses the activation key (see ). [Main File Editor](?page=3)
+- Activation by key-press: The program will run only when the player is standing on or in the program's vector and the user presses the activation key (see [Main File Editor](?page=3)).
 - Trigger every x pixels: Causes the program to run after a player has walked a given number of pixels in or on a program vector. When the user leaves the vector, the count is reset.
 - Activation stops movement: Running the program causes the player to stop moving (for instance, when using mouse movement).
 - Run once: Causes the program to be run only once for the entire duration of the game.
@@ -138,19 +142,19 @@ Programs (Alt+P)
 - After program finishes, set variable 'x' = 'z': Optional - when the program ends, the RPGCode variable named in the first box is given the value in the second.
 - Points list: see the vector points list, above.
 Sprites (Alt+S)
-- The drop-down box lists the item index and filename of each sprite, the text field cannot be edited. If no filename is specified, '' is displayed.
+- The drop-down box lists the item index and filename of each sprite, the text field cannot be edited. If no filename is specified, '<sprite>' is displayed.
 - Sprite filename: Filename of the item (players cannot currently be specified). Click the '...' button to browse for an item, and the blank button to open the file, if it exists.
 - Location: The x, y and layer coordinates of the sprite. Given in tile coordinates unless using pixel coordinates. If using tile coordinates, sprites are 'snapped' to the grid. When using pixel coordinates, the x, y values refer to the bottom-centre of the sprite's frame. For historical reasons, in isometric mode, the y-value is offset down by 8 pixels.
 - Slot index: The numeric index of the sprite on the board, as shown in the drop-down list. Use the buttons to move the current sprite up or down in the list.
-- Override program to run on activation: Specify a program or a line of RPGCode to run when the user interacts with the sprite, instead of any program specified in the item's Board Options (see ). [Item Editor](?page=8)
+- Override program to run on activation: Specify a program or a line of RPGCode to run when the user interacts with the sprite, instead of any program specified in the item's Board Options (see [Item Editor](?page=8)).
 - Override multitasking program: Specify a program or a line of RPGCode to run whilst the sprite is on the board, instead of any program specified in the item's Board Options.
-- Activation by step-on: The sprite's activation program will run as soon as a player walks into (intersects with) the sprite's activation vector (see ). [Item Editor](?page=8)
-- Activation by key-press: The sprite's activation program will run only when the player is standing on or in the sprite's activation vector and the user presses the activation key (see ). [Main File Editor](?page=3)
+- Activation by step-on: The sprite's activation program will run as soon as a player walks into (intersects with) the sprite's activation vector (see [Item Editor](?page=8)).
+- Activation by key-press: The sprite's activation program will run only when the player is standing on or in the sprite's activation vector and the user presses the activation key (see [Main File Editor](?page=3)).
 - Show sprite when board loads if variable 'x' = 'y': Causes the sprite to be visible only if the RPGCode variable specified in the first box has the value specified in the second box. The sprite's data is still loaded and the sprite can be shown at any time using PutItem().
 - Run program if variable 'x' = 'y': Causes the sprite's activation program to be run only if the RPGCode variable specified in the first box has the value specified in the second box.
 - After program finishes, set variable 'x' = 'z': Optional - when the sprite's activation program ends, the RPGCode variable named in the first box is given the value in the second.
 Images (Alt+I)
-- The drop-down box lists the image index and filename of each image, the text field cannot be edited. If no filename is specified, '' is displayed. The background image is not listed here, see the Properties Tab below.
+- The drop-down box lists the image index and filename of each image, the text field cannot be edited. If no filename is specified, '<image>' is displayed. The background image is not listed here, see the Properties Tab below.
 - Image filename: Filename of the image, see the relevant comments about the Program filename field for subfolder information.
 - Location: x, y and layer coordinates of the image. The x and y values refer to the top-left corner of the image and are always given in pixel coordinates.
 - Transparent colour: The transparent colour on the image. To set the transparent colour, click 'Select' and then click on the area of the image on the board that you wish to be transparent. When using some image formats (such as jpg), you may find that only parts of the transparent area become transparent; this is due to image compression altering the values of the other areas. You will need to resave your image at a higher quality or in a different format to rectify this issue.
@@ -178,11 +182,11 @@ The properties tab displays miscellaneous attributes of the board not associated
 - Background image: Specify a non-tile image for the background; click the '...' to browse for a file (files must be located in the 'Bitmap\' folder or subfolders therein.
 - Background color: The colour of the board beneath the background image and tiles, defaulting to black. Click the '...' to select a colour.
 - Background music: Specify a music file that plays and loops for the duration the player is on the board; click the '...' to browse for a file (files must be located in the 'Media\' folder or subfolders therein.
-- Threads: As mentioned in , threads are programs that are run in the background of the game and allow gameplay to continue whilst they execute, in contrast to other programs. A set of board threads may be specified here that are launched when the board is entered and terminated when the board is left, unless they have already done so. Use the 'Add...' and 'Remove' buttons to create or delete board threads, and the 'Open' button to open the selected file, if it exists. [Board Basics](?page=4)
-- Dimensions: Width and Height describe the dimensions of the board in at all times. The coordinate system types are displayed but cannot be altered (except through the menu option, see below). *tiles*
-- Constants: Two arrays of RPGCode constants may be defined on a board. One is a set of generic constants that can be used to hold any data, entitled 'constant[x]' where x is a number (see ). The second is a set of strings that may hold the names or titles for each layer (but may hold anything else you need), entitled 'boardtitle[x]' where x is a number. To create a new constant, select the blank entry from the end of the drop-down list. The number of boartitle[] constants is fixed to the number of layers (when changing the number of layers, switch back to the Board tab to update this list). The value of the selected constant is displayed in the accompanying textbox. [RPGCode Reference](?page=18.5)
+- Threads: As mentioned in [Board Basics](?page=4), threads are programs that are run in the background of the game and allow gameplay to continue whilst they execute, in contrast to other programs. A set of board threads may be specified here that are launched when the board is entered and terminated when the board is left, unless they have already done so. Use the 'Add...' and 'Remove' buttons to create or delete board threads, and the 'Open' button to open the selected file, if it exists.
+- Dimensions: Width and Height describe the dimensions of the board in *tiles* at all times. The coordinate system types are displayed but cannot be altered (except through the menu option, see below).
+- Constants: Two arrays of RPGCode constants may be defined on a board. One is a set of generic constants that can be used to hold any data, entitled 'constant[x]' where x is a number (see [RPGCode Reference](?page=18.5)). The second is a set of strings that may hold the names or titles for each layer (but may hold anything else you need), entitled 'boardtitle[x]' where x is a number. To create a new constant, select the blank entry from the end of the drop-down list. The number of boartitle[] constants is fixed to the number of layers (when changing the number of layers, switch back to the Board tab to update this list). The value of the selected constant is displayed in the accompanying textbox.
 - Battle settings:
-- Enable fighting on this board: Check this box to allow random battles to occur at the frequency or probability determined in the . [Main File Editor](?page=3)
+- Enable fighting on this board: Check this box to allow random battles to occur at the frequency or probability determined in the [Main File Editor](?page=3).
 - Board skill: Sets the skill level of enemies encountered during random battles, as assigned to enemies in the Main File Editor.
 - Battle background: The .bkg background file to display when running random battles.
 - Disable progress saving: one can prevent players from saving their game on the current board by enabling this option - for instance, if you don't want them to be able to save during a series of battles. With this option enabled, the "Save" option in the default menu is inactive.
@@ -201,7 +205,7 @@ Board
 - Color options: Lists the colours used to display particular objects in the editor. Click the colour itself to choose a new colour.
 - Revert to draw after flooding: After flooding tiles or shades, the current tool switches to Draw.
 - Show vector indices: Draw numbers by the points of vectors.
-- Use recursive flooding: If you experience problems with the flood tool, such as tiles being erased rather than placed, enable this option. This may happen on earlier versions of Windows. Note that with this option enabled, you cannot flood large boards (approximately greater than 100x100). This option is linked to the option in the . [Tile Editor](?page=5)
+- Use recursive flooding: If you experience problems with the flood tool, such as tiles being erased rather than placed, enable this option. This may happen on earlier versions of Windows. Note that with this option enabled, you cannot flood large boards (approximately greater than 100x100). This option is linked to the option in the [Tile Editor](?page=5).
 - Show New Board dialog window: Show the New Board window when opening the board editor.
 - Show player start location on initial board only: display the starting location only if the board's name matches the initial board specified in the main file editor, otherwise the start locations (if defined) are displayed on each board.
 - Set Player Start Location (Ctrl+D): Use this to set the location where the player will begin at the beginning of the game. Choose this option and then click the required position on the board. The location is highlighted by a cross and text detailing the chosen layer. If tile coordinates are used, the location will snap to a grid square.

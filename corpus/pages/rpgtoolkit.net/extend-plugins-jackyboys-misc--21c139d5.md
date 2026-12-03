@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/extend/plugins/jackyboys-misc/index", captured: "20110504035317", sha256: "b30c9d6e8cc3490f82bb06dcb2b1a9a6c47ea0fe77a36b2a4648784ee4df26d0", wayback_url: "https://web.archive.org/web/20110504035317/http://rpgtoolkit.net/extend/plugins/jackyboys-misc/"}
 ---
@@ -22,10 +22,10 @@ source_captures:
 [![jackyboy](thumb/80/community/images/avatars/upload/1418298804b3fb83022279.jpg)](member/jackyboy/)
 Released
 **September 14th, 2009**
-Viewed times **405**
-Downloaded times **205**
-Developed by jackyboy
+Viewed **405** times
+Downloaded **205** times
 Jackyboy's Misc
+Developed by jackyboy
 **Provides a wide array of functions requested by the community.**
 1. About
 2. Reference

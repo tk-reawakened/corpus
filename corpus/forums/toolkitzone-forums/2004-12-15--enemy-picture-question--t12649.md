@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12649"
 written: "2004-12-15T05:29:00"
 last_post: "2004-12-15T23:48:00"
 date_confidence: "exact"
-captured: ["20041228072841"]
+captured: ["20041228072841", "20050107060857"]
 author: "IndustrialMusic"
 repliers: ["Serge", "rpgmaster24"]
 authors: ["IndustrialMusic", "Serge", "rpgmaster24"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_140036_amp_", captured: "20041228072841", sha256: "383858e9b9c2924ffb6360ec534f5bec0fa9bec42864d5bea885501e92189e3a", wayback_url: "https://web.archive.org/web/20041228072841/http://www.toolkitzone.com/forums/viewtopic.php?p=140036&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12649_amp_", captured: "20050107060857", sha256: "314f2ab6887918d9f36bad3149f7a61d0e2768731cb599a54f747f4dd20fd858", wayback_url: "https://web.archive.org/web/20050107060857/http://www.toolkitzone.com/forums/viewtopic.php?t=12649&amp="}
 links: []
 ---
 

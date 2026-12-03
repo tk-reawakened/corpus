@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/salad_greens%2C_part_2?size=big"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Salad Greens, part 2"
 original_url: "http://forums.mysticsoftware.net/art/salad_greens%2C_part_2?size=big"
 written: null
 date_confidence: "unknown"
@@ -12,19 +12,18 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/salad_greens%2C_part_2__size_big", captured: "20220123121815", sha256: "6204ea42df8db54b3d43ccadbbd2fa6e42ef5dece4d668682b555b634f178f40", wayback_url: "https://web.archive.org/web/20220123121815/http://forums.mysticsoftware.net/art/salad_greens%2C_part_2?size=big"}
 ---
 
-# - Menu ☰
+# Salad Greens, part 2
 
-Salad Greens, part 2
 [![](/i/big/salad_greens,_part_2.png)](/art/salad_greens%2C_part_2)
-| [Small Version](/art/salad_greens%2C_part_2) [Download Hi-Res](/i/full/salad_greens,_part_2.png)
-Salad Greens, part 2
+[Small Version](/art/salad_greens%2C_part_2) | [Download Hi-Res](/i/full/salad_greens,_part_2.png)
 Drawn **June 25th, 2017**
-Commission for Arro, featuring Talcott! Now, to discuss the situation in bird language.
+Commission for Arro, featuring Talcott!
+Now, to discuss the situation in bird language.
 [url=https://art.by.virmir.com/art/salad_greens,_part_2][img]https://art.by.virmir.com/i/thumb/salad_greens,_part_2.png[/img][/url]
 <a href="https://art.by.virmir.com/art/salad_greens,_part_2" target="_blank"><img src="https://art.by.virmir.com/i/thumb/salad_greens,_part_2.png" border="0" title="Salad Greens, part 2" /></a>
 [virart]salad_greens,_part_2.png[/virart]

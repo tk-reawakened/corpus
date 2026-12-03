@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/tkgr.mysticsoftware.net/interact/alpha.htm", captured: "20020928023416", sha256: "43ddc7fafd1b4c1a4019fb06d2e6175171baeb8fd13db9c4dd444514a416dddb", wayback_url: "https://web.archive.org/web/20020928023416/http://tkgr.mysticsoftware.net/interact/alpha.htm"}
 ---
@@ -24,7 +24,7 @@ source_captures:
 > > > > >
 > > > > > name | number of reviews | average score
 > > > > >
-> > > > > - | 2 | [Dark Age](darkage.html) **86,5%**
+> > > > > - [Dark Age](darkage.html) | 2 | **86,5%**
 > > > > > **G**
 > > > > >
 > > > >

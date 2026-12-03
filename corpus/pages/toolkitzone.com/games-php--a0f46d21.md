@@ -12,9 +12,9 @@ author: "Waste by zyrshnikashnu"
 repliers: []
 authors: ["Waste by zyrshnikashnu"]
 comments_present: 0
-f_status: "All Design Development Demo Full Game Completed"
+f_status: "AllDesignDevelopmentDemoFull GameCompleted"
 f_username: "Waste by zyrshnikashnu"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__user_254", captured: "20051107034511", sha256: "2f11ce1ca57adc612fc96e8db117eb7b7b2a4f47bb647f030729fb66f6cbccc6", wayback_url: "https://web.archive.org/web/20051107034511/http://www.toolkitzone.com/games.php?user=254"}
 ---
@@ -23,28 +23,28 @@ source_captures:
 
 **GAME**
 [![Aryx Academy](games/phpThumb.php?src=../mygames/images/69/1925.jpg&w=176&bw=2&bg=000000)](games.php?game=69)
-The first from the the four-volume HERALDRY series. The game promises to raise the standards of RPG TOOLKIT games--graphically, and gameplay-wise. You play the role of Freija Moonault, a highschool kickout and daughter of the great Moonault carthogra... [Heraldry: Freija](games.php?game=69)
+The first from the the four-volume HERALDRY series. The game promises to raise the standards of RPG TOOLKIT games--graphically, and gameplay-wise. You play the role of Freija Moonault, a highschool kickout and daughter of the great Moonault carthogra... **[ [more](games.php?game=69)]**
 **IMAGE**
 [![Lycaos](games/phpThumb.php?src=../mygames/images/1136/4512.png&w=176&bw=2&bg=000000)](games.php?image=4512)
-This has been taking me a while to get it working, but I'm just about there now. As you can see - its a graphical equipment menu...... [Equip Menu](games.php?image=4512)
 Lycaos
+This has been taking me a while to get it working, but I'm just about there now. As you can see - its a graphical equipment menu...... **[ [more](games.php?image=4512)]**
 **FILE**
 [![Sunset](games/phpThumb.php?src=../mygames/images/10/14.jpg&w=176&bw=2&bg=000000)](games.php?file=127)
-Dark Age 2 is a medieval fantasy role playing game filled with wizards, dragons, kings, castles, ogres, and the like. Unlike its predecessor, Dark Age 2 does not contain elements ripped from professional games, but rather is a completely original wor... [Dark Age 2](games.php?file=127)
 Dark Age 2
+Dark Age 2 is a medieval fantasy role playing game filled with wizards, dragons, kings, castles, ogres, and the like. Unlike its predecessor, Dark Age 2 does not contain elements ripped from professional games, but rather is a completely original wor... **[ [more](games.php?file=127)]**
 **SEARCH > USERNAME**
 **filters**
-All Design Development Demo Full Game Completed
-All 1.x 2.x 3.x
+AllDesignDevelopmentDemoFull GameCompleted
+All1.x2.x3.x
 last update
-All This Week Last Week This Month Last Month
+AllThis WeekLast WeekThis MonthLast Month
 min. rating
-All 4.5 4 3.5 3 2.5 2 1.5
+All4.543.532.521.5
 **extras**
 sort by
-Last Update Rating Name
+Last UpdateRatingName
 results per page
-5 10 15 20
+5101520
 June 19, 2005, 1:44 am
 status: demo - toolkit: 3.x - images: 10 - pages: 3 - news: 2 - files: 1
 Half of the world has been transformed into nearly uninhabitable desert wasteland by a severe climate change. The people of the desert regions have become warrior tribes, and now the fabled northerners are set to conquer the wasteland.

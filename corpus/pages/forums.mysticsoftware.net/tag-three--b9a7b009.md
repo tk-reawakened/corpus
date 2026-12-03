@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/tag/three"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Tag: three"
 original_url: "http://forums.mysticsoftware.net/tag/three"
 written: null
 date_confidence: "unknown"
@@ -12,15 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/tag/three", captured: "20211205180925", sha256: "19010f95500d908ebf2812da7242d268c4b4f72fea877a658630ca67b63dbd89", wayback_url: "https://web.archive.org/web/20211205180925/http://forums.mysticsoftware.net/tag/three"}
 ---
 
-# - Menu ☰
+# Tag: three
 
-Tag: three
-Page: 1
 [![](/i/thumb/virmirberus_2020.png)](/art/virmirberus_2020)
 [![](/i/thumb/the_large_legend_of_melbucon,_page_50.png)](/art/the_large_legend_of_melbucon%2C_page_50)
 [![](/i/thumb/the_large_legend_of_melbucon,_page_49.png)](/art/the_large_legend_of_melbucon%2C_page_49)
@@ -41,4 +39,3 @@ Page: 1
 [![](/i/thumb/virumiru-taur.png)](/art/virumiru-taur)
 [![](/i/thumb/corbyn.png)](/art/corbyn)
 [![](/i/thumb/virumiru.png)](/art/virumiru)
-Page: 1

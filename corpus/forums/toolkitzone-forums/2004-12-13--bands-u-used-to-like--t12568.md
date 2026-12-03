@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12568"
 written: "2004-12-13T23:19:00"
 last_post: "2004-12-15T02:38:00"
 date_confidence: "exact"
-captured: ["20050119211801"]
+captured: ["20050119211801", "20050129185622"]
 author: "mr.75"
 repliers: ["Seafroggys", "demosthenes", "DarkwinterDreams", "Setu_Firestorm", "Brad"]
 authors: ["mr.75", "Seafroggys", "demosthenes", "DarkwinterDreams", "Setu_Firestorm", "Brad"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_139888_amp_", captured: "20050119211801", sha256: "a1f605afa938b9f6a64e458bcb1cc8e75c358f3a8bdedf2738178ef4da094e71", wayback_url: "https://web.archive.org/web/20050119211801/http://www.toolkitzone.com/forums/viewtopic.php?p=139888&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12568_amp_", captured: "20050129185622", sha256: "64f9861777024b608fedbed611931c1a4b60d69e8050a6fdf2dff532ce6068f5", wayback_url: "https://web.archive.org/web/20050129185622/http://www.toolkitzone.com/forums/viewtopic.php?t=12568&amp="}
 links: []
 ---
 

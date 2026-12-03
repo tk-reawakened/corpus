@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=7998"
 written: "2004-08-31T01:42:00"
 last_post: "2004-10-05T21:42:00"
 date_confidence: "exact"
-captured: ["20050108025639"]
+captured: ["20050108025639", "20050130235853"]
 author: "zzz"
 repliers: ["Gnarf", "reignofmagic", "Nick", "sivart", "Dan", "nova11"]
 authors: ["zzz", "Gnarf", "reignofmagic", "Nick", "sivart", "Dan", "nova11"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_105525_amp_", captured: "20050108025639", sha256: "ef33ad825cb16ecc45f990fd9a2491c2b5a5bc33a8facf958b05bfcf813cac57", wayback_url: "https://web.archive.org/web/20050108025639/http://www.toolkitzone.com/forums/viewtopic.php?p=105525&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_7998_amp_", captured: "20050130235853", sha256: "cd9cbe8632044f88c798381bd7832d66692a42792066af2e41342fe8a1a95ae2", wayback_url: "https://web.archive.org/web/20050130235853/http://www.toolkitzone.com/forums/viewtopic.php?t=7998&amp="}
 links:
   - {url: "http://Veushosting.com", status: "external", local: null}
   - {url: "http://www.freepgs.com", status: "external", local: null}

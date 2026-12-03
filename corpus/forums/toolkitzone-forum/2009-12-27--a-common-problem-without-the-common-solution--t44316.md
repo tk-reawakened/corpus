@@ -20,8 +20,8 @@ pages_present: [1, 2]
 pages_total: 2
 posts_per_page: 10
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forum/viewtopic.php__p_487618", captured: "20100101204959", sha256: "fbe227ee4b7f3421fd428f317075adc46aac94766133590df2c0ad19c5a28823", wayback_url: "https://web.archive.org/web/20100101204959/http://toolkitzone.com/forum/viewtopic.php?p=487618"}
@@ -54,6 +54,7 @@ Here is the program:
 **Code:**
 
 ```
+
 /*
 
 NOTE:
@@ -360,6 +361,7 @@ It uses the keydown function.
 **Code:**
 
 ```
+
 autolocal(true);
 
 RenderNow(true);
@@ -645,6 +647,7 @@ Here is a code that will move player 1 from there current position to tile 5,5.
 **Code:**
 
 ```
+
 playerPath(playerHandle[[0], tkMV_PATHFIND, 5, 5);
 ```
 

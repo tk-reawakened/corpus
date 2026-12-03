@@ -15,7 +15,7 @@ comments_present: 0
 f_joined: "February 14, 2004"
 f_location: "(redacted: location)"
 f_username: "Trent"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/blog.php__mode_view_entry_3349", captured: "20051212223533", sha256: "5eac730912122d810c6a8f505223513892b50b525a9a3d0dc437643c1ededba1", wayback_url: "https://web.archive.org/web/20051212223533/http://www.toolkitzone.com:80/blog.php?mode=view&entry=3349&PHPSESSID=c9684c55ba9943d45b5e2a22338c6118"}
 ---
@@ -23,8 +23,19 @@ source_captures:
 # Into the past.
 
 by Trent on September 18, 2005
-No music on In an mood. Well, I'm not listening to anything, 'cos I'm taking precious time out of ToS to post this blog. It seems as if a couple of people who went to Caywood with me in elementary school have MySpaces here, however, I am far too shy and cowardly to message them about it. I was curious, so I browsed through Dixie High School's current students. Just seeing them takes me back a bit. So I went ahead and conjured up the balls to look through current students at Scott High School. Yeah, it takes nuts for me to do that, after all, SHE could be there, SHE being the #1 and #3 on my list of alienated girls. Luckily, she wasn't. I saw literally NO ONE who went to Summit View Middle School in there (at least any who are now juniors). Bah, I've lost Kratos. He's hard as hell to fight in Hard mode. I can't wait to fight him in Mania mode. x_x At least Zelos is faster. I think I'll report HP and MP values too. Zelos Wilder / S-Type / Lv 44 / 3031 HP / 276 MP Lloyd Irving / S-Type / Lv 45 / 3557 HP / 248 MP Raine Sage / T-Type / Lv 44 / 2566 HP / 370 MP Presea Combatir / S-Type / Lv 44 / 3692 HP / 261 MP 7,205 Gald Max Combo 68 Play time 22:16
-**okay**
+No music on
+In an **okay** mood.
+Well, I'm not listening to anything, 'cos I'm taking precious time out of ToS to post this blog.
+It seems as if a couple of people who went to Caywood with me in elementary school have MySpaces here, however, I am far too shy and cowardly to message them about it. I was curious, so I browsed through Dixie High School's current students. Just seeing them takes me back a bit.
+So I went ahead and conjured up the balls to look through current students at Scott High School. Yeah, it takes nuts for me to do that, after all, SHE could be there, SHE being the #1 and #3 on my list of alienated girls. Luckily, she wasn't. I saw literally NO ONE who went to Summit View Middle School in there (at least any who are now juniors).
+Bah, I've lost Kratos. He's hard as hell to fight in Hard mode. I can't wait to fight him in Mania mode. x_x At least Zelos is faster. I think I'll report HP and MP values too.
+Zelos Wilder / S-Type / Lv 44 / 3031 HP / 276 MP
+Lloyd Irving / S-Type / Lv 45 / 3557 HP / 248 MP
+Raine Sage / T-Type / Lv 44 / 2566 HP / 370 MP
+Presea Combatir / S-Type / Lv 44 / 3692 HP / 261 MP
+7,205 Gald
+Max Combo 68
+Play time 22:16
 September 19 2005, 4:18 am
 Are you afraid of your R/L friends finding your blog?
 September 19 2005, 6:31 am

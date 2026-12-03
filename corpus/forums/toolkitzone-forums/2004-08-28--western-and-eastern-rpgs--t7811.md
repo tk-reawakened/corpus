@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=7811"
 written: "2004-08-28T01:19:00"
 last_post: "2004-09-02T05:37:00"
 date_confidence: "exact"
-captured: ["20060525181839", "20060525183026", "20060525183040", "20060525183112", "20060525183115", "20060525183128", "20060525183141", "20060525183154", "20060525183208", "20060525183228", "20060525183242", "20060525183259", "20060525183312", "20060525183327", "20060525183344"]
+captured: ["20060428105557", "20060525181839", "20060525183022", "20060525183026", "20060525183040", "20060525183112", "20060525183115", "20060525183128", "20060525183141", "20060525183154", "20060525183208", "20060525183228", "20060525183242", "20060525183259", "20060525183312", "20060525183327", "20060525183344", "20060525184359", "20060525184929"]
 author: "Khin"
 repliers: ["Gnarf", "sk7e", "serpentine lord", "Slasher", "Darwin", "The_Sleeping_Dragon", "-*khaos*-", "ForeverNoobish", "Ross L.", "equel"]
 authors: ["Khin", "Gnarf", "sk7e", "serpentine lord", "Slasher", "Darwin", "The_Sleeping_Dragon", "-*khaos*-", "ForeverNoobish", "Ross L.", "equel"]
@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 2
 posts_per_page: 15
 complete: false
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps:
   - {page: 2, start: 16, end: 30, url: "http://toolkitzone.com/forums/viewtopic.php?t=7811&start=15", reason: "never-captured"}
 source_captures:
@@ -40,6 +40,10 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_86249_amp_3Bsid_69a8f9ff707b171f50046102e2d98e04", captured: "20060525183327", sha256: "faabc7d1885392441be26ff013601d957851adeac6647a6722ca71ce256ba035", wayback_url: "https://web.archive.org/web/20060525183327/http://www.toolkitzone.com/forums/viewtopic.php?p=86249&amp%3Bsid=69a8f9ff707b171f50046102e2d98e04"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_86325_amp_3Bsid_69a8f9ff707b171f50046102e2d98e04", captured: "20060525183344", sha256: "879d7c5f127d5db40352cce9a1e6527a8d15fe6682c228803d4d9897f9dfc9b2", wayback_url: "https://web.archive.org/web/20060525183344/http://www.toolkitzone.com/forums/viewtopic.php?p=86325&amp%3Bsid=69a8f9ff707b171f50046102e2d98e04"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_86553_amp_3Bsid_69a8f9ff707b171f50046102e2d98e04", captured: "20060525181839", sha256: "94146a67ddbd2e0e0e2eaad7ee0311f0bf89c487aa648fc315da600d35969844", wayback_url: "https://web.archive.org/web/20060525181839/http://www.toolkitzone.com/forums/viewtopic.php?p=86553&amp%3Bsid=69a8f9ff707b171f50046102e2d98e04"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_7811_amp_3Bsid_69a8f9ff707b171f50046102e2d98e04", captured: "20060525183022", sha256: "eb08e6b677fefa214076f9f3b764df21503f82bb1d468c281f9d2eaedc026181", wayback_url: "https://web.archive.org/web/20060525183022/http://www.toolkitzone.com/forums/viewtopic.php?t=7811&amp%3Bsid=69a8f9ff707b171f50046102e2d98e04"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_7811_amp_3Bview_next_amp_3Bsid_69a8f9ff707b171f50046102e2d98e04", captured: "20060525184359", sha256: "dd574ef5b4a2e17ccc96c0515c4b4615b1986aa3a3a3119e8bf4ab3094cbdc63", wayback_url: "https://web.archive.org/web/20060525184359/http://www.toolkitzone.com/forums/viewtopic.php?t=7811&amp%3Bview=next&amp%3Bsid=69a8f9ff707b171f50046102e2d98e04"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_7811_amp_3Bview_previous_amp_3Bsid_69a8f9ff707b171f50046102e2d98e04", captured: "20060525184929", sha256: "2e439ec82dc530c274de7aa6d3f03535fca0eea6ed25bf866448c47eefbda6d1", wayback_url: "https://web.archive.org/web/20060525184929/http://www.toolkitzone.com/forums/viewtopic.php?t=7811&amp%3Bview=previous&amp%3Bsid=69a8f9ff707b171f50046102e2d98e04"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_7811_highlight_", captured: "20060428105557", sha256: "18f7e26c3c75f53bf6279f15d8195649633361fa66967d79ab48e6ebd458d9aa", wayback_url: "https://web.archive.org/web/20060428105557/http://www.toolkitzone.com/forums/viewtopic.php?t=7811&highlight="}
 links: []
 ---
 

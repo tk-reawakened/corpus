@@ -9,15 +9,15 @@ date_confidence: "exact"
 updated: null
 captured: ["20060222114140", "20060612052611", "20060612052611"]
 author: "ViperCat"
-repliers: []
-authors: ["ViperCat"]
-comments_present: 0
+repliers: ["Yammy", "Dominea"]
+authors: ["ViperCat", "Yammy", "Dominea"]
+comments_present: 2
 f_author: "ViperCat"
 f_date: "November 29, 2005, 10:57 am"
 f_description: "First episode of Vipercat's fictional piece about a guy named Long who grew up in a rough neighbourhood and was diagnosed as Bipolar. His life was taking a slow downward spiral over the years until one day he was offered a job..."
 f_section: "Fiction"
 f_title: "Long - Episode 1"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/library.php__mode_read_view_cadd_doc_162", captured: "20060222114140", sha256: "0e2c0b1d86471dc36a41710bed25113f54406b4d18176edd8878e01a53e06def", wayback_url: "https://web.archive.org/web/20060222114140/http://toolkitzone.com:80/library.php?mode=read&view=cadd&doc=162&PHPSESSID=9f8ee8dc0bfefed6b4b1a364ff9c110d"}
   - {path: "wayback/toolkitzone.com/library.php__mode_read_doc_162", captured: "20060612052611", sha256: "365c29e0eae94b6853b02125d7ce153b0839ce2131c1580085cda44222fa5dd5", wayback_url: "https://web.archive.org/web/20060612052611/http://toolkitzone.com/library.php?mode=read&doc=162"}
@@ -107,15 +107,18 @@ Long pulled the trigger, and the chip fell to the ground. The mayor's daughter s
 "'I' didn't choose anyone..'They' chose him for me.."
 "Who are 'They'?"
 "I don't know..."
-Yammy
-November 30, 2005, 6:19 pm
-It's nice, but everything happens too fast with little detail. You should have devoted a whole chapter just to being about Long. If you have 3 missions a chapter, it is like: Long killed someone, then got a call to tell him to kill more people. He did that. Then got another phonecall...
-Dominea
-December 6, 2005, 9:38 am
-I like it its faced paced nature however yuo do need some more inroduction and plausibility. Very little storyline is evolving throughout this writing. Liek Yammy stated He kills someone then Kills some oen then kills someone I didnt get much other thn that out of it. You are very discriptive on the action scenes, good job.
 First episode of Vipercat's fictional piece about a guy named Long who grew up in a rough neighbourhood and was diagnosed as Bipolar. His life was taking a slow downward spiral over the years until one day he was offered a job...
 Mar 10, '06
 Oct 25, '05
 May 2, '05
 Apr 25, '05
 Apr 15, '05
+
+### Yammy · 2005-11-30 18:19 · #c1
+
+It's nice, but everything happens too fast with little detail. You should have devoted a whole chapter just to being about Long. If you have 3 missions a chapter, it is like:
+Long killed someone, then got a call to tell him to kill more people. He did that. Then got another phonecall...
+
+### Dominea · 2005-12-06 09:38 · #c2
+
+I like it its faced paced nature however yuo do need some more inroduction and plausibility. Very little storyline is evolving throughout this writing. Liek Yammy stated He kills someone then Kills some oen then kills someone I didnt get much other thn that out of it. You are very discriptive on the action scenes, good job.

@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/cesque.mysticsoftware.net/archive.html", captured: "20041010141006", sha256: "2b350929a2272e003d7269d6eeb42ebba24db1d6faa3495c63cb4f8ed97cb2de", wayback_url: "https://web.archive.org/web/20041010141006/http://cesque.mysticsoftware.net/archive.html"}
 ---
@@ -54,7 +54,7 @@ Female model - done!
 Right! I have done character model for females - and it looks at least somehow femalish! I've thus updated character section with graphics of new female classes - Ranger, Valkyrie and Sorceress. I've also added Druid and new duergar / dwarvish class graphics.
 Cosmetic changes
 **Day 11, month 5, year 2004**
-I've changed the logo at the top and added my pic (forum avatar) at the bottom, also I changed background to make text more readable. I know the logo looks weird with these characters at sides, but it looked dull. ;) I made it mostly using flamingtext.com site or something. As for the game, I've decided to change the grass most people didn't like. Progress can be seen ... **[here](http://cesque.mysticsoftware.net/undone.gif)**
+I've changed the logo at the top and added my pic (forum avatar) at the bottom, also I changed background to make text more readable. I know the logo looks weird with these characters at sides, but it looked dull. ;) I made it mostly using flamingtext.com site or something. As for the game, I've decided to change the grass most people didn't like. Progress can be seen **[here](http://cesque.mysticsoftware.net/undone.gif)**...
 Characters section
 **Day 9, month 5, year 2004**
 New section added: Characters, now it only consists of list of playable races (or, better, "origin" of character) and pictures of the possible classes. Propably I'll add up information about certain classes one day.

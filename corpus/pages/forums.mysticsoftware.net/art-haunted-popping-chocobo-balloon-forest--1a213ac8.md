@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/haunted_popping_chocobo_balloon_forest"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Haunted Popping Chocobo Balloon Forest"
 original_url: "http://forums.mysticsoftware.net/art/haunted_popping_chocobo_balloon_forest"
 written: null
 date_confidence: "unknown"
@@ -12,19 +12,18 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/haunted_popping_chocobo_balloon_forest", captured: "20220518125156", sha256: "4e64b20ae29cf2cb8309c4e889ee86ceafa1e45cb28c015fd640e4fd45856744", wayback_url: "https://web.archive.org/web/20220518125156/http://forums.mysticsoftware.net/art/haunted_popping_chocobo_balloon_forest"}
 ---
 
-# - Menu ☰
+# Haunted Popping Chocobo Balloon Forest
 
-Haunted Popping Chocobo Balloon Forest
 [![](/i/standard/haunted_popping_chocobo_balloon_forest.png)](/art/haunted_popping_chocobo_balloon_forest?size=big)
-| [Big Version](/art/haunted_popping_chocobo_balloon_forest?size=big) [Download Hi-Res](/i/full/haunted_popping_chocobo_balloon_forest.png)
-Haunted Popping Chocobo Balloon Forest
+[Big Version](/art/haunted_popping_chocobo_balloon_forest?size=big) | [Download Hi-Res](/i/full/haunted_popping_chocobo_balloon_forest.png)
 Drawn **March 2nd, 2014**
-Hate it when that happens. Sebastos -- Will need significant amounts of glue.
+Hate it when that happens.
+Sebastos -- Will need significant amounts of glue.
 [url=https://art.by.virmir.com/art/haunted_popping_chocobo_balloon_forest][img]https://art.by.virmir.com/i/thumb/haunted_popping_chocobo_balloon_forest.png[/img][/url]
 <a href="https://art.by.virmir.com/art/haunted_popping_chocobo_balloon_forest" target="_blank"><img src="https://art.by.virmir.com/i/thumb/haunted_popping_chocobo_balloon_forest.png" border="0" title="Haunted Popping Chocobo Balloon Forest" /></a>
 [virart]haunted_popping_chocobo_balloon_forest.png[/virart]

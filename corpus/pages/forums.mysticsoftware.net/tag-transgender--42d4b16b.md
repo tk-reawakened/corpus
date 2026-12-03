@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/tag/transgender"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Tag: transgender"
 original_url: "http://forums.mysticsoftware.net/tag/transgender"
 written: null
 date_confidence: "unknown"
@@ -12,15 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/tag/transgender", captured: "20210922084213", sha256: "d9235d72e714e7a9aecc2cb943372a2e64cd80ae8a32f24707d7f6c0a7e18860", wayback_url: "https://web.archive.org/web/20210922084213/http://forums.mysticsoftware.net/tag/transgender"}
 ---
 
-# - Menu ☰
+# Tag: transgender
 
-Tag: transgender
-Page: 1 2 3
 [![](/i/thumb/eastern_dragoness_powers.png)](/art/eastern_dragoness_powers)
 [![](/i/thumb/sake.png)](/art/sake)
 [![](/i/thumb/super_pretty_magical_recruitment.png)](/art/super_pretty_magical_recruitment)
@@ -53,4 +51,3 @@ Page: 1 2 3
 [![](/i/thumb/product_review,_page_66.png)](/art/product_review%2C_page_66)
 [![](/i/thumb/product_review,_page_56.png)](/art/product_review%2C_page_56)
 [![](/i/thumb/product_review,_page_36.png)](/art/product_review%2C_page_36)
-Page: 1 2 3

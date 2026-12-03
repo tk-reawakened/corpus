@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=23750"
 written: "2005-09-23T15:19:00"
 last_post: "2005-09-26T15:37:00"
 date_confidence: "exact"
-captured: ["20051031010051", "20051231091023"]
+captured: ["20051030232424", "20051031010051", "20051231091023"]
 author: "UltimaWizard"
 repliers: ["PickleboyII", "Mr.Troublesome", "Noob From The Grave"]
 authors: ["UltimaWizard", "PickleboyII", "Mr.Troublesome", "Noob From The Grave"]
@@ -20,12 +20,13 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "utf-8"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_259745_amp_3Bsid_db913eef9d18c2bc96cb8f23b7f13b6e", captured: "20051231091023", sha256: "8d651691f868580ccdf050623a4e0c423033a6b4752cac4490ac8a8c22eb23be", wayback_url: "https://web.archive.org/web/20051231091023/http://www.toolkitzone.com/forums/viewtopic.php?p=259745&amp%3Bsid=db913eef9d18c2bc96cb8f23b7f13b6e"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_260332_amp_3Bsid_1c851afe37ccbb9fb1374d4ef5cd908a", captured: "20051031010051", sha256: "de856561bfed4cd8c14f4916f42521b73a079359cc2eb100371bcf16dcbc93dc", wayback_url: "https://web.archive.org/web/20051031010051/http://www.toolkitzone.com/forums/viewtopic.php?p=260332&amp%3Bsid=1c851afe37ccbb9fb1374d4ef5cd908a"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_23750_amp_3Bsid_1c851afe37ccbb9fb1374d4ef5cd908a", captured: "20051030232424", sha256: "92a1426775ccecade6db53b173070949bd41fc5f2ae02338ca6a319d01782b5a", wayback_url: "https://web.archive.org/web/20051030232424/http://www.toolkitzone.com/forums/viewtopic.php?t=23750&amp%3Bsid=1c851afe37ccbb9fb1374d4ef5cd908a"}
 links:
   - {url: "http://www.toolkitzone.com/games.php?game=1097", status: "captured", local: "wayback/toolkitzone.com/games.php__game_1097"}
   - {url: "http://www.toolkitzone.com/games.php?image=4524", status: "captured", local: "wayback/toolkitzone.com/games.php__image_4524"}

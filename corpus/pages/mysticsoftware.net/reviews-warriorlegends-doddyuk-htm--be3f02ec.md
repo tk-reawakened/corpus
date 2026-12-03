@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/reviews/warriorlegends_doddyuk.htm", captured: "20021108205034", sha256: "870671f33c6edd28de3b8d2339d2949865a9b92563813275f67c748813fc0bb6", wayback_url: "https://web.archive.org/web/20021108205034/http://www.mysticsoftware.net/reviews/warriorlegends_doddyuk.htm"}
 ---
@@ -32,6 +32,7 @@ source_captures:
 ![](../images/top-ne.gif)
 ![](../images/top-w.gif)
 Plug-ins
+- Savage
 ![](../images/top-e.gif)
 ![](../images/top-sw.gif)
 ![](../images/top-s.gif)
@@ -41,11 +42,13 @@ Plug-ins
 ![](../images/top-ne.gif)
 ![](../images/top-w.gif)
 **Warrior Legends**
-Reviewer: DoddyUK Game Author: EB Productions
+Reviewer: DoddyUK
+Game Author: EB Productions
 **What's it about?**
 You play as either James Wilson or Taria Lloyd in a quest to recover the Koshi crystal in an attempt to stop the gate of time from being re-opened and all hell breaking loose.
 **Is the plot any good?**
-Hmm... I don't quite know what to say. The plot is fairly good, although it does fall into the steriotypical "Character has strange dream and goes on a quest to save the Universe" genre of RPG. There are fairly good subplots, and there are moments that put a smile on your face, but I have to say that for the most part the plot seems like deja vouz to me. Also, where else have we heard of the Vermillion Dragon, the Zelda crystal and Karakiko Village? I thought so. Plus, to quote a TKZ review, "since when can kids smell danger?" Storylines: 3/5
+Hmm... I don't quite know what to say. The plot is fairly good, although it does fall into the steriotypical "Character has strange dream and goes on a quest to save the Universe" genre of RPG. There are fairly good subplots, and there are moments that put a smile on your face, but I have to say that for the most part the plot seems like deja vouz to me. Also, where else have we heard of the Vermillion Dragon, the Zelda crystal and Karakiko Village? I thought so. Plus, to quote a TKZ review, "since when can kids smell danger?"
+Storylines: 3/5
 **Does it look good?**
 This is pretty much the opposite from FaE. Most of the scenery tiles are very good, but the character graphics have been ripped from RPGMaker 95. However, saying this, what it lacks in good character graphics it makes up with enemy graphics. No enemy battle animations though...
 The internal menu is used for the character stats, but the quest status menu and map look extremely good. Overall, a fairly good effort by EB.

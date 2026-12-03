@@ -2,7 +2,7 @@
 kind: page
 id: "crystalproductions.mysticsoftware.net/crystalproductions.mysticsoftware.net/games_html/o_1_games.htm"
 site: "crystalproductions.mysticsoftware.net"
-title: "Games"
+title: "Lance"
 original_url: "http://crystalproductions.mysticsoftware.net/games_html/o_1_games.htm"
 written: null
 date_confidence: "unknown"
@@ -13,14 +13,13 @@ repliers: []
 authors: ["Lance"]
 comments_present: 0
 f_author: "Lance"
-f_rating: "N/A"
 f_title: "Oasis"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/crystalproductions.mysticsoftware.net/games_html/o_1_games.htm", captured: "20040103183359", sha256: "849e7df2648d917f092a2ca7f866d663bb476496c51329d10579448d7382a98c", wayback_url: "https://web.archive.org/web/20040103183359/http://crystalproductions.mysticsoftware.net/games_html/o_1_games.htm"}
 ---
 
-# Games
+# Lance
 
 [Oasis](http://msgames.rackhost.net/games/oasis.zip)
 Lance

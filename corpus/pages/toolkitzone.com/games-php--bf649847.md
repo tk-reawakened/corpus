@@ -16,8 +16,7 @@ f_description: "Game that takes place in the 21st century, in a world of gangste
 f_led_by: "Bad Kids"
 f_rating: "8 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_4556", captured: "20060622005230", sha256: "739ef113331f124415fb821cf28ca617560d8bce7f047e8e4bb5571461789473", wayback_url: "https://web.archive.org/web/20060622005230/http://www.toolkitzone.com/games.php?image=4556"}
 ---

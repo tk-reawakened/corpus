@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 f_category: "Text"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/codebible.toolkitzone.com/index.php__title_Category_3AText", captured: "20100621051310", sha256: "367a94938be673f551ea4b580dea88e278ad47a8958f8982d1bfd7a9d7d18c2e", wayback_url: "https://web.archive.org/web/20100621051310/http://codebible.toolkitzone.com/index.php?title=Category%3AText"}
 ---
@@ -22,4 +22,4 @@ source_captures:
 
 This category deals with functions that allow you to output text or format the outputted text (e.g. Bold text). For information on how to manipulate the text, see the Data and Variables category.
 Articles in category "Text"
-Retrieved from " " <http://codebible.toolkitzone.com/index.php?title=Category:Text>
+Retrieved from " <http://codebible.toolkitzone.com/index.php?title=Category:Text>"

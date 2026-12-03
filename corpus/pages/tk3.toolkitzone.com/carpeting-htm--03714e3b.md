@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/tk3.toolkitzone.com/carpeting.htm", captured: "20191030003300", sha256: "e056d013eda1568687f1a05807f120b4aa434f45bd8e6923cd8d9274fde7d8c3", wayback_url: "https://web.archive.org/web/20191030003300/http://tk3.toolkitzone.com/carpeting.htm"}
 ---
@@ -20,7 +20,7 @@ source_captures:
 # Carpeting for Your Home
 
 ToolKitZone
-If you feel like your home needs a new look, replacing worn carpeting can make a dramatic improvement. New carpeting creates the foundation for your decor and furniture. It makes a style statement to all your guests. Before choosing carpet, think beyond color and pattern. Although it is important to choose an appealing design, there are you should consider. [other key factors](http://www.esfs.org/carpet-installation)
+If you feel like your home needs a new look, replacing worn carpeting can make a dramatic improvement. New carpeting creates the foundation for your decor and furniture. It makes a style statement to all your guests. Before choosing carpet, think beyond color and pattern. Although it is important to choose an appealing design, there are [other key factors](http://www.esfs.org/carpet-installation) you should consider.
 Find Carpet Pros
 Consider the Purpose
 Think about the most practical choice to fit your individual situation. If any rooms you plan to carpet are used in heavy traffic lanes or in children's play areas, it's important to choose a durable product. Look at the tag on the underside of the carpet to find the type of material, how it was made, warranty, stain resistance, and the brand name. When it is time to pick out a color and pattern, avoid light-colored carpeting as medium and darker colors tend to hide stains. On the other hand, if rooms are small lighter colors create the illusion of more space.

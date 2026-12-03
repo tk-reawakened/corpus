@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12318"
 written: "2004-12-08T13:28:00"
 last_post: "2004-12-09T13:50:00"
 date_confidence: "exact"
-captured: ["20050116235312"]
+captured: ["20050116235312", "20050125194744"]
 author: "Unelemented"
 repliers: ["Levi"]
 authors: ["Unelemented", "Levi"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_136963_amp_", captured: "20050116235312", sha256: "4bd6f6caff38782c6b2fe9543174de36d37279a202daaa78433f18d6664d6cc6", wayback_url: "https://web.archive.org/web/20050116235312/http://www.toolkitzone.com/forums/viewtopic.php?p=136963&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12318_amp_", captured: "20050125194744", sha256: "93d5f4289b01a58d4df8ddf5592506207abf81a55599de38c880f75651539b97", wayback_url: "https://web.archive.org/web/20050125194744/http://www.toolkitzone.com/forums/viewtopic.php?t=12318&amp="}
 links: []
 ---
 
@@ -781,6 +782,7 @@ Also you never ended you while loop. I'll post the edited code. Or at least some
 **Code:**
 
 ```
+
 { * I don't see a use for this bracket but I also don't see all of the code before this post
 
 #fontsize(25)

@@ -16,8 +16,7 @@ f_description: "Set in the near future, two young brothers team up to be mercena
 f_led_by: "doomedbluedragon"
 f_rating: "2 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__game_1577", captured: "20060210091943", sha256: "b15641bc26a65b6a36b7dce28a53db7fb8df1fbfdcc4d5c3b875dfeb7a23187b", wayback_url: "https://web.archive.org/web/20060210091943/http://www.toolkitzone.com:80/games.php?game=1577&PHPSESSID=1f724a9e51cac5d156e0681f10a5493e"}
 ---

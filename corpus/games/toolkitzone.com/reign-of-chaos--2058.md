@@ -16,8 +16,7 @@ f_description: "When a powerful race from the future creates a world, there is b
 f_led_by: "Internet? whats that?"
 f_rating: "4 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__mode_about_game_2058", captured: "20060612021130", sha256: "b41694a928f35941a65f8df975b54f00547978fb4cb6b194799874352303d376", wayback_url: "https://web.archive.org/web/20060612021130/http://toolkitzone.com/games.php?mode=about&game=2058"}
   - {path: "wayback/toolkitzone.com/games.php__mode_about_game_2058-ce94e7", captured: "20060612021130", sha256: "b41694a928f35941a65f8df975b54f00547978fb4cb6b194799874352303d376", wayback_url: "https://web.archive.org/web/20060612021130/http://www.toolkitzone.com/games.php?mode=about&game=2058"}
@@ -50,13 +49,35 @@ When a powerful race from the future creates a world, there is bound to be conse
 **Reign Of Chaos**
 **Character Features**
 Last Updated: June 8 2006, 1:58 pm
-Ideas for this derived from the MMORPG Guild Wars Every player will be a human. you will have 3 basic classes to choose from. Warrior, Mage, and Ranger. in your class there will be various sub-classes you can choose from for added power. Warrior- Melee combat - high range defence, low magic defence Subclass: berzerker - fast attack speed, lower melee defence Subclass: Footman - average attack speed, normal defence Subclass: knight - slower attack speed, high defence Mage- magic attacks - powerful vs. warrior, low defence against melee and range Subclass: Summoner - Bring other creatures into the fight with you Subclass: Necromancer- curse spells to harm your opponent over time Subclass: Elemental- spells of the elements, fire, water, air, and earth. Ranger- long range attack, low melee defence Subclass: Trapper- hurt enemies turns later from deadly traps Subclass: Sniper- get the first shot in a battle with added damage, but take more damage next turn Subclass: Archmage- Light arrows aflame for extra damage, or small spells for multiple quick shots and added power. downside: very low defence
+Ideas for this derived from the MMORPG Guild Wars
+Every player will be a human. you will have 3 basic classes to choose from. Warrior, Mage, and Ranger. in your class there will be various sub-classes you can choose from for added power.
+Warrior- Melee combat - high range defence, low magic defence
+Subclass: berzerker - fast attack speed, lower melee defence
+Subclass: Footman - average attack speed, normal defence
+Subclass: knight - slower attack speed, high defence
+Mage- magic attacks - powerful vs. warrior, low defence against melee and range
+Subclass: Summoner - Bring other creatures into the fight with you
+Subclass: Necromancer- curse spells to harm your opponent over time
+Subclass: Elemental- spells of the elements, fire, water, air, and earth.
+Ranger- long range attack, low melee defence
+Subclass: Trapper- hurt enemies turns later from deadly traps
+Subclass: Sniper- get the first shot in a battle with added damage, but take more damage next turn
+Subclass: Archmage- Light arrows aflame for extra damage, or small spells for multiple quick shots and added power. downside: very low defence
 **Boards and Battle System**
 Last Updated: June 8 2006, 2:03 pm
-Boards will be huge, meaning 2000+ pixels square. In version 1: boards will most likely be made using the default tiles, or tiles downloaded from the TKZ resources. In version 2: nothing will be tiles. all boards will be hand drawn into the game. All party members will be visible on the boards following the player loosely Battle system: on the board, enemies will be as items walking around. they will move around, and if they see the player, then they will follow them. if the enemy catches the player or a party member, then the battle will start on another board. battle system will be ATB, maybe even real time zelda like battle system if ddl can program one.
+Boards will be huge, meaning 2000+ pixels square.
+In version 1: boards will most likely be made using the default tiles, or tiles downloaded from the TKZ resources.
+In version 2: nothing will be tiles. all boards will be hand drawn into the game.
+All party members will be visible on the boards following the player loosely
+Battle system:
+on the board, enemies will be as items walking around. they will move around, and if they see the player, then they will follow them. if the enemy catches the player or a party member, then the battle will start on another board.
+battle system will be ATB, maybe even real time zelda like battle system if ddl can program one.
 **Menu System**
 Last Updated: June 8 2006, 2:09 pm
-The menu system will not be like the conventional RPG. the menus will be drawn to the screen via canvases, and a simple keypress will activate the buttons as clickable. meaning: menus are visible at all times as a bar down the left side of the screen. i pick up a sword and want to equip it. a keypress activates th buttons on the bar, making them clickable. i click the inventory/equip one and equip my item. i close the menu, another keypress deactivates the buttons, and im on my way again. the keypress will most likely set the buttons overtop of the previous graphics, and start the menu system, making the player unable to move. the canvases on the screen would be there to illistrate the system, but would not do anything until the activation keypress. a help key will be set, so there are not tons of questions about how to open the menu.
+The menu system will not be like the conventional RPG. the menus will be drawn to the screen via canvases, and a simple keypress will activate the buttons as clickable.
+meaning:
+menus are visible at all times as a bar down the left side of the screen. i pick up a sword and want to equip it. a keypress activates th buttons on the bar, making them clickable. i click the inventory/equip one and equip my item. i close the menu, another keypress deactivates the buttons, and im on my way again.
+the keypress will most likely set the buttons overtop of the previous graphics, and start the menu system, making the player unable to move. the canvases on the screen would be there to illistrate the system, but would not do anything until the activation keypress. a help key will be set, so there are not tons of questions about how to open the menu.
 **Music for the game**
 Last Updated: June 8 2006, 3:29 pm
 All music will be custom created using various programs. im going to TRY to make something to match the settings of the game... oh yay... i get to learn how to compose...
@@ -65,4 +86,60 @@ Last Updated: June 8 2006, 3:36 pm
 There will be a huge amount of npc's and cutscenes in this game. another reason to wait for tk3.0.7, as we will need vectors and the pathing for npc's due to the fact there will be one specific board in the beginning with a ARMY of enemies marching. im talking 50+ npc's on one board. i will attempt to program cutscenes, and record them into AVI files if the playavi() command is fixed. that way it wont rape your RAM, or slow the game down a ton
 **the actual coding**
 Last Updated: June 9 2006, 12:24 am
-IF you read the rest of the about page, then you know that the systems in this game are going to be HELL to code. the game will use custom variables, thankfully, for only one character. you. the custom coded components are as follows: item system menu system skill system level system map system exploration system battle system enemy attack system - see the board features above for what this is custom skills system, with abilities to use anywhere, examples are placing traps on the map for enemies to fall into class system "information box" the mwin basically, that never goes away and much more that we do not wish to reveal
+IF you read the rest of the about page, then you know that the systems in this game are going to be HELL to code. the game will use custom variables, thankfully, for only one character. you. the custom coded components are as follows:
+item system
+menu system
+skill system
+level system
+map system
+exploration system
+battle system
+enemy attack system - see the board features above for what this is
+custom skills system, with abilities to use anywhere, examples are placing traps on the map for enemies to fall into
+class system
+"information box" the mwin basically, that never goes away
+and much more that we do not wish to reveal
+
+## Pages
+
+**Pages** (1)
+June 9 2006, 10:04 pm
+the message window code and images for those who need one...
+
+## News
+
+**News Items** (5)
+June 10 2006, 6:12 pm
+i did a little looking around on other sites and found an artist to help with the graphics. ddl contacted him, and he is helping us. look for him around the community, he has not yet registered, but should soon.
+Edit: mixxedstuff is ou...
+June 10 2006, 2:56 pm
+2 new programs finished in the last hour... the custom stats, and the class choosing systems. only basic class at the moment, not subclass, which will be later in the game. note: they are "finished" and tested, but yet to be implemented...
+June 9 2006, 7:25 pm
+is programmed. it is finito. finished. done. over with. ill post a pic of it. all words are clickable for the effect they cause. some pretty nifty music too, courtesy of the resource section....
+June 9 2006, 12:59 am
+the game is, at the moment, in concept. the whole game will be until tk3.0.7. until then i will program systems for the game, but the storyline will not be included until waaaaay later, as im going to wait for vectors and custom drawn boards first. <...
+June 8 2006, 2:19 pm
+The game will be very slow in the making... Internet? whats that? just started using the tk, so i have to teach him... XAVIER: we are using 2 pc's in my house that are on a server CONNECTED BY ROUTER thats why we share an ip. i would rather not post ...
+
+## Media
+
+Found a media item for this game? Then click [here](games.php?mode=media&view=report&game=2058) and tell us about it!
+
+## Images
+
+[![Menu coming together](games/phpThumb.php?src=../mygames/images/2058/6525.PNG&w=110)](games.php?image=6525)
+[![finished start menu](games/phpThumb.php?src=../mygames/images/2058/6515.PNG&w=110)](games.php?image=6515)
+June 10, 2006
+June 9, 2006
+[![the message window](games/phpThumb.php?src=../mygames/images/2058/6519.PNG&w=110)](games.php?image=6519)
+[![Menu Concept](games/phpThumb.php?src=../mygames/images/2058/6505.PNG&w=110)](games.php?image=6505)
+
+## Overview
+
+Edit: mixxedstuff is ou... **[ [more](games.php?news=3406)]**
+the message window code and images for those who need one
+
+## mode=images, view=0
+
+**In-Game Gallery** (2)
+[![Cave Tiles WIP](games/phpThumb.php?src=../mygames/images/2058/6689.PNG&w=175)](games.php?image=6689)

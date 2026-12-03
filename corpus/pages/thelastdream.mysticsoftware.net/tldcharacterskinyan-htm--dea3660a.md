@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 f_name: "Kinyan"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/thelastdream.mysticsoftware.net/tldcharacterskinyan.htm", captured: "20020813214718", sha256: "a98607f37ec88752e78d752b3fecfc64a8344ae81c218b852015c3e5aa363586", wayback_url: "https://web.archive.org/web/20020813214718/http://thelastdream.mysticsoftware.net/tldcharacterskinyan.htm"}
 ---

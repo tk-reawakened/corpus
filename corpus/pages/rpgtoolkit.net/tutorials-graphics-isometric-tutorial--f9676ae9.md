@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/tutorials/graphics/isometric-tutorial/index", captured: "20110930081351", sha256: "09ad385d7da342bdfc97904d44c9aaa44b97172fd66b875ade5fedf8c8295c6d", wayback_url: "https://web.archive.org/web/20110930081351/http://rpgtoolkit.net/tutorials/graphics/isometric-tutorial/"}
 ---
@@ -22,9 +22,9 @@ source_captures:
 [![7LegionArmy](thumb/80/community/images/avatars/upload/93368767548cd40ed86916.png)](member/7legionarmy/)
 Published
 **March 28th, 2007**
-Read times **1,059**
-Written by 7LegionArmy
+Read **1,059** times
 Isometric Tutorial
+Written by 7LegionArmy
 **7LegionArmy's step-by-step tutorial on isometric board design using MS Paint, a technique made popular through his game The Lost Epic.**
 This is the first in a series of isometric tutorials for the board design of the Lost Epic, using MS Paint. In this tutorial we will make the basic house.
 ![](vault/images/33_1.PNG)
@@ -34,7 +34,7 @@ This is the first in a series of isometric tutorials for the board design of the
 ![](vault/images/33_3.PNG)
 3. Lets make the roof. Find the center of the southeast wall and make a line. The longer the line the greater the angle or pitch of the roof will be.
 ![](vault/images/33_4.PNG)
-4. The door doesnât have to have a circular top since it can be any design you chose. Make a oval, with the circular tool. Then use the far end points to make lines that drop to the base line.
+4. The door doesn’t have to have a circular top since it can be any design you chose. Make a oval, with the circular tool. Then use the far end points to make lines that drop to the base line.
 ![](vault/images/33_5.PNG)
 5. Lets add the illusion of depth. Use the southwest and east baselines as a guide then push the door inward.
 ![](vault/images/33_6.PNG)
@@ -50,11 +50,11 @@ This is the first in a series of isometric tutorials for the board design of the
 ![](vault/images/33_11.PNG)
 11. Now adding the framing.
 ![](vault/images/33_12.PNG)
-12. Add base colors and decide where the light source is. To allow the illusion of depth and shading, choose a range ofÂ several colors. Here I have choosen a range of browns, darkest to light.
+12. Add base colors and decide where the light source is. To allow the illusion of depth and shading, choose a range of several colors. Here I have choosen a range of browns, darkest to light.
 ![](vault/images/33_13.PNG)
-13. After setting the base colors make the boards. It doesnât have to be vertical they can also be horizontal if you choose.
+13. After setting the base colors make the boards. It doesn’t have to be vertical they can also be horizontal if you choose.
 ![](vault/images/33_14.PNG)
-14. Then to add the effect that they are boards add horizontal lines and nails. The roofÂ is simple use the line tool to make it look like bricks.
+14. Then to add the effect that they are boards add horizontal lines and nails. The roof is simple use the line tool to make it look like bricks.
 ![](vault/images/33_15.PNG)
 15. The finished piece. Using a lighter color then the base color of the roof. Chose random roof tiles to color in.
 Next tutorial...House Interior

@@ -9,10 +9,10 @@ date_confidence: "unknown"
 updated: null
 captured: ["20070302062119"]
 author: null
-repliers: []
-authors: []
-comments_present: 0
-converter_version: "1"
+repliers: ["Lightblade", "Tarco"]
+authors: ["Lightblade", "Tarco"]
+comments_present: 2
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__page_725", captured: "20070302062119", sha256: "91ee0bd42c2f634b2f3461a2105928e7007fa96a3fbf5daf57a440bb8d56cb11", wayback_url: "https://web.archive.org/web/20070302062119/http://www.toolkitzone.com/games.php?page=725"}
 ---
@@ -20,8 +20,8 @@ source_captures:
 # Absalon De'Adluss
 
 Browse
-Posted on by (20 views, 2 ) Main Character Profiles
-**Saturday 1.44am, October 29th 2005** **[7LegionArmy](community.php?user=7614)**comments
+Main Character Profiles
+Posted on **Saturday 1.44am, October 29th 2005** by **[7LegionArmy](community.php?user=7614)** (20 views, 2 comments)
 Background information on main characters.
 ![](http://www.toolkitzone.com/mygames/images/1601/4823.PNG)
 **Absalon De'Adluss**
@@ -59,8 +59,16 @@ Class: Summoner
 **Artimus Lea**
 Artimus was born in 1364 to Galileo and Geena Lea. In 1372 Artimus was sent to Monte Fiaso University in Rheins. Three years later Artimus Father was burned at the stake for Herasy, his mother became a total reclouse. Artimus now works as personal advisor to Duke Leo of Melbourne.
 Class" Astrologer
-Is it like a twist of our own worlds middleage? I mean Joan of Ar'c and stuff =P Looks great!!
-Looking good, I just wanted to say its Imperial not Emperial... I was wondering what you meant by you finished Melbourne, you probaly have it in your notes or something... I'm sorry to lazzy to look... It's just that I come from a city called Melbourne and all, and I was just wondering if there was a connection, promising work...
 Keyword(s)
 All Games |- Profiles |- In-Depth |- News |- Images |- Files Have Your Say Media Jobs |- Adverts |- Resumes
 Game Menu
+All about the game.
+More detailed info.
+
+### Lightblade · 2005-11-19 12:26 · #c1
+
+Is it like a twist of our own worlds middleage? I mean Joan of Ar'c and stuff =P Looks great!!
+
+### Tarco · 2005-11-21 13:37 · #c2
+
+Looking good, I just wanted to say its Imperial not Emperial... I was wondering what you meant by you finished Melbourne, you probaly have it in your notes or something... I'm sorry to lazzy to look... It's just that I come from a city called Melbourne and all, and I was just wondering if there was a connection, promising work...

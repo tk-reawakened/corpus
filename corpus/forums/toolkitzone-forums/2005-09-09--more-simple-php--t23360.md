@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=23360"
 written: "2005-09-09T19:16:00"
 last_post: "2005-09-11T01:07:00"
 date_confidence: "exact"
-captured: ["20051031005602"]
+captured: ["20051031005602", "20051031071315"]
 author: "lavarock09"
 repliers: ["Caliber Mengsk", "zyrshnikashnu", "matt72186"]
 authors: ["lavarock09", "Caliber Mengsk", "zyrshnikashnu", "matt72186"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_255758_amp_3Bsid_9cb115aff7d3b8ba5814f106b2283f26", captured: "20051031005602", sha256: "fee0b3cf7445a8db1fc25b713ff3373b1eb62bf7e0bbc76b3d3472f871f02e89", wayback_url: "https://web.archive.org/web/20051031005602/http://www.toolkitzone.com/forums/viewtopic.php?p=255758&amp%3Bsid=9cb115aff7d3b8ba5814f106b2283f26"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_23360_amp_3Bsid_9cb115aff7d3b8ba5814f106b2283f26", captured: "20051031071315", sha256: "ed931d95f3f9535e04853a64d2601cef5392c9bd74bf6277847469bf1a18b55c", wayback_url: "https://web.archive.org/web/20051031071315/http://www.toolkitzone.com/forums/viewtopic.php?t=23360&amp%3Bsid=9cb115aff7d3b8ba5814f106b2283f26"}
 links:
   - {url: "http://www.m3xvv.co.uk/PHP%20Tutorial/index2.php", status: "external", local: null}
   - {url: "http://yoursite.com/mypage.php?month=January", status: "external", local: null}
@@ -149,6 +150,7 @@ action2.php
 **Code:**
 
 ```
+
 Your star sign is...<?
 
 if ($_POST['day' && 'month'] == '1' && 'January') {
@@ -200,6 +202,7 @@ Keep it simple... If you are going to do every day in one month in a row. Also, 
 **Code:**
 
 ```
+
 //I don't know the eaxct days, so I am going to guess here.
 
 if ($_POST['month'] == 'January') {
@@ -224,6 +227,7 @@ Example:
 **Code:**
 
 ```
+
 <?
 
 unset($daylist);
@@ -255,6 +259,7 @@ So, all of the code I ammended to would be like this to get the same thing you w
 **Code:**
 
 ```
+
 <form action="action2.php" method="post">
 
 <p>Your Date Of Birth:<br>
@@ -329,6 +334,9 @@ That should just about do it.
 > **Code:**
 >
 > ```
+>
+>
+>
 > <form action="action2.php" method="post">
 >
 >
@@ -430,6 +438,7 @@ using this though would still give february 31 days in the dropdown list which i
 **Code:**
 
 ```
+
 Your starsign is<?
 
 if ($_POST['month'] == 'February') {
@@ -452,6 +461,7 @@ Or... you could not have the days, and send it to the page after the select the 
 **Code:**
 
 ```
+
 <select name='month' onChange='window.location.href=month.value;'>
 ```
 
@@ -460,6 +470,7 @@ That "should" send you to the same page... then you can just do if/ifelse statem
 **Code:**
 
 ```
+
 $month = $_GET['month'];
 
 If($month = "January")

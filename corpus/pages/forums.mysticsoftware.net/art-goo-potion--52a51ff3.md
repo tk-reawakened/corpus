@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/goo_potion"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Goo Potion"
 original_url: "http://forums.mysticsoftware.net/art/goo_potion"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/goo_potion", captured: "20210922092022", sha256: "ff0e63f87985c9447413da1ed82d9c29ce8fd4720ddb902e15170b457d8dff96", wayback_url: "https://web.archive.org/web/20210922092022/http://forums.mysticsoftware.net/art/goo_potion"}
 ---
 
-# - Menu ☰
+# Goo Potion
 
-Goo Potion
 [![](/i/standard/goo_potion.png)](/art/goo_potion?size=big)
-| [Big Version](/art/goo_potion?size=big) [Download Hi-Res](/i/full/goo_potion.png)
-Goo Potion
+[Big Version](/art/goo_potion?size=big) | [Download Hi-Res](/i/full/goo_potion.png)
 Drawn **July 3rd, 2020**
 Turns out the ingredients in Pony World are slightly different.
 [url=https://art.by.virmir.com/art/goo_potion][img]https://art.by.virmir.com/i/thumb/goo_potion.png[/img][/url]

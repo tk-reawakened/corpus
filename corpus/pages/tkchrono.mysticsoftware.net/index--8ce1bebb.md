@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/tkchrono.mysticsoftware.net/index", captured: "20041010121049", sha256: "ec3fb3590ca36e66e66c263c2738fb4c267e931346a05d1fdf5c25e3c983244a", wayback_url: "https://web.archive.org/web/20041010121049/http://tkchrono.mysticsoftware.net/"}
   - {path: "wayback/mysticsoftware.net/tkchrono.mysticsoftware.net/index-693f74", captured: "20041010121049", sha256: "ec3fb3590ca36e66e66c263c2738fb4c267e931346a05d1fdf5c25e3c983244a", wayback_url: "https://web.archive.org/web/20041010121049/http://tkchrono.mysticsoftware.net/"}

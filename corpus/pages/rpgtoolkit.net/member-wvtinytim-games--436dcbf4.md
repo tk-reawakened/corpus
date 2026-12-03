@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/member/wvtinytim/games/index", captured: "20150301224903", sha256: "12a9efbde205b5f2db4fca4ad1a4e43cd53057386b22a514dcc5ca209905724e", wayback_url: "https://web.archive.org/web/20150301224903/http://rpgtoolkit.net/member/wvtinytim/games/"}
 ---
@@ -21,5 +21,5 @@ source_captures:
 
 there are no other members currently online
 [![WVTinyTim](thumb/80/community/images/avatars/upload/14730057764bb4a8cd237d5.jpg)](member/wvtinytim/)
-2010 WVTinyTim
+WVTinyTim
 no major achievements

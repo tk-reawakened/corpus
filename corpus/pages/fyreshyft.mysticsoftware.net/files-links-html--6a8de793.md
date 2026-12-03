@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 f_links: "---"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/fyreshyft.mysticsoftware.net/files/links.html", captured: "20050326112820", sha256: "0f30c065739879e16fae4eb8c49d6ef5b3b8d34437c848cdefa5bb4bffd7a12c", wayback_url: "https://web.archive.org/web/20050326112820/http://fyreshyft.mysticsoftware.net/files/links.html"}
 ---
@@ -29,6 +29,6 @@ Check this site out... loads of useful PC utilities here. :)
 Surf smart: Mozilla Firefox.
 [
 Use the form below to send comments to me.
-Your Name: Your E-Mail: Comment(s):
+Comment(s):
 Tis a bit broken for now... :(
 **or**

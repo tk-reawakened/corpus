@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/darkage.mysticsoftware.net/corrupted.htm", captured: "20020908015014", sha256: "8d3746e0af5b18cf33220d7f4acfcc885260b67c737dbff98889f92d7fd166ef", wayback_url: "https://web.archive.org/web/20020908015014/http://darkage.mysticsoftware.net/corrupted.htm"}
 ---

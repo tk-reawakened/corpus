@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/markofdragon.mysticsoftware.net/navi.htm", captured: "20030411065617", sha256: "aed7342c924b37f097812bd5350d957c69462cdfb1c498f45995c4ae446ab404", wayback_url: "https://web.archive.org/web/20030411065617/http://markofdragon.mysticsoftware.net/navi.htm"}
 ---

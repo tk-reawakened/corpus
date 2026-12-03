@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=20685"
 written: "2005-06-25T13:48:00"
 last_post: "2005-07-06T09:09:00"
 date_confidence: "exact"
-captured: ["20051031002734"]
+captured: ["20051031002734", "20051031065400"]
 author: "Dark_Mars_Software"
 repliers: ["~Shadow~", "Colin", "Talyn"]
 authors: ["Dark_Mars_Software", "~Shadow~", "Colin", "Talyn"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_228414_amp_3Bsid_7a756daddd94b481c1a0ae68fde4b02a", captured: "20051031002734", sha256: "b3680ac681604a97ac595f7e5f2de456f162f31900db7f711f122e9b29885b9f", wayback_url: "https://web.archive.org/web/20051031002734/http://www.toolkitzone.com/forums/viewtopic.php?p=228414&amp%3Bsid=7a756daddd94b481c1a0ae68fde4b02a"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_20685_amp_3Bsid_7a756daddd94b481c1a0ae68fde4b02a", captured: "20051031065400", sha256: "e80ef69c96d5e627f5233472fa63cd745b352469b9a7a59570ef03bc8ff7b137", wayback_url: "https://web.archive.org/web/20051031065400/http://www.toolkitzone.com/forums/viewtopic.php?t=20685&amp%3Bsid=7a756daddd94b481c1a0ae68fde4b02a"}
 links:
   - {url: "http://mbecerra.sifen7.com/toolkiterror.png", status: "external", local: null}
   - {url: "http://tk3.toolkitzone.com/help/?page=23#faq_5.2", status: "captured", local: "wayback/toolkitzone.com/tk3.toolkitzone.com/help__page_23"}

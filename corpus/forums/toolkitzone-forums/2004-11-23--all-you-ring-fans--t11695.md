@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11695"
 written: "2004-11-23T21:03:00"
 last_post: "2004-11-28T05:03:00"
 date_confidence: "exact"
-captured: ["20050112162023"]
+captured: ["20050112162023", "20050123145316"]
 author: "Xavier"
 repliers: ["Slasher", "Moonews"]
 authors: ["Xavier", "Slasher", "Moonews"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_131106_amp_", captured: "20050112162023", sha256: "7c965ce7626f06375fdf4002dab9c29fdefecd199fb16fdd2f11ce39ca119c2f", wayback_url: "https://web.archive.org/web/20050112162023/http://www.toolkitzone.com/forums/viewtopic.php?p=131106&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11695_amp_", captured: "20050123145316", sha256: "a29fde50d4912c4621e0367cad4fd8a20b0e10ab3597743ebdd950b9606a799c", wayback_url: "https://web.archive.org/web/20050123145316/http://www.toolkitzone.com/forums/viewtopic.php?t=11695&amp="}
 links:
   - {url: "http://www.play.com/play247.asp?page=title&r=R2&title=186346", status: "external", local: null}
 ---

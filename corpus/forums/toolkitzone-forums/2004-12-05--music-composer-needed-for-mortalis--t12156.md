@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12156"
 written: "2004-12-05T06:23:00"
 last_post: "2004-12-06T12:52:00"
 date_confidence: "exact"
-captured: ["20050115140743"]
+captured: ["20050115140743", "20050125050357"]
 author: "Serge"
 repliers: ["Gnarf", "Bad Kids", "Devastation", "moonwolf12", "RDemusX"]
 authors: ["Serge", "Gnarf", "Bad Kids", "Devastation", "moonwolf12", "RDemusX"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_135511_amp_", captured: "20050115140743", sha256: "a7ce10d8f410f8974f45e4be65fd0907dfd02e7bd85be09dcd9063ccc920d896", wayback_url: "https://web.archive.org/web/20050115140743/http://www.toolkitzone.com/forums/viewtopic.php?p=135511&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12156_amp_", captured: "20050125050357", sha256: "a94cf5079aade355155a6261762409508e0a00f6d95a489fdcfdd7fbeac87145", wayback_url: "https://web.archive.org/web/20050125050357/http://www.toolkitzone.com/forums/viewtopic.php?t=12156&amp="}
 links:
   - {url: "http://mansionsofthemoon.tripod.com/id3.html", status: "external", local: null}
   - {url: "http://thanian-nation.com/expo/viewtopic.php?p=625#625", status: "external", local: null}

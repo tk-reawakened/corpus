@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 duplicate_of: "rpgtoolkit.net/rpgtoolkit.net/extend/classes/item-list-system"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/extend/classes/item-list-system/like/who/index", captured: "20120520134206", sha256: "e79d482b53bc66d334f64a88ad1c4813eb6fb0c5bd3619dcc5dd88ccca4f593e", wayback_url: "https://web.archive.org/web/20120520134206/http://rpgtoolkit.net/extend/classes/item-list-system/like/who/"}
 ---
@@ -23,10 +23,10 @@ source_captures:
 [![Akura_TheDragonBlader](thumb/80/community/images/avatars/upload/3470236894b42b58e6f0c0.png)](member/akura-thedragonblader/)
 Released
 **August 2nd, 2009**
-Viewed times **647**
-Downloaded times **233**
-Developed by Akura_TheDragonBlader
+Viewed **647** times
+Downloaded **233** times
 Item List System
+Developed by Akura_TheDragonBlader
 **Stores data for the player's inventory.**
 1. About
 2. Reference

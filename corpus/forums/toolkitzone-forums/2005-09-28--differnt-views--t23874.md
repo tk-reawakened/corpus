@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=23874"
 written: "2005-09-28T02:05:00"
 last_post: "2005-10-12T18:20:00"
 date_confidence: "exact"
-captured: ["20060111132630"]
+captured: ["20060111104900", "20060111132630"]
 author: "joenorton"
 repliers: ["p90m16mp5a4", "Hamster"]
 authors: ["joenorton", "p90m16mp5a4", "Hamster"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_264230_amp_3Bsid_f2c01a272b36fe85bb1c4aa1247f23ae", captured: "20060111132630", sha256: "b6569dd4e3cb58399305fcba4041959577ca1e522cfb54f9e3465bd37db4ccb2", wayback_url: "https://web.archive.org/web/20060111132630/http://www.toolkitzone.com/forums/viewtopic.php?p=264230&amp%3Bsid=f2c01a272b36fe85bb1c4aa1247f23ae"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_23874_amp_3Bsid_f2c01a272b36fe85bb1c4aa1247f23ae", captured: "20060111104900", sha256: "41651269338581de40ec0153cca2f986186a23fa36bd05ebbde279dde675fdbd", wayback_url: "https://web.archive.org/web/20060111104900/http://www.toolkitzone.com/forums/viewtopic.php?t=23874&amp%3Bsid=f2c01a272b36fe85bb1c4aa1247f23ae"}
 links:
   - {url: "http://img.photobucket.com/albums/v202/joenorton/ViewExample.png", status: "external", local: null}
   - {url: "http://www.toolkitzone.com/forums/viewtopic.php?t=23857", status: "never-captured", local: null}

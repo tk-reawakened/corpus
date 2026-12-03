@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=7148"
 written: "2004-08-14T00:57:00"
 last_post: "2004-08-14T02:20:00"
 date_confidence: "exact"
-captured: ["20040915043459"]
+captured: ["20040915043459", "20040918235833"]
 author: "zzz"
 repliers: ["Gnarf", "Bad Kids", "tacofernandez"]
 authors: ["zzz", "Gnarf", "Bad Kids", "tacofernandez"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_75035_amp_", captured: "20040915043459", sha256: "2c13d2440fa5a34dcce94fae1a44cf3ad6b1d49fccc013551a03a3511fff869d", wayback_url: "https://web.archive.org/web/20040915043459/http://www.toolkitzone.com/forums/viewtopic.php?p=75035&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_7148_amp_", captured: "20040918235833", sha256: "a811a744d434721cf12d115a8bf5bde13754d6e639fad2e831debe2d5651e886", wayback_url: "https://web.archive.org/web/20040918235833/http://www.toolkitzone.com/forums/viewtopic.php?t=7148&amp="}
 links:
   - {url: "http://free.hostdepartment.com/t/tk_cafe/", status: "external", local: null}
   - {url: "http://img12.imageshack.us/img12/6892/banner001.jpg", status: "external", local: null}

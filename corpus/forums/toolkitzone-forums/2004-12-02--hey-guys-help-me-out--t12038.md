@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12038"
 written: "2004-12-02T01:04:00"
 last_post: "2004-12-04T23:01:00"
 date_confidence: "exact"
-captured: ["20041226222737"]
+captured: ["20041226222737", "20050102200956"]
 author: "Cyrus"
 repliers: ["Gnarf", "gcn_zelda"]
 authors: ["Cyrus", "Gnarf", "gcn_zelda"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_134711_amp_", captured: "20041226222737", sha256: "69d3f8b94cfc9ed6815dd3ae9573104631835353df549adeed5cab2bce2e9bc0", wayback_url: "https://web.archive.org/web/20041226222737/http://www.toolkitzone.com/forums/viewtopic.php?p=134711&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12038_amp_", captured: "20050102200956", sha256: "da32dd10cac69e1071959b71d20536caa90edf05b8d6f65ddbd6649a44b1a257", wayback_url: "https://web.archive.org/web/20050102200956/http://www.toolkitzone.com/forums/viewtopic.php?t=12038&amp="}
 links:
   - {url: "http://www.FreeFlatScreens.com/?r=12571347", status: "external", local: null}
 ---

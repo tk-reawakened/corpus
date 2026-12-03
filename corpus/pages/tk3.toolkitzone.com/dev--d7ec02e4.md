@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/tk3.toolkitzone.com/dev__page_dev_amp_3BPHPSESSID_427b61816e37ab356a274a9ce28879da", captured: "20060207132658", sha256: "b1809ccda52c6107ceb2d09c8b91f295b01127139214817e8bcb8f9fc370ddb4", wayback_url: "https://web.archive.org/web/20060207132658/http://tk3.toolkitzone.com/dev/?page=dev&amp%3BPHPSESSID=427b61816e37ab356a274a9ce28879da"}
   - {path: "wayback/toolkitzone.com/tk3.toolkitzone.com/dev__page_dev", captured: "20070519232122", sha256: "e89d02fe9a35f0b0aaa7556b56deabdc5dae8db18f57b675b554341ad9118c24", wayback_url: "https://web.archive.org/web/20070519232122/http://tk3.toolkitzone.com/dev/?page=dev"}
@@ -31,7 +31,7 @@ Specific and well-planned development ideas or bug solutions.
 New developers must have a specific reason for joining the team, not just joining it because they want to be part of the process. Developers must have tangible development ideas and a plan of implementation, for instance the AutoTiler tool.
 Time to invest in the development team.
 Developers must have time to devote to the Toolkit—if developers do not make contributions for a long period of time, they will be removed from the team. One-time developers are invited to submit patches.
-Agree to release contributions under the Toolkit's . [licence](?page=licence_main)
-Released contributions shall be released under the or its where applicable. [AC Open Licence](?page=acol) [derivative](?page=acold)
+Agree to release contributions under the Toolkit's [licence](?page=licence_main).
+Released contributions shall be released under the [AC Open Licence](?page=acol) or its [derivative](?page=acold) where applicable.
 Current team members will assess applicants based on these criteria and vote on admittance of the user, requiring a majority for entry.
-Users can also for bugs or small features instead of joining the team, if they are not able to or want to commit to long-term development. Submitted patches will be assessed by the developers and integrated if acceptable; credit will be given to the user in the release documentation and the developer records. Only developers can commit to the CVS repository (although anyone can access it through anonymous CVS and tarball download). [submit patches](?page=submit_patch)
+Users can also [submit patches](?page=submit_patch) for bugs or small features instead of joining the team, if they are not able to or want to commit to long-term development. Submitted patches will be assessed by the developers and integrated if acceptable; credit will be given to the user in the release documentation and the developer records. Only developers can commit to the CVS repository (although anyone can access it through anonymous CVS and tarball download).

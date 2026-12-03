@@ -16,8 +16,7 @@ f_description: "Immerse yourself in a world of deceit, lies, and illusions. Welc
 f_led_by: "Ross L."
 f_rating: "0 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__game_1429", captured: "20060216220305", sha256: "15ee1aded5052f8ebdc541a03aebb3d32c92c4a9f33d224caa6f1477c7aa6891", wayback_url: "https://web.archive.org/web/20060216220305/http://www.toolkitzone.com:80/games.php?game=1429&PHPSESSID=34d9506eec020b99f6326bd2c7822fcb"}
 ---
@@ -27,7 +26,8 @@ source_captures:
 Immerse yourself in a world of deceit, lies, and illusions. Welcome to the world of the ninjas, the lowest rankig class of the Japanese society. Often regarded as little more than scoundrels, these warriors are often called upon for some of the most difficult assignments imaginable. Come and experience what it means to be a real ninja.
 **Ninja Wars**
 August 9 2005, 9:34 pm
-Yada yada yada... Yes it might not be the most original of games but oh well. This game is something I am doing in my spare time to get me back in the swing of things. I hope to have a demo done by the Winter Expo but that will depend ...
+Yada yada yada...
+Yes it might not be the most original of games but oh well. This game is something I am doing in my spare time to get me back in the swing of things. I hope to have a demo done by the Winter Expo but that will depend ... **[ [more](games.php?news=2343)]**
 [![Main character sprites](games/phpThumb.php?src=../mygames/images/1429/4000.jpg&w=110)](games.php?image=4000)
 [![Main character night profile](games/phpThumb.php?src=../mygames/images/1429/4001.jpg&w=110)](games.php?image=4001)
 August 10, 2005

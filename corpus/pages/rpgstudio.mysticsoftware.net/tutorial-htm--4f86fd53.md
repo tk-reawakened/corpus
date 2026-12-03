@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 f_size: "Stars:"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/rpgstudio.mysticsoftware.net/tutorial.htm", captured: "20040712224842", sha256: "a2b9487ca9f40579fe6bfdcba75c144cc52f44e0cd32d6a25d38c74ebc36f260", wayback_url: "https://web.archive.org/web/20040712224842/http://www.rpgstudio.mysticsoftware.net/tutorial.htm"}
   - {path: "wayback/mysticsoftware.net/www.rpgstudio.mysticsoftware.net/tutorial.htm", captured: "20040712224842", sha256: "a2b9487ca9f40579fe6bfdcba75c144cc52f44e0cd32d6a25d38c74ebc36f260", wayback_url: "https://web.archive.org/web/20040712224842/http://www.rpgstudio.mysticsoftware.net/tutorial.htm"}

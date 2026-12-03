@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/markofdragon.mysticsoftware.net/index", captured: "20021005120828", sha256: "2b70eb36ba6663dee198159fab6b3d59c3c39c4193e4ab7c2dbad2969695fbdc", wayback_url: "https://web.archive.org/web/20021005120828/http://markofdragon.mysticsoftware.net/"}
   - {path: "wayback/mysticsoftware.net/markofdragon.mysticsoftware.net/index-23d993", captured: "20021005120828", sha256: "2b70eb36ba6663dee198159fab6b3d59c3c39c4193e4ab7c2dbad2969695fbdc", wayback_url: "https://web.archive.org/web/20021005120828/http://markofdragon.mysticsoftware.net/"}

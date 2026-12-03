@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12335"
 written: "2004-12-08T22:13:00"
 last_post: "2004-12-10T11:19:00"
 date_confidence: "exact"
-captured: ["20050117155123"]
+captured: ["20050117155123", "20050125194758"]
 author: "Talyn"
 repliers: ["GuestA", "Nick", "Montai", "Nih", "Koh Wei Zane", "Buzzkill2000", "Caliber Mengsk", "seveneternal"]
 authors: ["Talyn", "GuestA", "Nick", "Montai", "Nih", "Koh Wei Zane", "Buzzkill2000", "Caliber Mengsk", "seveneternal"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_137499_amp_", captured: "20050117155123", sha256: "994a63e45b8c38083e6ba2ffcf95c895f9e289b3ebd7a4e364e0bc38953931ca", wayback_url: "https://web.archive.org/web/20050117155123/http://www.toolkitzone.com/forums/viewtopic.php?p=137499&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12335_amp_", captured: "20050125194758", sha256: "659eb7cc7d8cc0050d53ec40435bfad329e26be45f128bca589e19d2d6abf0ed", wayback_url: "https://web.archive.org/web/20050125194758/http://www.toolkitzone.com/forums/viewtopic.php?t=12335&amp="}
 links:
   - {url: "http://www.toolkitzone.com/stuff/files/1395/comparingboards.png", status: "never-captured", local: null}
   - {url: "http://www.toolkitzone.com/stuff/files/1395/comparingraie.png", status: "never-captured", local: null}

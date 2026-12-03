@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 f_name: "(Required)"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/ls.mysticsoftware.net/archives/2006/10/poor_yuuichi_ka_1.php", captured: "20061129070818", sha256: "e6736b654c23c5c034050bb895d9879bf997d7efa30106d3ecfc19b68d238f72", wayback_url: "https://web.archive.org/web/20061129070818/http://ls.mysticsoftware.net/archives/2006/10/poor_yuuichi_ka_1.php"}
 ---
@@ -22,7 +22,7 @@ source_captures:
 
 Poor Yuuichi... - Kanon 2006 - 03
 October 2006 - 12:47
-Comments | | Posted in: , [0](http://ls.mysticsoftware.net/archives/2006/10/poor_yuuichi_ka_1.php#comments) [Post a Comment](http://ls.mysticsoftware.net/archives/2006/10/poor_yuuichi_ka_1.php#comments) [Anime](http://ls.mysticsoftware.net/archives/anime/) [Kanon](http://ls.mysticsoftware.net/archives/anime/kanon/)
+[0](http://ls.mysticsoftware.net/archives/2006/10/poor_yuuichi_ka_1.php#comments) Comments | [Post a Comment](http://ls.mysticsoftware.net/archives/2006/10/poor_yuuichi_ka_1.php#comments) | Posted in: [Anime](http://ls.mysticsoftware.net/archives/anime/), [Kanon](http://ls.mysticsoftware.net/archives/anime/kanon/)
 Poor Yuuichi. He lives with a girl who hates him and has no memory, is constantly being called a liar, and is glomped non-stop by yet another. Or better yet, gets trampled by the girl who hates him. What a life! I think I envy him...
 ![Well, somebody's frisky.](/images/anime/kanon-03-00.jpg)
 **Well, somebody's frisky.**

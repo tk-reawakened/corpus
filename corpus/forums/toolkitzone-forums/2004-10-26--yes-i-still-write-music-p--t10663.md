@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=10663"
 written: "2004-10-26T04:37:00"
 last_post: "2004-11-10T04:09:00"
 date_confidence: "exact"
-captured: ["20050110142946"]
+captured: ["20050110142946", "20050121203715"]
 author: "Randy"
 repliers: ["DarkwinterDreams", "seveneternal", "Seafroggys", "Dredogol"]
 authors: ["Randy", "DarkwinterDreams", "seveneternal", "Seafroggys", "Dredogol"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_123327_amp_", captured: "20050110142946", sha256: "dc052349efa3b4ebfe08104c1ffa2bacfe3d6fbdb8c2a0fbbbd3a072e24c2f1b", wayback_url: "https://web.archive.org/web/20050110142946/http://www.toolkitzone.com/forums/viewtopic.php?p=123327&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_10663_amp_", captured: "20050121203715", sha256: "853026a718c458266363fea5460a5a5972d779a6229d258780528635a4906fa3", wayback_url: "https://web.archive.org/web/20050121203715/http://www.toolkitzone.com/forums/viewtopic.php?t=10663&amp="}
 links:
   - {url: "http://asimir.rpgtk.com/marz/Peace.mp3", status: "external", local: null}
   - {url: "http://asimir.rpgtk.com/marz/Shifting", status: "external", local: null}

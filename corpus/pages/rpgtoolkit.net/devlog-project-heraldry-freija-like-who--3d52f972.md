@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/devlog/project/heraldry-freija/like/who/index", captured: "20141119212020", sha256: "a6ea08c57063bda407a870fca6a56497471146618a2a421ffdd122bc5bcb1a40", wayback_url: "https://web.archive.org/web/20141119212020/http://rpgtoolkit.net/devlog/project/heraldry-freija/like/who/"}
 ---
@@ -21,7 +21,7 @@ source_captures:
 
 [
 ![Khin](thumb/80/vault/images/1342_thumb.jpg)
-Role-Playing 2004 Heraldry: Freija
+Heraldry: Freija Role-Playing
 The first from the the four-volume HERALDRY series. The game promises to raise the standards of RPG TOOLKIT games--visually, and gameplay-wise. You play the role of Freija Moonault, a highschool kickout and daughter of the great Moonault cartographers. As Freija, your goal is to rediscover the world and disprove of the historical lies that your government has fed to the people.
 [![Khin](thumb/32/community/images/avatars/upload/157_1297345264.jpg)](member/khin/)
 Lead Developer
@@ -44,4 +44,4 @@ no progress data
 [![Dave the Hamster](thumb/32/community/images/avatars/upload/11493854114c0954b765406.jpg)](member/dave-the-hamster/)
 [![akura davis](thumb/32/community/images/avatars/upload/10311046144d220ee12789b.png)](member/akura-davis/)
 [![victimofgrace](thumb/32/community/images/avatars/upload/18450100514cfa94312ffe7.png)](member/victimofgrace/)
-Viewed times **79,784**
+Viewed **79,784** times

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=24370"
 written: "2005-10-17T21:11:00"
 last_post: "2005-10-17T23:22:00"
 date_confidence: "exact"
-captured: ["20060112040204"]
+captured: ["20060112020957", "20060112040204"]
 author: "TKFanBoy"
 repliers: ["Colin", "p90m16mp5a4"]
 authors: ["TKFanBoy", "Colin", "p90m16mp5a4"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_265126_amp_3Bsid_676513d1a6980aeb9bf37b2b4364333e", captured: "20060112040204", sha256: "49ad900593254d33bbc8b60ab06a0a63d8aa64b707b61e67574ae17a03c47bac", wayback_url: "https://web.archive.org/web/20060112040204/http://www.toolkitzone.com/forums/viewtopic.php?p=265126&amp%3Bsid=676513d1a6980aeb9bf37b2b4364333e"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_24370_amp_3Bsid_676513d1a6980aeb9bf37b2b4364333e", captured: "20060112020957", sha256: "9fed25064ee142e6c3fbc7f153448cc5dae620e0e901d443bec72d618ea8b07e", wayback_url: "https://web.archive.org/web/20060112020957/http://www.toolkitzone.com/forums/viewtopic.php?t=24370&amp%3Bsid=676513d1a6980aeb9bf37b2b4364333e"}
 links: []
 ---
 
@@ -38,6 +39,7 @@ Right now, I have a program with a couple methods like this
 **Code:**
 
 ```
+
 Method a()
 
 {

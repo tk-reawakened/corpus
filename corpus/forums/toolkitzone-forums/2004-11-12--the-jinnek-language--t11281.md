@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11281"
 written: "2004-11-12T15:26:00"
 last_post: "2004-11-30T14:17:00"
 date_confidence: "exact"
-captured: ["20050113181538", "20050318183116", "20050318183141", "20050318183240", "20050318183332", "20050318183423", "20050318183432", "20050318183452", "20050318183508", "20050321160922", "20050321161608", "20050321162010", "20050321162157", "20050321231057", "20050321231223", "20050321231407", "20050321231426", "20050321231434", "20050321231437", "20050321231715", "20050321231841", "20050321231849", "20050321231925", "20050321231929", "20050325113920", "20050325114150", "20050325114219", "20050325114319"]
+captured: ["20050113181538", "20050122095459", "20050318183116", "20050318183141", "20050318183240", "20050318183332", "20050318183423", "20050318183432", "20050318183452", "20050318183508", "20050321160922", "20050321161608", "20050321162010", "20050321162157", "20050321231057", "20050321231223", "20050321231407", "20050321231426", "20050321231434", "20050321231437", "20050321231715", "20050321231841", "20050321231849", "20050321231925", "20050321231929", "20050325113920", "20050325114150", "20050325114219", "20050325114319"]
 author: "Sevat Syvalluis"
 repliers: ["eternal gladiator", "machsprinter", "Frei", "Ross L.", "blackpanther6389", "sephiroth_girl"]
 authors: ["Sevat Syvalluis", "eternal gladiator", "machsprinter", "Frei", "Ross L.", "blackpanther6389", "sephiroth_girl"]
@@ -20,8 +20,8 @@ pages_present: [1, 2]
 pages_total: 2
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_124314_amp_", captured: "20050321162010", sha256: "fd2fb2884b337888dcdf0f1cc55428381fe435de732be9de338ae6c7e93542b6", wayback_url: "https://web.archive.org/web/20050321162010/http://www.toolkitzone.com/forums/viewtopic.php?p=124314&amp="}
@@ -52,6 +52,7 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_129097_amp_", captured: "20050318183508", sha256: "d6f35d94fa066050d37f80db2c1693e6093ea15ff0f8922de2fef97e50483b04", wayback_url: "https://web.archive.org/web/20050318183508/http://www.toolkitzone.com/forums/viewtopic.php?p=129097&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_132073", captured: "20050318183116", sha256: "35e137d915555f8590b39256fb9ef9919f4f0654ddb7a1bdfaca6731bcca29d2", wayback_url: "https://web.archive.org/web/20050318183116/http://www.toolkitzone.com/forums/viewtopic.php?p=132073"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_132073_amp_", captured: "20050113181538", sha256: "c6b3e5ee78255deedd2fe273b117f73017a63817fece830316c6a7016dcf8cef", wayback_url: "https://web.archive.org/web/20050113181538/http://www.toolkitzone.com/forums/viewtopic.php?p=132073&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11281_amp_", captured: "20050122095459", sha256: "f687ec2800afabea49b9d10cf6592bb5093f972ea69ce3d4fd50c7ce15097a82", wayback_url: "https://web.archive.org/web/20050122095459/http://www.toolkitzone.com/forums/viewtopic.php?t=11281&amp="}
 links:
   - {url: "http://www.toolkitzone.com/stuff/files/3204/JinneeLang.gif", status: "never-captured", local: null}
 ---
@@ -140,7 +141,7 @@ Who= hordt (hort)
 Within= ina (in- na)
 Word= faynar (fay-nar)
 Zeal= Zieo (Z-hay)
-Ava at the end of a word most often means add ing, -ed,-s, or es to the word
+Ava at the end of a word most often means add –ing, -ed,-s, or –es to the word
 words that have -ly on the end such as blindly will be the same as say blind
 
 ### eternal gladiator · 2004-11-12 21:28 · #B124409

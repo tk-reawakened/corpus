@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12300"
 written: "2004-12-08T01:59:00"
 last_post: "2004-12-11T01:21:00"
 date_confidence: "exact"
-captured: ["20041227215343"]
+captured: ["20041227215343", "20050106135507"]
 author: "GStick"
 repliers: ["Mystinar", "Levi", "TheCPPFreak220"]
 authors: ["GStick", "Mystinar", "Levi", "TheCPPFreak220"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_137767_amp_", captured: "20041227215343", sha256: "68fdde7c96393e8656fa766b0fcbe4b2369c764522d0d6d28c0859495ca5ebc1", wayback_url: "https://web.archive.org/web/20041227215343/http://www.toolkitzone.com/forums/viewtopic.php?p=137767&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12300_amp_", captured: "20050106135507", sha256: "6696359979451cf98e133ec92decc38e2e9e94a58f64ca11662eee062cbed2a9", wayback_url: "https://web.archive.org/web/20050106135507/http://www.toolkitzone.com/forums/viewtopic.php?t=12300&amp="}
 links: []
 ---
 
@@ -98,6 +99,7 @@ EDIT: o yea, the empty spots in the code are where I put in Mystinars code, but 
 **Code:**
 
 ```
+
 MWin("Used Stat Seed!")
 
 Wait()

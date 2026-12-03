@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/morsel_sketch"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Morsel (sketch)"
 original_url: "http://forums.mysticsoftware.net/art/morsel_sketch"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/morsel_sketch", captured: "20220123114539", sha256: "bd6a705a394e12b26a8d553f6d53e21c35e5dba024ec9b331397d2d7cf18031d", wayback_url: "https://web.archive.org/web/20220123114539/http://forums.mysticsoftware.net/art/morsel_sketch"}
 ---
 
-# - Menu ☰
+# Morsel (sketch)
 
-Morsel (sketch)
 [![](/i/standard/morsel_sketch.png)](/art/morsel_sketch?size=big)
-| [Big Version](/art/morsel_sketch?size=big) [Download Hi-Res](/i/full/morsel_sketch.png)
-Morsel (sketch)
+[Big Version](/art/morsel_sketch?size=big) | [Download Hi-Res](/i/full/morsel_sketch.png)
 Drawn **November 24th, 2019**
 Shifty insulted flareons again.
 [url=https://art.by.virmir.com/art/morsel_sketch][img]https://art.by.virmir.com/i/thumb/morsel_sketch.png[/img][/url]

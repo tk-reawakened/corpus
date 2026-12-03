@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=10529"
 written: "2004-10-22T22:59:00"
 last_post: "2004-10-31T16:46:00"
 date_confidence: "exact"
-captured: ["20050109194031"]
+captured: ["20050109194031", "20050121203606"]
 author: "Ross L."
 repliers: ["catwhowalksbyhimself", "Angel of Death"]
 authors: ["Ross L.", "catwhowalksbyhimself", "Angel of Death"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_119533_amp_", captured: "20050109194031", sha256: "49a99065d0053b8c1d4805136eea943d3c045a937014132fc3192a9046462814", wayback_url: "https://web.archive.org/web/20050109194031/http://www.toolkitzone.com/forums/viewtopic.php?p=119533&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_10529_amp_", captured: "20050121203606", sha256: "fdc56fd0491bc953bc99c99e6cec8ab2469768d5e9d6a9652f81638278b5cfa6", wayback_url: "https://web.archive.org/web/20050121203606/http://www.toolkitzone.com/forums/viewtopic.php?t=10529&amp="}
 links:
   - {url: "http://www.hsgamers.com/gameboy/screenshots/fireemblem/3.jpg", status: "external", local: null}
   - {url: "http://www.nintendoinsider.com/site/media/fe2.jpg", status: "external", local: null}

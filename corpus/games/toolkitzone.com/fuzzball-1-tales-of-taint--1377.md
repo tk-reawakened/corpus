@@ -12,12 +12,12 @@ author: "Fuzzman"
 repliers: []
 authors: ["Fuzzman"]
 comments_present: 0
-f_description: "The water poisoned, and the little hope that had time to build waining... Those who can stop it are running out of time... First in the Fuzzball Trilogy Game Time So Far: 1 hour and 24 minutes Number of Boards: 14 Chars So Far: 3 Dungeons so Far: 1"
+f_about: "No information added."
+f_description: "The water poisoned, and the little hope that had time to build waining..."
 f_led_by: "Fuzzman"
 f_rating: "3 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__game_1377", captured: "20051107040906", sha256: "b5917ae6eab89be8599e01ab8ecf69e4f56340cfca40e67942c7e4cdbcf0cc6f", wayback_url: "https://web.archive.org/web/20051107040906/http://www.toolkitzone.com:80/games.php?game=1377&PHPSESSID=f94a958cb47362e9983916984c751696"}
   - {path: "wayback/toolkitzone.com/games.php__mode_images_view_0_game_1377", captured: "20060210182314", sha256: "70e34a818cfa8c00cbea42eed42265d3e572288106758992596f383101a369d8", wayback_url: "https://web.archive.org/web/20060210182314/http://www.toolkitzone.com:80/games.php?mode=images&view=0&game=1377&PHPSESSID=9c75f4bd4c173937e11c3657eb4d3a44"}
@@ -61,7 +61,13 @@ source_captures:
 
 # Fuzzball 1 - Tales of Taint
 
-The water poisoned, and the little hope that had time to build waining... Those who can stop it are running out of time... First in the Fuzzball Trilogy Game Time So Far: 1 hour and 24 minutes Number of Boards: 14 Chars So Far: 3 Dungeons so Far: 1
+The water poisoned, and the little hope that had time to build waining...
+Those who can stop it are running out of time...
+First in the Fuzzball Trilogy
+Game Time So Far: 1 hour and 24 minutes
+Number of Boards: 14
+Chars So Far: 3
+Dungeons so Far: 1
 **Fuzzball 1 - Tales of Taint**
 16 images
 [![CBS](games/phpThumb.php?src=../mygames/images/1377/5496.PNG&w=110)](games.php?image=5496)
@@ -72,9 +78,6 @@ January 31, 2006
 November 19, 2005
 November 19, 2005
 October 16, 2005
-0 images
-No images in this gallery.
-1 images
 [![Battle Mwin](games/phpThumb.php?src=../mygames/images/1377/4047.JPG&w=110)](games.php?image=4047)
 August 15, 2005
 6 images
@@ -86,10 +89,110 @@ January 8, 2006
 December 9, 2005
 September 17, 2005
 September 17, 2005
-1 images
 [![Title 2](games/phpThumb.php?src=../mygames/images/1377/4360.png&w=110)](games.php?image=4360)
 September 9, 2005
-1 images
 [![Evil Move](games/phpThumb.php?src=../mygames/images/1377/5018.gif&w=110)](games.php?image=5018)
 November 23, 2005
 [![FINAL Title (finally)](games/phpThumb.php?src=../mygames/images/1377/4969.PNG&w=175)](games.php?image=4969)
+
+## Pages
+
+**Pages** (1)
+December 13 2005, 4:03 pm
+The chars in depth.......
+
+## News
+
+**News Items** (15)
+February 27 2006, 12:29 pm
+The search page... must not know... this title... in blue....
+And my vacation ends today. I'm resuming work on my annoying battle system....
+January 2 2006, 6:59 pm
+The CBS has been drawn into a concept and I am now in the process of coding it. It should be done soon....
+December 30 2005, 12:41 am
+Well, I ran out of time to code the other battle system (the game was Christmas present) and so I'm returning from my much longer than anticipated vacation. A while ago, my new bush tile had somehow corroded, so I began my return by repairing that a...
+December 24 2005, 10:33 pm
+I'm attempting to code a battle system for another game, and so far its not going too well. I still plan on making one for Fuzzball, but its going to be a while....
+December 9 2005, 5:50 pm
+I know I'm being wishy washy, but maby I won't save the battle system and menu untill the end of the game. The menu system was going along pretty well, and I've got an idea for a realtime battle system that, if doesn't make it into this game, will m...
+
+## News — page 1
+
+**News Items** (16)
+March 10 2006, 12:54 pm
+ARRGH!
+Ever code the same thing about ten thousand different ways, and IT STILL DOESN'T WORK!?!
+Thats what's holding me back right now. Nuk.
+Anyway, I think I may finally be breaking through a roadblock, so hopefully Fuzz is goi...
+
+## News — page 2
+
+November 25 2005, 2:16 pm
+As most of the other cool stuff I've tried to do, the Menu and Battle Systems aren't going well. I actually havent even started on the battle system. I've decided to put them off until the end of the game. Also, production is going slowly because ...
+November 14 2005, 3:06 pm
+Fuzz is finally getting a menu! Only problem is that I don't know OOP, so I have to code the possibilities for every item into the menu. |C
+If anyone knows a turtorial or somthing I can look at for help, please tell me!...
+November 7 2005, 6:08 pm
+Okay, I took a month off to try out the 1 month trial of RPG Maker XP, beat my hero's file in Wind Waker, and attemt (and fail miserabley) at writing a coding language. Anyway, I'm back to work on Fuzzball. With my return came a new Sickle-attack a...
+November 7 2005, 1:13 pm
+You know that really cool title screen I just barley finished? I accidentaly deleted it.
+*farting noise*
+Anyway, I whipped something else up, not as cool, but it will do... I think......
+October 12 2005, 8:33 pm
+Okay, you know how I always say I'm a loner? What I mean is that I don't have team mebers who I haven't actually met. Well, my freind Plasuma was up past 3 a.m. ripping six CDs worth of music and sound effects from various video games. Plasuma has...
+
+## News — page 3
+
+September 12 2005, 4:36 pm
+Okay, a demo for Fuzz is a lost cause. There's always marketing, I guess...
+Anyway, I got a microphone a couple weeks ago and decided to give all of the monsters and chars a voice for battle. Most turned out fine, but a few need more...
+August 20 2005, 3:51 pm
+Okay, Tales of Taint has been approved to have files, but I have no idea how to get the files for the demo on! HELP! I went to ftp.toolkitzone.com, or tried to, but I just can't figure out what's going on!...
+August 13 2005, 11:36 pm
+The demo is finished, the only isue is getting it onto the site. I'll be working on that.......
+August 9 2005, 3:14 pm
+The demo was just tested... There are a few bugs, but those should clear up soon. The demo covers the game up to the end of the first cave....
+
+## Media
+
+Found a media item for this game? Then click [here](games.php?mode=media&view=report&game=1377) and tell us about it!
+
+## Feedback
+
+**Feedback** (1)
+August 12 2005, 8:06 am
+I love the way your game is.Also this game has alot of potential.
+Great Job!...
+1 Reply
+
+## Overview
+
+The CBS has been drawn into a concept and I am now in the process of coding it. It should be done soon.... **[ [more](games.php?news=2840)]**
+The chars in depth....
+
+## mode=images, view=0
+
+**In-Game Gallery** (16)
+[![Game Over](games/phpThumb.php?src=../mygames/images/1377/4725.PNG&w=110)](games.php?image=4725)
+[![Title Screen](games/phpThumb.php?src=../mygames/images/1377/4361.png&w=110)](games.php?image=4361)
+[![Stone Game](games/phpThumb.php?src=../mygames/images/1377/4296.PNG&w=110)](games.php?image=4296)
+[![Snowplain](games/phpThumb.php?src=../mygames/images/1377/4037.PNG&w=110)](games.php?image=4037)
+September 2, 2005
+August 22, 2005
+[![Fuzzball](games/phpThumb.php?src=../mygames/images/1377/4039.JPG&w=175)](games.php?image=4039)
+
+## mode=images, view=1
+
+**Board Design Gallery** (0)
+[![Menu](games/phpThumb.php?src=../mygames/images/1377/4048.JPG&w=175)](games.php?image=4048)
+
+## mode=images, view=3
+
+**Sprites Gallery** (6)
+[![Redemption Seed](games/phpThumb.php?src=../mygames/images/1377/4040.JPG&w=110)](games.php?image=4040)
+August 14, 2005
+
+## mode=images, view=4
+
+**Concept Gallery** (1)
+[![Cave 1 ((redacted: address))](games/phpThumb.php?src=../mygames/images/1377/3746.JPG&w=175)](games.php?image=3746)

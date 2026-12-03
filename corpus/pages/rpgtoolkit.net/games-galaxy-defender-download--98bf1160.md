@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/games/galaxy-defender/download", captured: "20140828012153", sha256: "853b599bd39b599021eb8c1af1abb7dbdba8d7a5be02f2b1e0311ce4bcc5086c", wayback_url: "https://web.archive.org/web/20140828012153/http://rpgtoolkit.net/games/galaxy-defender/download"}
 ---
@@ -36,4 +36,4 @@ Recently downloaded by...
 [![Wolfsin](thumb/40/community/images/avatars/upload/29511_1305206824.jpg)](member/wolfsin/)
 [![playsoon](thumb/40/community/images/avatars/upload/26757_1405770348.png)](member/playsoon/)
 [![slippery](thumb/40/community/images/avatars/upload/4090_1380983468.png)](member/slippery/)
-Downloaded times **209**
+Downloaded **209** times

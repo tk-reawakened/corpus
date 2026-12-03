@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/blog.php__mode_view_view_user_user_4745", captured: "20041225142001", sha256: "45ba84b5a067b5edac721bf4e48ea69654489376040dc02fa4246698c27b3f21", wayback_url: "https://web.archive.org/web/20041225142001/http://www.toolkitzone.com/blog.php?mode=view&view=user&user=4745"}
 ---
@@ -20,13 +20,13 @@ source_captures:
 # manage
 
 **sort by**
-created comments
+createdcomments
 **results per page**
-5 10 20 30 40 50
+51020304050
 **characters shown**
-entire entry 100 200 300 400 500
+entire entry100200300400500
 blogs > view killerz55's entries
-(3) **blog entries**
+**blog entries** (3)
 08 December, 2004
 Does anyone know of a good free paint program i can use to make pictures of my character that are larger than one tile, with out haveing to use the tile editer. Such as if I was makeing an enemy monster. Your help would be gretly appreached. (i cant spell very well)
 07 December, 2004

@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net-asof2016/extend/plugins/default-menu-patch/index", captured: "20141119220646", sha256: "d34704ce076801b9112efe062698abdfecbcb64cb0ba42100daad9905b3c74d6", wayback_url: "https://web.archive.org/web/20141119220646/http://rpgtoolkit.net/extend/plugins/default-menu-patch/"}
   - {path: "wayback/rpgtoolkit.net/extend/plugins/default-menu-patch/index", captured: "20150921074659", sha256: "a71f020ed642773b69b0a99f0573a5c3d115cbe1c312e25a9bc5d0691912a6da", wayback_url: "https://web.archive.org/web/20150921074659/http://rpgtoolkit.net/extend/plugins/default-menu-patch/"}
@@ -25,10 +25,10 @@ there are no other members currently online
 [![jackyboy](thumb/80/community/images/avatars/upload/1418298804b3fb83022279.jpg)](member/jackyboy/)
 Released
 **June 3rd, 2009**
-Viewed times **3,098**
-Downloaded times **951**
-Developed by jackyboy
+Viewed **3,098** times
+Downloaded **951** times
 Default Menu Patch
+Developed by jackyboy
 **Fixes the item bugs in the default menu, plus adds some new functionality too.**
 1. About
 2. Reference

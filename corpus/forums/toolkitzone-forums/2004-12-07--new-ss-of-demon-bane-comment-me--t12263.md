@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12263"
 written: "2004-12-07T03:21:00"
 last_post: "2004-12-08T08:25:00"
 date_confidence: "exact"
-captured: ["20050116235107"]
+captured: ["20050116235107", "20050125050639"]
 author: "Demon Bane"
 repliers: ["TheCPPFreak220", "Koh Wei Zane", "seveneternal", "Serge", "Flicky", "khin", "JuanK_CorP", "Montai"]
 authors: ["Demon Bane", "TheCPPFreak220", "Koh Wei Zane", "seveneternal", "Serge", "Flicky", "khin", "JuanK_CorP", "Montai"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_136420_amp_", captured: "20050116235107", sha256: "4da56f3125ddc6102b43abaaf8d01d6bcbe6838707caaed17173e3139e0044fb", wayback_url: "https://web.archive.org/web/20050116235107/http://www.toolkitzone.com/forums/viewtopic.php?p=136420&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12263_amp_", captured: "20050125050639", sha256: "44bdf18c4c029ac6f7ac4e1090e385ada5c97190ebf02b6cf2026cffa3a0aee9", wayback_url: "https://web.archive.org/web/20050125050639/http://www.toolkitzone.com/forums/viewtopic.php?t=12263&amp="}
 links:
   - {url: "http://img.photobucket.com/albums/v606/Slyk/testss.jpg", status: "external", local: null}
 ---

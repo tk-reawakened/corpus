@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_76765_amp_", captured: "20040925162324", sha256: "4b311640945eab794f4314f33a7716d9a531da2ec95f674e9da17b1b060247bc", wayback_url: "https://web.archive.org/web/20040925162324/http://www.toolkitzone.com/forums/viewtopic.php?p=76765&amp="}
@@ -47,7 +47,7 @@ _________________
 
 You can use #targetlocation, but just make sure if you use an item that it is the target instead of the main character.
 _________________
-It's a chance to strike back at the critical brotherhood and give each his comeuppance for evaluative sins of the past - Judith
+“It's a chance to strike back at the critical brotherhood and give each his comeuppance for evaluative sins of the past” - Judith
 
 ### Occasionally_Correct · 2004-08-16 19:03 · #B76595
 
@@ -59,7 +59,7 @@ _________________
 
 Yeah, forget what I said.
 _________________
-It's a chance to strike back at the critical brotherhood and give each his comeuppance for evaluative sins of the past - Judith
+“It's a chance to strike back at the critical brotherhood and give each his comeuppance for evaluative sins of the past” - Judith
 
 ### vUnit321 · 2004-08-16 19:45 · #B76610
 
@@ -69,6 +69,7 @@ this code should make the npc, walk towards the player.
 **Code:**
 
 ```
+
    #ItemLocation(2, ix!, iy!, il!)
 
    #PathFind(ix!, ix!, playerX[0]!, playerY[0]!, d$)

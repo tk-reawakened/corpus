@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/rrealm.mysticsoftware.net/story.html", captured: "20020702122226", sha256: "35ff36dffa175c0d0f171909f83ef67e2a85e0cc700ad886c4e00751dadb9901", wayback_url: "https://web.archive.org/web/20020702122226/http://rrealm.mysticsoftware.net/story.html"}
   - {path: "wayback/mysticsoftware.net/rrealm.mysticsoftware.net/story.html-f90872", captured: "20020702122226", sha256: "35ff36dffa175c0d0f171909f83ef67e2a85e0cc700ad886c4e00751dadb9901", wayback_url: "https://web.archive.org/web/20020702122226/http://rrealm.mysticsoftware.net/story.html"}
@@ -25,11 +25,11 @@ Thousands of years ago a comet crashed into the planet Altia. Suddenly demons em
 Recently, the minor demons have been increasing and it’s rumored that the Holy Barrier is weakening. The demand for Demon Slayers increases, but every year there are fewer and fewer peoples who take up the profession. As a result towns have become isolated and travelling is discouraged. Only people who are brave and strong enough travel the road and risk their lives…
 ***********
 **Features**
-- Play as multiple characters through out the game, each with a unique background and persona. There is, after all, more than "one side" to a story
+- Play as multiple characters through out the game, each with a unique background and persona. There is, after all, more than "one side" to a story…
 - Interactive and halariously funny events, the outcomes will differ depending on how well you perform and what you decide.
-- Lots of cutscenes! Though they may not be animated, theyre still pretty cool, especially if you like anime!
+- Lots of cutscenes! Though they may not be animated, they’re still pretty cool, especially if you like anime!
 - Beautiful custom made tiles, sprites and special effects.
 - Secrets galore~!
-- More to come
+- More to come…
 **********
 **(c) 2002 Reverie Realm.**

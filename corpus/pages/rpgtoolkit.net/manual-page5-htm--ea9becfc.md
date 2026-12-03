@@ -2,7 +2,7 @@
 kind: page
 id: "rpgtoolkit.net/rpgtoolkit.net/manual/page5.htm"
 site: "rpgtoolkit.net"
-title: "[ | | | ]ToolbarsMenusTile GrabberTileset Editor"
+title: "[ Toolbars | Menus | Tile Grabber | Tileset Editor ]"
 original_url: "http://rpgtoolkit.net/manual/page5.htm"
 written: null
 date_confidence: "unknown"
@@ -12,23 +12,23 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/manual/page5.htm", captured: "20130420032445", sha256: "afe665752145cc4843955aa0cb16cc127d1b77365ca4b6f5cf0568ea0916189e", wayback_url: "https://web.archive.org/web/20130420032445/http://rpgtoolkit.net/manual/page5.htm"}
 ---
 
-# [ | | | ]ToolbarsMenusTile GrabberTileset Editor
+# [ Toolbars | Menus | Tile Grabber | Tileset Editor ]
 
-Tiles are an integral part of Toolkit games and many are available for download all over the internet. If you're feeling artistic, you may want to create your own or edit those you download. One place you can do this is the tile editor, which has a host of features for making and enhancing tiles. You can also create tiles in external graphics editors and import them into the Toolkit using the .Tile Grabber
+Tiles are an integral part of Toolkit games and many are available for download all over the internet. If you're feeling artistic, you may want to create your own or edit those you download. One place you can do this is the tile editor, which has a host of features for making and enhancing tiles. You can also create tiles in external graphics editors and import them into the Toolkit using the Tile Grabber.
 Tile Basics
 Tiles are 32x32 pixel square images that are the building blocks of many types of game, not only RPGs. Tiles may depict parts of a building - windows, doors, walls - or treasure chests, or characters - everything in the Toolkit is based on tiles (although standard image types can also be used).
 The tile editor is primarily composed of a picture box that represents an enlarged version the current tile. When the tile editor first loads each pixel appears to be a combination of small white and grey squares - this combination represents the transparent colour for pixels.
 Isometric Tiles
 Isometric tiles are diamond-shaped, 62x32 pixel tiles that can be used on isometric boards. The Toolkit has two methods of producing isometric tiles:
 Firstly, 2D tiles can be placed directly onto isometric boards. The 2D tile is rotated and stretched to give it the right dimensions - this happens 'on the fly' and the tile data is not altered in any way. The effect this generates can be desirable but in general it is very difficult to create tiles specifically for isometrics in this way.
-Hence, the Toolkit has an isometric tile format, in which tiles are diamond-shaped and drawn exactly as they appear. They are edited in the same way as 2D tiles and are placed in their own tilesets (.iso). Isometric tiles can also be imported using the .Tile Grabber
+Hence, the Toolkit has an isometric tile format, in which tiles are diamond-shaped and drawn exactly as they appear. They are edited in the same way as 2D tiles and are placed in their own tilesets (.iso). Isometric tiles can also be imported using the Tile Grabber.
 Tilesets
-Tiles are stored in - a Toolkit format similar to chipsets that can hold a large number of tiles and can be easily edited using the . *tilesets*Tileset Editor
+Tiles are stored in *tilesets* - a Toolkit format similar to chipsets that can hold a large number of tiles and can be easily edited using the Tileset Editor.
 Tilesets can be viewed using the tileset browser on the right toolbar - you can load a tile into a new editor by clicking. Also, tiles can be loaded into the current editor using the "L" hotkey, which displays a windowed tileset browser. (Both these tools can be used for other editors too.)
 It is also possible to store tiles individually in the .gph format, however this format is slower and larger than .tst and is only maintained for backwards compatibility.
 Around the Editor
@@ -55,7 +55,7 @@ Menus
 File
 Save Tile - Saves the current tile. If the tile is new, then you can choose to add it to an existing tileset by selecting it in the dialog window, or create a new one.
 Save Tile As - You can choose to add the tile to an existing tileset or create a new one.
-Save Into Tileset - Allows you to save the tile into a tileset at any position, by overwriting the tile at that position. When the chosen set is loaded into the tileset browser, click a tile to select the position to insert the new tile. Warning: this will overwrite the tile at that position! If you want to add a tile into a set without erasing other tiles, use the . [Tileset Editor](page?.htm)
+Save Into Tileset - Allows you to save the tile into a tileset at any position, by overwriting the tile at that position. When the chosen set is loaded into the tileset browser, click a tile to select the position to insert the new tile. Warning: this will overwrite the tile at that position! If you want to add a tile into a set without erasing other tiles, use the [Tileset Editor](page?.htm).
 Edit
 Undo - Causes last action to be undone or redone (subsequent undos are not currently supported).
 Cut Corner - Removes half of the tile, split along a diagonal. A window appears listing the corners to be removed. Select preview to see the effect.
@@ -71,7 +71,7 @@ DOS Palette - Loads a DOS colour palette window for selecting the current colour
 Greyscale - Converts the tile to a greyscale image.
 Draw
 Contains links to the tools in the left-hand toolbar.
-Use Recursive Flooding - If you experience problems with the flood tool, such as transparent pixels turning black, enable this option. This may happen on earlier versions of Windows. This option is linked to the option in the . [Board Editor](page4.htm)
+Use Recursive Flooding - If you experience problems with the flood tool, such as transparent pixels turning black, enable this option. This may happen on earlier versions of Windows. This option is linked to the option in the [Board Editor](page4.htm).
 Effects
 Blur - Creates a simple non-directional blur.
 Motion Blur - Creates a motion blur effect from left to right.
@@ -105,7 +105,7 @@ A somewhat redundant function; gph files are added to a set by entering their na
 Visually (*.gph < > *.tst)
 Allows the conversion from tst tiles to gphs, as well as adding gphs to tilesets. Tiles can also be viewed one at a time. Gphs added to tilesets are added at the end of the set. There are options to delete the gphs once added, or manually delete the gphs ("Delete Selected File" - note this does not delete tiles in the set). The "Remove Duplicates" button searches the tileset for duplicate tiles, and removes any it finds.
 Advanced (*.tst < > *.tst, *.tst > *.iso, *.iso < > *.iso)
-The "advanced" tileset editor is the update to the editor, which allows two tilesets to be opened at a time, and tiles exchanged between them, along with the ability to rearrange and delete tiles and create new sets. Each of the two tilesets has a set of tools next to it's window that can be used to manipulate that set. Information about the set is displayed above it. As well as using the tools, tiles can be around or between sets. *dragged*
+The "advanced" tileset editor is the update to the editor, which allows two tilesets to be opened at a time, and tiles exchanged between them, along with the ability to rearrange and delete tiles and create new sets. Each of the two tilesets has a set of tools next to it's window that can be used to manipulate that set. Information about the set is displayed above it. As well as using the tools, tiles can be *dragged* around or between sets.
 Open Tileset
 Save Tileset - all changes made in the editor are made to copies of the current tilesets, so there is never a danger of losing data from the tilesets.
 Save Tileset As
@@ -120,4 +120,4 @@ OK - Saves changes to the sets and exits.
 Cancel - Leaves without saving changes.
 Show welcome note - Displays a help window when the editor loads.
 Width - Alters the viewing width of the set. By default, sets are displayed with a width of 9 tiles. You may find it useful to resize sets in order to better display collections of tiles.
-Altering the order of tilesets can cause problems in files where the tiles are already in use. When tiles are used in other files, they are referenced by their index in the tileset, hence if you change the order of the tiles after using the set to create (say, a board) when you return to that board, different tiles will be displayed! **Warning:**
+**Warning:** Altering the order of tilesets can cause problems in files where the tiles are already in use. When tiles are used in other files, they are referenced by their index in the tileset, hence if you change the order of the tiles after using the set to create (say, a board) when you return to that board, different tiles will be displayed!

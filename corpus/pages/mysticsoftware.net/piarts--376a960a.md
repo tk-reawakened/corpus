@@ -12,8 +12,8 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-f_links: "Pigments Arts Company All rights reserved 2004"
-converter_version: "1"
+f_links: "Pigments Arts Company"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/piarts/index", captured: "20040626223432", sha256: "7213f87dc08ea73a09d5835903605e6b5f4c16900752f2880e9b48499b4616ec", wayback_url: "https://web.archive.org/web/20040626223432/http://www.mysticsoftware.net/piarts/"}
 ---
@@ -26,3 +26,4 @@ source_captures:
 - **[Heraldry: Freija Intro Clip](freija_intro.zip)**
 - **[Heraldry: Freija Patchv1.0-1](tkpluginHeraldry.zip)**
 - [**Heraldry:Freija Patchv1.01-2**](FontPatch.zip)
+Pigments Arts Company

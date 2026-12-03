@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/tag/talcott"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Tag: talcott"
 original_url: "http://forums.mysticsoftware.net/tag/talcott"
 written: null
 date_confidence: "unknown"
@@ -12,15 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/tag/talcott", captured: "20220626051511", sha256: "78848ecd53dcf8c7750b7b517ca9296481d5fb692423bba056a33929dad343fb", wayback_url: "https://web.archive.org/web/20220626051511/http://forums.mysticsoftware.net/tag/talcott"}
 ---
 
-# - Menu ☰
+# Tag: talcott
 
-Tag: talcott
-Page: 1
 [![](/i/thumb/power_shorts.png)](/art/power_shorts)
 [![](/i/thumb/taffinator.png)](/art/taffinator)
 [![](/i/thumb/just_a_curse.png)](/art/just_a_curse)
@@ -38,4 +36,3 @@ Page: 1
 [![](/i/thumb/otter_problems.png)](/art/otter_problems)
 [![](/i/thumb/otters.png)](/art/otters)
 [![](/i/thumb/talcott.png)](/art/talcott)
-Page: 1

@@ -16,9 +16,8 @@ f_description: "The first from the the four-volume HERALDRY series. The game pro
 f_led_by: "khin"
 f_rating: "41 votes cast"
 f_status: "Demo"
-f_toolkit_version: "3.x"
 f_website: "Pigments Arts Company"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_2294", captured: "20050318130251", sha256: "9cc3d8d73e2d5c3325ff6179143f27a6939e70fe48ccf53c9242c0b0364f6486", wayback_url: "https://web.archive.org/web/20050318130251/http://www.toolkitzone.com:80/games.php?image=2294&PHPSESSID=3605250452432953efa1ff97935bec2f"}
 ---

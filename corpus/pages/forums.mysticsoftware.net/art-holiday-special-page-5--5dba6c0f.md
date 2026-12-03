@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/holiday_special,_page_5"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Holiday Special, page 5"
 original_url: "http://forums.mysticsoftware.net/art/holiday_special,_page_5"
 written: null
 date_confidence: "unknown"
@@ -12,15 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/holiday_special,_page_5", captured: "20211205163657", sha256: "d52079ef3ac10a45c564278319027ab2946d79e53f1c2f729a7cdd69ccfba296", wayback_url: "https://web.archive.org/web/20211205163657/http://forums.mysticsoftware.net/art/holiday_special,_page_5"}
 ---
 
-# - Menu ☰
+# Holiday Special, page 5
 
-Holiday Special, page 5
-Holiday Special, page 5
 Drawn **December 26th, 2020**
 At least the spore attack is useful.
 [url=https://art.by.virmir.com/art/holiday_special,_page_5][img]https://art.by.virmir.com/i/thumb/holiday_special,_page_5.png[/img][/url]

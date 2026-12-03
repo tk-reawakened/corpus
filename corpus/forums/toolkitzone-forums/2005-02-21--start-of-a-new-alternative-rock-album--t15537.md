@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=15537"
 written: "2005-02-21T20:32:00"
 last_post: "2005-04-05T19:47:00"
 date_confidence: "exact"
-captured: ["20050406055819", "20051029103638", "20051030234527", "20051030234557", "20051030234743", "20051031035514", "20051107042247", "20051107045625", "20051107122609", "20051108175451", "20051112094836", "20051231082832", "20051231082858", "20051231084551"]
+captured: ["20050406055819", "20050408221954", "20051018101419", "20051029103638", "20051030225801", "20051030234527", "20051030234557", "20051030234743", "20051031035514", "20051107042247", "20051107045625", "20051107122609", "20051108175451", "20051112094836", "20051231082832", "20051231082858", "20051231084551", "20060110195808"]
 author: "Setu_Firestorm"
 repliers: ["Pearljammin", "Dominea", "Minion"]
 authors: ["Setu_Firestorm", "Pearljammin", "Dominea", "Minion"]
@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_170383_amp_3Bsid_c28dac6da298806dbc460bf6e9b50856", captured: "20051030234527", sha256: "5ce78a941a56b6e9bd0c62f201e9c06940a679e50b78f7e09e94a54f72e883bc", wayback_url: "https://web.archive.org/web/20051030234527/http://www.toolkitzone.com/forums/viewtopic.php?p=170383&amp%3Bsid=c28dac6da298806dbc460bf6e9b50856"}
@@ -38,6 +38,10 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_190691", captured: "20051031035514", sha256: "05e2fa96eccb2012c4c90d36a6ae24482235bc1cc9a82b0853f2d1fa712d7d2d", wayback_url: "https://web.archive.org/web/20051031035514/http://www.toolkitzone.com/forums/viewtopic.php?p=190691"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_190691_amp_", captured: "20050406055819", sha256: "6cffe7b0ffff556e9100d4963f8c9596e0bfe83d56748ba876cd1d23b2c6c670", wayback_url: "https://web.archive.org/web/20050406055819/http://www.toolkitzone.com/forums/viewtopic.php?p=190691&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_190691_amp_3Bsid_213282dfdc637e55d596f9fc7198a1c9", captured: "20051231084551", sha256: "5d681b79ef1dbcf7505a3586fe34e362bf63c0bd903b779bfd636f5d8eb853af", wayback_url: "https://web.archive.org/web/20051231084551/http://www.toolkitzone.com/forums/viewtopic.php?p=190691&amp%3Bsid=213282dfdc637e55d596f9fc7198a1c9"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_15537_amp_", captured: "20050408221954", sha256: "31ea0c0a09a65fa5dc86eb062309953cbdda417e382a8aa9c96041f5ae000c90", wayback_url: "https://web.archive.org/web/20050408221954/http://www.toolkitzone.com/forums/viewtopic.php?t=15537&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_15537_amp_3Bsid_c28dac6da298806dbc460bf6e9b50856", captured: "20051030225801", sha256: "5064e18dd0351da2ab9aa0828d9d17893e77f922bd3788118b3a702164d1e80a", wayback_url: "https://web.archive.org/web/20051030225801/http://www.toolkitzone.com/forums/viewtopic.php?t=15537&amp%3Bsid=c28dac6da298806dbc460bf6e9b50856"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_15537_amp_3Bview_next_amp_3Bsid_c28dac6da298806dbc460bf6e9b50856", captured: "20051018101419", sha256: "bfb8f848bd6096a5acf239f14d848bbd21a565227604c086b1fb375e8f60010b", wayback_url: "https://web.archive.org/web/20051018101419/http://www.toolkitzone.com/forums/viewtopic.php?t=15537&amp%3Bview=next&amp%3Bsid=c28dac6da298806dbc460bf6e9b50856"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_15537_amp_3Bview_previous_amp_3Bsid_664c2b7f14e947d33094c8417bc6ee3f", captured: "20060110195808", sha256: "10cfbaeb911cb366091cd9b5bdcee361cf61eb119ae235bf48572e5c6c74bc16", wayback_url: "https://web.archive.org/web/20060110195808/http://www.toolkitzone.com/forums/viewtopic.php?t=15537&amp%3Bview=previous&amp%3Bsid=664c2b7f14e947d33094c8417bc6ee3f"}
 links:
   - {url: "http://setu.castleparadox.com/exhiled", status: "external", local: null}
   - {url: "http://setu.castleparadox.com/exhiled/01-Confessions.mp3", status: "external", local: null}
@@ -56,7 +60,7 @@ and so you can understand the lyrics better, here they are:
 ```
 Confessions
 
-(v1) I dont understand why you
+(v1) I don’t understand why you
 
 Embrace your insecurities
 
@@ -72,13 +76,13 @@ And if you run away my love will find you
 
 If I said you lied
 
-Youve broken all your promises
+You’ve broken all your promises
 
 And left me here to die
 
 Would you still love me
 
-If I said youre wrong
+If I said you’re wrong
 
 You bathe in your own selfishness
 
@@ -86,11 +90,11 @@ And leave me all alone
 
 Leave me all alone
 
-(v2) You dont understand why I
+(v2) You don’t understand why I
 
 waste my time with you
 
-Maybe Im just foolish
+Maybe I’m just foolish
 
 `cause my heart still beats for you.
 ```

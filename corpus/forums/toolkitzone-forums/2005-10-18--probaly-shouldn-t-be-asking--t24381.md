@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_265178_amp_3Bsid_b4534c849086ea60f22aa5790d1e69a7", captured: "20060110160946", sha256: "420f9caa6772d3fbc3a256b5ed62f74ec67b579f3b394d6a640d7440615d7f9b", wayback_url: "https://web.archive.org/web/20060110160946/http://toolkitzone.com/forums/viewtopic.php?p=265178&amp%3Bsid=b4534c849086ea60f22aa5790d1e69a7"}
@@ -49,8 +49,8 @@ Thanks and sorry in advance!
 
 **RPGCode Language Features wrote:**
 
-> playerX[x!]!  the x! coordinate of the players on your team. x! is a value between 0 and 4.
-> playerY[x!]!  the y! coordinate of the players on your team. y! is a value between 0 and 4.
+> playerX[x!]! — the x! coordinate of the players on your team. x! is a value between 0 and 4.
+> playerY[x!]! — the y! coordinate of the players on your team. y! is a value between 0 and 4.
 >
 
 Wink

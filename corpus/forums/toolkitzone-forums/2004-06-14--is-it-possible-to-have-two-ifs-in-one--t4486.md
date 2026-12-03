@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_45479", captured: "20051113133942", sha256: "f161c32541c08d6ec813bc2c68286b5ccbd68f8566a8924959cc32c0868b7602", wayback_url: "https://web.archive.org/web/20051113133942/http://www.toolkitzone.com/forums/viewtopic.php?p=45479"}
@@ -38,6 +38,7 @@ Like this:
 **Code:**
 
 ```
+
 #if(item!=1,armor!=1)
 
 {
@@ -60,6 +61,7 @@ Is that possible, because I don't want to do this:
 **Code:**
 
 ```
+
 #if(item!=1)
 
 {

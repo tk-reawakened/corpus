@@ -2,7 +2,7 @@
 kind: page
 id: "mysticsoftware.net/mysticsoftware.net/code.php?mode=1&preference=1&type=ms"
 site: "mysticsoftware.net"
-title: "Mystic Software"
+title: "Menus"
 original_url: "http://www.mysticsoftware.net/code.php?mode=1&type=ms&preference=1"
 written: null
 date_confidence: "unknown"
@@ -12,14 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/code.php__mode_1_type_ms_preference_1", captured: "20070212114124", sha256: "ca471dffb8b45e09b2b32ccebdc8bf94e7291ba34f62f233b2809d50095c1aac", wayback_url: "https://web.archive.org/web/20070212114124/http://www.mysticsoftware.net/code.php?mode=1&type=ms&preference=1"}
 ---
 
-# Mystic Software
+# Menus
 
-Menus
 > ![](images/smallsilver.gif) [11 Swords Custom MS](code.php?mode=2&type=ms&sort=0&id=17)
 > ![](images/smallbronze.gif) [Chriz's Menu System](code.php?mode=2&type=ms&sort=0&id=18)
 > ![](images/smallsilver.gif) [Cursor Menu](code.php?mode=2&type=ms&sort=0&id=19)

@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/the_large_legend_of_melbucon,_page_51"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "The Large Legend of Melbucon, page 51"
 original_url: "http://forums.mysticsoftware.net/art/the_large_legend_of_melbucon,_page_51"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/the_large_legend_of_melbucon,_page_51", captured: "20211205171213", sha256: "90d3b75400995ebd5ff1e341fa6590cf3c7dcfb107dc6985337caf631d950afc", wayback_url: "https://web.archive.org/web/20211205171213/http://forums.mysticsoftware.net/art/the_large_legend_of_melbucon,_page_51"}
 ---
 
-# - Menu ☰
+# The Large Legend of Melbucon, page 51
 
-The Large Legend of Melbucon, page 51
 [![](/i/standard/the_large_legend_of_melbucon,_page_51.png)](/art/the_large_legend_of_melbucon%2C_page_51?size=big)
-| [Big Version](/art/the_large_legend_of_melbucon%2C_page_51?size=big) [Download Hi-Res](/i/full/the_large_legend_of_melbucon,_page_51.png)
-The Large Legend of Melbucon, page 51
+[Big Version](/art/the_large_legend_of_melbucon%2C_page_51?size=big) | [Download Hi-Res](/i/full/the_large_legend_of_melbucon,_page_51.png)
 Drawn **October 27th, 2019**
 In case of emergency.
 [url=https://art.by.virmir.com/art/the_large_legend_of_melbucon,_page_51][img]https://art.by.virmir.com/i/thumb/the_large_legend_of_melbucon,_page_51.png[/img][/url]

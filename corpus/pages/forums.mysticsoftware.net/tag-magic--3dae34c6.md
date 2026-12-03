@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/tag/magic"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Tag: magic"
 original_url: "http://forums.mysticsoftware.net/tag/magic"
 written: null
 date_confidence: "unknown"
@@ -12,15 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/tag/magic", captured: "20210922080740", sha256: "dacb9d7d08048d2e54a32eb53520b666f85441e45634e3e5c6c52753bd60afa9", wayback_url: "https://web.archive.org/web/20210922080740/http://forums.mysticsoftware.net/tag/magic"}
 ---
 
-# - Menu ☰
+# Tag: magic
 
-Tag: magic
-Page: 1 2 3 4 5 6 7 8 9 10 11
 [![](/i/thumb/alphazeron_magic_cards.png)](/art/alphazeron_magic_cards)
 [![](/i/thumb/dolphin_solution,_page_7.png)](/art/dolphin_solution%2C_page_7)
 [![](/i/thumb/snowy_meets_mara.png)](/art/snowy_meets_mara)
@@ -43,4 +41,3 @@ Page: 1 2 3 4 5 6 7 8 9 10 11
 [![](/i/thumb/extra_rows.png)](/art/extra_rows)
 [![](/i/thumb/bugspray_alternate_ending.png)](/art/bugspray_alternate_ending)
 [![](/i/thumb/bugspray,_page_13.png)](/art/bugspray%2C_page_13)
-Page: 1 2 3 4 5 6 7 8 9 10 11

@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/rpgstudio.mysticsoftware.net/gamestatus.htm", captured: "20040605180216", sha256: "9c3b3746f6d469d16842105878c1c4db64056eb2cb9f6e4b606ac987cb351eea", wayback_url: "https://web.archive.org/web/20040605180216/http://www.rpgstudio.mysticsoftware.net/gamestatus.htm"}
   - {path: "wayback/mysticsoftware.net/www.rpgstudio.mysticsoftware.net/gamestatus.htm", captured: "20040605180216", sha256: "9c3b3746f6d469d16842105878c1c4db64056eb2cb9f6e4b606ac987cb351eea", wayback_url: "https://web.archive.org/web/20040605180216/http://www.rpgstudio.mysticsoftware.net/gamestatus.htm"}

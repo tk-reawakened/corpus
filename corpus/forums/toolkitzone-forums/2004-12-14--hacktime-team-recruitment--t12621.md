@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12621"
 written: "2004-12-14T21:30:00"
 last_post: "2004-12-25T23:05:00"
 date_confidence: "exact"
-captured: ["20050119034342"]
+captured: ["20050119034342", "20050129185758"]
 author: "nascarjake"
 repliers: ["sivart", "Guest", "jopusbob"]
 authors: ["nascarjake", "sivart", "Guest", "jopusbob"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_139665_amp_", captured: "20050119034342", sha256: "071fe9f0eb2f9a3c6bf1f38a26731d0d4fb216ac31f321a336c04d5e7b80d91e", wayback_url: "https://web.archive.org/web/20050119034342/http://www.toolkitzone.com:80/forums/viewtopic.php?p=139665&amp"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12621_amp_", captured: "20050129185758", sha256: "063b8e99f6007e9943045778109f7fe6ed72b8cd7395e9f6c5669042a8c87274", wayback_url: "https://web.archive.org/web/20050129185758/http://www.toolkitzone.com/forums/viewtopic.php?t=12621&amp="}
 links:
   - {url: "http://www.toolkitzone.com/games.php?game=740", status: "never-captured", local: null}
 ---

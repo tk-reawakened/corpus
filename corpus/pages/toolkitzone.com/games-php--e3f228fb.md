@@ -16,8 +16,7 @@ f_description: "When a powerful race from the future creates a world, there is b
 f_led_by: "Internet? whats that?"
 f_rating: "4 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__news_3400_bm_true", captured: "20060614233013", sha256: "295c1c5aef09d5fb7d5d5d4bff29f7cdd70f1e2ea2b837eb0428556e06fb83e1", wayback_url: "https://web.archive.org/web/20060614233013/http://www.toolkitzone.com:80/games.php?news=3400&PHPSESSID=791c6df67d51ddcefe299c1fee2b9cdd&bm=true"}
 ---
@@ -28,7 +27,7 @@ June 11, 2006, 3:06 pm
 Design
 When a powerful race from the future creates a world, there is bound to be consequences. Their "dogs", the humans, cant take it anymore. In a last ditch effort for freedom, they genetically modify themselves. After a long war, they finally win, but now, there is a civil war among themselves. Can a single hero end the reign of chaos over the land? Or will they need help from old enemies?
 **Reign Of Chaos**
-by ddl2829 **start program**
+**start program** by ddl2829
 June 9 2006, 7:25 pm
 is programmed. it is finito. finished. done. over with. ill post a pic of it. all words are clickable for the effect they cause. some pretty nifty music too, courtesy of the resource section.
 June 10 2006, 4:10 am

@@ -12,12 +12,11 @@ author: "Fuzzman"
 repliers: []
 authors: ["Fuzzman"]
 comments_present: 0
-f_description: "The water poisoned, and the little hope that had time to build waining... Those who can stop it are running out of time... First in the Fuzzball Trilogy Game Time So Far: 1 hour and 24 minutes Number of Boards: 14 Chars So Far: 3 Dungeons so Far: 1"
+f_description: "The water poisoned, and the little hope that had time to build waining..."
 f_led_by: "Fuzzman"
 f_rating: "3 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__gpage_660", captured: "20060215085816", sha256: "1a462ec55e2490281a772ebee770158b6da4057d84cb59f410855afc46b2d449", wayback_url: "https://web.archive.org/web/20060215085816/http://www.toolkitzone.com:80/games.php?gpage=660&PHPSESSID=3e4a71e82bb970640d523de38e7e87ab"}
 ---
@@ -26,9 +25,15 @@ source_captures:
 
 January 31, 2006, 3:20 pm
 Design
-The water poisoned, and the little hope that had time to build waining... Those who can stop it are running out of time... First in the Fuzzball Trilogy Game Time So Far: 1 hour and 24 minutes Number of Boards: 14 Chars So Far: 3 Dungeons so Far: 1
+The water poisoned, and the little hope that had time to build waining...
+Those who can stop it are running out of time...
+First in the Fuzzball Trilogy
+Game Time So Far: 1 hour and 24 minutes
+Number of Boards: 14
+Chars So Far: 3
+Dungeons so Far: 1
 **Fuzzball 1 - Tales of Taint**
-by Fuzzman **Charachters**
+**Charachters** by Fuzzman
 December 13 2005, 4:03 pm
 So far, there are only two important charachters. With my advancment into the snowplain, however, this will soon change.
 **Fuzzball**

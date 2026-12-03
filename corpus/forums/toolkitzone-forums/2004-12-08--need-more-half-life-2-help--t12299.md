@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12299"
 written: "2004-12-08T01:39:00"
 last_post: "2004-12-10T01:27:00"
 date_confidence: "exact"
-captured: ["20050117155047"]
+captured: ["20050117155047", "20050125050746"]
 author: "Spyder"
 repliers: ["Colosseus", "Nih"]
 authors: ["Spyder", "Colosseus", "Nih"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_137226_amp_", captured: "20050117155047", sha256: "5b5d8dceb24f9f97db6fe4d3a0f77c51a197514f669612fbad183e37a1fd6a5a", wayback_url: "https://web.archive.org/web/20050117155047/http://www.toolkitzone.com/forums/viewtopic.php?p=137226&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12299_amp_", captured: "20050125050746", sha256: "ad651858e01f936a8d303131d1e40987bb1543f0f0296a2a4250e4323f42bc4e", wayback_url: "https://web.archive.org/web/20050125050746/http://www.toolkitzone.com/forums/viewtopic.php?t=12299&amp="}
 links:
   - {url: "http://www.mysticsoftware.net/images/temp/hl2_01.jpg", status: "never-captured", local: null}
   - {url: "http://www.mysticsoftware.net/images/temp/hl2_02.jpg", status: "never-captured", local: null}

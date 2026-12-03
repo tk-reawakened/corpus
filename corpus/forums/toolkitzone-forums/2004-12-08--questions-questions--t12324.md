@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12324"
 written: "2004-12-08T17:16:00"
 last_post: "2004-12-08T22:42:00"
 date_confidence: "exact"
-captured: ["20050116235204"]
+captured: ["20050116235204", "20050125194845"]
 author: "IndustrialMusic"
 repliers: ["Dont_Think_So"]
 authors: ["IndustrialMusic", "Dont_Think_So"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_136628_amp_", captured: "20050116235204", sha256: "6559a9aa87296e416127c9d32bbe753fb4abc35eb3bbd345147bd442f093f7b6", wayback_url: "https://web.archive.org/web/20050116235204/http://www.toolkitzone.com/forums/viewtopic.php?p=136628&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12324_amp_", captured: "20050125194845", sha256: "40c3ef312cdf873db60c6b0ac2c4587cfeed67a330692e06452893e8305358bd", wayback_url: "https://web.archive.org/web/20050125194845/http://www.toolkitzone.com/forums/viewtopic.php?t=12324&amp="}
 links: []
 ---
 

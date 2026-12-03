@@ -20,8 +20,8 @@ pages_present: []
 pages_total: null
 posts_per_page: null
 complete: null
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/rpgtoolkit.com/cgi-bin/acforum.cgi__forum_1000_mode_1_msg_15889", captured: "20020205005302", sha256: "4590ab9c6329fe1e518fb76b12ac547e6c2f970a901e59058eb77d37594061d9", wayback_url: "https://web.archive.org/web/20020205005302/http://rpgtoolkit.com/cgi-bin/acforum.cgi?forum=1000&mode=1&msg=15889"}
@@ -46,213 +46,109 @@ The 2 users are called Pip668 and Szander. I dont know they exact IP's but I hav
 
 ```
  PH isnt a state moron
-
  and thats the wrong ip
-
  try again
-
 > lol
-
  it really shouldnt be that hard
-
 > your wrong
-
  no
-
 > huhuhuh
-
 > thats your IP then?
-
 > Clas Comptuers Inc
-
  what?
-
 > Cape Girardeau Missouri
-
  are you talking about?
-
 > its either yours or his
-
  noo
-
 > the hit counter does not lie
-
 > look mate
-
  ill tell  you what
-
 > your logged on the hit counter
-
  noo
-
 > yesss
-
  listen
-
 > no
-
 > you listen
-
 > your going to be banned
-
  just listen, ill give you the first digit
-
  you keep saying that
-
  then do it
-
 > the more you bitch and argue the longer your banned
-
  ok, dont do that, this is the best chat room ive been in, in years
-
 > sorry mate
-
 > you had your chance
-
 > you blew it
-
 > dont exepct to be able to get in 2mrrow
-
  nooooooooooo
-
  please, ill do anything, to chat in this pathetically wannabe chat
-
     room
-
 > your IP 204.39.209.
-
 > plus some other numbers
-
 > Ann Arbor, MI
-
 > its one of the 3 IPs I have
-
  plus some other numbers, damn you are bad
-
 > lol
-
  keep going then
-
 > i've got a list of 4 ips
-
  ill tell you when your right
-
  ok say them
-
 > 203.111.5.226
-
  no
-
  next
-
 > 204.39.209.88
-
  its not 200 up at all
-
  no
-
  down
-
 > 105.86.20.236
-
  nop
-
  here try this, if your good....
-
  ill give you the binary of the code
-
  of the ip address
-
 > go on
-
  ok...
-
  01000000110000001100001011110101
-
 > ok
-
 > thats not an I{
-
 > is that 4 bit number
-
 > or one HUGE number
-
  split it up
-
  in four
-
 > into 4 bit numbers?
-
  come on, "hacker"
-
 > that number in nibbles is
-
 > 4 0 12 0 12 2 15 5
-
 > which is not an IP
-
  what the hell
-
 > you said 4 bit numbers
-
 > nibbles
-
  you dont even know how to do it
-
 > lol
-
 > binary is BASE 2
-
  take the first 8 numbers
-
 > 1 2 4 8
-
 > oh ffs
-
 > whats base 16?
-
  first number 128, 64,32, 16
-
  8,4,2,1
-
 > uhh?
-
 > what?
-
 > you said 4 bit
-
  alright im done with you, go to school, it helps
-
 > which means 4 bits per number
-
 > you stupid fool
-
 > mate
-
 > i'm doing advanced level electronics
-
  what are you saying mate for?
-
  no you r not
-
 > yes i am
-
  no
-
 > whats BASE 16?
-
  your not
-
 > whats an OpAMP?
-
  your too stupid
-
 > what an EXOR gate?
-
 > whats a nibble
-
  they are all stupid shit
-
 [Sun Feb 03 21:26:35 GMT+00:00 2002] Pip668 left private chat.
 ```
 

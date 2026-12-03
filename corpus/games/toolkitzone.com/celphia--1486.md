@@ -12,12 +12,11 @@ author: "Mr.Troublesome"
 repliers: []
 authors: ["Mr.Troublesome"]
 comments_present: 0
-f_description: "Celphia will be a typical console style RPG, with a fantasy/ medieval based storyline. All graphics as well as the soundtrack will be original, no ripped stuff."
+f_description: "Celphia will be a typical console style RPG, with a fantasy/ medieval based storyline."
 f_led_by: "Mr.Troublesome"
 f_rating: "1 vote cast"
 f_status: "Development"
-f_toolkit_version: "2.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__game_1486", captured: "20051230120619", sha256: "08d87fe2edc88bad26b9c825777ca6096bc3a29942686ca8afa83dde7135ba29", wayback_url: "https://web.archive.org/web/20051230120619/http://www.toolkitzone.com:80/games.php?game=1486&PHPSESSID=655db29457b73444684c9747fc999783"}
   - {path: "wayback/toolkitzone.com/games.php__mode_awards_game_1486", captured: "20051230152338", sha256: "b5e58cc9a43d5c6c6ecc34dcd3d12fb96c143f79e843ca01b19f1f521ee0cb25", wayback_url: "https://web.archive.org/web/20051230152338/http://www.toolkitzone.com:80/games.php?mode=awards&game=1486&PHPSESSID=655db29457b73444684c9747fc999783"}
@@ -27,13 +26,10 @@ source_captures:
 
 # Celphia
 
-Celphia will be a typical console style RPG, with a fantasy/ medieval based storyline. All graphics as well as the soundtrack will be original, no ripped stuff.
+Celphia will be a typical console style RPG, with a fantasy/ medieval based storyline.
+All graphics as well as the soundtrack will be original, no ripped stuff.
 **Celphia**
-(4) **Board Design Gallery**
-thumbnails per page
-4 8 12 16 20 24
-thumbnail size
-small large
+**Board Design Gallery** (4)
 [![A Cliff](games/phpThumb.php?src=../mygames/images/1486/4308.PNG&w=110)](games.php?image=4308)
 [![Lake](games/phpThumb.php?src=../mygames/images/1486/4307.PNG&w=110)](games.php?image=4307)
 [![Wood](games/phpThumb.php?src=../mygames/images/1486/4306.PNG&w=110)](games.php?image=4306)
@@ -43,3 +39,9 @@ September 4, 2005
 September 4, 2005
 September 4, 2005
 [![Basic Characterdesigns](games/phpThumb.php?src=../mygames/images/1486/4448.JPG&w=175)](games.php?image=4448)
+
+## Feedback
+
+**Provide Feedback - Error(s) Encountered**
+You must login to provide feedback.
+Please wait while you are taken back to the feedback page...

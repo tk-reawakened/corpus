@@ -2,7 +2,7 @@
 kind: page
 id: "mysticsoftware.com/mysticsoftware.com/BizRS/index.html"
 site: "mysticsoftware.com"
-title: "> (redacted: email)"
+title: "Mystic Software's Business to Client Online Support: BRS"
 original_url: "http://www.mysticsoftware.com/BizRS/index.html"
 written: null
 date_confidence: "unknown"
@@ -12,12 +12,12 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.com/BizRS/index.html", captured: "20010309235431", sha256: "ed35fac917ecab879c57c766895b6e9f1dc42f649d654f430afa2cf67a7c159b", wayback_url: "https://web.archive.org/web/20010309235431/http://www.mysticsoftware.com/BizRS/index.html"}
 ---
 
-# > (redacted: email)
+# Mystic Software's Business to Client Online Support: BRS
 
 ![](../images/mystic8rotm__.jpg)
 >
@@ -34,6 +34,7 @@ source_captures:
 >
 This area is still under development. However, please bookmark this page as we will be adding content as quickly as possible.
 Currently the File Downloads area is active with Acrobat Reader 4.05 being made available for download. You will need Acrobat Reader to read and/or print out the User Manual from the Fit 2000 application, which is in the .pdf format on the installation CD.
-Any suggestions or comments for material in this area will be appreciated. Please fill out out and let us know how we can be of further assistance. [**Contact Form**](../mailform.html)
+Any suggestions or comments for material in this area will be appreciated. Please fill out out [**Contact Form**](../mailform.html) and let us know how we can be of further assistance.
 >
 > (redacted: email)
+> (redacted: phone number)

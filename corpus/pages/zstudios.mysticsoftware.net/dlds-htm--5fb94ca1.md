@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/zstudios.mysticsoftware.net/dlds.htm", captured: "20051221163938", sha256: "f4510770ff360cee54c088a0920b146f0ab27d022b25607b328b5df4158cf809", wayback_url: "https://web.archive.org/web/20051221163938/http://zstudios.mysticsoftware.net/dlds.htm"}
 ---

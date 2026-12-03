@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=7102"
 written: "2004-08-13T02:10:00"
 last_post: "2004-08-15T07:18:00"
 date_confidence: "exact"
-captured: ["20040915043021"]
+captured: ["20040915043021", "20040918235905"]
 author: "JuanK_CorP"
 repliers: ["seveneternal", "Gnarf", "jake54", "KasiTL", "Ross L.", "Cesque", "William", "Buzzkill2000", "zzz", "vUnit321", "joao_foscarini", "-*khaos*-"]
 authors: ["JuanK_CorP", "seveneternal", "Gnarf", "jake54", "KasiTL", "Ross L.", "Cesque", "William", "Buzzkill2000", "zzz", "vUnit321", "joao_foscarini", "-*khaos*-"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_75754_amp_", captured: "20040915043021", sha256: "7f1026884f0fb66c3bb85d36cf6623c5c8caa20cad2da145aaf44a906bcf5e2d", wayback_url: "https://web.archive.org/web/20040915043021/http://www.toolkitzone.com/forums/viewtopic.php?p=75754&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_7102_amp_", captured: "20040918235905", sha256: "7f3e7ba6b5f6619ddbb50dfdcb3b5af31c80063b6b6c008fdf0e98b4e274dc30", wayback_url: "https://web.archive.org/web/20040918235905/http://www.toolkitzone.com/forums/viewtopic.php?t=7102&amp="}
 links:
   - {url: "http://cesque.mysticsoftware.net", status: "captured", local: "wayback/mysticsoftware.net/cesque.mysticsoftware.net/index-8f86c8"}
   - {url: "http://free.hostdepartment.com/t/tk_cafe/", status: "external", local: null}

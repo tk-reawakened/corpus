@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/tag/inflatable"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Tag: inflatable"
 original_url: "http://forums.mysticsoftware.net/tag/inflatable"
 written: null
 date_confidence: "unknown"
@@ -12,15 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/tag/inflatable", captured: "20220626055918", sha256: "9306baf9851187f6e4d7ef5e6f9058eacd84fe187e641b002ab94b3139fb2652", wayback_url: "https://web.archive.org/web/20220626055918/http://forums.mysticsoftware.net/tag/inflatable"}
 ---
 
-# - Menu ☰
+# Tag: inflatable
 
-Tag: inflatable
-Page: 1 2 3 4
 [![](/i/thumb/inflatable_orca_virus.png)](/art/inflatable_orca_virus)
 [![](/i/thumb/rain_burn,_page_80.png)](/art/rain_burn%2C_page_80)
 [![](/i/thumb/balloon_roo.png)](/art/balloon_roo)
@@ -44,4 +42,3 @@ Page: 1 2 3 4
 [![](/i/thumb/emergency_flotation_device.png)](/art/emergency_flotation_device)
 [![](/i/thumb/diplomatic_message.png)](/art/diplomatic_message)
 [![](/i/thumb/red_panda_toy.png)](/art/red_panda_toy)
-Page: 1 2 3 4

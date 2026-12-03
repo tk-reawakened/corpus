@@ -13,12 +13,12 @@ repliers: []
 authors: ["Montai"]
 comments_present: 0
 duplicate_of: "toolkitzone.com/toolkitzone.com/games.php?bm=true&image=5513"
-f_description: "Sin is about the main character \"Ryuu\" going on a quest to find a way to beat a force named sin who's only goal is to bring destruction to the sinful world of Sol. Using his sword and the aid of godbeasts and magic, his goal is most certain........ Number of Players: 1 Version: Demo Hours of Gameplay:N/A Release Date: N/A"
+f_description: "Sin is about the main character \"Ryuu\" going on a quest to find a way to beat a force named sin who's only goal is to bring destruction to the sinful world of Sol. Using his sword and the aid of godbeasts and magic, his goal is most certain........"
 f_led_by: "Montai"
 f_rating: "40 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+f_version: "Demo"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_5513", captured: "20060223042026", sha256: "3332cf4ad876b222799f160ad1c58870edc0b0d76c11b655cefe60f45973c538", wayback_url: "https://web.archive.org/web/20060223042026/http://www.toolkitzone.com/games.php?image=5513"}
 ---
@@ -26,7 +26,11 @@ source_captures:
 # February 19, 2006, 5:00 pm
 
 Development
-Sin is about the main character "Ryuu" going on a quest to find a way to beat a force named sin who's only goal is to bring destruction to the sinful world of Sol. Using his sword and the aid of godbeasts and magic, his goal is most certain........ Number of Players: 1 Version: Demo Hours of Gameplay:N/A Release Date: N/A
+Sin is about the main character "Ryuu" going on a quest to find a way to beat a force named sin who's only goal is to bring destruction to the sinful world of Sol. Using his sword and the aid of godbeasts and magic, his goal is most certain........
+Number of Players: 1
+Version: Demo
+Hours of Gameplay:N/A
+Release Date: N/A
 **S-I-N**
 February 1 2006, 5:02 pm
 The God of water element

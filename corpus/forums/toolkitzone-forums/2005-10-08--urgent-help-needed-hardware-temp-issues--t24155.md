@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=24155"
 written: "2005-10-08T00:22:00"
 last_post: "2005-10-08T01:24:00"
 date_confidence: "exact"
-captured: ["20060111132033"]
+captured: ["20060111110005", "20060111132033"]
 author: "spitfire"
 repliers: ["EB", "Cypher"]
 authors: ["spitfire", "EB", "Cypher"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_263229_amp_3Bsid_4324174f595c7258485ba558b2f120f0", captured: "20060111132033", sha256: "253bfe0c67484bd68e7c7a8b3fed860df724a63095b31e9bfbfce8b265866137", wayback_url: "https://web.archive.org/web/20060111132033/http://www.toolkitzone.com/forums/viewtopic.php?p=263229&amp%3Bsid=4324174f595c7258485ba558b2f120f0"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_24155_amp_3Bsid_4324174f595c7258485ba558b2f120f0", captured: "20060111110005", sha256: "441e4a9b2cfafdc799447883733e640e4a1b96a46ffe5de3818144d5278d7788", wayback_url: "https://web.archive.org/web/20060111110005/http://www.toolkitzone.com/forums/viewtopic.php?t=24155&amp%3Bsid=4324174f595c7258485ba558b2f120f0"}
 links:
   - {url: "http://metku.net/index.html?sect=view&n=1&path=mods/prossu/index_eng", status: "external", local: null}
 ---

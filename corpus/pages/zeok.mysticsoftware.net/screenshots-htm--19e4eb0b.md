@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 duplicate_of: "zeok.mysticsoftware.net/zeok.mysticsoftware.net/features.htm"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/zeok.mysticsoftware.net/screenshots.htm", captured: "20021012184836", sha256: "da19f5c524052c28268929669e834929fd081d825538cc94e7d8ace4996ab76e", wayback_url: "https://web.archive.org/web/20021012184836/http://zeok.mysticsoftware.net/screenshots.htm"}
   - {path: "wayback/mysticsoftware.net/zeok.mysticsoftware.net/screenshots.htm-820568", captured: "20021012184836", sha256: "da19f5c524052c28268929669e834929fd081d825538cc94e7d8ace4996ab76e", wayback_url: "https://web.archive.org/web/20021012184836/http://zeok.mysticsoftware.net/screenshots.htm"}

@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.com-asof2005/immerse.html", captured: "20000902195813", sha256: "1012cabcc9b36adf383285b9e02d85ed59393414b93e575c8dd3770080b09eee", wayback_url: "https://web.archive.org/web/20000902195813/http://rpgtoolkit.com/immerse.html"}
   - {path: "wayback/rpgtoolkit.com/immerse.html", captured: "20000902195813", sha256: "1012cabcc9b36adf383285b9e02d85ed59393414b93e575c8dd3770080b09eee", wayback_url: "https://web.archive.org/web/20000902195813/http://rpgtoolkit.com/immerse.html"}

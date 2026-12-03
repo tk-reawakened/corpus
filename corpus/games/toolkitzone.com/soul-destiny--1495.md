@@ -12,13 +12,13 @@ author: "Flamey"
 repliers: []
 authors: ["Flamey"]
 comments_present: 0
-f_description: "Enter the age of destiny where dark secrets of the past awaken in this breath-taking RPG. Unravel the truth of who you are and how your destiny holds fate of everything that you have ever known. The world and story of"
+f_about: "No information added."
+f_description: "Enter the age of destiny where dark secrets of the past awaken in this breath-taking RPG. Unravel the truth of who you are and how your destiny holds fate of everything that you have ever known."
 f_led_by: "Flamey"
 f_other_members: "hunterish"
 f_rating: "1 vote cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__game_1495", captured: "20051018045718", sha256: "479c988c3c03437ab0f8cfe78635acffb16a23046594317b34778606dabaa4d3", wayback_url: "https://web.archive.org/web/20051018045718/http://www.toolkitzone.com:80/games.php?game=1495&PHPSESSID=f94a958cb47362e9983916984c751696"}
   - {path: "wayback/toolkitzone.com/games.php__game_1495_bm_true", captured: "20051212121954", sha256: "0750d4b32e989e2c85c9402034aad6dedee60c439b2f70d6b5cb9df6737a699c", wayback_url: "https://web.archive.org/web/20051212121954/http://www.toolkitzone.com/games.php?game=1495&bm=true"}
@@ -36,10 +36,9 @@ source_captures:
 
 # Soul Destiny
 
-Enter the age of destiny where dark secrets of the past awaken in this breath-taking RPG. Unravel the truth of who you are and how your destiny holds fate of everything that you have ever known. The world and story of
+Enter the age of destiny where dark secrets of the past awaken in this breath-taking RPG. Unravel the truth of who you are and how your destiny holds fate of everything that you have ever known.
+The world and story of **Soul Destiny**
 **Soul Destiny**
-**Soul Destiny**
-4 images
 [![Soul Destiny - Game Over](games/phpThumb.php?src=../mygames/images/1495/4605.jpg&w=110)](games.php?image=4605)
 [![Soul Destiny - Theme Options](games/phpThumb.php?src=../mygames/images/1495/4540.jpg&w=110)](games.php?image=4540)
 [![Soul Destiny - Message Shot](games/phpThumb.php?src=../mygames/images/1495/4357.jpg&w=110)](games.php?image=4357)
@@ -48,8 +47,6 @@ September 29, 2005
 September 23, 2005
 September 9, 2005
 September 9, 2005
-0 images
-No images in this gallery.
 5 images
 [![Soul Destiny - Message Window](games/phpThumb.php?src=../mygames/images/1495/4530.gif&w=110)](games.php?image=4530)
 [![Soul Destiny - Message Window](games/phpThumb.php?src=../mygames/images/1495/4374.gif&w=110)](games.php?image=4374)
@@ -59,12 +56,24 @@ September 21, 2005
 September 10, 2005
 September 10, 2005
 September 10, 2005
-0 images
-No images in this gallery.
-1 images
 [![Soul Destiny - Concept Art](games/phpThumb.php?src=../mygames/images/1495/4358.jpg&w=110)](games.php?image=4358)
 September 9, 2005
-1 images
 [![Soul Destiny - Message Icon](games/phpThumb.php?src=../mygames/images/1495/4356.gif&w=110)](games.php?image=4356)
 September 9, 2005
 [![Soul Destiny - Message Icon](games/phpThumb.php?src=../mygames/images/1495/4356.gif&w=175)](games.php?image=4356)
+
+## News
+
+**News Items** (2)
+September 27 2005, 6:05 am
+We have a new member to the **Soul Destiny** team! Welcome to **Hunterish**!...
+September 9 2005, 10:11 am
+This is the first time anyone would have heard the name **Soul Destiny**. I have posted up some early screen shots but not given away any of the story line or more secretive bits like battle screen shots or menu screen shots....
+
+## Media
+
+Found a media item for this game? Then click [here](games.php?mode=media&view=report&game=1495) and tell us about it!
+
+## Overview
+
+We have a new member to the **Soul Destiny** team! Welcome to **Hunterish**!... **[ [more](games.php?news=2581)]**

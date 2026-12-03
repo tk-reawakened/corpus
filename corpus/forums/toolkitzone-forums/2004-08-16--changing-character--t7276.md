@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_77127_amp_", captured: "20040928044211", sha256: "f5711f6db49a76a986efa9db6cacb95d81fe6d1be8c06f68b47569ac548a7b81", wayback_url: "https://web.archive.org/web/20040928044211/http://www.toolkitzone.com/forums/viewtopic.php?p=77127&amp="}
@@ -53,6 +53,7 @@ Set it up like this:
 **Code:**
 
 ```
+
 #MWin("Choose your character.")
 
 #mwin(" 1- Become a Samurai.")
@@ -104,4 +105,4 @@ Set it up like this:
 
 You might want to revise it a little, and maybe give them some stats based on what they chose.
 _________________
-It's a chance to strike back at the critical brotherhood and give each his comeuppance for evaluative sins of the past - Judith
+“It's a chance to strike back at the critical brotherhood and give each his comeuppance for evaluative sins of the past” - Judith

@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/member/several/games/index", captured: "20130222053712", sha256: "b86a174be97b4541cea49f8e4c3c9b67727e68484cef13d4750f2729a21d30f2", wayback_url: "https://web.archive.org/web/20130222053712/http://rpgtoolkit.net/member/several/games/"}
 ---
@@ -20,6 +20,7 @@ source_captures:
 # Heraldry: Freija / Khin
 
 [![Several](thumb/80/community/images/avatars/upload/15954_1297446033.PNG)](member/several/)
-Immortal 2007 Several
+Several
+Immortal
 [![Several](thumb/70/community/images/avatars/upload/15954_1297446033.PNG)](/devlog/project/never-night/)
 6,306 views · 21 fans

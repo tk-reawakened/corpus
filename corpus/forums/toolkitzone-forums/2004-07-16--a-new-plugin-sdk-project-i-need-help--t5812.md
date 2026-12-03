@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=5812"
 written: "2004-07-16T04:21:00"
 last_post: "2004-07-16T22:28:00"
 date_confidence: "exact"
-captured: ["20040920063127"]
+captured: ["20040920063127", "20040929152422"]
 author: "Levi"
 repliers: ["Marc", "Ersuis"]
 authors: ["Levi", "Marc", "Ersuis"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_60224_amp_", captured: "20040920063127", sha256: "05f2a41d86d95df573c8e38e496ecbac996c8104d76a61f92d005c0343ec35af", wayback_url: "https://web.archive.org/web/20040920063127/http://www.toolkitzone.com/forums/viewtopic.php?p=60224&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_5812_amp_", captured: "20040929152422", sha256: "6cfbd3b0e87531a90f60c2fa44db97c53074654978b8be6dd01532895eb4fe8e", wayback_url: "https://web.archive.org/web/20040929152422/http://www.toolkitzone.com/forums/viewtopic.php?t=5812&amp="}
 links:
   - {url: "http://img76.exs.cx/img76/421/Muahahahaha.jpg", status: "external", local: null}
   - {url: "http://img85.exs.cx/img85/3596/Niloc.gif", status: "external", local: null}

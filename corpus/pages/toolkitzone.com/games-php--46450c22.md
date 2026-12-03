@@ -14,12 +14,11 @@ authors: ["joenorton"]
 comments_present: 0
 f_description: "Well This is a game thats going to be set in the present day.You start by getting mugged by a couple of jerks and some comes to save you.So if you wanna know more read the Story."
 f_led_by: "joenorton"
-f_other_members: ", , , , , Sander OBCT Pezzer DarkwinterDreams Indy Chaos"
+f_other_members: "Sander, OBCT, Pezzer, DarkwinterDreams, Indy, Chaos"
 f_rating: "9 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
 f_website: "Indreams Studios"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_4572", captured: "20051105125433", sha256: "4cbac404570cf7ab7759d7df953fceb28f1f62846bf2c265b18bc8d19231c8bf", wayback_url: "https://web.archive.org/web/20051105125433/http://www.toolkitzone.com/games.php?image=4572"}
 ---

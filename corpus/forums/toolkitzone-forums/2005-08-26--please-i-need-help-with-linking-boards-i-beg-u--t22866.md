@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=22866"
 written: "2005-08-26T00:58:00"
 last_post: "2005-08-26T07:08:00"
 date_confidence: "exact"
-captured: ["20051031004014"]
+captured: ["20051030005409", "20051031004014", "20051230163618"]
 author: "Chilvan"
 repliers: ["darth duck"]
 authors: ["Chilvan", "darth duck"]
@@ -20,11 +20,13 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "utf-8"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_250307_amp_3Bsid_9d4e085ad8bac9cac2011b8a4ac71b2a", captured: "20051031004014", sha256: "e42b1a4bf7fdd184fe8f54ffb4a4f21b529075b50707a83b3bdbda2292a364d5", wayback_url: "https://web.archive.org/web/20051031004014/http://www.toolkitzone.com/forums/viewtopic.php?p=250307&amp%3Bsid=9d4e085ad8bac9cac2011b8a4ac71b2a"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_22866_amp_3Bsid_9d4e085ad8bac9cac2011b8a4ac71b2a", captured: "20051030005409", sha256: "ab0af555de0709f40ed4589170a7b36835f550c94541cd234239e7eae9ec357f", wayback_url: "https://web.archive.org/web/20051030005409/http://www.toolkitzone.com/forums/viewtopic.php?t=22866&amp%3Bsid=9d4e085ad8bac9cac2011b8a4ac71b2a"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_22866_amp_3Bview_previous_amp_3Bsid_52cc5b6963a1f6335a26f52833ff9597", captured: "20051230163618", sha256: "007c516a24786f4eb937b3b4dc06f536d1adb9c21e0e7d9181e70a0711725342", wayback_url: "https://web.archive.org/web/20051230163618/http://www.toolkitzone.com/forums/viewtopic.php?t=22866&amp%3Bview=previous&amp%3Bsid=52cc5b6963a1f6335a26f52833ff9597"}
 links: []
 ---
 

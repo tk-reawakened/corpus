@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/anti-valentines_2014"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Anti-Valentines 2014"
 original_url: "http://forums.mysticsoftware.net/art/anti-valentines_2014"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/anti-valentines_2014", captured: "20220123123655", sha256: "8e323b20dd0062ce7289553120e30f8fcb1f122153685c8ad02746eee8115337", wayback_url: "https://web.archive.org/web/20220123123655/http://forums.mysticsoftware.net/art/anti-valentines_2014"}
 ---
 
-# - Menu ☰
+# Anti-Valentines 2014
 
-Anti-Valentines 2014
 [![](/i/standard/anti-valentines_2014.png)](/art/anti-valentines_2014?size=big)
-| [Big Version](/art/anti-valentines_2014?size=big) [Download Hi-Res](/i/full/anti-valentines_2014.png)
-Anti-Valentines 2014
+[Big Version](/art/anti-valentines_2014?size=big) | [Download Hi-Res](/i/full/anti-valentines_2014.png)
 Drawn **February 10th, 2014**
 Anti-Valentines! Print out, cut out, give to people you wish to sever any relation with.
 [url=https://art.by.virmir.com/art/anti-valentines_2014][img]https://art.by.virmir.com/i/thumb/anti-valentines_2014.png[/img][/url]

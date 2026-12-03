@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/extend/plugins/item-data/like/index", captured: "20120520133945", sha256: "4e92d1ed2adf7a4d10ecfdd993dc40f90388239d180dcdeff71be14764632b1e", wayback_url: "https://web.archive.org/web/20120520133945/http://rpgtoolkit.net/extend/plugins/item-data/like/"}
 ---
@@ -22,10 +22,10 @@ source_captures:
 [![Sander](thumb/80/community/images/avatars/upload/96506290248037ab904588.png)](member/sander/)
 Released
 **May 8th, 2006**
-Viewed times **1,552**
-Downloaded times **1103**
-Developed by Sander
+Viewed **1,552** times
+Downloaded **1103** times
 Item Data
+Developed by Sander
 **Gain access to all the item data that was previously unavailable.**
 1. About
 2. Reference

@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/druidsoft.mysticsoftware.net/moderntime.htm", captured: "20031219213807", sha256: "25cc13aae51fc51a323f5da7da9d8a375afd96306e427ecaa6881089c4652a21", wayback_url: "https://web.archive.org/web/20031219213807/http://druidsoft.mysticsoftware.net/moderntime.htm"}
 ---

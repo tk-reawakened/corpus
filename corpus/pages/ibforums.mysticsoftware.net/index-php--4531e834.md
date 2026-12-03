@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/ibforums.mysticsoftware.net/index.php__act_legends_amp_", captured: "20040413160832", sha256: "9b02ce56548ef679fa090c67d88c86408f84d98b7bfdaf9a91f27d0062951e21", wayback_url: "https://web.archive.org/web/20040413160832/http://ibforums.mysticsoftware.net/index.php?act=legends&amp="}
 ---

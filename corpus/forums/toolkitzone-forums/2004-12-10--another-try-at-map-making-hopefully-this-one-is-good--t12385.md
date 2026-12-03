@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12385"
 written: "2004-12-10T00:39:00"
 last_post: "2004-12-10T04:08:00"
 date_confidence: "exact"
-captured: ["20050117155014"]
+captured: ["20050117155014", "20050125195026"]
 author: "Demon Bane"
 repliers: ["Mystinar", "seveneternal", "Gnarf", "JuanK_CorP"]
 authors: ["Demon Bane", "Mystinar", "seveneternal", "Gnarf", "JuanK_CorP"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_137389_amp_", captured: "20050117155014", sha256: "51272b3e1868548c8d4c0ca16f24b42cf5decc912a14844bcaba54d19072da71", wayback_url: "https://web.archive.org/web/20050117155014/http://www.toolkitzone.com/forums/viewtopic.php?p=137389&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12385_amp_", captured: "20050125195026", sha256: "6bf39bf27bc258ea77707b00a162f3c31f8f8a36e3de2a65f17f05cdd8f94833", wayback_url: "https://web.archive.org/web/20050125195026/http://www.toolkitzone.com/forums/viewtopic.php?t=12385&amp="}
 links:
   - {url: "http://img.photobucket.com/albums/v606/Slyk/picture.jpg", status: "external", local: null}
   - {url: "http://toolkitzone.com/forums/viewtopic.php?t=10948", status: "never-captured", local: null}

@@ -12,9 +12,9 @@ author: "Little Man Classic by John@aljo"
 repliers: []
 authors: ["Little Man Classic by John@aljo"]
 comments_present: 0
-f_status: "All Design Development Demo Full Game Completed"
+f_status: "AllDesignDevelopmentDemoFull GameCompleted"
 f_username: "Little Man Classic by John@aljo"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__user_76", captured: "20051112095303", sha256: "5322dc0e1c5d3928ad9cb7f486a6f265a510eb7c499168ed44f5fa6dfdb63f52", wayback_url: "https://web.archive.org/web/20051112095303/http://www.toolkitzone.com/games.php?user=76"}
 ---
@@ -23,28 +23,28 @@ source_captures:
 
 **GAME**
 [![The City of Tarai](games/phpThumb.php?src=../mygames/images/404/2067.jpg&w=176&bw=2&bg=000000)](games.php?game=404)
-Everyone has a pair of wings inside them. Just waiting to be set free...... [Andromeda Sky - Angel Tears](games.php?game=404)
+Everyone has a pair of wings inside them. Just waiting to be set free...... **[ [more](games.php?game=404)]**
 **IMAGE**
 [![The Dragoon](games/phpThumb.php?src=../mygames/images/70/3622.gif&w=176&bw=2&bg=000000)](games.php?image=3622)
-This is a screenshot of the new original tiles featured in the game. You may also notice that, unlike the first demo, the boards now scroll. Demo 1 was created in TK2, which had choppy movement, but now that the game is in TK3, which of course has ... [Forest Board](games.php?image=3622)
 The Dragoon
+This is a screenshot of the new original tiles featured in the game. You may also notice that, unlike the first demo, the boards now scroll. Demo 1 was created in TK2, which had choppy movement, but now that the game is in TK3, which of course has ... **[ [more](games.php?image=3622)]**
 **FILE**
 [![War Scene](games/phpThumb.php?src=../mygames/images/84/105.jpg&w=176&bw=2&bg=000000)](games.php?file=217)
-The red professor blob has found a way to make an almost indestructable blob that could take control of the planet! It's up to you to hunt down the laboratory of the red prof.blob and destroy the blueprints for the creation of the super blob before i... [The Blobs: Annihilation](games.php?file=217)
 The Blobs: Annihilation
+The red professor blob has found a way to make an almost indestructable blob that could take control of the planet! It's up to you to hunt down the laboratory of the red prof.blob and destroy the blueprints for the creation of the super blob before i... **[ [more](games.php?file=217)]**
 **SEARCH > USERNAME**
 **filters**
-All Design Development Demo Full Game Completed
-All 1.x 2.x 3.x
+AllDesignDevelopmentDemoFull GameCompleted
+All1.x2.x3.x
 last update
-All This Week Last Week This Month Last Month
+AllThis WeekLast WeekThis MonthLast Month
 min. rating
-All 4.5 4 3.5 3 2.5 2 1.5
+All4.543.532.521.5
 **extras**
 sort by
-Last Update Rating Name
+Last UpdateRatingName
 results per page
-5 10 15 20
+5101520
 October 23, 2005, 8:49 am
 status: completed - toolkit: 2.x - images: 2 - pages: 0 - news: 5 - files: 3
 Little Man Classic is the Original Little Man With a Pea Shooter that was featured in MrG's Shack Challenge with a few modifications to appeal to the general TK User. This includes a small variety of original graphics, musical score, and game play.The object of the game is to effectivly manuver Little Man, locate the Pea, and shoot it across the level without Little Man or the Pea being lost down a bottomless pit.

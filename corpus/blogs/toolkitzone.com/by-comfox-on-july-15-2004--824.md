@@ -16,7 +16,7 @@ f_interests: "Everything."
 f_joined: "January 28, 2004"
 f_location: "(redacted: location)"
 f_username: "comfox"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/blog.php__mode_view_entry_824", captured: "20060616180002", sha256: "85560229e63cacdfcba2d35b57397684a69417c9bc14ace3b5566133dee7e867", wayback_url: "https://web.archive.org/web/20060616180002/http://toolkitzone.com:80/blog.php?mode=view&entry=824&PHPSESSID=4a8cb794a8030ee084538a396ac2418b"}
   - {path: "wayback/toolkitzone.com/blog.php__mode_view_view_comment_entry_824", captured: "20060621064631", sha256: "d4eac1373de37d16edb2b101b1f5f6e7608d4c3c1f6475165d1cc131996428dc", wayback_url: "https://web.archive.org/web/20060621064631/http://toolkitzone.com:80/blog.php?mode=view&view=comment&entry=824&PHPSESSID=4a8cb794a8030ee084538a396ac2418b"}
@@ -24,8 +24,6 @@ source_captures:
 
 # by comfox on July 15, 2004
 
-**Eh?**
-by comfox on July 15, 2004
 What's a blog?
 December 31 1969, 7:00 pm
 Online journal about TK, life, anything.

@@ -14,7 +14,7 @@ authors: ["Akira"]
 comments_present: 0
 f_name: "Furniture"
 f_submitted_by: "Akira"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/fileman.php__id_3_file_58", captured: "20051216004408", sha256: "55b9a3601b1d42a2d28e7bed38d4e3a86583181c4bd2f3be52e547bdca3f1046", wayback_url: "https://web.archive.org/web/20051216004408/http://www.toolkitzone.com/fileman.php?id=3&file=58"}
   - {path: "wayback/toolkitzone.com/fileman.php__id_7_file_58", captured: "20051218233738", sha256: "a1eb71aabfb7bf63bfbb34a01a4a4046bb7762755e720fdde6986ff28ae6eee1", wayback_url: "https://web.archive.org/web/20051218233738/http://www.toolkitzone.com/fileman.php?id=7&file=58"}
@@ -26,4 +26,3 @@ source_captures:
 ![](games/phpThumb.php?src=../fileman/images/13.jpg&iar=on&w=200&bw=2&bg=000000)
 **Furniture**
 A small, and by the author's admission incomplete, tileset containing some wooden furniture. Once complete could be a popular set. (18 tiles)
-**Browse Sections**

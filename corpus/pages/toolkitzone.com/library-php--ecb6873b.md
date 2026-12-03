@@ -14,7 +14,7 @@ authors: []
 comments_present: 0
 path: "Library > Art"
 f_about: "The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects."
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/library.php__mode_browse_sec_21_page_1", captured: "20060313222231", sha256: "20beb60c776f6f7ceb2744f6cffc0b554e02c5dcefe31de7bc06ab4fa88b84ca", wayback_url: "https://web.archive.org/web/20060313222231/http://toolkitzone.com:80/library.php?mode=browse&sec=21&page=1&PHPSESSID=bdcceeefceef8ff863ad82d0d089ece4"}
 ---
@@ -23,11 +23,11 @@ source_captures:
 
 **Library > Art**
 **Sub-Categories**
-(9) **Documents**
+**Documents** (9)
 results per page
-5 10 20 30 40 50
+51020304050
 sort by
-author date added title type
+authordate addedtitletype
 Library > Art
 December 7 2005, 6:01 am
 Latest news on the forum based 3D art contest organised by UltimaWizard that began back in October, with results from the last two challenges and information regarding the latest task. Check out the great entries and maybe get involved yourself!
@@ -46,8 +46,8 @@ As the blender rush continues with Toolkit projects, Juggernaut offers his intro
 The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects.
 **Single Keyword**
 **Search In**
-keywords author
+keywordsauthor
 **Results per Page**
-5 10 20 30 40 50
+51020304050
 **Sort By**
-author date added title type
+authordate addedtitletype

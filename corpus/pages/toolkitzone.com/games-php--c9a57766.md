@@ -16,8 +16,7 @@ f_description: "A work in progress. More details will be revealed soon."
 f_led_by: "Zerzic"
 f_rating: "0 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_6776", captured: "20060708133044", sha256: "9dbc1eac86c68595e49e8fb112a751c8625a2bed083ae0328fbad8352666b915", wayback_url: "https://web.archive.org/web/20060708133044/http://toolkitzone.com:80/games.php?image=6776&PHPSESSID=f932c2a26a4f955b1c9fb5b9ff61b11c"}
 ---

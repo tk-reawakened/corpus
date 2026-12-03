@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=22276"
 written: "2005-08-09T18:57:00"
 last_post: "2005-08-13T16:25:00"
 date_confidence: "exact"
-captured: ["20060114024019", "20060114024045", "20060114024108", "20060114024133", "20060114024201", "20060114024225", "20060114024332", "20060114024353"]
+captured: ["20051018055413", "20051018083622", "20051112103918", "20060114024019", "20060114024045", "20060114024108", "20060114024133", "20060114024201", "20060114024225", "20060114024332", "20060114024353", "20060114070330", "20060114082500"]
 author: "Blob Dude"
 repliers: ["Penguin", "Colin", "SidZero", "QuickCat", "Asuraseiyaryu", "Hamster", "zyrshnikashnu", "kahless", "tc", "Ryan"]
 authors: ["Blob Dude", "Penguin", "Colin", "SidZero", "QuickCat", "Asuraseiyaryu", "Hamster", "zyrshnikashnu", "kahless", "tc", "Ryan"]
@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 2
 posts_per_page: 15
 complete: false
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps:
   - {page: 2, start: 16, end: 30, url: "http://toolkitzone.com/forums/viewtopic.php?t=22276&start=15", reason: "capture-failed"}
 source_captures:
@@ -33,6 +33,11 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_244869_amp_3Bsid_aa32e308d3d6d0d1bff2d618a47af1a5", captured: "20060114024225", sha256: "3a3914c1a2c7e6ccd712857e14262bd90b686fd24f6c7c9ad3ba181acc32653d", wayback_url: "https://web.archive.org/web/20060114024225/http://www.toolkitzone.com/forums/viewtopic.php?p=244869&amp%3Bsid=aa32e308d3d6d0d1bff2d618a47af1a5"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_244883_amp_3Bsid_b75bdcfdaa29e174c7e8a224ba5f9b02", captured: "20060114024332", sha256: "1c3d77c757d6b85894951b00d3e8e3c4b84caa140b1d98d5d0d989b09342c059", wayback_url: "https://web.archive.org/web/20060114024332/http://www.toolkitzone.com/forums/viewtopic.php?p=244883&amp%3Bsid=b75bdcfdaa29e174c7e8a224ba5f9b02"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_245312_amp_3Bsid_b75bdcfdaa29e174c7e8a224ba5f9b02", captured: "20060114024353", sha256: "da5f1566e4346b96b337e2848550c55173f8065bc1490e71fc926276a9734a33", wayback_url: "https://web.archive.org/web/20060114024353/http://www.toolkitzone.com/forums/viewtopic.php?p=245312&amp%3Bsid=b75bdcfdaa29e174c7e8a224ba5f9b02"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_22276_amp_3Bsid_8c29c353c8b0a6becc7c099580dd7ca0", captured: "20051018055413", sha256: "65224fc2c41177f3873fe5d5be200be7eb495d33f96a51ef2a7314ad5cadb0b9", wayback_url: "https://web.archive.org/web/20051018055413/http://www.toolkitzone.com/forums/viewtopic.php?t=22276&amp%3Bsid=8c29c353c8b0a6becc7c099580dd7ca0"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_22276_amp_3Bstart_0_amp_3Bsid_8c29c353c8b0a6becc7c099580dd7ca0", captured: "20051018083622", sha256: "c511b0a8c1648623bab31e2c17fe7de3ce510566ba2b3b97feec3ef8a2f095ba", wayback_url: "https://web.archive.org/web/20051018083622/http://www.toolkitzone.com/forums/viewtopic.php?t=22276&amp%3Bstart=0&amp%3Bsid=8c29c353c8b0a6becc7c099580dd7ca0"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_22276_amp_3Bstart_15_amp_3Bsid_8c29c353c8b0a6becc7c099580dd7ca0", captured: "20051112103918", sha256: "03a85d2eac53ee187fac1dfde6024c70d73deea51b99f6cf17629cf72dc0c566", wayback_url: "https://web.archive.org/web/20051112103918/http://www.toolkitzone.com/forums/viewtopic.php?t=22276&amp%3Bstart=15&amp%3Bsid=8c29c353c8b0a6becc7c099580dd7ca0"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_22276_amp_3Bview_next_amp_3Bsid_aa32e308d3d6d0d1bff2d618a47af1a5", captured: "20060114070330", sha256: "9d2ef19f00ea5b58cac8f6c55b4f837088f61fe1b3969e17c406b7e6ec352730", wayback_url: "https://web.archive.org/web/20060114070330/http://www.toolkitzone.com/forums/viewtopic.php?t=22276&amp%3Bview=next&amp%3Bsid=aa32e308d3d6d0d1bff2d618a47af1a5"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_22276_amp_3Bview_previous_amp_3Bsid_aa32e308d3d6d0d1bff2d618a47af1a5", captured: "20060114082500", sha256: "d7719707aa38c64102f10595386953897884b9fe2f2064c45e35cf3642937816", wayback_url: "https://web.archive.org/web/20060114082500/http://www.toolkitzone.com/forums/viewtopic.php?t=22276&amp%3Bview=previous&amp%3Bsid=aa32e308d3d6d0d1bff2d618a47af1a5"}
 links:
   - {url: "http://www.atariarchives.org/speedscript/", status: "external", local: null}
   - {url: "http://www.atariarchives.org/speedscript/ch2.php#tap", status: "external", local: null}
@@ -101,7 +106,7 @@ Stop talking Mad
 
 **THE ARTICLE!! wrote:**
 
-> Can you imagine something more intricate than the most complex program running on a supercomputer being devised by accident through evolutionno matter how much time, how many mutations and how much natural selection are taken into account?
+> Can you imagine something more intricate than the most complex program running on a supercomputer being devised by accident through evolution—no matter how much time, how many mutations and how much natural selection are taken into account?
 >
 
 Wow, that's bias.

@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.com/dev.mysticsoftware.com/Index1.html", captured: "20020406031626", sha256: "7398b2ecf7bc7c7b7472b3cd02a626dc611587b3de73b9bc7e2732b322cde84e", wayback_url: "https://web.archive.org/web/20020406031626/http://dev.mysticsoftware.com/Index1.html"}
 ---
@@ -29,3 +29,5 @@ source_captures:
 > can take a project from concept to completion, help complete work-in-progress, be an extension of your own IT department or an extra resource when specialized skills are needed.
 > ***We have a proven track record of success where others have failed !***
 (redacted: email)
+(redacted: phone number)
+For Inquires or Comments, [Please Fill Out Contact Form](mailform.html)

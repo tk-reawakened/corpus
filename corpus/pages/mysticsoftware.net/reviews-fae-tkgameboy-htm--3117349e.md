@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/reviews/fae_tkgameboy.htm", captured: "20020816120855", sha256: "8f11cfa206f9ad467818a36646efbb2e8bd30e80dd796d0c43344a149b18b4e5", wayback_url: "https://web.archive.org/web/20020816120855/http://www.mysticsoftware.net/reviews/fae_tkgameboy.htm"}
 ---
@@ -32,6 +32,7 @@ source_captures:
 ![](../images/top-ne.gif)
 ![](../images/top-w.gif)
 Plug-ins
+- Savage
 ![](../images/top-e.gif)
 ![](../images/top-sw.gif)
 ![](../images/top-s.gif)
@@ -41,7 +42,8 @@ Plug-ins
 ![](../images/top-ne.gif)
 ![](../images/top-w.gif)
 **Freinds and Enemies**
-Reviewer: TK Game Boy Game Author: Composition Software
+Reviewer: TK Game Boy
+Game Author: Composition Software
 This is a great game with an original story and some dramatic theme into it and that’s something I have never seen in any RPG game.
 **Graphics-**
 The graphics look good. I cant tell if there original though. The characters look like they have been worked on and put some thought on them.

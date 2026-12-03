@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/grafting"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Grafting"
 original_url: "http://forums.mysticsoftware.net/art/grafting"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/grafting", captured: "20220123112753", sha256: "d949dadfb424eda5dabbc9f85c454ceda1fae0ee3f93f401b8c691a69d60d290", wayback_url: "https://web.archive.org/web/20220123112753/http://forums.mysticsoftware.net/art/grafting"}
 ---
 
-# - Menu ☰
+# Grafting
 
-Grafting
 [![](/i/standard/grafting.png)](/art/grafting?size=big)
-| [Big Version](/art/grafting?size=big) [Download Hi-Res](/i/full/grafting.png)
-Grafting
+[Big Version](/art/grafting?size=big) | [Download Hi-Res](/i/full/grafting.png)
 Drawn **November 9th, 2019**
 Doodle for KieliIndustries! Also including Jake the tree.
 [url=https://art.by.virmir.com/art/grafting][img]https://art.by.virmir.com/i/thumb/grafting.png[/img][/url]

@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/games/galaxy-defender/screens", captured: "20140828012352", sha256: "965e10a1e1d827b85fb9490caf80db587e173bfef113a695d1630c99559b6c97", wayback_url: "https://web.archive.org/web/20140828012352/http://rpgtoolkit.net/games/galaxy-defender/screens"}
 ---

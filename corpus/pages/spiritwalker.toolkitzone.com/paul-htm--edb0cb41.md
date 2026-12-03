@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/spiritwalker.toolkitzone.com/paul.htm", captured: "20050318004115", sha256: "f0d3ffe09993ad653c5d73e4984cb319ec692f41880f9c81de4fc43bc23cd08a", wayback_url: "https://web.archive.org/web/20050318004115/http://spiritwalker.toolkitzone.com/paul.htm"}
 ---

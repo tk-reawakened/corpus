@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=6978"
 written: "2004-08-10T20:23:00"
 last_post: "2004-08-12T02:10:00"
 date_confidence: "exact"
-captured: ["20040818045413", "20040824064844", "20040915043111", "20040921165413", "20040921165429", "20040921165459", "20040923105559", "20040923105641", "20040923105908"]
+captured: ["20040818045413", "20040824064844", "20040831163651", "20040915043111", "20040921165413", "20040921165429", "20040921165459", "20040923105559", "20040923105641", "20040923105908"]
 author: "KasiTL"
 repliers: ["Gnarf", "Insanity", "Ross L.", "seveneternal", "zzz", "khin"]
 authors: ["KasiTL", "Gnarf", "Insanity", "Ross L.", "seveneternal", "zzz", "khin"]
@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_72857_amp_", captured: "20040921165429", sha256: "a3ef67914f7fd612db03c416c6a73158f4bb5209cdeba344862201e35524d2fd", wayback_url: "https://web.archive.org/web/20040921165429/http://www.toolkitzone.com/forums/viewtopic.php?p=72857&amp="}
@@ -33,6 +33,7 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_73050_amp_", captured: "20040923105908", sha256: "b7f81071eaac3c700ce6e236165497040c872279cdd1bed6853ff65878e42b87", wayback_url: "https://web.archive.org/web/20040923105908/http://www.toolkitzone.com/forums/viewtopic.php?p=73050&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_73073_amp_", captured: "20040824064844", sha256: "56b76d3b1f86ae6c3c618eb3f310facef443b1d098bb093b0fbfeff999325771", wayback_url: "https://web.archive.org/web/20040824064844/http://www.toolkitzone.com/forums/viewtopic.php?p=73073&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_73704_amp_", captured: "20040915043111", sha256: "e2a781ccbf0a4195fc4ccd9b4a08dfb727127696c76b96033f9323ce7478621f", wayback_url: "https://web.archive.org/web/20040915043111/http://www.toolkitzone.com/forums/viewtopic.php?p=73704&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_6978_amp_", captured: "20040831163651", sha256: "d2fe0f6e6b70880ecf181726262811d39fe88dcf6a5d793871af9b8fec6b7059", wayback_url: "https://web.archive.org/web/20040831163651/http://www.toolkitzone.com/forums/viewtopic.php?t=6978&amp="}
 links:
   - {url: "http://free.hostdepartment.com/t/tk_cafe/", status: "external", local: null}
   - {url: "http://images.neopets.com/pets/80by80/zafara_darigan_happy.gif", status: "external", local: null}

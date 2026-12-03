@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=5026"
 written: "2004-06-27T01:01:00"
 last_post: "2004-10-21T22:48:00"
 date_confidence: "exact"
-captured: ["20040919005440", "20050109004647"]
+captured: ["20040919005440", "20040929152650", "20050109004647"]
 author: "Grant"
 repliers: ["Skitchy", "-*khaos*-", "Guest", "Daedalus", "Music Man", "Oyerth", "herbular dopeness", "Seafroggys", "Deathy"]
 authors: ["Grant", "Skitchy", "-*khaos*-", "Guest", "Daedalus", "Music Man", "Oyerth", "herbular dopeness", "Seafroggys", "Deathy"]
@@ -20,12 +20,13 @@ pages_present: [1, 2]
 pages_total: 2
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_114781_amp_", captured: "20050109004647", sha256: "84b3699a1506f9425139d25bd62654f92b55e5600191ffade73de3e7968f56a0", wayback_url: "https://web.archive.org/web/20050109004647/http://www.toolkitzone.com/forums/viewtopic.php?p=114781&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_51227_amp_", captured: "20040919005440", sha256: "f1b25b0cc116c673d0cfc2ee1b0639cbb6ee1cef415a99c086787505be0c1c1c", wayback_url: "https://web.archive.org/web/20040919005440/http://www.toolkitzone.com/forums/viewtopic.php?p=51227&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_5026_amp_", captured: "20040929152650", sha256: "226b85b350d67c5ef9ad62e8314f504383796d4ac2d35988bb4375b92054ce65", wayback_url: "https://web.archive.org/web/20040929152650/http://www.toolkitzone.com/forums/viewtopic.php?t=5026&amp="}
 links:
   - {url: "http://213.230.200.211/rw/PBsig.png", status: "external", local: null}
   - {url: "http://buzztone.atlanticrecords.com/shinedown_whisper/", status: "external", local: null}

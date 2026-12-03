@@ -16,9 +16,8 @@ f_description: "The first from the the four-volume HERALDRY series. The game pro
 f_led_by: "khin"
 f_rating: "41 votes cast"
 f_status: "Demo"
-f_toolkit_version: "3.x"
 f_website: "Pigments Arts Company"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__post_87_bm_true", captured: "20050325112855", sha256: "4d59c6db8c3cf04eef209d9fe881eccd7ef0a00a916c48bcb592f2f4feff63d9", wayback_url: "https://web.archive.org/web/20050325112855/http://www.toolkitzone.com:80/games.php?post=87&PHPSESSID=3605250452432953efa1ff97935bec2f&bm=true"}
 ---
@@ -31,6 +30,7 @@ The first from the the four-volume HERALDRY series. The game promises to raise t
 **Heraldry: Freija**
 **Brad**
 March 11 2005, 3:58 pm
-HAHAHAHAHAHAAH HEHEHEHEHEHEHE! Heraldry: Freija is amazing! Keep up the good work Khin, ashe and Frei!
+HAHAHAHAHAHAAH HEHEHEHEHEHEHE!
+Heraldry: Freija is amazing! Keep up the good work Khin, ashe and Frei!
 No Replies
 [![Heraldry Tarot Cards: Wands](games/phpThumb.php?src=../mygames/images/69/2258.jpg&w=175)](games.php?image=2258)

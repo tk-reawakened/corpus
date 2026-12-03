@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/tag/giant"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Tag: giant"
 original_url: "http://forums.mysticsoftware.net/tag/giant"
 written: null
 date_confidence: "unknown"
@@ -12,15 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/tag/giant", captured: "20220123121036", sha256: "5050ea931a796d806b36bcb1fe579c8d90077556c393f57fde2a74d62fb69752", wayback_url: "https://web.archive.org/web/20220123121036/http://forums.mysticsoftware.net/tag/giant"}
 ---
 
-# - Menu ☰
+# Tag: giant
 
-Tag: giant
-Page: 1 2 3
 [![](/i/thumb/big_gods.png)](/art/big_gods)
 [![](/i/thumb/tasty_morsel.png)](/art/tasty_morsel)
 [![](/i/thumb/offering.png)](/art/offering)
@@ -47,4 +45,3 @@ Page: 1 2 3
 [![](/i/thumb/giant_dragonair_girl_collar_sketch.png)](/art/giant_dragonair_girl_collar_sketch)
 [![](/i/thumb/after_10,000_years,_im_free.png)](/art/after_10%2C000_years%2C_im_free)
 [![](/i/thumb/dragon_problems,_page_17.png)](/art/dragon_problems%2C_page_17)
-Page: 1 2 3

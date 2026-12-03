@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 path: "> > Rudolph's Adventure by Sophia"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/tkgr.mysticsoftware.net/awards/2002/graphics2.htm", captured: "20031221120118", sha256: "668b0955f15453416ece29710a347debb6daa72df9c6e926e94e82b18bebb11b", wayback_url: "https://web.archive.org/web/20031221120118/http://tkgr.mysticsoftware.net/awards/2002/graphics2.htm"}
 ---
@@ -35,7 +35,7 @@ source_captures:
 > > >
 > > > [![](grawardSS1.png)](grawardSS1.png)
 > > >
-> > > Again, look at the details, the animations ( ) and the good looking message window (which is also the window for Status, Inventory, etc...Unique layout that works perfectly. *i'm gonna throw this in his face !*
+> > > Again, look at the details, the animations (*i'm gonna throw this in his face !*) and the good looking message window (which is also the window for Status, Inventory, etc...Unique layout that works perfectly.
 > > >
 > > > [![](grawardSS2.png)](grawardSS2.png)
 > > >

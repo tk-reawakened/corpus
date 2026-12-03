@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11114"
 written: "2004-11-07T22:43:00"
 last_post: "2004-11-08T01:30:00"
 date_confidence: "exact"
-captured: ["20050110143002"]
+captured: ["20050110143002", "20050122095212"]
 author: "Zeroth"
 repliers: ["Dont_Think_So", "Eternal EoN"]
 authors: ["Zeroth", "Dont_Think_So", "Eternal EoN"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_122590_amp_", captured: "20050110143002", sha256: "3e80af5d3bfe65daf9d2ff3c16116d80ccbec155dd72bb3ffe06bdefa308826f", wayback_url: "https://web.archive.org/web/20050110143002/http://www.toolkitzone.com/forums/viewtopic.php?p=122590&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11114_amp_", captured: "20050122095212", sha256: "6f135f2eb363f0534d1998f232965a86c2681194bfde73643d32867030fbe2f8", wayback_url: "https://web.archive.org/web/20050122095212/http://www.toolkitzone.com/forums/viewtopic.php?t=11114&amp="}
 links: []
 ---
 

@@ -20,8 +20,8 @@ pages_present: []
 pages_total: null
 posts_per_page: null
 complete: null
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/mysticsoftware.net/darkage.mysticsoftware.net/viewmessage.php__id_10", captured: "20040207201909", sha256: "5eabf643aaf1d16621618687041714b20c067959678debc33247a0607e79968e", wayback_url: "https://web.archive.org/web/20040207201909/http://darkage.mysticsoftware.net/viewmessage.php?id=10"}
@@ -32,7 +32,8 @@ source_captures:
   - {path: "wayback/mysticsoftware.net/darkage.mysticsoftware.net/viewmessage.php__id_15", captured: "20040207202844", sha256: "1e60357ff7f2051eb8b29acf7ae966ad8577dc15cff273915d04eb4e7e6f4849", wayback_url: "https://web.archive.org/web/20040207202844/http://darkage.mysticsoftware.net/viewmessage.php?id=15"}
   - {path: "wayback/mysticsoftware.net/darkage.mysticsoftware.net/viewmessage.php__id_17", captured: "20040207203415", sha256: "d2a10f925bc4a297d270797e00ca8878c67d9ce96a289d842b1d6cf15806fa4a", wayback_url: "https://web.archive.org/web/20040207203415/http://darkage.mysticsoftware.net/viewmessage.php?id=17"}
   - {path: "wayback/mysticsoftware.net/darkage.mysticsoftware.net/viewmessage.php__id_18", captured: "20040207203556", sha256: "384d28efe8e1f72007dc8f343bd441dccde90c3e512a570a4e7aab73b99e63ab", wayback_url: "https://web.archive.org/web/20040207203556/http://darkage.mysticsoftware.net/viewmessage.php?id=18"}
-links: []
+links:
+  - {url: "http://mrgoldsoft.mysticsoftware.net/shack/three.htm", status: "captured", local: "wayback/mysticsoftware.net/mrgoldsoft.mysticsoftware.net/shack/three.htm"}
 ---
 
 # Dark Age Message Board, 2004-01
@@ -41,19 +42,23 @@ links: []
 
 **Well...**
 
-I'd stick with a single player game, especially if this is your first one. Multiplayer games generally require a lot of mulitasking, which the Toolkit doesn't do very well. -Xorlak
+I'd stick with a single player game, especially if this is your first one. Multiplayer games generally require a lot of mulitasking, which the Toolkit doesn't do very well.
+-Xorlak
 
 ### Number Eight · 2004-01-27 17:40 · #M-11
 
 **Uh oh!**
 
-i was just heading over to the shack and i tried to look at the challenge, and the link doesn't work! when you go to features, the challenge link doesn't do anything. i wouldn't expect to get any entries like this... also, for a message board suggestion: profiles would be cool
+i was just heading over to the shack and i tried to look at the challenge, and the link doesn't work! when you go to features, the challenge link doesn't do anything. i wouldn't expect to get any entries like this...
+also, for a message board suggestion: profiles would be cool
 
 ### Xorlak · 2004-01-27 20:16 · #M-12
 
 **Works for me**
 
-If you need a direct link, click here . Yeah, I'm actually working on registered users right now, which will include a sort of mini profile you can view for each user. -Xorlak
+If you need a direct link, [click here](http://mrgoldsoft.mysticsoftware.net/shack/three.htm).
+Yeah, I'm actually working on registered users right now, which will include a sort of mini profile you can view for each user.
+-Xorlak
 
 ### Number Eight · 2004-01-28 16:55 · #M-13
 
@@ -65,19 +70,28 @@ well, that link works. thanks!
 
 **spitfire_reborn**
 
-xorlak- im gonna rite a walkthrough for da2, if its alright w/ you. and also, have you gotten any orders for the full version by ron or theresa furzlnad? just wondering. ksniloc: can i use your boss tip thing in my walkthrough??? ill give you credit.
+xorlak- im gonna rite a walkthrough for da2, if its alright w/ you. and also, have you gotten any orders for the full version by ron or theresa furzlnad? just wondering.
+ksniloc: can i use your boss tip thing in my walkthrough???
+ill give you credit.
 
 ### Xorlak · 2004-01-30 16:38 · #M-15
 
 **Heh...**
 
-I just noticed I have the subject and author field reversed from the way most forums are. Maybe I should change that (Heh...) Sure, I don't mind if you write a walkthrough. As long as it's accurate. Hmmm... according to my records, I didn't receive an order by those names. Should I be expecting it by mail? If so, give it a few days. -Xorlak
+I just noticed I have the subject and author field reversed from the way most forums are. Maybe I should change that (Heh...)
+Sure, I don't mind if you write a walkthrough. As long as it's accurate.
+Hmmm... according to my records, I didn't receive an order by those names. Should I be expecting it by mail? If so, give it a few days.
+-Xorlak
 
 ### KSNiloc · 2004-01-30 17:13 · #M-17
 
 **Oops... - USE THIS ONE**
 
-********************END USER LICENSE AGREEMENT******************** The following Boss Guide is entirely my work. It is not in any way affiliated, associated, or endorsed by Xorlak. No parts have been modified or stolen from other documents (unless you count the DAII source code, heh ). I would greatly appreciate it if you, the reader, would not copy, modify, or redistribute (except for cases mentioned below) this article. You may, however, redistribute it provided NO GAIN (including but not limited to personal profit) is involved, that I, KSNiloc, am given full credit, and that no-one else is. Thank you for your consideration. Dark Age II Boss Guide Copyright Ó KSNiloc 2003 ************************************************************************ Just had to fix a grammer error...
+********************END USER LICENSE AGREEMENT********************
+The following Boss Guide is entirely my work. It is not in any way affiliated, associated, or endorsed by Xorlak. No parts have been modified or stolen from other documents (unless you count the DAII source code, heh…). I would greatly appreciate it if you, the reader, would not copy, modify, or redistribute (except for cases mentioned below) this article. You may, however, redistribute it provided NO GAIN (including but not limited to personal profit) is involved, that I, KSNiloc, am given full credit, and that no-one else is. Thank you for your consideration.
+Dark Age II Boss Guide Copyright Ó KSNiloc 2003
+************************************************************************
+Just had to fix a grammer error...
 
 ### KSNiloc · 2004-01-30 17:17 · #M-18
 

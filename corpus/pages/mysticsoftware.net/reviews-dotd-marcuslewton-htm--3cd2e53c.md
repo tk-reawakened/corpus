@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/reviews/dotd_marcuslewton.htm", captured: "20021029032409", sha256: "927c82fa2874df02ab8b032f05dee4733d811e3656e621c6d9728b06cca30938", wayback_url: "https://web.archive.org/web/20021029032409/http://www.mysticsoftware.net/reviews/dotd_marcuslewton.htm"}
 ---
@@ -32,6 +32,7 @@ source_captures:
 ![](../images/top-ne.gif)
 ![](../images/top-w.gif)
 Plug-ins
+- Savage
 ![](../images/top-e.gif)
 ![](../images/top-sw.gif)
 ![](../images/top-s.gif)
@@ -41,7 +42,8 @@ Plug-ins
 ![](../images/top-ne.gif)
 ![](../images/top-w.gif)
 **Dawn Of The Dead**
-Reviewer: Marcus Lewton Game Author: ScissormnX
+Reviewer: Marcus Lewton
+Game Author: ScissormnX
 **Story, What's it all about? (6/10)**
 First of all, I'd like to say I downloaded and decided to review this game because I am a horror game fanatic. Also I do enjoy watching horror movies and one of my all time favourites was indeed Dawn Of The Dead. I was quite disappointed with this game because it didn't live up or even compare in the slightest ways to Dawn Of The Dead the movie. The story wasn't the best it was very basic and simple; You take control of Rodger and your objective is to find a can of Gasoline and give it to your friend Stephen who had hijacked a helicopter so you and Stephens wife can escape. I couldn't complete this game because it had one of the worst bugs ever! See battles for detail.
 **Boards (5/10)**

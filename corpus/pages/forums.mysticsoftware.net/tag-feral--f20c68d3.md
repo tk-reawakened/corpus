@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/tag/feral"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Tag: feral"
 original_url: "http://forums.mysticsoftware.net/tag/feral"
 written: null
 date_confidence: "unknown"
@@ -12,15 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/tag/feral", captured: "20211205162100", sha256: "42728155333dc8f63488f61ab8d4878e32f9f533d75b000598dd2d9c547c4136", wayback_url: "https://web.archive.org/web/20211205162100/http://forums.mysticsoftware.net/tag/feral"}
 ---
 
-# - Menu ☰
+# Tag: feral
 
-Tag: feral
-Page: 1 2 3
 [![](/i/thumb/mmrphmm.png)](/art/mmrphmm)
 [![](/i/thumb/virmirberus_2020.png)](/art/virmirberus_2020)
 [![](/i/thumb/zinc_attack.png)](/art/zinc_attack)
@@ -54,4 +52,3 @@ Page: 1 2 3
 [![](/i/thumb/new_scroll.png)](/art/new_scroll)
 [![](/i/thumb/virmirberus_2014.png)](/art/virmirberus_2014)
 [![](/i/thumb/anti-valentines_2014.png)](/art/anti-valentines_2014)
-Page: 1 2 3

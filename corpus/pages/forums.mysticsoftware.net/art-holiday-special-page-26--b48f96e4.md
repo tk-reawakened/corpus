@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/holiday_special,_page_26"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Holiday Special, page 26"
 original_url: "http://forums.mysticsoftware.net/art/holiday_special,_page_26"
 written: null
 date_confidence: "unknown"
@@ -12,15 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/holiday_special,_page_26", captured: "20210922085242", sha256: "22435595e074ed9ab86b615efb2d2d795a1d230790c761dbbadc936aeb739672", wayback_url: "https://web.archive.org/web/20210922085242/http://forums.mysticsoftware.net/art/holiday_special,_page_26"}
 ---
 
-# - Menu ☰
+# Holiday Special, page 26
 
-Holiday Special, page 26
-Holiday Special, page 26
 Drawn **March 7th, 2021**
 FIGHT FIGHT FIGHT
 [url=https://art.by.virmir.com/art/holiday_special,_page_26][img]https://art.by.virmir.com/i/thumb/holiday_special,_page_26.png[/img][/url]

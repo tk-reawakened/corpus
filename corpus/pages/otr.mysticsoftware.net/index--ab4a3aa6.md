@@ -2,7 +2,7 @@
 kind: page
 id: "otr.mysticsoftware.net/otr.mysticsoftware.net/?i=report1"
 site: "otr.mysticsoftware.net"
-title: "Never Eat Shredded Wheat"
+title: "First posted by R043482 on Sunday, September 19, 2004 at 11:21 pm. Reading by Penguin"
 original_url: "http://otr.mysticsoftware.net/?i=report1"
 written: null
 date_confidence: "unknown"
@@ -12,28 +12,27 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/otr.mysticsoftware.net/__i_report1_amp_3BPHPSESSID_4d5e5dec119d42bc707b0cab69de5050", captured: "20070114220443", sha256: "219a455894338ff365eb036d2334a010e45216247fc9fe3cfdd7ab4fabb661f7", wayback_url: "https://web.archive.org/web/20070114220443/http://otr.mysticsoftware.net/?i=report1&amp%3BPHPSESSID=4d5e5dec119d42bc707b0cab69de5050"}
 ---
 
-# Never Eat Shredded Wheat
+# First posted by R043482 on Sunday, September 19, 2004 at 11:21 pm. Reading by Penguin
 
-First posted by R043482 on Sunday, September 19, 2004 at 11:21 pm. [Reading by Penguin](http://otr.mysticsoftware.net/files/report.WAV)
 The Off-topic Republic and the Divison of the TK-Army's Tri-Annual Report.
 Origin:
 Kaptan created the TK Army. He was in charge of the TK off-topic forum at that time, and the TK Army grew from it. Then again, Cyranoid could be the one who techically created it, as he maintained, and redesigned the site after that, and gave us the label of OT Republic after the forum no longer was the TK's official Off-topic forum. Then again, Bob Harkin could've been the creator of the TK Army, as he was the one who made up the name of the TK Army, and OT Republic. Or it could've been Vampz who created us. If he detached kaptan's off-topic forum from the rest of the Rpgtoolkit Community, the whole organization would've never been made in the first place.
 Then again, it could've just been a collective effort by all of us. Who knows? It happened much too quickly.
 It remains to be a mystery today!
-Our mission is to reclaim the Rpgtoolkit back to its former ways. The time before Vampz reigned as leader of the Rpgtoolkit Community. Our goal is to revert all Rpgtoolkit Forums back to its Threaded-format. Currently, the majority of the Rpgtoolkit Forums are Phpbb-styled, and the Off-topic Republic/TKArmy is the only TK-related community that still holds the roots of which made the Rpgtoolkit for what it was. **Purpose:**
+**Purpose:** Our mission is to reclaim the Rpgtoolkit back to its former ways. The time before Vampz reigned as leader of the Rpgtoolkit Community. Our goal is to revert all Rpgtoolkit Forums back to its Threaded-format. Currently, the majority of the Rpgtoolkit Forums are Phpbb-styled, and the Off-topic Republic/TKArmy is the only TK-related community that still holds the roots of which made the Rpgtoolkit for what it was.
 History:
 1998-2003: The Rpgtoolkit once had an off-topic forum, which was maintained by an Ex-Rpgtoolkit member named, “Kaptan”. A well standing leader, who often visited the off-topic forum himself. At this time, all Rpgtoolkit forums were in threaded format. For the duration of this time, the rpgtoolkit.com site underwent changes from the black and red style to its sky-blue and white. Despite the layout’s change, the Official Rpgtoolkit off-topic forum remained black, and red. During this time, CBM (Christopher Matthews) owned the Rpgtoolkit, and maintained the rpgtoolkit.com website once in awhile.
-CBM announced his resignation, and gave Vampz along with TKZ (a resource-site at that time) full entitlement of being the new official home to the Rpgtoolkit. At that time, CBM departed, giving Vampz full control, and authority of the Rpgtoolkit Community. **2003:**
+**2003:** CBM announced his resignation, and gave Vampz along with TKZ (a resource-site at that time) full entitlement of being the new official home to the Rpgtoolkit. At that time, CBM departed, giving Vampz full control, and authority of the Rpgtoolkit Community.
 His first action was to convert all Rpgtoolkit related forums from threaded to phpbb. Along with that decision, Vampz created his own off-topic forum, which was in a phpbb format. That off-topic forum was labeled the new official off-topic forum for the rpgtoolkit.com site that you all know and use today. This leaves the off-topic forum — the one that this site uses, abandoned by many Rpgtoolkit members.
 Only a few of us remained, and have decided to pledge loyalty to the once former official Rpgtoolkit off-topic forum.
 Over time, Vampz progressively eliminated contact with this forum entirely. At first, he had links which linked to the threaded forums of the Rpgtoolkit. Then one day, he removed the links that linked to the former official Rpgtoolkit off-topic forum.
 We were banished from the Rpgtoolkit community.
-As a result of the past events, we grudgingly refuse to reform to Vampz’s system over at the TKZ. We have vowed to one day get our revenge on Vampz, and someday return the Rpgtoolkit Community back to its former glory. We hope to achieve this through various projects used to thwart Vampz, and regain control of the Rpgtoolkit Community. Vampz scoffs at our idea, but little does he know what he is up against… **Present:**
+**Present:** As a result of the past events, we grudgingly refuse to reform to Vampz’s system over at the TKZ. We have vowed to one day get our revenge on Vampz, and someday return the Rpgtoolkit Community back to its former glory. We hope to achieve this through various projects used to thwart Vampz, and regain control of the Rpgtoolkit Community. Vampz scoffs at our idea, but little does he know what he is up against…
 Projects:
 The TK Army aims to create projects that will make the OT Republic succeed in making its goals come true.
 **Experimental Project 1-2:** *Lost. — Unrecoverable Data.*
@@ -118,7 +117,11 @@ Once we obtain 100 Anti-banners from this topic, then construction of this newes
 Additional information cannot be displayed to the general public.
 **Experimental Project 165:** *Classified Information*
 **Experimental Project 166:** *XXX*
-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 The final stages of this project will determine the extent of the damages done on Vampz, and any opposition…
 Accompanying Notes:
 *As you can see above, there are gaps between project numbers. The ones that aren't shown is confidential, and cannot be displayed to the public.
@@ -127,4 +130,8 @@ Vampz is currently known as, "Xavier" in the Rpgtoolkit Community, but many stil
 The Tri-Annual OT Report was published as of:
 September 16, 2004
 Revised and Completed: September 19, 2004
-Written by: R043482, Asimir, Bob Harkin Contributions: Asimir, Bob Harkin, Soc, Zap! Revision by: Bob Harkin Reposted by: jello Read by: Nobody
+Written by: R043482, Asimir, Bob Harkin
+Contributions: Asimir, Bob Harkin, Soc, Zap!
+Revision by: Bob Harkin
+Reposted by: jello
+Read by: Nobody

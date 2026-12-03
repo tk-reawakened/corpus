@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12334"
 written: "2004-12-08T22:03:00"
 last_post: "2004-12-08T22:36:00"
 date_confidence: "exact"
-captured: ["20050116235200"]
+captured: ["20050116235200", "20050125194801"]
 author: "phishit"
 repliers: ["Compugeek", "Colin", "Dont_Think_So"]
 authors: ["phishit", "Compugeek", "Colin", "Dont_Think_So"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_136625_amp_", captured: "20050116235200", sha256: "285909181e20c6d4a4a160415d5ba28e9d3f9ad7a19e36bdd1b388d280cedbb7", wayback_url: "https://web.archive.org/web/20050116235200/http://www.toolkitzone.com/forums/viewtopic.php?p=136625&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12334_amp_", captured: "20050125194801", sha256: "5cad628977884a606b9689380db17859fa7847b25249cf32395aff4b2647f44a", wayback_url: "https://web.archive.org/web/20050125194801/http://www.toolkitzone.com/forums/viewtopic.php?t=12334&amp="}
 links:
   - {url: "http://rpgtoolkit.com", status: "captured", local: "wayback/rpgtoolkit.com/index"}
 ---

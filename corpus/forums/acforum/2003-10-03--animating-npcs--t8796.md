@@ -20,8 +20,8 @@ pages_present: []
 pages_total: null
 posts_per_page: null
 complete: null
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/rpgtoolkit.com/cgi-bin/acforum.cgi__forum_1001_mode_1_msg_8796", captured: "20031027011534", sha256: "8b2e15cd793d45976b9cf792672c7e2cc6ec097a8e51454576ca1af7b22a0d71", wayback_url: "https://web.archive.org/web/20031027011534/http://www.rpgtoolkit.com/cgi-bin/acforum.cgi?forum=1001&mode=1&msg=8796"}
@@ -56,6 +56,6 @@ Open the npc you made then edit board driven
 Then under program to run when item is on board
 Type wander.prg
 And under program to run when item is picked up type in the name of a text program you made
-Warning dont put wander.prg on program to run when item is picked up because
-Itwill have the npc flying around you forever!!!!!!!!!!!!!!! It sux so dont even try it
+Warning don’t put wander.prg on program to run when item is picked up because
+Itwill have the npc flying around you forever!!!!!!!!!!!!!!! It sux so don’t even try it
 Whats this for???

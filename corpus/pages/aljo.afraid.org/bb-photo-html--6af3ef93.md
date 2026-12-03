@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/aljo.afraid.org/bb/photo.html", captured: "20060507032453", sha256: "434a21b3b5fe437a4e13813b6b39a55afa2212b307b5d850eab4555055e0945b", wayback_url: "https://web.archive.org/web/20060507032453/http://aljo.afraid.org:80/bb/photo.html"}
 ---

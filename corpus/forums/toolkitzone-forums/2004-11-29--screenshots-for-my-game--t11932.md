@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11932"
 written: "2004-11-29T22:21:00"
 last_post: "2004-12-05T18:39:00"
 date_confidence: "exact"
-captured: ["20050115140436"]
+captured: ["20050115140436", "20050124025557"]
 author: "Brad"
 repliers: ["sivart", "Nih", "Xavier", "papa_smurf555", "nascarjake", "Chamgorie Chanbear", "motar"]
 authors: ["Brad", "sivart", "Nih", "Xavier", "papa_smurf555", "nascarjake", "Chamgorie Chanbear", "motar"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_135116_amp_", captured: "20050115140436", sha256: "2f6da504efd0ea3ceafc5dac04dd4a61f7615f0c0e287b8cfa2ef18b6f140acd", wayback_url: "https://web.archive.org/web/20050115140436/http://www.toolkitzone.com/forums/viewtopic.php?p=135116&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11932_amp_", captured: "20050124025557", sha256: "3a15a3dcd261a2b35f628d65cda3cbde21585bfa639890be536f800f532b57bd", wayback_url: "https://web.archive.org/web/20050124025557/http://www.toolkitzone.com/forums/viewtopic.php?t=11932&amp="}
 links:
   - {url: "http://www.toolkitzone.com/games.php?game=699", status: "never-captured", local: null}
 ---

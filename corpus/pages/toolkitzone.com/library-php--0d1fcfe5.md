@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 f_about: "The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects."
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/library.php__user_240", captured: "20051031041956", sha256: "e379de912226422bdec36bc791fb8ecadc16a223f643e9be216231ce8f823fb4", wayback_url: "https://web.archive.org/web/20051031041956/http://www.toolkitzone.com/library.php?user=240"}
 ---
@@ -29,8 +29,8 @@ Official final list of fixes, changes and additions for the next release of the 
 The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects.
 **Single Keyword**
 **Search In**
-keywords author
+keywordsauthor
 **Results per Page**
-5 10 20 30 40 50
+51020304050
 **Sort By**
-author date added title type
+authordate addedtitletype

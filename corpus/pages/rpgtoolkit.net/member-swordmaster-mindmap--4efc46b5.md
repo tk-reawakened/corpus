@@ -16,7 +16,7 @@ f_location: "(redacted: location)"
 f_platform: "loop"
 f_type: "january"
 f_website: "love"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/member/swordmaster/mindmap/index", captured: "20150429114631", sha256: "d11b7cde9f9aa5f69990ea55d7b14b18d625b60b11b11b6ce93d3462c38601f4", wayback_url: "https://web.archive.org/web/20150429114631/http://rpgtoolkit.net/member/swordmaster/mindmap/"}
 ---
@@ -24,7 +24,8 @@ source_captures:
 # Sky Adventure / Lotusware
 
 [![swordmaster](thumb/80/community/images/avatars/upload/10188_1362743474.jpg)](member/swordmaster/)
-Engineer Guild 2006 swordmaster
+swordmaster
+Engineer Guild
 dropbox
 file
 fall
@@ -38,7 +39,6 @@ laptop
 become
 starting
 tk3fight
-prg
 when
 32bit
 points
@@ -48,7 +48,6 @@ second
 official
 waiting
 small
-dll
 asap
 quality
 progress
@@ -74,8 +73,6 @@ essentially
 remember
 check
 couldnt
-own
-via
 returning
 issues
 nearly
@@ -88,17 +85,13 @@ downloaded
 tiles
 routines
 swing
-pre
 youve
 access
 without
 seeing
-2012
 mouse
 delay
 applications
-any
-hoc
 hello
 concept
 black
@@ -115,7 +108,6 @@ package
 front
 piece
 constructive
-ton
 confirm
 main
 vector
@@ -125,7 +117,6 @@ limited
 interface
 till
 unfortunately
-wow
 object
 longer
 hold
@@ -136,16 +127,12 @@ commenting
 self
 fast
 faster
-vb6
-bet
 kill
-hit
 view
 heard
 netbeans
 directsound
 inheritance
-job
 stopped
 manage
 grammar
@@ -161,7 +148,6 @@ onto
 cordle
 large
 called
-btw
 november
 bugfix
 consider
@@ -175,7 +161,6 @@ intellisense
 draw
 runs
 saving
-zip
 window
 terms
 right
@@ -183,11 +168,8 @@ browser
 prior
 list
 specific
-org
 which
 frame
-url
-eye
 need
 lack
 classes
@@ -200,7 +182,6 @@ animation
 together
 held
 fixed
-non
 lower
 midi
 tracker
@@ -211,7 +192,6 @@ taking
 instructions
 drawn
 browse
-www
 opening
 process
 things
@@ -235,12 +215,10 @@ mode
 sites
 repo
 than
-amp
 would
 context
 double
 stand
-tk2
 frames
 months
 detail

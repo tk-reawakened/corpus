@@ -2,8 +2,8 @@
 kind: game
 id: "toolkitzone.com/319"
 site: "toolkitzone.com"
-title: "The Legend Of Osirus"
-original_url: "http://www.toolkitzone.com/games.php?mode=images&game=319"
+title: "the legend of osirus"
+original_url: "http://www.toolkitzone.com/games.php?view=gpage&mode=view&game=319&page=158"
 written: "2004-09-18T10:57:00"
 date_confidence: "day"
 updated: "2004-09-18T10:57:00"
@@ -16,8 +16,8 @@ f_description: "The town is deserted and what has happend to everyone."
 f_led_by: "IQsoftware"
 f_rating: "3 votes cast"
 f_status: "Abandoned"
-f_toolkit_version: "3.x"
-converter_version: "1"
+f_title: "nittel - town"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__game_319", captured: "20040811080804", sha256: "1c3cef4789c3eb277696eea66e093b0465cf2968f1ee60671c49c81f3b5b728f", wayback_url: "https://web.archive.org/web/20040811080804/http://www.toolkitzone.com/games.php?game=319"}
   - {path: "wayback/toolkitzone.com/games.php__view_gpage_mode_add_comment_page_213_game_319", captured: "20040903231316", sha256: "58f2bfbfd0f0147c6c6e9f2ae164ce4a6c246316b9ca315d244c5f7a447829be", wayback_url: "https://web.archive.org/web/20040903231316/http://www.toolkitzone.com/games.php?view=gpage&mode=add_comment&page=213&game=319"}
@@ -40,10 +40,76 @@ source_captures:
   - {path: "wayback/toolkitzone.com/games.php__mode_images_game_319", captured: "20060128075518", sha256: "84b326b57d9a4b27368baea9bc5e3d75ffc275bcbf658e2396632abba312cabb", wayback_url: "https://web.archive.org/web/20060128075518/http://www.toolkitzone.com/games.php?mode=images&game=319&PHPSESSID=9166213b6c12f17f075199cffb96ac6b"}
 ---
 
-# The Legend Of Osirus
+# the legend of osirus
 
-The town is deserted and what has happend to everyone.
-**The Legend Of Osirus**
+The town is deserted and what has happend to everone.
+added on 22 July, 2004 by [iqsoftware](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=3124)
+**(progress until demo release, NOT full game)**
+**Battle System : 100%**
+I am adding my custom battle system for the full game but not now.
+**Boards: 94%**
+Nearly there, only finishing touches left.
+**Music: 100%**
+All music needed i now have.
+**Menu: 100%**
+Custom menu coming for full game not demo.
+**Gameplay/story: 100%**
+Storyline is just developing, but finished for demo.
+**Total: 98%**
+Very close now.
+**Estimated demo release: Next week.
+(Only estimate, subject to change)
+
+## Pages
+
+added on 01 August, 2004 by [iqsoftware](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=3124)
+Information about the demo
+In-game POSSIBLE features
+Game Prosess
+The game story so far...
+
+## Page 159
+
+The following are thing that **might** be included in the full game but **not** the demo.
+**- Casino/arcade:** Money could be won or lost here
+**- Banks:** Places to store items and money
+**-Card Games:** May be added in The Legend Of Osirus - parts 2+
+Any other ideas e-mail them to: (redacted: email)
+
+## Page 213
+
+Ok well not much to say but, you are Osirus and he one day wakes up in a deserted town, ur job is 2 find out wot happend. The game is more excited than it sounds believe me!
+
+## Page 214
+
+The demo will be very easy because i dont beleive in realy hard beggings to games and this is the beggining to The Legend of Osirus, so i dint make it hard.
+**WARNING! - THE DEMO IS NOT VERY LONG, ITS ABOUT 15-25mins LONG.**
+The demo includes:
+Custom title screen and intro
+1 boss
+2 Characters
+2 Towns
+World Map
+Mines
+A Tower
+An Inn
+A Quest
+Many NPC's
+and the start to the developing story
+DEMO OUT NOW
+
+## Pages
+
+demo
+posted on 25 July, 2004 by [iqsoftware](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=3124)
+The Legend Of Osirus DEMO OUT NOW
+
+## News
+
+You have to be registered with the site and logged in to add comments! Click [here](mygames.php?mode=news&game=319) to return to the news page.
+
+## Images
+
 6 images
 [![Title](games/phpThumb.php?src=../mygames/images/319/804.png&w=110)](games.php?image=804)
 [![Nittel - Town](games/phpThumb.php?src=../mygames/images/319/732.png&w=110)](games.php?image=732)
@@ -52,15 +118,16 @@ The town is deserted and what has happend to everyone.
 July 21, 2004
 July 16, 2004
 July 4, 2004
-July 4, 2004
-0 images
-No images in this gallery.
-0 images
-No images in this gallery.
-0 images
-No images in this gallery.
-0 images
-No images in this gallery.
-0 images
-No images in this gallery.
 [![Kings dead](games/phpThumb.php?src=../mygames/images/319/604.png&w=175)](games.php?image=604)
+
+## Image
+
+Not very good but its best ur gonna get 4 demo
+posted on 16 July, 2004 by [iqsoftware](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=3124)
+The town of eternal darkness
+posted on 04 July, 2004 by [iqsoftware](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=3124)
+The world famous Nittel view.
+The first view of the world map
+posted on 02 July, 2004 by [iqsoftware](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=3124)
+The king is dead...
+The house of Osirus.

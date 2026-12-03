@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/holiday_special%2C_page_9"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Holiday Special, page 9"
 original_url: "http://forums.mysticsoftware.net/art/holiday_special%2C_page_9"
 written: null
 date_confidence: "unknown"
@@ -12,15 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/holiday_special%2C_page_9", captured: "20211024100017", sha256: "76c229394454ae5d63b417f87305cfc6e934541367ba012e23774ce29e432a49", wayback_url: "https://web.archive.org/web/20211024100017/http://forums.mysticsoftware.net/art/holiday_special%2C_page_9"}
 ---
 
-# - Menu ☰
+# Holiday Special, page 9
 
-Holiday Special, page 9
-Holiday Special, page 9
 Drawn **January 9th, 2021**
 Unspecific bog curses will do that to you.
 [url=https://art.by.virmir.com/art/holiday_special,_page_9][img]https://art.by.virmir.com/i/thumb/holiday_special,_page_9.png[/img][/url]

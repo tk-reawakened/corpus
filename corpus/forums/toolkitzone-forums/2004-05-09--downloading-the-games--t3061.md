@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=3061"
 written: "2004-05-09T16:02:00"
 last_post: "2004-05-11T17:02:00"
 date_confidence: "exact"
-captured: ["20050119211548"]
+captured: ["20050119211548", "20050129185523"]
 author: "thegeneralx59"
 repliers: ["Xavier", "Spyder", "oblivious_casualty", "Asimir"]
 authors: ["thegeneralx59", "Xavier", "Spyder", "oblivious_casualty", "Asimir"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_31815_amp_", captured: "20050119211548", sha256: "30d38062b4f28e7f4bca49dac414789a3d3f1c567bf8827a6a97886bc8227e5c", wayback_url: "https://web.archive.org/web/20050119211548/http://www.toolkitzone.com/forums/viewtopic.php?p=31815&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_3061_amp_", captured: "20050129185523", sha256: "e79fb452014706552daad09dc3728d7a1800a69a05d650e492b7ecf2ff73b4a4", wayback_url: "https://web.archive.org/web/20050129185523/http://www.toolkitzone.com/forums/viewtopic.php?t=3061&amp="}
 links:
   - {url: "http://www.mysticsoftware.net", status: "captured", local: "wayback/mysticsoftware.net/index-572c95"}
 ---

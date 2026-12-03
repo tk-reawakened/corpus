@@ -17,8 +17,7 @@ f_led_by: "Devastation"
 f_other_members: "Septevar"
 f_rating: "6 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__file_296", captured: "20060314091419", sha256: "ab0e9269750b88003a598da1f39648328d678a871065a8a6caa4a311ddc539de", wayback_url: "https://web.archive.org/web/20060314091419/http://www.toolkitzone.com:80/games.php?file=296&PHPSESSID=08324c50999ce563216639a359033ab8"}
 ---
@@ -32,7 +31,7 @@ I removed the story because it seems to give bad influence, because actually it'
 August 28 2005, 10:48 am
 An action piece I made. You'll be hearing this in one, important part of the story aswell.
 No votes cast
-(4) **Download Tracker**
+**Download Tracker** (4)
 v = has voted on file | f = given project feedback | c = commented on file
 September 11 2005, 9:02 pm
 very nice ! although i would soften the bass drum , it seems overpowering at the moment and maybe a little more creative drum line, it seems rather too ordered .... but other than that as i daid VERY NICE :D , nice fusion between the more classical string and brass section and the more contemporay guitars :P

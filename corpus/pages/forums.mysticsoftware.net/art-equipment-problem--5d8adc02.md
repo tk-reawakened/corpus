@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/equipment_problem"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Equipment Problem"
 original_url: "http://forums.mysticsoftware.net/art/equipment_problem"
 written: null
 date_confidence: "unknown"
@@ -12,19 +12,18 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/equipment_problem", captured: "20211205164556", sha256: "b56bee50c774dd58b0788ed04c9e80075bb166eacd6c5f19cf49c674508c4127", wayback_url: "https://web.archive.org/web/20211205164556/http://forums.mysticsoftware.net/art/equipment_problem"}
 ---
 
-# - Menu ☰
+# Equipment Problem
 
-Equipment Problem
 [![](/i/standard/equipment_problem.png)](/art/equipment_problem?size=big)
-| [Big Version](/art/equipment_problem?size=big) [Download Hi-Res](/i/full/equipment_problem.png)
-Equipment Problem
+[Big Version](/art/equipment_problem?size=big) | [Download Hi-Res](/i/full/equipment_problem.png)
 Drawn **August 16th, 2015**
-The perils of diving. Doodle for Nero!
+The perils of diving.
+Doodle for Nero!
 [url=https://art.by.virmir.com/art/equipment_problem][img]https://art.by.virmir.com/i/thumb/equipment_problem.png[/img][/url]
 <a href="https://art.by.virmir.com/art/equipment_problem" target="_blank"><img src="https://art.by.virmir.com/i/thumb/equipment_problem.png" border="0" title="Equipment Problem" /></a>
 [virart]equipment_problem.png[/virart]

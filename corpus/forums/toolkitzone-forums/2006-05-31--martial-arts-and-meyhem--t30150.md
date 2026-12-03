@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=30150"
 written: "2006-05-31T16:10:00"
 last_post: "2006-06-11T06:25:00"
 date_confidence: "exact"
-captured: ["20060628083530"]
+captured: ["20060628081530", "20060628083530"]
 author: "greybara"
 repliers: ["Quake", "Symphonia"]
 authors: ["greybara", "Quake", "Symphonia"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_326492_amp_3Bsid_3c64fbe8d7edab80a780b70e61bbd064", captured: "20060628083530", sha256: "4ec166150dbd7079d4d723ff1240e33e983247ce2edc7c7fa731bfd68fac6b12", wayback_url: "https://web.archive.org/web/20060628083530/http://toolkitzone.com/forums/viewtopic.php?p=326492&amp%3Bsid=3c64fbe8d7edab80a780b70e61bbd064"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_30150_amp_3Bsid_3c64fbe8d7edab80a780b70e61bbd064", captured: "20060628081530", sha256: "4a18e5e23be52be3456cca3082f994d60abb80ad9f29ea3e30d9de468311a679", wayback_url: "https://web.archive.org/web/20060628081530/http://toolkitzone.com/forums/viewtopic.php?t=30150&amp%3Bsid=3c64fbe8d7edab80a780b70e61bbd064"}
 links:
   - {url: "http://genesis.neutralred.org/sprites/shakbari.gif", status: "external", local: null}
 ---

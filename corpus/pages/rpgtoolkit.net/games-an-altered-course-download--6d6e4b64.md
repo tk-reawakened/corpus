@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net-asof2016/games/an-altered-course/download/index", captured: "20141204141631", sha256: "279947e9c744a54110d89e20253fc606d6407aad8c3a4be88bca68b4985e50ab", wayback_url: "https://web.archive.org/web/20141204141631/http://rpgtoolkit.net/games/an-altered-course/download/"}
   - {path: "wayback/rpgtoolkit.net/games/an-altered-course/download/index", captured: "20141204141631", sha256: "279947e9c744a54110d89e20253fc606d6407aad8c3a4be88bca68b4985e50ab", wayback_url: "https://web.archive.org/web/20141204141631/http://rpgtoolkit.net/games/an-altered-course/download/"}
@@ -34,4 +34,4 @@ Recently downloaded by...
 [![soltaker21](thumb/40/community/images/avatars/upload/149116568949817f0d5f6cd.jpg)](member/soltaker21/)
 [![Shao](thumb/40/community/images/avatars/upload/4177_1384514417.png)](member/shao/)
 [![Xavier](thumb/40/community/images/avatars/upload/202350491243172dcbd2811.png)](member/xavier/)
-Downloaded times **53**
+Downloaded **53** times

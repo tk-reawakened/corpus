@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11066"
 written: "2004-11-06T23:12:00"
 last_post: "2004-11-07T20:21:00"
 date_confidence: "exact"
-captured: ["20050110142953"]
+captured: ["20050110142953", "20050122095032"]
 author: "Buzzkill2000"
 repliers: ["Gnarf", "Akura_TheDragonBlader", "DarkwinterDreams", "Night_Elf"]
 authors: ["Buzzkill2000", "Gnarf", "Akura_TheDragonBlader", "DarkwinterDreams", "Night_Elf"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_122430_amp_", captured: "20050110142953", sha256: "d4144331f62260b882e074f8062203d455c23cfe336d72d2445d858db02f4149", wayback_url: "https://web.archive.org/web/20050110142953/http://www.toolkitzone.com/forums/viewtopic.php?p=122430&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11066_amp_", captured: "20050122095032", sha256: "12f1757eafc80f456aa5fc801c0541a00b285ee8ad58aa3b930348928632eeea", wayback_url: "https://web.archive.org/web/20050122095032/http://www.toolkitzone.com/forums/viewtopic.php?t=11066&amp="}
 links:
   - {url: "http://www.anvilstudio.com", status: "external", local: null}
   - {url: "http://www.digitalmusicworld.com/html/composer/TutorialIndex.php", status: "external", local: null}

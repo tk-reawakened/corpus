@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12105"
 written: "2004-12-04T04:46:00"
 last_post: "2004-12-04T17:41:00"
 date_confidence: "exact"
-captured: ["20041226222937"]
+captured: ["20041226222937", "20050102200943"]
 author: "Colin"
 repliers: ["Nih", "Spyder", "Marz", "Randy", "EB"]
 authors: ["Colin", "Nih", "Spyder", "Marz", "Randy", "EB"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_134567_amp_", captured: "20041226222937", sha256: "ea699c2866b7b3658ae038a8d3e8c2b75995404bcb0572fdf42b7c89e579386c", wayback_url: "https://web.archive.org/web/20041226222937/http://www.toolkitzone.com/forums/viewtopic.php?p=134567&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12105_amp_", captured: "20050102200943", sha256: "05a3d1f88cafe719617e8560a7d623c6ff49d2ed79ac71435b3270c7e4ff96b1", wayback_url: "https://web.archive.org/web/20050102200943/http://www.toolkitzone.com/forums/viewtopic.php?t=12105&amp="}
 links:
   - {url: "http://www.sonystyle.ca/commerce/servlet/ProductDetailDisplay?storeId=10001&catalogId=10001&langId=-1&productId=1000376", status: "external", local: null}
 ---

@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/darkforces.mysticsoftware.net/df_book.html", captured: "20040609183351", sha256: "801193fbb9761e1c52c73e46dd78123ae5d27aa136b85aa1dd88f7e4a63d53ae", wayback_url: "https://web.archive.org/web/20040609183351/http://darkforces.mysticsoftware.net/df_book.html"}
 ---

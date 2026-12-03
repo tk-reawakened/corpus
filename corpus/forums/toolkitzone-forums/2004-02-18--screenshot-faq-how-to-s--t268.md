@@ -11,22 +11,24 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=268"
 written: "2004-02-18T04:47:00"
 last_post: "2004-08-13T14:59:00"
 date_confidence: "exact"
-captured: ["20040710211824", "20040915043652"]
+captured: ["20040710211824", "20040824064840", "20040915043652"]
 author: "Hablethorn"
-repliers: ["Snake", "Kamaya", "Asimir", "gcn_zelda", "oblivious_casualty", "zzzurdeadzzz", "Vampz", "KasiTL"]
-authors: ["Hablethorn", "Snake", "Kamaya", "Asimir", "gcn_zelda", "oblivious_casualty", "zzzurdeadzzz", "Vampz", "KasiTL"]
-posts_present: 10
+repliers: ["Snake", "Kamaya", "Asimir", "gcn_zelda", "oblivious_casualty", "zzzurdeadzzz", "Vampz", "Travis Barker", "Z-rock", "Alphawolf", "Gnarf", "KasiTL"]
+authors: ["Hablethorn", "Snake", "Kamaya", "Asimir", "gcn_zelda", "oblivious_casualty", "zzzurdeadzzz", "Vampz", "Travis Barker", "Z-rock", "Alphawolf", "Gnarf", "KasiTL"]
+posts_present: 16
 pages_present: [1, 2]
 pages_total: 2
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_34460_amp_", captured: "20040710211824", sha256: "0657dca0d277cfa01a2f3b5de300ba894b03b0d2d038622a203a2075483e9515", wayback_url: "https://web.archive.org/web/20040710211824/http://toolkitzone.com/forums/viewtopic.php?p=34460&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_74673_amp_", captured: "20040915043652", sha256: "7fb7d746800a384013016bb28576c81164af4421b4660ffe0561a2e30f1faa90", wayback_url: "https://web.archive.org/web/20040915043652/http://www.toolkitzone.com/forums/viewtopic.php?p=74673&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_268_amp_", captured: "20040824064840", sha256: "c77fae557730b96d1298dce3ad1334a10bc57ae4b9fb999caa87fb202fa757f2", wayback_url: "https://web.archive.org/web/20040824064840/http://www.toolkitzone.com/forums/viewtopic.php?t=268&amp="}
 links:
+  - {url: "http://free.hostdepartment.com/t/tk_cafe/", status: "external", local: null}
   - {url: "http://images.neopets.com/pets/80by80/zafara_darigan_happy.gif", status: "external", local: null}
   - {url: "http://img12.imageshack.us/img12/6572/banner1-1.gif", status: "external", local: null}
   - {url: "http://img13.imageshack.us/img13/1262/lost1.png", status: "external", local: null}
@@ -42,13 +44,21 @@ links:
   - {url: "http://wof.advancecreations.com/sigs/hable_tkz.gif", status: "external", local: null}
   - {url: "http://www.asimir.co.kr", status: "external", local: null}
   - {url: "http://www.cywh.com/ot/", status: "external", local: null}
+  - {url: "http://www.geocities.com/midget4d2/home.html", status: "external", local: null}
+  - {url: "http://www.icestormcity.com/jonfrisch/Z-VC-Alliance.png", status: "external", local: null}
   - {url: "http://www.imageshack.us/", status: "external", local: null}
   - {url: "http://www.mysticsoftware.net/images/banner_tkarmy.png", status: "captured", local: "wayback/mysticsoftware.net/images/banner_tkarmy.png"}
   - {url: "http://www.neopets.com/refer.phtml?username=kasitl", status: "external", local: null}
   - {url: "http://www.posergallery.com", status: "external", local: null}
+  - {url: "http://www.posergallery.com/wip/20040811-154415.jpg", status: "external", local: null}
+  - {url: "http://www.posergallery.com/wip/20040821-22823.gif", status: "external", local: null}
+  - {url: "http://www.posergallery.com/wip/20040823-212258.gif", status: "external", local: null}
+  - {url: "http://www.posergallery.com/wip/20040823-6916.gif", status: "external", local: null}
   - {url: "http://www.toolkitzone.com", status: "captured", local: "wayback/toolkitzone.com/index"}
+  - {url: "http://www.toolkitzone.com/blog.php?user=Z-rock", status: "never-captured", local: null}
   - {url: "http://www.toolkitzone.com/blog.php?user=zzzurdeadzzz", status: "never-captured", local: null}
   - {url: "http://www.toolkitzone.com/forums/faq.php?mode=bbcode#9", status: "never-captured", local: null}
+  - {url: "http://www.toolkitzone.com/games.php?game=394", status: "captured", local: "wayback/toolkitzone.com/games.php__game_394"}
   - {url: "http://www.uploadit.org/-", status: "external", local: null}
   - {url: "http://www.villagephotos.com", status: "external", local: null}
   - {url: "http://www.walagata.com/", status: "external", local: null}
@@ -144,6 +154,68 @@ If I think I spelled a word wrong, iI will bold it
 Removed posergallery, added blurb about using game profile as image host.
 _________________
 tkzone6 - coming september 2004
+
+### Travis Barker · 2004-07-20 21:16 · #B62572
+
+my printscreen buttons not working, wut do i do?
+_________________
+~Working On "BLACK & WHITE LIVE"
+~Working On "Criminal"
+~Working On "Chaos: The Last Rebellion"
+~Working On "Battle Arena"
+Fav Quotes
+"You speak for all of us when you can't be heard" -SUM41
+"If anger's a gift then I guess I've been blessed"
+-Linkin Park
+
+### Z-rock · 2004-07-20 21:27 · #B62578
+
+In case you dont know, You hit print screen, then open paint or something, then hit paste under edit or Ctrl-V. It should show up then.
+_________________
+"You don't need a reason to help people,"
+-- Zidane Final Fantasy IX
+[my blog](http://www.toolkitzone.com/blog.php?user=Z-rock)
+![](http://www.icestormcity.com/jonfrisch/Z-VC-Alliance.png)
+
+### Travis Barker · 2004-07-20 21:57 · #B62589
+
+**Z-rock wrote:**
+
+> In case you dont know, You hit print screen, then open paint or something, then hit paste under edit or Ctrl-V. It should show up then.
+>
+
+thanx man
+_________________
+~Working On "BLACK & WHITE LIVE"
+~Working On "Criminal"
+~Working On "Chaos: The Last Rebellion"
+~Working On "Battle Arena"
+Fav Quotes
+"You speak for all of us when you can't be heard" -SUM41
+"If anger's a gift then I guess I've been blessed"
+-Linkin Park
+
+### Alphawolf · 2004-07-22 00:21 · #B63099
+
+I am confused by the clipboard. How exactly do I get a screenshot on it?
+
+### Alphawolf · 2004-07-24 01:31 · #B64255
+
+Could you help me? Crying or Very sad
+
+### Gnarf · 2004-07-24 01:42 · #B64263
+
+Just forget about the clipboard...he is just telling you where the image goes.
+What you do is hit Print Screen. Open MS Paint. Hit Ctrl + V or Paste and then save the image as a .jpg, .jpeg, .gif. Then go to any of those sites...I use [www.posergallery.com](http://www.posergallery.com)...and upload the image.
+NOTE* I dont know any sites that let you post .bmp images and no one really checks the clip board.
+_________________
+-Gnarf-
+ED 2oo4
+[![](http://www.posergallery.com/wip/20040811-154415.jpg)](http://www.geocities.com/midget4d2/home.html)
+[Tales Of A Cleric *UPDATE*](http://www.toolkitzone.com/games.php?game=394)
+[![](http://www.posergallery.com/wip/20040821-22823.gif)](http://free.hostdepartment.com/t/tk_cafe/)
+![](http://www.posergallery.com/wip/20040823-6916.gif)
+![](http://www.posergallery.com/wip/20040823-212258.gif)
 
 ### KasiTL · 2004-08-13 14:59 · #B74673
 

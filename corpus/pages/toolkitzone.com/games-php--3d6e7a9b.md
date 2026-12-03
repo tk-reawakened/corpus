@@ -14,12 +14,10 @@ authors: ["Khin"]
 comments_present: 0
 f_description: "The first from the the four-volume HERALDRY series. The game promises to raise the standards of RPG TOOLKIT games--graphically, and gameplay-wise. You play the role of Freija Moonault, a highschool kickout and daughter of the great Moonault carthographers. As Freija, your goal is to rediscover the world and disprove of the historical lies that your government has fed to the people."
 f_led_by: "Khin"
-f_other_members: ", , ashe Frei angelis"
 f_rating: "183 votes cast"
 f_status: "Demo"
-f_toolkit_version: "3.x"
 f_website: "Pigments Arts Company"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__news_3208", captured: "20060513213321", sha256: "7380677c0b88a34076bd0f5ff7617a6170fd71b179c26a0924867762ab0e0c2c", wayback_url: "https://web.archive.org/web/20060513213321/http://www.toolkitzone.com:80/games.php?news=3208&PHPSESSID=41f26e06b8b6a891a15d685e59e58c0d"}
 ---
@@ -30,7 +28,7 @@ May 13, 2006, 5:08 pm
 Demo
 The first from the the four-volume HERALDRY series. The game promises to raise the standards of RPG TOOLKIT games--graphically, and gameplay-wise. You play the role of Freija Moonault, a highschool kickout and daughter of the great Moonault carthographers. As Freija, your goal is to rediscover the world and disprove of the historical lies that your government has fed to the people.
 **Heraldry: Freija**
-by Khin **Demo File Removed**
+**Demo File Removed** by Khin
 May 1 2006, 6:30 am
 We thought it's about time to update it; and to prevent more people from suffering the nsufferable speed of the old demo, I removed it. Stay tuned for a new demo!
 May 1 2006, 4:13 pm

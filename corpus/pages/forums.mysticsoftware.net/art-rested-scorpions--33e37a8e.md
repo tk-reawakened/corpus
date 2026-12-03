@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/rested_scorpions"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Roasted Scorpions"
 original_url: "http://forums.mysticsoftware.net/art/rested_scorpions"
 written: null
 date_confidence: "unknown"
@@ -12,19 +12,18 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/rested_scorpions", captured: "20220626053246", sha256: "79607c67ee5642734d3bbccaa6d6c9bc99a585171aea9c1c51e207c67d69b887", wayback_url: "https://web.archive.org/web/20220626053246/http://forums.mysticsoftware.net/art/rested_scorpions"}
 ---
 
-# - Menu ☰
+# Roasted Scorpions
 
-Roasted Scorpions
 [![](/i/standard/rested_scorpions.png)](/art/rested_scorpions?size=big)
-| [Big Version](/art/rested_scorpions?size=big) [Download Hi-Res](/i/full/rested_scorpions.png)
-Roasted Scorpions
+[Big Version](/art/rested_scorpions?size=big) | [Download Hi-Res](/i/full/rested_scorpions.png)
 Drawn **May 21st, 2017**
-Flat color commission for Mitch! Hang on-- I need to think about this.
+Flat color commission for Mitch!
+Hang on-- I need to think about this.
 [url=https://art.by.virmir.com/art/rested_scorpions][img]https://art.by.virmir.com/i/thumb/rested_scorpions.png[/img][/url]
 <a href="https://art.by.virmir.com/art/rested_scorpions" target="_blank"><img src="https://art.by.virmir.com/i/thumb/rested_scorpions.png" border="0" title="Roasted Scorpions" /></a>
 [virart]rested_scorpions.png[/virart]

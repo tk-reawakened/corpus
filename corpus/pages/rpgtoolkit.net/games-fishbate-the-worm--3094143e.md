@@ -2,7 +2,7 @@
 kind: page
 id: "rpgtoolkit.net/rpgtoolkit.net/games/fishbate-the-worm/"
 site: "rpgtoolkit.net"
-title: "11 says score"
+title: "score"
 original_url: "http://rpgtoolkit.net/games/fishbate-the-worm/"
 written: null
 date_confidence: "unknown"
@@ -12,28 +12,28 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net-asof2016/games/fishbate-the-worm/index", captured: "20110319021637", sha256: "e6427d8c1ba900c5958b25a62160807c90d2c76c2b4e9ec328ffd4717b7c54f9", wayback_url: "https://web.archive.org/web/20110319021637/http://rpgtoolkit.net/games/fishbate-the-worm/"}
   - {path: "wayback/rpgtoolkit.net/games/fishbate-the-worm/index", captured: "20110319021637", sha256: "e6427d8c1ba900c5958b25a62160807c90d2c76c2b4e9ec328ffd4717b7c54f9", wayback_url: "https://web.archive.org/web/20110319021637/http://rpgtoolkit.net/games/fishbate-the-worm/"}
 ---
 
-# 11 says score
+# score
 
 [![Fishbate the worm](vault/game/3749/header.jpg)](games/fishbate-the-worm/)
 ![Fishbate the worm](vault/game/3749/title.png)
-11 says score
+score
+11 says
 graphics
 audio
-fun
 technical
 ![Fishbate the worm](thumb/274/150/vault/game/3749/summary.jpg)
 a platform game in the style of mario/kirby no plot as yet, i might do something with tomatoes though(only jokeing)
 [![Grindalf](thumb/32/community/images/avatars/upload/12284569474c555ef3c884d.gif)](member/grindalf/)
 Lead Developer
-Viewed times **13,090**
-Downloaded times **62**
-Reviewed by members **11**
+Viewed **13,090** times
+Downloaded **62** times
+Reviewed by **11** members
 Official
 No Review
 [![score](templates/gfx/games/scores/simple/8.3.png)](games/fishbate-the-worm/says/)

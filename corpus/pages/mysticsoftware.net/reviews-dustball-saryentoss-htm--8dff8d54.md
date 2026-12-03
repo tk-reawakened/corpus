@@ -12,7 +12,8 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+f_website: "Game Studio 43"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/reviews/dustball_saryentoss.htm", captured: "20020816115815", sha256: "95db90a9f046bdb350c99fcd10bb56d741652e718b103e1fe90ad0c039d6cc50", wayback_url: "https://web.archive.org/web/20020816115815/http://www.mysticsoftware.net/reviews/dustball_saryentoss.htm"}
 ---
@@ -32,6 +33,7 @@ source_captures:
 ![](../images/top-ne.gif)
 ![](../images/top-w.gif)
 Plug-ins
+- Savage
 ![](../images/top-e.gif)
 ![](../images/top-sw.gif)
 ![](../images/top-s.gif)
@@ -41,10 +43,14 @@ Plug-ins
 ![](../images/top-ne.gif)
 ![](../images/top-w.gif)
 **Dust Ball**
-Reviewer: Saryentoss Game Author: Sophia Web Site:
+Reviewer: Saryentoss
+Game Author: Sophia
 **Review submitted: 01/08/02**
-Intro: In dustball you play the part of a little cat named Dustball.You have a hard life and meet a young man named James. He (*Cough*) coincidently falls in love with the lovely princess Lillian and Dustball goes on a zany quest to help out his pal James (the Saryentoss Scale)
-Scale 1-10 in each category (1 lowest,10 highest) Overall 10-100 (10 being run away and dont look back and 100 being total onwnage.) Intro(10)
+Intro: In dustball you play the part of a little cat named Dustball.You have a hard life and meet a young man named James. He (*Cough*) coincidently falls in love with the lovely princess Lillian and Dustball goes on a zany quest to help out his pal James
+(the Saryentoss Scale)
+Scale 1-10 in each category (1 lowest,10 highest)
+Overall 10-100 (10 being run away and dont look back and 100 being total onwnage.)
+Intro(10)
 Very nicely done! I love the intro and the comedy that Sophia has put into the presentation. It really made me laugh and is something i have watched over and over agian.
 Tiles(10)
 very nicely done and orginal. Tiles seem to merge wonderfully and they fit into the bright, happy and colorful world.
@@ -63,7 +69,10 @@ Nice characters nothing else.. that merits a ten
 Replayability(10)
 its so good that you have to play it over and over agian..... thats why i give a ten. its a little to predictable but still fun to do.
 Cinematics (10)
-Very nice! I love the anime type move secense they made.. I hope more is added. Overall 82/100 A very nice game but could use improvements. Great work by Sophia and her team and I hope to see future versions bring out the potential of the game. GO AND DOWNLOAD THIS GAME NOW
+Very nice! I love the anime type move secense they made.. I hope more is added.
+Overall 82/100
+A very nice game but could use improvements. Great work by Sophia and her team and I hope to see future versions bring out the potential of the game.
+GO AND DOWNLOAD THIS GAME NOW
 ![](../images/top-e.gif)
 ![](../images/top-sw.gif)
 ![](../images/top-s.gif)

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=27573"
 written: "2006-02-18T15:38:00"
 last_post: "2006-02-19T10:05:00"
 date_confidence: "exact"
-captured: ["20060305160251"]
+captured: ["20060305155257", "20060305160251"]
 author: "mast3rvv"
 repliers: ["Colin"]
 authors: ["mast3rvv", "Colin"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "utf-8"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_299786_amp_3Bsid_41a8f0424612fd95602078968b75364d", captured: "20060305160251", sha256: "f8dd023e9aef6a7e2663a15c0f4d426c0c0f6c643054ead80af11734e35c39ed", wayback_url: "https://web.archive.org/web/20060305160251/http://toolkitzone.com/forums/viewtopic.php?p=299786&amp%3Bsid=41a8f0424612fd95602078968b75364d"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_27573_amp_3Bsid_41a8f0424612fd95602078968b75364d", captured: "20060305155257", sha256: "e60a82ec86ebd2f7bd4b02e0949a4798a84b3d6e18046978fc5ec83e80f77ac7", wayback_url: "https://web.archive.org/web/20060305155257/http://toolkitzone.com/forums/viewtopic.php?t=27573&amp%3Bsid=41a8f0424612fd95602078968b75364d"}
 links: []
 ---
 

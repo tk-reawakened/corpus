@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 f_size: "Dark Age"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/darkage.mysticsoftware.net/download.htm", captured: "20020605054300", sha256: "78ca62b79ef1584fc3f9e4121bc16bd9c61039d1b1863746098421809aeeaf63", wayback_url: "https://web.archive.org/web/20020605054300/http://darkage.mysticsoftware.net/download.htm"}
   - {path: "wayback/mysticsoftware.net/darkage.mysticsoftware.net/download.htm-44fd55", captured: "20020605054300", sha256: "78ca62b79ef1584fc3f9e4121bc16bd9c61039d1b1863746098421809aeeaf63", wayback_url: "https://web.archive.org/web/20020605054300/http://darkage.mysticsoftware.net/download.htm"}
@@ -22,7 +22,7 @@ source_captures:
 # Dark Age Ver. 1.1 (Final)
 
 Download Dark Age
-I am not responsible for any damages inflicted upon your computer as a result of the use of this program. I don't see how it could harm your computer, but I'm just being cautious. Dark Age is for Windows only. *Note:*
+*Note:* I am not responsible for any damages inflicted upon your computer as a result of the use of this program. I don't see how it could harm your computer, but I'm just being cautious. Dark Age is for Windows only.
 LEAVE THE DEFAULTS; the in-game help will not work unless the game is installed to the default directory (C:\DarkAge).
 If you are unfamiliar with corrupted files and downloading, read [Xorlak's Guide to Annoying Corrupted Files](corrupted.htm)
 Please let me know if the link does not work-- I hate broken links!

@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 f_about: "The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects."
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/library.php__user_33", captured: "20051030194107", sha256: "f4ebc42a56d47b2706ba0c0442597c53190aec10bf215ee5b930eec096f826c1", wayback_url: "https://web.archive.org/web/20051030194107/http://www.toolkitzone.com/library.php?user=33"}
 ---
@@ -22,7 +22,7 @@ source_captures:
 
 Library > Toolkit 3.x
 September 4 2005, 7:25 pm
-First version of Marz's Editor FAQ, featuring many of the common questions concerning the editor and creating your game in general. Questions include; "How do I make my character fight more than 1 enemy?" and "When my character moves on the board, its surrounded in white. Whats wrong?".
+First version of Marz's Editor FAQ, featuring many of the common questions concerning the editor and creating your game in general. Questions include; "How do I make my character fight more than 1 enemy?" and "When my character moves on the board, it’s surrounded in white. What’s wrong?".
 Library > Fiction > The Adventures of Porno Fred
 June 14 2005, 5:00 pm
 After a five month absence, Marz is back with the latest chapter of his community based story, following Freddy and his TK-Mon adventures as he fights and befriends some familar names.
@@ -38,8 +38,8 @@ The latest installment of Marz's inspired community story - hampered by his Worl
 The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects.
 **Single Keyword**
 **Search In**
-keywords author
+keywordsauthor
 **Results per Page**
-5 10 20 30 40 50
+51020304050
 **Sort By**
-author date added title type
+authordate addedtitletype

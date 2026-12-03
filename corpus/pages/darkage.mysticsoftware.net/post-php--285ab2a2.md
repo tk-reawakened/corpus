@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/darkage.mysticsoftware.net/post.php__mode_2_message_1516_author_Cesque", captured: "20050321020123", sha256: "6b8124d95548d590cf560f5b2ae234d1c484dcb04bc1a7ded551af22c4fef87e", wayback_url: "https://web.archive.org/web/20050321020123/http://darkage.mysticsoftware.net/post.php?mode=2&message=1516&author=Cesque"}
 ---

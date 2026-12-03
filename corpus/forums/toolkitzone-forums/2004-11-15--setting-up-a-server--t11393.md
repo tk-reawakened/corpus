@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11393"
 written: "2004-11-15T23:41:00"
 last_post: "2004-11-16T10:53:00"
 date_confidence: "exact"
-captured: ["20041226222418"]
+captured: ["20041226222418", "20050102201224"]
 author: "zzz"
 repliers: ["Dont_Think_So", "sivart", "matt72186", "Dan", "Spyder", "Randy"]
 authors: ["zzz", "Dont_Think_So", "sivart", "matt72186", "Dan", "Spyder", "Randy"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_125832_amp_", captured: "20041226222418", sha256: "5328311f7c630a9fedaaa2d09ca895cc63c8a386ac7bb61c4c9d517c7b95f1c7", wayback_url: "https://web.archive.org/web/20041226222418/http://www.toolkitzone.com/forums/viewtopic.php?p=125832&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11393_amp_", captured: "20050102201224", sha256: "696b43b35975396e95b243ad8189aeab59ddaba99a6177389b0d3414ef6e498e", wayback_url: "https://web.archive.org/web/20050102201224/http://www.toolkitzone.com/forums/viewtopic.php?t=11393&amp="}
 links:
   - {url: "http://httpd.apache.org", status: "external", local: null}
   - {url: "http://www.apache.org", status: "external", local: null}

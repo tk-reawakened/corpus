@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=24035"
 written: "2005-10-04T03:44:00"
 last_post: "2005-10-04T23:26:00"
 date_confidence: "exact"
-captured: ["20060111131507"]
+captured: ["20060111105708", "20060111131507"]
 author: "Dont_Think_So"
 repliers: ["p90m16mp5a4", "TheCPPFreak220", "Colin"]
 authors: ["Dont_Think_So", "p90m16mp5a4", "TheCPPFreak220", "Colin"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_262460_amp_3Bsid_66f7a85c64583cbb779004febec1e1c5", captured: "20060111131507", sha256: "6f744061d684e8983c41035a3b14863e03ceb54606741b7fd882300b2246bffc", wayback_url: "https://web.archive.org/web/20060111131507/http://www.toolkitzone.com/forums/viewtopic.php?p=262460&amp%3Bsid=66f7a85c64583cbb779004febec1e1c5"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_24035_amp_3Bsid_66f7a85c64583cbb779004febec1e1c5", captured: "20060111105708", sha256: "7481a49cf58d00b3ae0c83c37990863940c275a1ef6edcfbdc2c56ce8d7e38b6", wayback_url: "https://web.archive.org/web/20060111105708/http://www.toolkitzone.com/forums/viewtopic.php?t=24035&amp%3Bsid=66f7a85c64583cbb779004febec1e1c5"}
 links:
   - {url: "http://www.toolkitzone.com/stuff/files/101/astar.cpp", status: "never-captured", local: null}
 ---

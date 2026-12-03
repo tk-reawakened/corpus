@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12313"
 written: "2004-12-08T07:05:00"
 last_post: "2004-12-11T22:37:00"
 date_confidence: "exact"
-captured: ["20041227215358"]
+captured: ["20041227215358", "20050106135203"]
 author: "Levi"
 repliers: ["Occasionally_Correct", "Chamgorie Chanbear", "Colin", "Dont_Think_So", "solaceinsilence", "p90m16mp5a4"]
 authors: ["Levi", "Occasionally_Correct", "Chamgorie Chanbear", "Colin", "Dont_Think_So", "solaceinsilence", "p90m16mp5a4"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_138175_amp_", captured: "20041227215358", sha256: "780133a531d09c58b12bb1e7cc14c76968294c5e1559354611c750117e5c2fff", wayback_url: "https://web.archive.org/web/20041227215358/http://www.toolkitzone.com/forums/viewtopic.php?p=138175&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12313_amp_", captured: "20050106135203", sha256: "df2329b20fd00bde2a0abbf9e75ee94652b904e7407d8666fd51f1cf9e620054", wayback_url: "https://web.archive.org/web/20050106135203/http://www.toolkitzone.com/forums/viewtopic.php?t=12313&amp="}
 links: []
 ---
 

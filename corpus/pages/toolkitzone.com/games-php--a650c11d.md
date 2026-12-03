@@ -12,14 +12,13 @@ author: "Talyn"
 repliers: []
 authors: ["Talyn"]
 comments_present: 0
-f_description: "Everyone has a pair of wings inside them. Just waiting to be set free..."
+f_description: "Everyone has a pair of wings inside them."
 f_led_by: "Talyn"
 f_other_members: "Asimir"
 f_rating: "23 votes cast"
 f_status: "Demo"
-f_toolkit_version: "2.x"
 f_website: "Keiras Castle"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__gpage_202", captured: "20060323133820", sha256: "35c72288423dbdfa5de62e48b52f0f66aa7e8eced990cc06d61ec13997cc6ad9", wayback_url: "https://web.archive.org/web/20060323133820/http://www.toolkitzone.com:80/games.php?gpage=202&PHPSESSID=b425d785ec2d7108d407c1d97d428595"}
 ---
@@ -28,9 +27,10 @@ source_captures:
 
 January 14, 2006, 8:01 am
 Demo
-Everyone has a pair of wings inside them. Just waiting to be set free...
+Everyone has a pair of wings inside them.
+Just waiting to be set free...
 **Andromeda Sky - Angel Tears**
-by Talyn **Andromeda Sky - Enter the End**
+**Andromeda Sky - Enter the End** by Talyn
 August 28 2004, 11:06 am
 Enter the End is still quite a new idea in my head. Meaning that it has little storyline plan, no graphics or programming to speak of yet and hasn't even been seriously considered yet. However, it is an idea that I want to persue!
 Plot - What little plot has been decided is that all the characters from both games come together to face a threat to the entire planet(s) [Hehe, the plural on Planet will all come clear in Gateway...]. It has not been decided whether you run around as Raie or Skie, and I'm actually toying with the idea of having a female lead in this one... Any feminists out there?

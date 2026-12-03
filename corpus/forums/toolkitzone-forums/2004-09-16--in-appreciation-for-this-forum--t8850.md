@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=8850"
 written: "2004-09-16T20:13:00"
 last_post: "2004-09-16T21:08:00"
 date_confidence: "exact"
-captured: ["20041228174731"]
+captured: ["20041228174731", "20050108024827"]
 author: "TK Game Boy"
 repliers: ["R043482", "Xavier"]
 authors: ["TK Game Boy", "R043482", "Xavier"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_95216_amp_", captured: "20041228174731", sha256: "f56202570f4051dc05d9655a814dc6ee2515c7f60ddf60f48e01bc155368fe22", wayback_url: "https://web.archive.org/web/20041228174731/http://www.toolkitzone.com/forums/viewtopic.php?p=95216&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_8850_amp_", captured: "20050108024827", sha256: "81f5e79a53d4c4242bc6c7f135c9a1d01fee79bd767d68ae70ced16fa93531b6", wayback_url: "https://web.archive.org/web/20050108024827/http://www.toolkitzone.com/forums/viewtopic.php?t=8850&amp="}
 links:
   - {url: "http://www.islamonline.net/English/News/2003-08/29/images/pic01b.jpg", status: "external", local: null}
   - {url: "http://www.ppgh.org/seminars2001/november/burger.jpg", status: "external", local: null}

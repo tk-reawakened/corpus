@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=15936"
 written: "2005-03-04T13:44:00"
 last_post: "2005-03-04T21:02:00"
 date_confidence: "exact"
-captured: ["20050325113848"]
+captured: ["20050318182240", "20050325113839", "20050325113848"]
 author: "Whist"
 repliers: ["Cesque", "R043482", "Rhodes.", "joao_foscarini", "Akura_TheDragonBlader"]
 authors: ["Whist", "Cesque", "R043482", "Rhodes.", "joao_foscarini", "Akura_TheDragonBlader"]
@@ -20,13 +20,15 @@ pages_present: [1]
 pages_total: 3
 posts_per_page: 15
 complete: false
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps:
   - {page: 2, start: 16, end: 30, url: "http://toolkitzone.com/forums/viewtopic.php?t=15936&start=15", reason: "never-captured"}
   - {page: 3, start: 31, end: 45, url: "http://toolkitzone.com/forums/viewtopic.php?t=15936&start=30", reason: "never-captured"}
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_175158_amp_", captured: "20050325113848", sha256: "ad3756f23066c14cd37b4c33b44e69b47c9c10aea5c05bb1f582f3d528e84fb3", wayback_url: "https://web.archive.org/web/20050325113848/http://toolkitzone.com/forums/viewtopic.php?p=175158&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_15936", captured: "20050318182240", sha256: "b735f4b4896fa95dc9fdeffb4d5eb2cae4237d73213801e01a26675380901876", wayback_url: "https://web.archive.org/web/20050318182240/http://toolkitzone.com/forums/viewtopic.php?t=15936"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_15936_amp_", captured: "20050325113839", sha256: "664c06084312108d7df8094429b5ed5cf735ba0933080068d683c1da581975be", wayback_url: "https://web.archive.org/web/20050325113839/http://toolkitzone.com/forums/viewtopic.php?t=15936&amp="}
 links:
   - {url: "http://www.gigex.com/gp/dlexe.asp?packageid=0054000025&gameid=2008&source=00001&sourcelist=", status: "external", local: null}
   - {url: "http://www.personainternet.com/adminalias/", status: "external", local: null}

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=8178"
 written: "2004-09-04T01:17:00"
 last_post: "2004-09-05T06:00:00"
 date_confidence: "exact"
-captured: ["20050120115957"]
+captured: ["20050120115957", "20050130235920"]
 author: "Cyranoid"
 repliers: ["Levi"]
 authors: ["Cyranoid", "Levi"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_87826_amp_", captured: "20050120115957", sha256: "1d79407e44c2f9038d54da321f16a663054c36d1fc6e7b73746a31dc3a1bcf06", wayback_url: "https://web.archive.org/web/20050120115957/http://www.toolkitzone.com/forums/viewtopic.php?p=87826&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_8178_amp_", captured: "20050130235920", sha256: "848a1f0034e564c0da9b83adbadcc70428418d05ee12a01e84a4c3cb3bc00b9a", wayback_url: "https://web.archive.org/web/20050130235920/http://www.toolkitzone.com/forums/viewtopic.php?t=8178&amp="}
 links:
   - {url: "http://www.freewebs.com/levis_fiction/vrking.htm", status: "external", local: null}
 ---

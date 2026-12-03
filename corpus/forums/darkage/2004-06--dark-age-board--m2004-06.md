@@ -20,8 +20,8 @@ pages_present: []
 pages_total: null
 posts_per_page: null
 complete: null
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/mysticsoftware.net/darkage.mysticsoftware.net/viewmessage.php__id_654_comefrom_-4", captured: "20040812181101", sha256: "c15c25c3437abd78a3b813bc11b9c6a052fe57bc2845aa07e07ef2c8b5575fdf", wayback_url: "https://web.archive.org/web/20040812181101/http://darkage.mysticsoftware.net/viewmessage.php?id=654&comefrom=-4"}
@@ -50,19 +50,21 @@ links: []
 
 **My god!**
 
-*(no text captured)*
+Amazing, Xorlak! I can't wait! But how to us modem users download MP3? And do NEED to re-do the board tiles. :P
 
 ### spitfire_reborn · 2004-06-01 18:38 · #M-660
 
 **Holy GOd Xorlak!**
 
-*(no text captured)*
+I think this is a GREAT idea! maybe ill have to take the 5 hours to d.l the original!
+good luck!
 
 ### Xorlak · 2004-06-01 22:34 · #M-664
 
 **Well...**
 
-*(no text captured)*
+If it gets too big, I might consider doing both a MIDI and MP3 version like with Dark Age 2.
+Bah, board tiles aren't that neccessary.  Would you rather the project take several months longer because I have to redo all the boards? (Heh...)
 
 ### Xorlak · 2004-06-01 22:35 · #M-665
 
@@ -74,13 +76,14 @@ links: []
 
 **[No subject]**
 
-*(no text captured)*
+Yesh. Why not use da2's tiles.
 
 ### Xorlak · 2004-06-02 19:27 · #M-675
 
 **Well...**
 
-*(no text captured)*
+There's not a tile in DA2 for every tile in Dark Age.  What's wrong with ripped tiles, anyway?
+Also, if I spend vast amounts of time remaking the game completely original, I'll have a strong urge to make it commercial as well (heh...).
 
 ### KSNiloc · 2004-06-02 20:35 · #M-677
 
@@ -92,31 +95,43 @@ links: []
 
 **heh...**
 
-*(no text captured)*
+I kinda think your tiles look better than the ripped tiles anyway :P
 
 ### (unknown) · 2004-06-03 13:18 · #M-686
 
 **Heh just curious... (more)**
 
-*(no text captured)*
+I don't know if you remember but awhile ago maybe four months ago maybe more I'm not sure I suggested in your forum a Dark Age remake. Did that give you the idea or were you already planning it? Or I don't even think you'd remember heh.
 
 ### Xorlak · 2004-06-03 18:38 · #M-688
 
 **Heh...**
 
-*(no text captured)*
+Actually I was planning this for a while, although the multiple suggestions I got on it helped me decide to actually go through with it.
 
 ### Montai · 2004-06-04 19:05 · #M-692
 
 **And you listened! Good boy.. Now all you have to do...**
 
-*(no text captured)*
+Is use the graphics from da2 and put them into Dark ages xp
 
 ### Xorlak · 2004-06-05 13:26 · #M-701
 
 **Perhaps I should clarify**
 
-*(no text captured)*
+1. The tiles from Dark Age 2 do not exactly match up with those from Dark Age.
+2. Because of the above condition, I would have to:
+a. Remake every board and
+b. Make more original tiles to cover the ripped ones that are in no way similar to any of those used in Dark Age 2
+and as a result...
+3. The game will take several more months to complete.
+So, what's wrong with that?  Well, as I state in the preview:
+1. This is just a side project.
+2. The primary goal is removing the default systems.
+And I'll add a third:
+3. *Bigger things* are coming...
+Did you listen?  Good boy!
+(Heh...)
 
 ### Montai · 2004-06-05 13:37 · #M-702
 
@@ -128,13 +143,16 @@ links: []
 
 **The battle menu background kinda looks spitchy spacthy,...**
 
-*(no text captured)*
+Are you keeping it that way?
+And the menu system, well.. I think it's the best looking i've seen on the tk ever.
+Character profiles are good.
+And your mwindow looks good too.
 
 ### Xorlak · 2004-06-09 14:35 · #M-729
 
 **Yeah**
 
-*(no text captured)*
+For the battles, that's actually a temp image I use until I'm sure all the boxes will be that size.  Before the release, I'll replace them with images similar to the menu and message window.
 
 ### Montai · 2004-06-09 15:23 · #M-730
 
@@ -146,4 +164,4 @@ links: []
 
 **YEAH!**
 
-*(no text captured)*
+You should redo the boards to either the DA2 tiles, or some new ones!! It would be awesome!! ;)

@@ -16,7 +16,7 @@ f_interests: "DJing, girls, etc."
 f_joined: "August 14, 2004"
 f_location: "(redacted: location)"
 f_username: "Charlie"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/blog.php__mode_view_entry_1149", captured: "20060519093244", sha256: "57baca6f2b9e46bf35bc16f424897683fd978cbeed1d13bb647cb88b234c3198", wayback_url: "https://web.archive.org/web/20060519093244/http://www.toolkitzone.com:80/blog.php?mode=view&entry=1149&PHPSESSID=ac3f85c25607dc8e7520991b5dda131f"}
 ---
@@ -29,7 +29,3 @@ December 31 1969, 7:00 pm
 Stop spanking the poor Gimp! :)
 December 31 1969, 7:00 pm
 Ah, yeah.. I'm like that all the time. I just can't get to sleep when I have to go to bed.. takes me like an hour or even longer XD
-![](forums/images/avatars/17714193054429fc3a811c7.png)
-Apr 24, 2006
-Apr 12, 2006
-Mar 18, 2006

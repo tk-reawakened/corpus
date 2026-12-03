@@ -13,7 +13,7 @@ repliers: []
 authors: ["Adam"]
 comments_present: 0
 submitted_by: "Adam"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/code.php__mode_2_type_ms_sort_0_id_141", captured: "20040630055554", sha256: "19dd01f306cee7ee6d1a457d45166d58160ccae2e72ff0d607dd1a25044df71b", wayback_url: "https://web.archive.org/web/20040630055554/http://www.mysticsoftware.net/code.php?mode=2&type=ms&sort=0&id=141"}
 ---
@@ -23,5 +23,6 @@ source_captures:
 Menus
 Advance Menu
 Well, it's another custom menu system. Not much different here; mostly #InternalMenu based. It does come with gfx and it does come with some nifty extras like a built in beasietry and cheat code feature as well as some internal help. Another choice in the vast field of menu systems.
-- Submitted by: Adam - - Size: 60kb - - -
-**[Download](uploads/advancemenu.zip)**
+- Submitted by: Adam -
+- Size: 60kb -
+- **[Download](uploads/advancemenu.zip)** -

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=30467"
 written: "2006-06-12T00:10:00"
 last_post: "2006-06-12T02:00:00"
 date_confidence: "exact"
-captured: ["20060612020752", "20060612035735", "20060612044926", "20060612045011", "20060612045113", "20060612045125", "20060612045130", "20060612045142"]
+captured: ["20060612020752", "20060612035036", "20060612035244", "20060612035735", "20060612044926", "20060612045011", "20060612045113", "20060612045125", "20060612045130", "20060612045136", "20060612045142"]
 author: "THeanimeguy"
 repliers: ["Colin", "Mark", "Icbim", "Zap!", "sk7e"]
 authors: ["THeanimeguy", "Colin", "Mark", "Icbim", "Zap!", "sk7e"]
@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_326683", captured: "20060612045130", sha256: "c2e26318f2135d8bd380d9af10d560c74a190f8ecbee5c6872d41f8dd7a1bebe", wayback_url: "https://web.archive.org/web/20060612045130/http://www.toolkitzone.com/forums/viewtopic.php?p=326683"}
@@ -32,6 +32,9 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_326720", captured: "20060612045142", sha256: "cbb0597f52f19ceff06d5fbd93a6d6e55c8f83a28cb3d9e4d38a4fd72a7849cd", wayback_url: "https://web.archive.org/web/20060612045142/http://www.toolkitzone.com/forums/viewtopic.php?p=326720"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_326723", captured: "20060612045113", sha256: "65fcff8a501e58b3c7c11a5f2615a187b930a31671dd4e7e19013c1ab501ad1a", wayback_url: "https://web.archive.org/web/20060612045113/http://www.toolkitzone.com/forums/viewtopic.php?p=326723"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_326727", captured: "20060612035735", sha256: "cf3d928d1b14ba1af71d0f1b02b21f69898c96886f8557352bad39a8899a616e", wayback_url: "https://web.archive.org/web/20060612035735/http://www.toolkitzone.com/forums/viewtopic.php?p=326727"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_30066_view_previous", captured: "20060612035036", sha256: "c58cc6858e35e899d3dff3d4354fdf150375d8cac921fa7760a1dbe619d35c88", wayback_url: "https://web.archive.org/web/20060612035036/http://www.toolkitzone.com/forums/viewtopic.php?t=30066&view=previous"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_30467", captured: "20060612035244", sha256: "9afce34d0831a0a77cad9460d797e8ede9e3fc0da980059069ab0f0ba898f568", wayback_url: "https://web.archive.org/web/20060612035244/http://www.toolkitzone.com/forums/viewtopic.php?t=30467"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_30467_start_0", captured: "20060612045136", sha256: "9afce34d0831a0a77cad9460d797e8ede9e3fc0da980059069ab0f0ba898f568", wayback_url: "https://web.archive.org/web/20060612045136/http://www.toolkitzone.com/forums/viewtopic.php?t=30467&start=0"}
 links: []
 ---
 
@@ -67,6 +70,7 @@ Ok then: How do you call upon the variable? It doesn't seem possible through reg
 **Code:**
 
 ```
+
 key$ = get()
 
 timer! = gametime! + 5

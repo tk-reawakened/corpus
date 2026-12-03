@@ -12,13 +12,13 @@ author: "Tao-Kun"
 repliers: []
 authors: ["Tao-Kun"]
 comments_present: 0
-f_description: "A unusally group of people sets out on a journy to bring peace to the world of New Earth. The problem is, neither of them have a clue where to start. - Game Pending -"
+f_about: "No information added."
+f_description: "A unusally group of people sets out on a journy to bring peace to the world of New Earth. The problem is, neither of them have a clue where to start."
 f_led_by: "Tao-Kun"
 f_rating: "0 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
 f_website: "Dream Towers"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__game_1672", captured: "20060206214324", sha256: "5352cecacf83def40ae445ce1ae88f6fa3b268e9f536b93e9c61f5d2ba1e10a4", wayback_url: "https://web.archive.org/web/20060206214324/http://www.toolkitzone.com:80/games.php?game=1672&PHPSESSID=a7fb51847f3e2bd4669eb2d3b10fbc94"}
   - {path: "wayback/toolkitzone.com/games.php__mode_awards_game_1672", captured: "20060304104734", sha256: "6031f05460aeeeb5599ee44727ff2cc48a68973b0bfa069a091e2c7407c71048", wayback_url: "https://web.archive.org/web/20060304104734/http://www.toolkitzone.com:80/games.php?mode=awards&game=1672&PHPSESSID=6bf09da25968d3872b6451ade66e929b"}
@@ -53,15 +53,16 @@ source_captures:
 
 # The Advent Adventure
 
-A unusally group of people sets out on a journy to bring peace to the world of New Earth. The problem is, neither of them have a clue where to start. - Game Pending -
+A unusally group of people sets out on a journy to bring peace to the world of New Earth. The problem is, neither of them have a clue where to start.
+- Game Pending -
 **The Advent Adventure**
-(2) **Other Gallery**
-thumbnails per page
-4 8 12 16 20 24
-thumbnail size
-small large
+**Other Gallery** (2)
 [![Party Member - Morio](games/phpThumb.php?src=../mygames/images/1672/5181.png&w=110)](games.php?image=5181)
 [![Party Member - Legion](games/phpThumb.php?src=../mygames/images/1672/5180.png&w=110)](games.php?image=5180)
 December 18, 2005
 December 18, 2005
 [![Party Member - Morio](games/phpThumb.php?src=../mygames/images/1672/5181.png&w=175)](games.php?image=5181)
+
+## Media
+
+Found a media item for this game? Then click [here](games.php?mode=media&view=report&game=1672) and tell us about it!

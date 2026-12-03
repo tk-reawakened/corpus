@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 duplicate_of: "mysticsoftware.net/mysticsoftware.net/games/patches/"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/games/patches__C_M_3BO_3DD", captured: "20220626020139", sha256: "6a787fdd05c8e3198861c405244242e41c6a71a3a3516fc56c947b5bcbfd1d58", wayback_url: "https://web.archive.org/web/20220626020139/http://mysticsoftware.net/games/patches/?C=M%3BO%3DD"}
 ---
@@ -28,7 +28,6 @@ source_captures:
 ![[ ]](/icons/compressed.gif)
 <pbgraphicspatch2.zip>
 2008-10-05 01:00
-41K
 ![[ ]](/icons/compressed.gif)
 <pbgraphicspatch.zip>
 2008-10-05 01:00

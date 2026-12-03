@@ -3,7 +3,7 @@ kind: forum-thread
 id: "toolkitzone-forums/14453"
 site: "toolkitzone.com"
 board: "toolkitzone.com forums (phpBB2)"
-forum: "music"
+forum: "Media"
 skin: "phpbb2"
 thread_id: "14453"
 title: "My music.. eh, don't use them"
@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=14453"
 written: "2005-01-24T17:05:00"
 last_post: "2005-04-06T15:23:00"
 date_confidence: "exact"
-captured: ["20050406055459", "20050408222601", "20050414101335", "20051018033218", "20051018063543", "20051018065635", "20051029103536", "20051030204525", "20051030234201", "20051030234650", "20051101031329", "20051103215902", "20051103215924", "20051105122802", "20051107035051", "20051112083934", "20051231061339", "20060113012719", "20060113013422", "20060113034808", "20060113040103", "20060113040127"]
+captured: ["20050406055459", "20050408221957", "20050408222601", "20050414101335", "20051018033218", "20051018063543", "20051018065635", "20051018110348", "20051029103536", "20051030194631", "20051030204525", "20051030234201", "20051030234650", "20051101031329", "20051103215902", "20051103215924", "20051105122802", "20051107035051", "20051107055748", "20051112083934", "20051112115701", "20051231061339", "20060113012719", "20060113013422", "20060113034808", "20060113040103", "20060113040127", "20060113092111"]
 author: "Devastation"
 repliers: ["Pezzer", "psychopathic", "DarkwinterDreams", "Z", "Dredogol", "Marksman45", "seveneternal"]
 authors: ["Devastation", "Pezzer", "psychopathic", "DarkwinterDreams", "Z", "Dredogol", "Marksman45", "seveneternal"]
@@ -20,8 +20,8 @@ pages_present: [1, 3]
 pages_total: 3
 posts_per_page: 15
 complete: false
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps:
   - {page: 2, start: 16, end: 30, url: "http://toolkitzone.com/forums/viewtopic.php?t=14453&start=15", reason: "never-captured"}
 source_captures:
@@ -47,6 +47,12 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_189186_amp_", captured: "20050406055459", sha256: "3153d86816e2cad209620220bf88c375df9f110d675590e44cefef9c14cce4c2", wayback_url: "https://web.archive.org/web/20050406055459/http://www.toolkitzone.com/forums/viewtopic.php?p=189186&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_191165", captured: "20051030204525", sha256: "4b85293bb9e204dcde325e83162725d7c44e16debdf8f3a4803f74e45b3e90c0", wayback_url: "https://web.archive.org/web/20051030204525/http://www.toolkitzone.com/forums/viewtopic.php?p=191165"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_191165_amp_", captured: "20050414101335", sha256: "f557857db99fbf45691c90c5f099c1d7bced969fe516fcaeb4f954a4da5c63a1", wayback_url: "https://web.archive.org/web/20050414101335/http://www.toolkitzone.com/forums/viewtopic.php?p=191165&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_14453", captured: "20051030194631", sha256: "76b80914c5f941c30da702932d15214b0a05ba6a01ea050b5580a11947f07298", wayback_url: "https://web.archive.org/web/20051030194631/http://www.toolkitzone.com/forums/viewtopic.php?t=14453"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_14453_amp_", captured: "20050408221957", sha256: "3fdc381c1fdb3f3f81fe865dbc06304ed26d48612b00e8406c97cd68c844e481", wayback_url: "https://web.archive.org/web/20050408221957/http://www.toolkitzone.com/forums/viewtopic.php?t=14453&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_14453_amp_3Bpostdays_0_amp_3Bpostorder_asc_amp_3Bstart_0_amp_3Bsid_5cabacf5c7fdf85ea325448be49628ae", captured: "20051112115701", sha256: "648eedb3925559a08232a47afa9cb050ad92540b63bde7b4c4c61a14648a89fc", wayback_url: "https://web.archive.org/web/20051112115701/http://www.toolkitzone.com/forums/viewtopic.php?t=14453&amp%3Bpostdays=0&amp%3Bpostorder=asc&amp%3Bstart=0&amp%3Bsid=5cabacf5c7fdf85ea325448be49628ae"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_14453_amp_3Bpostdays_0_amp_3Bpostorder_asc_amp_3Bstart_15_amp_3Bsid_5cabacf5c7fdf85ea325448be49628ae", captured: "20051018110348", sha256: "de73258d2c137711a5105cb624cb9e22439cdea051627627d04f9c10c35e1e0f", wayback_url: "https://web.archive.org/web/20051018110348/http://www.toolkitzone.com/forums/viewtopic.php?t=14453&amp%3Bpostdays=0&amp%3Bpostorder=asc&amp%3Bstart=15&amp%3Bsid=5cabacf5c7fdf85ea325448be49628ae"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_14453_amp_3Bpostdays_0_amp_3Bpostorder_asc_amp_3Bstart_30_amp_3Bsid_c1248355dca7fcbf3f1710653d6b82ee", captured: "20051107055748", sha256: "07c3a5fa16006454128a7f21eed324d282e148831f2338f0cecbe273122a4070", wayback_url: "https://web.archive.org/web/20051107055748/http://www.toolkitzone.com/forums/viewtopic.php?t=14453&amp%3Bpostdays=0&amp%3Bpostorder=asc&amp%3Bstart=30&amp%3Bsid=c1248355dca7fcbf3f1710653d6b82ee"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_14453_amp_3Bview_previous_amp_3Bsid_aa795d773a7f7520b5e4b3dc68215050", captured: "20060113092111", sha256: "b7f296144d1de17f9e8ea116592b3d5e800cc2dd9738c56e56b1b3ecca68c2cc", wayback_url: "https://web.archive.org/web/20060113092111/http://www.toolkitzone.com/forums/viewtopic.php?t=14453&amp%3Bview=previous&amp%3Bsid=aa795d773a7f7520b5e4b3dc68215050"}
 links:
   - {url: "http://dev.starflareproductions.com/Circle_of_Sorrows.it", status: "external", local: null}
   - {url: "http://dev.starflareproductions.com/Mortalis_Soundtrack/Memories(mp3", status: "external", local: null}

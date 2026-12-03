@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/eastern_dragoness_powers"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Eastern Dragoness Powers"
 original_url: "http://forums.mysticsoftware.net/art/eastern_dragoness_powers"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/eastern_dragoness_powers", captured: "20210922083621", sha256: "692c4b113aca38fef296937cdf0b06969e49611dbe282b201af9e9ff78b81205", wayback_url: "https://web.archive.org/web/20210922083621/http://forums.mysticsoftware.net/art/eastern_dragoness_powers"}
 ---
 
-# - Menu ☰
+# Eastern Dragoness Powers
 
-Eastern Dragoness Powers
 [![](/i/standard/eastern_dragoness_powers.png)](/art/eastern_dragoness_powers?size=big)
-| [Big Version](/art/eastern_dragoness_powers?size=big) [Download Hi-Res](/i/full/eastern_dragoness_powers.png)
-Eastern Dragoness Powers
+[Big Version](/art/eastern_dragoness_powers?size=big) | [Download Hi-Res](/i/full/eastern_dragoness_powers.png)
 Drawn **February 28th, 2021**
 Tiana tests out her magical eastern dragoness powers.
 [url=https://art.by.virmir.com/art/eastern_dragoness_powers][img]https://art.by.virmir.com/i/thumb/eastern_dragoness_powers.png[/img][/url]

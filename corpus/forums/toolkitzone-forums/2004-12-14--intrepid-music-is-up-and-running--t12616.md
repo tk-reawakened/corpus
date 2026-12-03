@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12616"
 written: "2004-12-14T20:06:00"
 last_post: "2004-12-21T09:40:00"
 date_confidence: "exact"
-captured: ["20050119034303"]
+captured: ["20050119034303", "20050129185746"]
 author: "Pezzer"
 repliers: ["zyrshnikashnu", "Koh Wei Zane", "matt72186"]
 authors: ["Pezzer", "zyrshnikashnu", "Koh Wei Zane", "matt72186"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_139587_amp_", captured: "20050119034303", sha256: "97e8aac92a458ea76fa84ed9682d82dfb0f6ee4b4e589ada5c389a72836c5b4f", wayback_url: "https://web.archive.org/web/20050119034303/http://www.toolkitzone.com/forums/viewtopic.php?p=139587&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12616_amp_", captured: "20050129185746", sha256: "3a7aaf74f81e9ef4a23eb9a2ac40cdd623dab9479606d001f64a353b24abc0f1", wayback_url: "https://web.archive.org/web/20050129185746/http://www.toolkitzone.com/forums/viewtopic.php?t=12616&amp="}
 links:
   - {url: "http://www.intrepidmusic.co.uk", status: "external", local: null}
 ---

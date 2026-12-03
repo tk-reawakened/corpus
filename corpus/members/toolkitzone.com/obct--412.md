@@ -21,7 +21,7 @@ f_name: "Steve"
 f_occupation: "Student"
 f_rank: "Member"
 f_username: "OBCT"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/community.php__user_412", captured: "20070219093706", sha256: "1d4eb5f82aa5c90ffe8d30f1674291f503d13f4a936a8142db6ac884af605a51", wayback_url: "https://web.archive.org/web/20070219093706/http://www.toolkitzone.com/community.php?user=412"}
 ---
@@ -29,14 +29,9 @@ source_captures:
 # OBCT
 
 ![Avatar](forum/images/avatars/17768763114451311d0082d.gif)
-**Sex:**
-Male
-**Awards:**
 Total of 16 places and 41 users.
 ![Box](templates/default/images/icons/more.gif) **Awards (7)**
-My Awards
 [![Thumb](../thumb.php?src=vault/contests/23.png&iar=1&aoe=1&bw=1&h=80)](../community.php?award=16)
-Winner
 [![Thumb](../thumb.php?src=vault/contests/22.png&iar=1&aoe=1&bw=1&h=80)](../community.php?award=27)
 Runner-Up
 [![Thumb](../thumb.php?src=vault/contests/17.png&iar=1&aoe=1&bw=1&h=80)](../community.php?award=22)
@@ -45,5 +40,4 @@ Runner-Up
 Runner-Up
 [![Thumb](../thumb.php?src=vault/contests/19.png&iar=1&aoe=1&bw=1&h=80)](../community.php?award=24)
 Runner-Up
-Winner
 Runner-Up

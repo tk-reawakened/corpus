@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12628"
 written: "2004-12-15T00:07:00"
 last_post: "2004-12-19T20:19:00"
 date_confidence: "exact"
-captured: ["20041228072417", "20050119034436"]
+captured: ["20041228072417", "20050107060539", "20050119034436"]
 author: "Koh Wei Zane"
 repliers: ["Akura_TheDragonBlader", "Dont_Think_So", "Ersuis", "Randy", "matt72186", "Brad", "EB", "Spyder", "tacofernandez", "Morlark", "andrew133"]
 authors: ["Koh Wei Zane", "Akura_TheDragonBlader", "Dont_Think_So", "Ersuis", "Randy", "matt72186", "Brad", "EB", "Spyder", "tacofernandez", "Morlark", "andrew133"]
@@ -20,13 +20,14 @@ pages_present: [1]
 pages_total: 2
 posts_per_page: 15
 complete: false
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps:
   - {page: 2, start: 16, end: 30, url: "http://toolkitzone.com/forums/viewtopic.php?t=12628&start=15", reason: "never-captured"}
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_139733_amp_", captured: "20050119034436", sha256: "adb7a112c17584aa058ba0ea88af29071fbac47aa5ed92921ea97aa25b199914", wayback_url: "https://web.archive.org/web/20050119034436/http://www.toolkitzone.com/forums/viewtopic.php?p=139733&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_139995_amp_", captured: "20041228072417", sha256: "200e6e8659305fef3e529ee31aaa282c15cc43b6530b67aa5909b1bf750f37cf", wayback_url: "https://web.archive.org/web/20041228072417/http://www.toolkitzone.com/forums/viewtopic.php?p=139995&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12628_amp_", captured: "20050107060539", sha256: "ae38b816851623bb8e544e617babaa87e55c73c0a9552ed5104826353690f8ed", wayback_url: "https://web.archive.org/web/20050107060539/http://www.toolkitzone.com/forums/viewtopic.php?t=12628&amp="}
 links:
   - {url: "http://www.reuters.com/newsArticle.jhtml?type=technologyNews&storyID=7083753", status: "external", local: null}
 ---

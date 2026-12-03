@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=30409"
 written: "2006-06-10T05:06:00"
 last_post: "2006-06-11T04:35:00"
 date_confidence: "exact"
-captured: ["20060612052026"]
+captured: ["20060612051349", "20060612052026"]
 author: "Ivan"
 repliers: ["taco", "zzz", "ddl2829", "zyrshnikashnu", "Falcon"]
 authors: ["Ivan", "taco", "zzz", "ddl2829", "zyrshnikashnu", "Falcon"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_326478", captured: "20060612052026", sha256: "43d6722e027801537373749d18136216e596632ce6d3387b067c1876ae37fdac", wayback_url: "https://web.archive.org/web/20060612052026/http://www.toolkitzone.com/forums/viewtopic.php?p=326478"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_30409", captured: "20060612051349", sha256: "e2f8113613c4eb58ad92f64513b696ddc6a7ea891f3a928a2190cbf2d3149771", wayback_url: "https://web.archive.org/web/20060612051349/http://www.toolkitzone.com/forums/viewtopic.php?t=30409"}
 links:
   - {url: "http://www.powerarc.com", status: "external", local: null}
 ---

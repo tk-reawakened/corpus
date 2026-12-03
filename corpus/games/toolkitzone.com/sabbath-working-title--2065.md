@@ -12,12 +12,12 @@ author: "phantom_x1986"
 repliers: []
 authors: ["phantom_x1986"]
 comments_present: 0
+f_description: "This is a brand-new game from Joseph Gaston Productions. It is an official replacement to the Revenge of Vinnie series and is currently awaiting the release of 3.0.7 so that serious work can actually get done. The first chapter of the story should be posted by next Friday."
 f_led_by: "phantom_x1986"
 f_rating: "0 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
 f_website: "Joseph Gaston Productions"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__mode_files_game_2065", captured: "20060615183743", sha256: "01e7d278f4f2c370cf8ffe582535d874594b71a7100fb5cb7d7ece9c289e56cb", wayback_url: "https://web.archive.org/web/20060615183743/http://toolkitzone.com:80/games.php?mode=files&game=2065&PHPSESSID=791c6df67d51ddcefe299c1fee2b9cdd"}
   - {path: "wayback/toolkitzone.com/games.php__mode_feedback_view_add_game_2065", captured: "20060615183757", sha256: "2922b2e2cd128b151a4a459c371e3f11127772a6334a9c3e5ef9d0c95d42c3a3", wayback_url: "https://web.archive.org/web/20060615183757/http://toolkitzone.com:80/games.php?mode=feedback&view=add&game=2065&PHPSESSID=791c6df67d51ddcefe299c1fee2b9cdd"}
@@ -35,14 +35,40 @@ source_captures:
 
 # Sabbath (Working Title)
 
-This is a brand-new game from Joseph Gaston Productions. It is an official replacement to the Revenge of Vinnie series and is currently awaiting the release of 3.0.7 so that serious work can actually get done. The first chapter of the story should be posted by next Friday. FEATURES: -A brand new BS based upon FFX's CTB (the concept, not the graphics!) -New menu system (design yet to be determined) -New weapons system ASSISTANCE REQUESTED: -Graphics -Music -Programming (maybe)
+This is a brand-new game from Joseph Gaston Productions. It is an official replacement to the Revenge of Vinnie series and is currently awaiting the release of 3.0.7 so that serious work can actually get done. The first chapter of the story should be posted by next Friday.
+FEATURES:
+-A brand new BS based upon FFX's CTB (the concept, not the graphics!)
+-New menu system (design yet to be determined)
+-New weapons system
+ASSISTANCE REQUESTED:
+-Graphics
+-Music
+-Programming (maybe)
 **Sabbath (Working Title)**
 **Characters**
 Last Updated: June 9 2006, 3:05 pm
-(Note: All names except Zero are works-in-progress) - The "hero" of the story. Was trained as a Samurai by his Grandfather and became a (a master-less samurai). Has healing abilities and a powerful mind. - Trained under Zero. Is Zero's partner and lifelong trusted friend. Has the ability to control fire and the powers of darkness. - A wandering ronin who's family was slaughtered and village was destroyed by a mysterious Samurai. - A young boy with mysterious powers. No one knows his real name. - A rogue ninja and former thief with a strange sense of humor. No one knows what he's looking for. **Main**
-Zero *Ronin*
-Rabbit
-Ace
-"D"
-Pip
+**Main** (Note: All names except Zero are works-in-progress)
+Zero - The "hero" of the story. Was trained as a Samurai by his Grandfather and became a *Ronin* (a master-less samurai). Has healing abilities and a powerful mind.
+Rabbit - Trained under Zero. Is Zero's partner and lifelong trusted friend. Has the ability to control fire and the powers of darkness.
+Ace - A wandering ronin who's family was slaughtered and village was destroyed by a mysterious Samurai.
+"D" - A young boy with mysterious powers. No one knows his real name.
+Pip - A rogue ninja and former thief with a strange sense of humor.
+No one knows what he's looking for.
 [![Sabbath Title Screen 1](games/phpThumb.php?src=../mygames/images/2065/6573.PNG&w=175)](games.php?image=6573)
+
+## News
+
+**News Items** (2)
+June 13 2006, 11:00 am
+I've uploaded a new title screen for Sabbath, and I have officially changed the name to "Sabbath - The Beginnings". Check it out and tell me what you think....
+June 9 2006, 2:56 pm
+I'm finally going to start work on my brand new project known simply as Sabbath.
+Now, as some of the older members of this community may know, none of my games were ever that in-depth, cool, graphically awesome, or just plain good. Thi...
+
+## Media
+
+Found a media item for this game? Then click [here](games.php?mode=media&view=report&game=2065) and tell us about it!
+
+## Overview
+
+I've uploaded a new title screen for Sabbath, and I have officially changed the name to "Sabbath - The Beginnings". Check it out and tell me what you think.... **[ [more](games.php?news=3430)]**

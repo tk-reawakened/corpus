@@ -14,7 +14,7 @@ authors: []
 comments_present: 0
 path: "Library > Community > Ranter's Dream"
 f_about: "The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects."
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/library.php__mode_browse_sec_36", captured: "20051218063751", sha256: "2a25bf6d06e68115af4e86630191c8cdb81496eae37ed007d21814f80427a974", wayback_url: "https://web.archive.org/web/20051218063751/http://toolkitzone.com:80/library.php?mode=browse&sec=36&PHPSESSID=d41d80fa3f3a3bbcf8de2df172ec3afb"}
 ---
@@ -22,11 +22,11 @@ source_captures:
 # Ranter's Dream
 
 **Library > Community > Ranter's Dream**
-(9) **Documents**
+**Documents** (9)
 results per page
-5 10 20 30 40 50
+51020304050
 sort by
-author date added title type
+authordate addedtitletype
 Library > Community > Ranter's Dream
 October 6 2005, 9:48 am
 After a brief encounter with Noadi, Mr. Whatamunchkins headed off. After recieving his tutorial from Xorlak, he is now more confident than ever that he will meet MrG but alas, the plugin that he safely put away has been stolen. What could of happened?
@@ -45,8 +45,8 @@ Latest part of the community sstory from TKGB based on his own comic rants. Cyru
 The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects.
 **Single Keyword**
 **Search In**
-keywords author
+keywordsauthor
 **Results per Page**
-5 10 20 30 40 50
+51020304050
 **Sort By**
-author date added title type
+authordate addedtitletype

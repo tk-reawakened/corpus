@@ -12,14 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/toolkit.php__id_4", captured: "20041022053059", sha256: "816b836133e69f8d2b3e945a28271b0caea57cc6016c25336bc2fe3b94b56282", wayback_url: "https://web.archive.org/web/20041022053059/http://www.toolkitzone.com/toolkit.php?id=4"}
 ---
 
 # toolkit menu
 
-The RPG Toolkit is a Role Playing Game Editor and Engine. It's powerful. One of the most powerful RPG Engines on the internet today. With the Toolkit, a beginner can have a simple game up and running within 15 mintues of installation. A serious game can take months to complete. The Toolkit gives you the tools and flexibility you need to create your own game the way you want it. The Toolkit's philosophy is that the ability to create games should be accessable to us all. It's therefore easy to use, but it has multiple layers of complexity. You can get deeper and deeper into the inner workings of your game and customize it as much as you wish. The Toolkit does not shape your game. Your game shapes the Toolkit...
+The RPG Toolkit is a Role Playing Game Editor and Engine. It's powerful. One of the most powerful RPG Engines on the internet today. With the Toolkit, a beginner can have a simple game up and running within 15 mintues of installation. A serious game can take months to complete. The Toolkit gives you the tools and flexibility you need to create your own game the way you want it.
+The Toolkit's philosophy is that the ability to create games should be accessable to us all. It's therefore easy to use, but it has multiple layers of complexity. You can get deeper and deeper into the inner workings of your game and customize it as much as you wish. The Toolkit does not shape your game. Your game shapes the Toolkit...
 System Requirements
 - Celeron 500MHz or faster processor
 - 64MB or more RAM
@@ -54,7 +55,7 @@ Features
 - Graphics
 - Ability to create 2D top-down and 3D-style isometric games. And you can mix both styles in your game.
 - Supports multiple resolutions (640x480, 800x600, 1024x768) and mutliple color depths (16-bit, 24-bit, 32-bit).
-- Advanced 2D graphics engine sitting atop DirectX offers flexibility and . speed
+- Advanced 2D graphics engine sitting atop DirectX offers flexibility and speed.
 - Cool graphics effects like parallaxing, zooming, panning, translucency.
 - Lighting effects on boards create shadows or ambience.
 - Multimedia

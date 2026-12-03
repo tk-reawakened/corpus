@@ -17,9 +17,8 @@ f_led_by: "Yammy"
 f_other_members: "C.C."
 f_rating: "1 vote cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
 f_website: "Yellow Design"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_4838", captured: "20051216011022", sha256: "c103a78dfe4a30e837fe591a044df535219aed7377095749513bf5fbab90c1ac", wayback_url: "https://web.archive.org/web/20051216011022/http://www.toolkitzone.com/games.php?image=4838"}
 ---

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=22901"
 written: "2005-08-26T19:06:00"
 last_post: "2005-08-28T08:51:00"
 date_confidence: "exact"
-captured: ["20051105133053"]
+captured: ["20051031070427", "20051105133053"]
 author: "Ivan"
 repliers: ["Insanity", "EB", "Hamster"]
 authors: ["Ivan", "Insanity", "EB", "Hamster"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "utf-8"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_251225_amp_3Bsid_9c68ee882dba0dafb2b2867966d123c7", captured: "20051105133053", sha256: "b7df39d0f00bd86466dc48855fe6ebaf23ba5b8b1662113f6d21853a22aa54b5", wayback_url: "https://web.archive.org/web/20051105133053/http://www.toolkitzone.com/forums/viewtopic.php?p=251225&amp%3Bsid=9c68ee882dba0dafb2b2867966d123c7"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_22901_amp_3Bsid_9c68ee882dba0dafb2b2867966d123c7", captured: "20051031070427", sha256: "e5092204298168573c3ec411811b47642b06c75f04290c09c33741bd8524b912", wayback_url: "https://web.archive.org/web/20051031070427/http://www.toolkitzone.com/forums/viewtopic.php?t=22901&amp%3Bsid=9c68ee882dba0dafb2b2867966d123c7"}
 links:
   - {url: "http://cgi.ebay.com/AMD-Athlon-64-Gaming-PC-2-5Ghz-Asus-MB-6800GT-SLI_W0QQitemZ5232965242QQcategoryZ52475QQrdZ1QQcmdZViewItem", status: "external", local: null}
 ---

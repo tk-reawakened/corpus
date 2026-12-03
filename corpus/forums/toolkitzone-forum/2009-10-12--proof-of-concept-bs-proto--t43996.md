@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 2
 posts_per_page: 10
 complete: false
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps:
   - {page: 2, start: 11, end: 20, url: "http://toolkitzone.com/forum/viewtopic.php?t=43996&start=10", reason: "never-captured"}
 source_captures:
@@ -39,6 +39,7 @@ I cant win by "C" I have to use "C" X2+, then "J"X2.
 **Code:**
 
 ```
+
 // //////  RealityWarp Engine mark 0.0.1 ( Thoaz)
 
 E1=loadEnemy("Barbricandbrood.ene",0) // / plug in monster, gamr does rest.
@@ -323,6 +324,7 @@ Eh... might take time to read the code if it had some proper indenting. It hurts
 **Code:**
 
 ```
+
 // //////  RealityWarp Engine mark 0.0.1 ( Thoaz)
 
 E1=loadEnemy("Barbricandbrood.ene",0) // / plug in monstername, and game does th rest.
@@ -594,6 +596,7 @@ mwin(movepl1) /// and life points. to make sure damage is
 mwin(movee1) /// being done.
 
 wait()
+
 ```
 
 OK. Everything indented and the /// to clarify why everythings in there place. Oh, I have the attack and combo outside of " goddess()" because it was fubaring up my code otherwise. Sorr about not indenting and thanks for your alls time.

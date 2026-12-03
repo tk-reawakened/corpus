@@ -12,9 +12,9 @@ author: "Forbidden Beliefs by The_Sleeping_Dragon"
 repliers: []
 authors: ["Forbidden Beliefs by The_Sleeping_Dragon"]
 comments_present: 0
-f_status: "All Design Development Demo Full Game Completed"
+f_status: "AllDesignDevelopmentDemoFull GameCompleted"
 f_username: "Forbidden Beliefs by The_Sleeping_Dragon"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__user_4213", captured: "20051112074404", sha256: "750294d7e099020159cedd1bac4c196543aaed65c4edc84c5bddba3af3efdad8", wayback_url: "https://web.archive.org/web/20051112074404/http://www.toolkitzone.com/games.php?user=4213"}
 ---
@@ -23,28 +23,28 @@ source_captures:
 
 **GAME**
 [![Varda Castle](games/phpThumb.php?src=../mygames/images/7/8.jpg&w=176&bw=2&bg=000000)](games.php?game=7)
-Dark Age is a Medieval type RPG filled with magic, swordplay, deception, surprises, mini games, and plenty of extra secrets to discover. Game play lasts for approximately 9 - 12 hours, depending on how explorative you are (or how much you like to gam... [Dark Age](games.php?game=7)
+Dark Age is a Medieval type RPG filled with magic, swordplay, deception, surprises, mini games, and plenty of extra secrets to discover. Game play lasts for approximately 9 - 12 hours, depending on how explorative you are (or how much you like to gam... **[ [more](games.php?game=7)]**
 **IMAGE**
 [![Mansions Of The Moon](games/phpThumb.php?src=../mygames/images/897/2548.gif&w=176&bw=2&bg=000000)](games.php?image=2548)
-this is yet another forest board. RDX... [Another forest board ...](games.php?image=2548)
 Mansions Of The Moon
+this is yet another forest board. RDX... **[ [more](games.php?image=2548)]**
 **FILE**
 [![Aryx Reception Hall](games/phpThumb.php?src=../mygames/images/69/3427.jpg&w=176&bw=2&bg=000000)](games.php?file=196)
-We called this a mini-demo because it's a minor upgrade from the first demo. Aside from the fully updated graphics, time system, minigame, and npcs, there's nothing else still. No storyline revealed; no menu system; no battle system; no treasures; no... [Heraldry:Freija mini Demo](games.php?file=196)
 Heraldry: Freija
+We called this a mini-demo because it's a minor upgrade from the first demo. Aside from the fully updated graphics, time system, minigame, and npcs, there's nothing else still. No storyline revealed; no menu system; no battle system; no treasures; no... **[ [more](games.php?file=196)]**
 **SEARCH > USERNAME**
 **filters**
-All Design Development Demo Full Game Completed
-All 1.x 2.x 3.x
+AllDesignDevelopmentDemoFull GameCompleted
+All1.x2.x3.x
 last update
-All This Week Last Week This Month Last Month
+AllThis WeekLast WeekThis MonthLast Month
 min. rating
-All 4.5 4 3.5 3 2.5 2 1.5
+All4.543.532.521.5
 **extras**
 sort by
-Last Update Rating Name
+Last UpdateRatingName
 results per page
-5 10 15 20
+5101520
 June 5, 2005, 11:11 am
 status: demo - toolkit: 2.x - images: 30 - pages: 0 - news: 3 - files: 1
 The First Dragon Alliance Game. Custom Menu. Custom BS. Set in a world where all belief in magic is surpressed allowing you to fully customise characters and freely explore this world

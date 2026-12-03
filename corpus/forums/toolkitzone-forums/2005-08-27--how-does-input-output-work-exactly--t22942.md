@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=22942"
 written: "2005-08-27T19:26:00"
 last_post: "2005-09-24T05:24:00"
 date_confidence: "exact"
-captured: ["20051031004602"]
+captured: ["20051031004602", "20051112092615"]
 author: "JFogg12"
 repliers: ["p90m16mp5a4", "Frost"]
 authors: ["JFogg12", "p90m16mp5a4", "Frost"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_252082_amp_3Bsid_7cde889a94523dc3911efb6795047320", captured: "20051031004602", sha256: "07f4137cedeffcd5ee79efdf275dcb99651ad890e5e243b09ac43e84bd5801df", wayback_url: "https://web.archive.org/web/20051031004602/http://www.toolkitzone.com/forums/viewtopic.php?p=252082&amp%3Bsid=7cde889a94523dc3911efb6795047320"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_22942_amp_3Bsid_7cde889a94523dc3911efb6795047320", captured: "20051112092615", sha256: "6bcd65462cb7c6031f97d2ff4cd79564540c56b3cef89cf8417863e3150543fc", wayback_url: "https://web.archive.org/web/20051112092615/http://www.toolkitzone.com/forums/viewtopic.php?t=22942&amp%3Bsid=7cde889a94523dc3911efb6795047320"}
 links: []
 ---
 

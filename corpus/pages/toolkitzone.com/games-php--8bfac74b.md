@@ -16,9 +16,8 @@ f_description: "Jellyphant's first proper game. Based in a medieval period. A sa
 f_led_by: "Night_Elf"
 f_rating: "2 votes cast"
 f_status: "Development"
-f_toolkit_version: "2.x"
 f_website: "Jellyphant"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__gpage_253", captured: "20051031055352", sha256: "8c2ee788d6d84868d1b080faf6407193f04df769011e2c6937814351acf19eeb", wayback_url: "https://web.archive.org/web/20051031055352/http://www.toolkitzone.com:80/games.php?gpage=253&PHPSESSID=eaa9c9280dabed579d7cb6e60f0d2acb"}
 ---
@@ -29,7 +28,7 @@ May 13, 2005, 2:19 pm
 Development
 Jellyphant's first proper game. Based in a medieval period. A saboteur called Faller was sent into a rebellious faction and was betrayed, and forced to flee. He must return to the king, and kill the traitor.
 **The Rising**
-by Night_Elf **Characters and Stuff**
+**Characters and Stuff** by Night_Elf
 August 11 2004, 10:37 am
 *The Rising- Characters and Stuff*
 ***The Rising***
@@ -41,9 +40,10 @@ August 11 2004, 10:37 am
 ***"Sir Faller, I assure you my merchandise-"***
 ***Faller never found out what Threllia's merchandise was. He at that moment drew his sword and demanded to know how Threllia knew who he was. Threllia, not wanting his throat cut, told him that he had met a man with some "information." This man (little did Threllia know) was in fact the King's Advisor, who was spreading information about Faller's mission, in the hopes that more of The Rising would find him quickly. Faller demanded that Threllia take him to the place he met he king's advisor, selling his information.***
 ***Haru (Character Story by Lauren M)***
-***On the run, Faller takes shelter (hiding) within the Farm at which Haru is working. Haru knowing of his presence helps him until the danger has past. Harus knowledge of the group and their dealings strikes an interest. Harus large awareness of the world brings a conclusion that he may know more to the dealings of The Rising and the Advisors plot than what he appears to let on in the beginning.***
+***On the run, Faller takes shelter (hiding) within the Farm at which Haru is working. Haru knowing of his presence helps him until the danger has past. Haru’s knowledge of the group and their dealings strikes an interest. Haru’s large awareness of the world brings a conclusion that he may know more to the dealings of “The Rising” and the Advisor’s plot than what he appears to let on in the beginning.***
 ***Slea***
-*** Who was this woman? Faller found her meditating on top of a hill, where he had went while being chased by The Rising. Completely unbothered by the fact that the hill was surronded by a mob of red-and-green branishing swords, axes and flaming sticks, she continued to meditate. Realising she wasn't going to be much help, Faller drew his sword and prepared for the battle, which would likely result in his death. Just before taking the first swipe at the nearest Rising member, the sky darkened, and there was a flash of light, which dispersed the whole army of The Rising. She never explained how she did it, but Faller thought such a person could be a useful person to have on their jorney, although she was likely to be hung upon arriving at the castle.
+***Who was this woman? Faller found her meditating on top of a hill, where he had went while being chased by The Rising. Completely unbothered by the fact that the hill was surronded by a mob of red-and-green branishing swords, axes and flaming sticks, she continued to meditate. Realising she wasn't going to be much help, Faller drew his sword and prepared for the battle, which would likely result in his death. Just before taking the first swipe at the nearest Rising member, the sky darkened, and there was a flash of light, which dispersed the whole army of The Rising.
+She never explained how she did it, but Faller thought such a person could be a useful person to have on their jorney, although she was likely to be hung upon arriving at the castle.
 ***D. Faller***
 ***David Faller, the little brother of Sir Faller II, and the son of Sir Faller I. His title, in that era, was a very insignificant one, and when The Rising became strong, D. Faller joined it, after an attack on his village. He had at first been captured by the Rising, but saw that he could have much more power here than The Kingdom's fudal system would allow within the law. He soon became the Leader of The Rising, shortly before Sir Faller II was to begin his mission to sabotage the Rising.***
 No comments.

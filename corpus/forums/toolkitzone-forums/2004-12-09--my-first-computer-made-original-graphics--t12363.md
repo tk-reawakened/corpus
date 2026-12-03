@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12363"
 written: "2004-12-09T05:54:00"
 last_post: "2004-12-09T07:06:00"
 date_confidence: "exact"
-captured: ["20050116235304"]
+captured: ["20050116235304", "20050125194942"]
 author: "Chamgorie Chanbear"
 repliers: ["Gnarf", "Caliber Mengsk"]
 authors: ["Chamgorie Chanbear", "Gnarf", "Caliber Mengsk"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_136927_amp_", captured: "20050116235304", sha256: "413b3254888457beb38389d2590861b92cbc8202f591557e671752f9b6970723", wayback_url: "https://web.archive.org/web/20050116235304/http://www.toolkitzone.com/forums/viewtopic.php?p=136927&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12363_amp_", captured: "20050125194942", sha256: "0bb47ac67446a31b556509b7f8cf231ae846a19bcda190e13110328fa7ae1e6f", wayback_url: "https://web.archive.org/web/20050125194942/http://www.toolkitzone.com/forums/viewtopic.php?t=12363&amp="}
 links:
   - {url: "http://wm2kx.150m.com/SS1.gif", status: "external", local: null}
   - {url: "http://www.geocities.com/pkmndrgnbll/SS1.gif", status: "external", local: null}

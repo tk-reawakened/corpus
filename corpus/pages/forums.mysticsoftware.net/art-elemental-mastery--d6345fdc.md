@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/elemental_mastery"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Elemental Mastery"
 original_url: "http://forums.mysticsoftware.net/art/elemental_mastery"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/elemental_mastery", captured: "20211205170636", sha256: "bcbae727f06513d20647870440659dcdbc0e00aae9265fbd5bc18754c772baf0", wayback_url: "https://web.archive.org/web/20211205170636/http://forums.mysticsoftware.net/art/elemental_mastery"}
 ---
 
-# - Menu ☰
+# Elemental Mastery
 
-Elemental Mastery
 [![](/i/standard/elemental_mastery.png)](/art/elemental_mastery?size=big)
-| [Big Version](/art/elemental_mastery?size=big) [Download Hi-Res](/i/full/elemental_mastery.png)
-Elemental Mastery
+[Big Version](/art/elemental_mastery?size=big) | [Download Hi-Res](/i/full/elemental_mastery.png)
 Drawn **September 21st, 2013**
 Commission for Zeo Fawx!
 [url=https://art.by.virmir.com/art/elemental_mastery][img]https://art.by.virmir.com/i/thumb/elemental_mastery.png[/img][/url]

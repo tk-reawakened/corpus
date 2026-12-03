@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/virmir_go"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Virmir Go"
 original_url: "http://forums.mysticsoftware.net/art/virmir_go"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/virmir_go", captured: "20220123131504", sha256: "d905a93cadc7c9834ca497e04346f6ed8b2b4eb6e6d763e731412ce48b5dd603", wayback_url: "https://web.archive.org/web/20220123131504/http://forums.mysticsoftware.net/art/virmir_go"}
 ---
 
-# - Menu ☰
+# Virmir Go
 
-Virmir Go
 [![](/i/standard/virmir_go.png)](/art/virmir_go?size=big)
-| [Big Version](/art/virmir_go?size=big) [Download Hi-Res](/i/full/virmir_go.png)
-Virmir Go
+[Big Version](/art/virmir_go?size=big) | [Download Hi-Res](/i/full/virmir_go.png)
 Drawn **July 21st, 2016**
 Hey now, just a moment here--
 [url=https://art.by.virmir.com/art/virmir_go][img]https://art.by.virmir.com/i/thumb/virmir_go.png[/img][/url]

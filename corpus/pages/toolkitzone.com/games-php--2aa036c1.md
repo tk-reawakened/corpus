@@ -16,8 +16,7 @@ f_description: "A quest for revenge through a world filled with deception and li
 f_led_by: "Myself"
 f_rating: "3 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_7578", captured: "20061004232116", sha256: "8a9a3852294005b63e6113ec2010a4b691bbf670389312510a898226248c1baa", wayback_url: "https://web.archive.org/web/20061004232116/http://toolkitzone.com/games.php?image=7578"}
 ---
@@ -34,11 +33,13 @@ This is the second town in which you will find yourself. It is your basic mining
 October 3 2006, 12:52 am
 seems a bit too scattared for my taste
 October 3 2006, 7:19 am
-I'm fairly certain that NO town looks like that. Why do we see so many boards with 50 tiles of open space? The random rocks don't help, either!
+I'm fairly certain that NO town looks like that.
+Why do we see so many boards with 50 tiles of open space? The random rocks don't help, either!
 October 3 2006, 5:08 pm
 In real life, the more space a town has the more it will use, you could have a park but still have tons of stuff. There needs to be buildings, people, stuff like that! Even a ghost town would have more building
 October 4 2006, 11:05 am
-When used properly, ripped tiles look fine. When not used properly, stuff ends up looking like this :P No offense, but the design is far too random and sporadic.
+When used properly, ripped tiles look fine. When not used properly, stuff ends up looking like this :P
+No offense, but the design is far too random and sporadic.
 October 4 2006, 1:01 pm
 Just drive through the ghost towns in Nevada and eastern California, they're all over the place. A lot more cramped than this, let me tell you.
 October 4 2006, 4:45 pm

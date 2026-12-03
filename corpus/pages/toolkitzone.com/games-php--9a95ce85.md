@@ -12,12 +12,11 @@ author: "Davyz"
 repliers: []
 authors: ["Davyz"]
 comments_present: 0
-f_description: "Well, its an rpg (duh!!!). The base story is that ur an adventurer who helps ppl with quests and so on, but as u've helped ppl in a long time, its starting to show that all bad things comes from a mountain far away in the south, and everyone who travels there, never returns..."
+f_description: "Well, its an rpg (duh!!!)."
 f_led_by: "Davyz"
 f_rating: "2 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_3019", captured: "20060312095107", sha256: "4a9e766e221c3c8d0047e39fd575dff38ef60c19e6c5cf3e4da67b80949edabe", wayback_url: "https://web.archive.org/web/20060312095107/http://www.toolkitzone.com/games.php?image=3019"}
 ---
@@ -26,7 +25,8 @@ source_captures:
 
 May 22, 2005, 2:56 am
 Design
-Well, its an rpg (duh!!!). The base story is that ur an adventurer who helps ppl with quests and so on, but as u've helped ppl in a long time, its starting to show that all bad things comes from a mountain far away in the south, and everyone who travels there, never returns...
+Well, its an rpg (duh!!!).
+The base story is that ur an adventurer who helps ppl with quests and so on, but as u've helped ppl in a long time, its starting to show that all bad things comes from a mountain far away in the south, and everyone who travels there, never returns...
 **No name yet :P**
 May 22 2005, 12:27 pm
 This is a map showing the starting island, which is not 100% complete, i need to add towns. The other islands shows up when uve been there.
@@ -34,7 +34,8 @@ This is a map showing the starting island, which is not 100% complete, i need to
 May 22 2005, 8:39 am
 Very Good indeed
 May 22 2005, 2:46 pm
-Very Impressive. One thing though, you should really detail the plain dark bleu water its seems kind of plain right now, but as for the island, congrats!
+Very Impressive.
+One thing though, you should really detail the plain dark bleu water its seems kind of plain right now, but as for the island, congrats!
 May 22 2005, 3:52 pm
 Looks awsome, sounds cool, and I agree, detail the water.
 August 11 2005, 3:42 pm

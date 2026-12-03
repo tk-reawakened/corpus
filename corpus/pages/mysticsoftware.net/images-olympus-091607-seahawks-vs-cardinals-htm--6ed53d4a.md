@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/images/olympus/091607/seahawks_vs_cardinals.htm", captured: "20081120063236", sha256: "b6040dddfe45bfcc8b756604dd6abc3105831a503a915799c314c6271fb9cc8d", wayback_url: "https://web.archive.org/web/20081120063236/http://www.mysticsoftware.net/images/olympus/091607/seahawks_vs_cardinals.htm"}
 ---

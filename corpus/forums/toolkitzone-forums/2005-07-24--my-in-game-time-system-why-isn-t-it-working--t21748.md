@@ -3,7 +3,7 @@ kind: forum-thread
 id: "toolkitzone-forums/21748"
 site: "toolkitzone.com"
 board: "toolkitzone.com forums (phpBB2)"
-forum: "Advanced Coding"
+forum: "Code"
 skin: "phpbb2"
 thread_id: "21748"
 title: "My in game time system. Why isn't it working?"
@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=21748"
 written: "2005-07-24T17:13:00"
 last_post: "2005-08-01T05:54:00"
 date_confidence: "exact"
-captured: ["20051101024243", "20051212120045", "20060108025156"]
+captured: ["20051018055204", "20051101024243", "20051212120045", "20051212162644", "20060108025156", "20060108050708"]
 author: "ericzgao"
 repliers: ["Delano"]
 authors: ["ericzgao", "Delano"]
@@ -20,13 +20,16 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "utf-8"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_237265_amp_3Bsid_cd40f59d332d617fd710433313591a8d", captured: "20060108025156", sha256: "f024fb6261e70e78fa5a2806ae313e41639f07112c4371159cf147f3c979df6a", wayback_url: "https://web.archive.org/web/20060108025156/http://www.toolkitzone.com/forums/viewtopic.php?p=237265&amp%3Bsid=cd40f59d332d617fd710433313591a8d"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_239496_amp_3Bsid_cd40f59d332d617fd710433313591a8d", captured: "20051212120045", sha256: "43cfa300e567dcad84af4c038328abb1e5d26dd7672a50f93069ba20cd7bf9d3", wayback_url: "https://web.archive.org/web/20051212120045/http://www.toolkitzone.com/forums/viewtopic.php?p=239496&amp%3Bsid=cd40f59d332d617fd710433313591a8d"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_240429_amp_3Bsid_7cde889a94523dc3911efb6795047320", captured: "20051101024243", sha256: "60058ea9dd56bb9bebd94c07b5b9acdfbf9eb8922cc95a17102fe6766b63b171", wayback_url: "https://web.archive.org/web/20051101024243/http://www.toolkitzone.com/forums/viewtopic.php?p=240429&amp%3Bsid=7cde889a94523dc3911efb6795047320"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_21748_amp_3Bsid_7cde889a94523dc3911efb6795047320", captured: "20051018055204", sha256: "c0a6b2988bb533d859fff36fdda3dfd0c0acfd0bd022f500fabaf507c7e26e8b", wayback_url: "https://web.archive.org/web/20051018055204/http://www.toolkitzone.com/forums/viewtopic.php?t=21748&amp%3Bsid=7cde889a94523dc3911efb6795047320"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_21748_amp_3Bview_next_amp_3Bsid_cd40f59d332d617fd710433313591a8d", captured: "20060108050708", sha256: "78cd1802b764b1752039a45682242af910c1d5c320d9154bc32efca57670a8bf", wayback_url: "https://web.archive.org/web/20060108050708/http://www.toolkitzone.com/forums/viewtopic.php?t=21748&amp%3Bview=next&amp%3Bsid=cd40f59d332d617fd710433313591a8d"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_21748_amp_3Bview_previous_amp_3Bsid_cd40f59d332d617fd710433313591a8d", captured: "20051212162644", sha256: "1cfdd9e00a81cd9d08a2d7c324b26f669842234843046fd4dfb72648978bf0f6", wayback_url: "https://web.archive.org/web/20051212162644/http://www.toolkitzone.com/forums/viewtopic.php?t=21748&amp%3Bview=previous&amp%3Bsid=cd40f59d332d617fd710433313591a8d"}
 links: []
 ---
 
@@ -39,6 +42,7 @@ This is my in-game time system, with my bank interest accumulation system implem
 **Code:**
 
 ```
+
 if (time!=0)
 
 {

@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 duplicate_of: "forums.mysticsoftware.net/forums.mysticsoftware.net/privmsg.php?amp=&folder=inbox"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/profile.php__mode_register_amp_", captured: "20031202210539", sha256: "8572a586efe53e18dd86a2cbe801b4dcd58485cf33329e0454cfe723ea641f8a", wayback_url: "https://web.archive.org/web/20031202210539/http://forums.mysticsoftware.net/profile.php?mode=register&amp="}
 ---

@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/darkage.mysticsoftware.net/pollresults.php", captured: "20041010174917", sha256: "7b06974d72f8ba1ca5275efe5e53f41bdbfef248e00d9142a40df2b38dae38bf", wayback_url: "https://web.archive.org/web/20041010174917/http://darkage.mysticsoftware.net/pollresults.php"}
 ---

@@ -9,15 +9,15 @@ date_confidence: "exact"
 updated: null
 captured: ["20050728144211", "20050728144211", "20060312093935"]
 author: "Allan@Aljo"
-repliers: []
-authors: ["Allan@Aljo"]
-comments_present: 0
+repliers: ["inumattsha"]
+authors: ["Allan@Aljo", "inumattsha"]
+comments_present: 1
 f_author: "Allan@Aljo"
 f_date: "May 2, 2005, 6:06 pm"
 f_description: "Frap has left his home town of Shal to meet with the king about the missing Jewel of Destiny. In the problems of getting around the kings court he meets Argat. What will happen next? Allan@aljo's interpretation of CBM's demo game continues."
 f_section: "Fiction"
 f_title: "The Jewel of Destiny (ch. 5&6)"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/library.php__mode_read_doc_227", captured: "20050728144211", sha256: "5dd67c9bc748297df1451ce9f3b154babc18503b621606d5af1e57b0da99c9cb", wayback_url: "https://web.archive.org/web/20050728144211/http://toolkitzone.com/library.php?mode=read&doc=227"}
   - {path: "wayback/toolkitzone.com/library.php__mode_read_doc_227-e43214", captured: "20050728144211", sha256: "5dd67c9bc748297df1451ce9f3b154babc18503b621606d5af1e57b0da99c9cb", wayback_url: "https://web.archive.org/web/20050728144211/http://www.toolkitzone.com/library.php?mode=read&doc=227"}
@@ -100,11 +100,12 @@ Tano caught up and talked lightly to Frap as they fell behind a bit, "Why are we
 Argat over hearing this said out loud, "I don't see that you have many options Tano. It's die here later, or if you wish die in the mountains later. The chance in the mountains is considerably less because you have me."
 Tano shrugged and shook his head. "What have I gotten into."
 So Argat, Tano, and the at the time courageous, powerless, Frap walked for the mountains.
-inumattsha
-May 27, 2005, 4:53 pm
-This is an excellent story. Write more!!
 Frap has left his home town of Shal to meet with the king about the missing Jewel of Destiny. In the problems of getting around the kings court he meets Argat. What will happen next? Allan@aljo's interpretation of CBM's demo game continues.
 Apr 25, '05
 Apr 15, '05
 Apr 25, '05
 Apr 15, '05
+
+### inumattsha · 2005-05-27 16:53 · #c1
+
+This is an excellent story. Write more!!

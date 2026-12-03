@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/druidsoft.mysticsoftware.net/erick.htm", captured: "20030412013035", sha256: "3d106248c298490ee6385f0c6492df3727807344073c004f2dfc6c852a72a788", wayback_url: "https://web.archive.org/web/20030412013035/http://druidsoft.mysticsoftware.net/erick.htm"}
 ---

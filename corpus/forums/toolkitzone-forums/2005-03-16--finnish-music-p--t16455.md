@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=16455"
 written: "2005-03-16T12:45:00"
 last_post: "2005-03-17T16:54:00"
 date_confidence: "exact"
-captured: ["20050406054205", "20051018064536", "20051018064601", "20051018064628", "20051030200904", "20051030235127", "20051105131846", "20051112091345", "20051231083304", "20060111092112", "20060111093149", "20060111103247", "20060111111836", "20060111112034", "20060111112740"]
+captured: ["20050406054205", "20050408222042", "20051018064536", "20051018064601", "20051018064628", "20051030200904", "20051030225925", "20051030235127", "20051105131846", "20051105141857", "20051112091345", "20051113062817", "20051231083304", "20060111092112", "20060111093149", "20060111103247", "20060111111836", "20060111112034", "20060111112740"]
 author: "Devastation"
 repliers: ["taco", "Pearljammin", "Penguin", "Asimir", "Setu_Firestorm", "DarkwinterDreams"]
 authors: ["Devastation", "taco", "Pearljammin", "Penguin", "Asimir", "Setu_Firestorm", "DarkwinterDreams"]
@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_181235_amp_3Bsid_04d96f4f9b85e59bb6146b44e859e352", captured: "20051030235127", sha256: "7789f8478e7e87a99c9ed11b4d9ef69b911e4a4a5fd519c6fc9128e71849338e", wayback_url: "https://web.archive.org/web/20051030235127/http://www.toolkitzone.com/forums/viewtopic.php?p=181235&amp%3Bsid=04d96f4f9b85e59bb6146b44e859e352"}
@@ -39,6 +39,10 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_181804", captured: "20051030200904", sha256: "e8e7e93d305193825b21cedd0589756607e0bc82748afa55af759c8545500b0f", wayback_url: "https://web.archive.org/web/20051030200904/http://www.toolkitzone.com/forums/viewtopic.php?p=181804"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_181804_amp_", captured: "20050406054205", sha256: "0b79dca42b452438471834a7c7a79d1cc74d94376f5c4000c8df8ab8ab172ecb", wayback_url: "https://web.archive.org/web/20050406054205/http://www.toolkitzone.com/forums/viewtopic.php?p=181804&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_181804_amp_3Bsid_47ead3309e29ab95ced2f07d525d77b3", captured: "20060111112740", sha256: "2d1282dabc47584717610f07e13727312e5dcbe50e8387c39e8bd7742bab9c7f", wayback_url: "https://web.archive.org/web/20060111112740/http://www.toolkitzone.com/forums/viewtopic.php?p=181804&amp%3Bsid=47ead3309e29ab95ced2f07d525d77b3"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_16455_amp_", captured: "20050408222042", sha256: "3fb29c3c265157086da4c2bc1211219ab83c20c8e4a023c1c14c706ec77f0cb1", wayback_url: "https://web.archive.org/web/20050408222042/http://www.toolkitzone.com/forums/viewtopic.php?t=16455&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_16455_amp_3Bsid_04d96f4f9b85e59bb6146b44e859e352", captured: "20051030225925", sha256: "dad942b3f45e8994be2777b2b91326a69b5cb8aa57c3e6e5a416539b9cfac5e2", wayback_url: "https://web.archive.org/web/20051030225925/http://www.toolkitzone.com/forums/viewtopic.php?t=16455&amp%3Bsid=04d96f4f9b85e59bb6146b44e859e352"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_16455_amp_3Bview_next_amp_3Bsid_04d96f4f9b85e59bb6146b44e859e352", captured: "20051105141857", sha256: "73785d8ba8df9b9ef3234d4e928b95e9cab7789de4da453c4c00179a7adcf638", wayback_url: "https://web.archive.org/web/20051105141857/http://www.toolkitzone.com/forums/viewtopic.php?t=16455&amp%3Bview=next&amp%3Bsid=04d96f4f9b85e59bb6146b44e859e352"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_16455_amp_3Bview_previous_amp_3Bsid_04d96f4f9b85e59bb6146b44e859e352", captured: "20051113062817", sha256: "42f2a0a0c8ceca6f3759129e33d52ad0dda2a79fdd52f4ec3e6fe4120232c474", wayback_url: "https://web.archive.org/web/20051113062817/http://www.toolkitzone.com/forums/viewtopic.php?t=16455&amp%3Bview=previous&amp%3Bsid=04d96f4f9b85e59bb6146b44e859e352"}
 links:
   - {url: "http://www.blackartstudios.com/fin.jpg", status: "external", local: null}
   - {url: "http://www.geocities.com/jalopenolordi/Bluefever-Tattarataa.mp3", status: "external", local: null}

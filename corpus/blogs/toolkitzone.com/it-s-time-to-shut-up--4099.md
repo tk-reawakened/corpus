@@ -16,7 +16,7 @@ f_interests: "Computer Gaming, lucid dreaming, Computer Game Design, Sound Desig
 f_joined: "January 28, 2004"
 f_location: "(redacted: location)"
 f_username: "Isolocis"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/blog.php__mode_view_entry_4099", captured: "20060709105138", sha256: "1e04f98dd5ab3595ebb9da2524250d57f34e74abfc3d74e464668cdeba9f8f5d", wayback_url: "https://web.archive.org/web/20060709105138/http://toolkitzone.com:80/blog.php?mode=view&entry=4099&PHPSESSID=791c6df67d51ddcefe299c1fee2b9cdd"}
 ---
@@ -30,8 +30,12 @@ pwned!!!!!!!
 March 19 2006, 5:08 am
 LOL. OWNED. Neol > TKGB
 March 19 2006, 2:47 pm
-LOLOLOLO!LOL!OLOL!OL!OL!OLO!LOL!OLO!LO!LO!!OLOloLOLOLOL!OL!OL!OL!O!!!!!!!!!!!!!!!111111111111101010101010101010010101oneoenoneoneoneoenoenoenoenoeneoneoneooenoeneone OMG! That made me laugh so hard.
+LOLOLOLO!LOL!OLOL!OL!OL!OLO!LOL!OLO!LO!LO!!OLOloLOLOLOL!OL!OL!OL!O!!!!!!!!!!!!!!!111111111111101010101010101010010101oneoenoneoneoneoenoenoenoenoeneoneoneooenoeneone
+OMG! That made me laugh so hard.
 March 19 2006, 10:30 pm
 Wow . . . now that's funny.
 ![](forums/images/avatars/4153985714457fd9c26d1c.gif)
 Jul 6, 2006
+Jun 11, 2006
+Jun 11, 2006
+Jun 2, 2006

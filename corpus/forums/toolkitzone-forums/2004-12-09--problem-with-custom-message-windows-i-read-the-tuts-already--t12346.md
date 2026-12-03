@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12346"
 written: "2004-12-09T00:37:00"
 last_post: "2004-12-09T21:35:00"
 date_confidence: "exact"
-captured: ["20041227215230"]
+captured: ["20041227215230", "20050106135235"]
 author: "stanleywuu"
 repliers: ["RDemusX", "Occasionally_Correct"]
 authors: ["stanleywuu", "RDemusX", "Occasionally_Correct"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_137091_amp_", captured: "20041227215230", sha256: "abb3a0d3e720b681f6e02a1db3a7a452c4f30962efc2135d32261e16f532fa66", wayback_url: "https://web.archive.org/web/20041227215230/http://www.toolkitzone.com/forums/viewtopic.php?p=137091&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12346_amp_", captured: "20050106135235", sha256: "3cfc486b1cf0d556041e28a3546a1ca792d9be66dbdbd8e5041b74ff49b4a372", wayback_url: "https://web.archive.org/web/20050106135235/http://www.toolkitzone.com/forums/viewtopic.php?t=12346&amp="}
 links:
   - {url: "http://img.photobucket.com/albums/v196/Stanleywuu/error.jpg", status: "external", local: null}
 ---
@@ -241,6 +242,7 @@ This is what you could do:
 **Code:**
 
 ```
+
 *********************
 
 *Custom Talk Program*
@@ -504,6 +506,7 @@ I still get the error mesage saying method not found......but when I use switch,
 **Code:**
 
 ```
+
 Method mbox(line1$, line2$, line3$, line4$, line5$, layout!)
 
 {
@@ -661,6 +664,7 @@ Method mbox(line1$, line2$, line3$, line4$, line5$, layout!)
                RestoreScreenArray(1)
 
           }
+
 ```
 
 Copy and Paste the above code. I fixed the #if's and #Method's Brackets ... { } ... Everytime you start an #if statement you need to close it and everytime you start a #method ... you need to close it.

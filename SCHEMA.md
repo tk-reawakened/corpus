@@ -22,6 +22,7 @@ gaps: []                                  # {reason: never-captured | not-fetche
 links: [{url, status, local}]             # status: captured | not-fetched | never-captured | capture-failed | external
 duplicate_of: "<site>/<id>"              # the same page captured under another URL
 converter_version: ""
+encoding: utf-8 | windows-1252             # forum threads only: how the capture was decoded
 ```
 
 Body: `# title`, the content as Markdown, then comments/replies as `### author · date · #id` blocks (the same shape as forum posts), so "everything by X" is one grep for every kind.
@@ -53,7 +54,7 @@ against them and is the gate before publishing.
 | game | toolkitzone `games.php`, mysticsoftware `games.php`, rpgtoolkit.net games | led_by, members, website, status, last_updated, toolkit_era, downloads[], screenshots[] | description, then comments |
 | file | toolkitzone `fileman.php` / `files.php` | file_id, category, uploader, download_count, artifact (local zip path + sha256) | description |
 | doc | toolkitzone `library.php`, mysticsoftware articles/help/tutorials, tk3 help | doc_id, section | article text, then comments |
-| blog | toolkitzone `blog.php` | blog_author, entry_id | entry, then comments |
+| blog | toolkitzone `blog.php`, `community.php?blog=` | blog_author, entry_id | entry, then comments |
 | member | toolkitzone `community.php?user`, rpgtoolkit.net `member/<name>`, acforum profiles | handle, joined, location, titles/roles, real_name when public | profile text |
 | review / code | mysticsoftware `reviews.php`, `code.php` | reviewer, game, rating, resource_type | text |
 | page | everything else (static pages) | none | cleaned page text |
@@ -68,20 +69,57 @@ points at `wayback/aljo.afraid.org/games/littleman/LittleMan.zip`.
 `tools/extract-article.py` pulls the article out of a 1997-2010 page before it
 is written down. It is generic - no per-site rules - and deterministic:
 
-1. The HTML becomes a small tree that tracks, per block, the text inside links
-   and the text outside them.
-2. Blocks that carry no prose next to a block that does are site furniture
+1. Bytes are decoded as UTF-8 when they are valid UTF-8, otherwise as
+   Windows-1252 (what these sites actually sent), so curly quotes and dashes
+   survive. Forum threads record the encoding used in their frontmatter
+   (`encoding`).
+2. The HTML becomes a small tree that keeps text and inline markup in document
+   order, tracking per block the text inside links and the text outside them.
+   Whitespace is kept inside `<pre>`; decoded `<` and `&` are re-escaped, so
+   code such as `<playerHandle[0]$>` is never mistaken for a tag. Plain-text
+   captures (`.prg`, `.h`, `.txt`) are kept whole as code blocks.
+3. Blocks that carry no prose next to a block that does are site furniture
    (nav bars, sidebars, footers) and are dropped; blocks whose links are all
    navigation words are dropped; blocks with download links are kept, because
    on a game page the download table *is* the article.
-3. What is left is rendered to Markdown, then the line-level clean-up drops
+4. What is left is rendered to Markdown, then the line-level clean-up drops
    decorative images, icon rows, breadcrumbs, login widgets, "no news created"
-   empty states and legal footers.
-4. The title is the page's own heading, never the site's `<title>` (that is the
-   site name on most of these pages); the breadcrumb is kept aside because for
-   a member or a game it carries the name.
+   empty states and legal footers. Lines inside code blocks are never touched.
+5. Template text is found by frequency, not by a list: a line that repeats
+   across many pages of one host or one endpoint, or exactly the same line on
+   25 or more entries of one kind, is chrome. Label/value lines (`Code Size: 4
+   KB`) are exempt from the digit-blind version of that rule.
+6. The title is the page's own heading, never the site's `<title>` (that is the
+   site name on most of these pages); when the pages of an entry share a
+   breadcrumb, its deepest shared item names the entry.
 
-Fields observed in samples: toolkitzone games (Led By, Other Members, Web Site, Last Updated, Status, Description); library/blog (title, "By X", date, then `Comments (N)` with author + timestamp each); rpgtoolkit.net member (handle, roles, join year, name, age, country, occupation, website). Not yet inspected in detail: toolkitzone `files.php`/`community.php` field blocks.
+### One entry, many pages
+
+A game, doc, member or blog entry was usually captured as several pages: a
+game's About, News, Pages, Files, Media and Feedback tabs, a doc's `page=N`, a
+member's posts and "says". These are folded into one entry. The fullest
+capture is the body; every other view that adds at least a few lines of its
+own follows as a `## <view>` section (`## News`, `## Page 2`). Text that
+already appears is not repeated. Captures of edit, delete, download and
+comment-form actions are skipped, and a comment form is folded into the view it
+shows.
+
+### Comments
+
+Comments are read from their own markup, so author and date come from the
+page, not from guessing at lines: the 2007 toolkitzone layout (`<a
+name="cNNN">` anchors) and the 2005-06 one (author/date header rows). Comments
+are gathered from every capture of the entry, deduplicated, and written as
+`### author · date · #cN` blocks after the body.
+
+### Forums
+
+`tools/parse-forum-captures.py` has one parser per forum skin (phpBB2,
+toolkitzone, phpBB3 and its Icicle theme, SMF, acforum, the Mystic/Dark Age
+board). Smileys whose `alt` text is a placeholder are written as their code
+(`:)`). Captures that redirected to a site's home page are skipped.
+
+Fields observed in samples: toolkitzone games (Led By, Other Members, Web Site, Last Updated, Status, Description); library/blog (title, "By X", date, then `Comments (N)` with author + timestamp each); rpgtoolkit.net member (handle, roles, join year, name, age, country, occupation, website).
 
 ## Standardization rules
 

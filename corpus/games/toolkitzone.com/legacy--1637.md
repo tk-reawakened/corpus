@@ -12,13 +12,13 @@ author: "stevenscar"
 repliers: []
 authors: ["stevenscar"]
 comments_present: 0
+f_about: "No information added."
 f_description: "Go to www.legacy.xoompages.com for more info"
 f_led_by: "stevenscar"
 f_rating: "0 votes cast"
 f_status: "Demo"
-f_toolkit_version: "3.x"
 f_website: "Angel Production"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__mode_awards_game_1637", captured: "20060612061502", sha256: "6c38ab04b93738d4a06e692eb1adfb1ec7bc40b54ed2873ccdb6c0a6d8830c4a", wayback_url: "https://web.archive.org/web/20060612061502/http://www.toolkitzone.com/games.php?mode=awards&game=1637"}
   - {path: "wayback/toolkitzone.com/games.php__mode_files_game_1637", captured: "20060612061508", sha256: "9d4d799b692c8f7832b44a1e04223bb14466e249c6b7bc4168c789345a380d73", wayback_url: "https://web.archive.org/web/20060612061508/http://www.toolkitzone.com/games.php?mode=files&game=1637"}
@@ -32,12 +32,4 @@ source_captures:
 
 Go to www.legacy.xoompages.com for more info
 **Legacy**
-Found a media item for this game? Then click and tell us about it! [here](games.php?mode=media&view=report&game=1637)
-**Review Media**
-0 items
-**Preview Media**
-0 items
-**Interview Media**
-0 items
-**Other Media**
-0 items
+Found a media item for this game? Then click [here](games.php?mode=media&view=report&game=1637) and tell us about it!

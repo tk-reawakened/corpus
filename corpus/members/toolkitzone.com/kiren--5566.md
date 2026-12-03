@@ -20,7 +20,7 @@ f_occupation: "7th Grade Student"
 f_rank: "Member"
 f_rankings: "No rankings."
 f_username: "Kiren"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/community.php__user_5566", captured: "20070312092028", sha256: "d73a0dff8cc8eddfd2720b457c0108231da46dbdd0d1128289afd9f487334d84", wayback_url: "https://web.archive.org/web/20070312092028/http://toolkitzone.com/community.php?user=5566"}
 ---
@@ -28,8 +28,6 @@ source_captures:
 # Kiren
 
 ![Avatar](forum/images/avatars/50332668043f096439f559.gif)
-**AIM:**
-**YIM:**
 Posted on Tuesday 7.11pm, November 29th, 2005
 Posted on Sunday 7.45pm, October 2nd, 2005
 Posted on Friday 10.13pm, September 23rd, 2005

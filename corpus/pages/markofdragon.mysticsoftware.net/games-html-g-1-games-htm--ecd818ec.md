@@ -15,7 +15,7 @@ comments_present: 0
 f_author: "Doc Wellsy"
 f_rating: "72/100 (1 Review)"
 f_title: "Gendin's Quest 2"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/markofdragon.mysticsoftware.net/games_html/g_1_games.htm", captured: "20031214201243", sha256: "27bc20b4d1168128aa751e42171006cec47e853a59b31f722579df90030dd5b7", wayback_url: "https://web.archive.org/web/20031214201243/http://markofdragon.mysticsoftware.net/games_html/g_1_games.htm"}
   - {path: "wayback/mysticsoftware.net/markofdragon.mysticsoftware.net/games_html/g_1_games.htm-845897", captured: "20031214201243", sha256: "27bc20b4d1168128aa751e42171006cec47e853a59b31f722579df90030dd5b7", wayback_url: "https://web.archive.org/web/20031214201243/http://markofdragon.mysticsoftware.net/games_html/g_1_games.htm"}
@@ -37,5 +37,6 @@ Demo 1 (3.40 MB)
 Spyder
 Company:
 Release:
-Demo 1.1 (12MB) ( ) [1.1b Patch](games/patches/gaPatch11b.exe)
+Demo 1.1 (12MB) ( [1.1b Patch](games/patches/gaPatch11b.exe))
 78/100 (4 Reviews)
+*Rating is based on public feedback and not the sole opinion of MS.

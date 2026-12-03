@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/virmir_icon?size=big"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Virmir Icon"
 original_url: "http://forums.mysticsoftware.net/art/virmir_icon?size=big"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/virmir_icon__size_big", captured: "20210615030510", sha256: "1fdddd9b5c0726e692a22cc67506b19dfd32c1980274e778f355a54a8120e36d", wayback_url: "https://web.archive.org/web/20210615030510/http://forums.mysticsoftware.net/art/virmir_icon?size=big"}
 ---
 
-# - Menu ☰
+# Virmir Icon
 
-Virmir Icon
 [![](/i/big/virmir_icon.png)](/art/virmir_icon)
-| [Small Version](/art/virmir_icon) [Download Hi-Res](/i/full/virmir_icon.png)
-Virmir Icon
+[Small Version](/art/virmir_icon) | [Download Hi-Res](/i/full/virmir_icon.png)
 Drawn **September 21st, 2018**
 [url=https://art.by.virmir.com/art/virmir_icon][img]https://art.by.virmir.com/i/thumb/virmir_icon.png[/img][/url]
 <a href="https://art.by.virmir.com/art/virmir_icon" target="_blank"><img src="https://art.by.virmir.com/i/thumb/virmir_icon.png" border="0" title="Virmir Icon" /></a>

@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/tag/left-handed"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Tag: left-handed"
 original_url: "http://forums.mysticsoftware.net/tag/left-handed"
 written: null
 date_confidence: "unknown"
@@ -12,15 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/tag/left-handed", captured: "20210615034153", sha256: "12c00b9d40b177044b8fc05c22f5c840a55d5c9ad62ada3cfdc88f47141b1ee4", wayback_url: "https://web.archive.org/web/20210615034153/http://forums.mysticsoftware.net/tag/left-handed"}
 ---
 
-# - Menu ☰
+# Tag: left-handed
 
-Tag: left-handed
-Page: 1 2
 [![](/i/thumb/mario_paint_virmir.jpg)](/art/mario_paint_virmir)
 [![](/i/thumb/recurrent_rooism.png)](/art/recurrent_rooism)
 [![](/i/thumb/more_virmeleon.png)](/art/more_virmeleon)
@@ -52,4 +50,3 @@ Page: 1 2
 [![](/i/thumb/magical_girl.png)](/art/magical_girl)
 [![](/i/thumb/royalty.png)](/art/royalty)
 [![](/i/thumb/resistance_training_2_sketch.png)](/art/resistance_training_2_sketch)
-Page: 1 2

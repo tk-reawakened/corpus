@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/gallery/10006"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Other Comics"
 original_url: "http://forums.mysticsoftware.net/gallery/10006"
 written: null
 date_confidence: "unknown"
@@ -12,16 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/gallery/10006", captured: "20220812112622", sha256: "e07a32dc48684dcad2a8db42f6efd131975864d89fbe3a7b994c1befec55883d", wayback_url: "https://web.archive.org/web/20220812112622/http://forums.mysticsoftware.net/gallery/10006"}
 ---
 
-# - Menu ☰
+# Other Comics
 
-[Gallery Feed![](/images/feed-icon-14x14.png)](/feed/10006)
+[Gallery Feed ![](/images/feed-icon-14x14.png)](/feed/10006)
 Other Comics
-Page: 1
 [![](/i/thumb/buy_my_book.png)](/art/buy_my_book)
 [![](/i/thumb/biggest_needle,_page_33.png)](/art/biggest_needle%2C_page_33)
 [![](/i/thumb/biggest_needle,_page_23.png)](/art/biggest_needle%2C_page_23)
@@ -35,4 +34,3 @@ Page: 1
 [![](/i/thumb/bet_your_tail,_page_3.png)](/art/bet_your_tail%2C_page_3)
 [![](/i/thumb/bet_your_tail,_page_2.png)](/art/bet_your_tail%2C_page_2)
 [![](/i/thumb/bet_your_tail,_page_1.png)](/art/bet_your_tail%2C_page_1)
-Page: 1

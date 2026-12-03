@@ -20,8 +20,8 @@ pages_present: []
 pages_total: null
 posts_per_page: null
 complete: null
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/rpgtoolkit.com/cgi-bin/acforum.cgi__forum_1001_mode_1_msg_8749", captured: "20031023234432", sha256: "a87746b1181b0400b9e5f6f871df7048825a91362cdf2b580cfb84328044a428", wayback_url: "https://web.archive.org/web/20031023234432/http://www.rpgtoolkit.com/cgi-bin/acforum.cgi?forum=1001&mode=1&msg=8749"}
@@ -50,7 +50,7 @@ All I can tell you right now is that I wish I knew of a command to test time but
 {
 #FBranch
 }
-#Send (board.brd,x!,y! [,layer!])
+#Send (“board.brd”,x!,y! [,layer!])
 And send him to a new board when time is up. This program would be the start up program for the board. And that's the general idea. That's all you would need to do. I'm guessing this is for a bonus round or something. Well I hope someone will shed more light on this subject for you. But thanks for the programming practice. Hope you get what you need. Later
 "God Rules, Jesus Saves, and I don't care if you don't agree" Thank you and Have a nice day. Levi The tax collector.
 
@@ -89,28 +89,19 @@ You'll have to DL Mr.G's Miscellenous Pack, and use the command #Gettime(time$)
 heres how you use it:
 
 ```
+
 #GetTime(time1$)          *it doesnt matter what this is
 
 **on another program**
-
 #GetTime(time2$)          *again doesnt matter
-
 #results!=time2!-time1!
-
 #If(reults!>25)           *say the player had 25 seconds to
-
 {                         *get to this place
-
 *what you want to happen
-
 }
-
 #If(result!<=25)          *say the player made it on time
-
 {
-
 *what u want to happen
-
 }
 ```
 

@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/blog.php__id_1741", captured: "20040701114242", sha256: "84f6798899155c1d10420d4db04e75ed7c61d26a9682d392d175cbdfda167c49", wayback_url: "https://web.archive.org/web/20040701114242/http://toolkitzone.com/blog.php?id=1741"}
 ---
@@ -23,5 +23,5 @@ source_captures:
 **password**
 report any problems to (redacted: email)
 a dungleberry
-Posted by - Sat 05 June, 2004 10:03pm [cboje](forums/profile.php?mode=viewprofile&u=1741)
+Posted by [cboje](forums/profile.php?mode=viewprofile&u=1741) - Sat 05 June, 2004 10:03pm
 the dungleberry is the mysterious fruit of the forefathers of the elderland.

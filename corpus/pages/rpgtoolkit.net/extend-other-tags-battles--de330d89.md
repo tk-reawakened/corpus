@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/extend/other/tags/battles/index", captured: "20141120172817", sha256: "c6fa701c1db8c3e0a76f72ce3ff60cffe90239bdd9f72c167c4be53d3f7af61f", wayback_url: "https://web.archive.org/web/20141120172817/http://rpgtoolkit.net/extend/other/tags/battles/"}
 ---

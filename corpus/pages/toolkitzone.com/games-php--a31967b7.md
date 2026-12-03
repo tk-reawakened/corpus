@@ -16,8 +16,7 @@ f_description: "A Puyo-Puyo style game featuring characters from Dark Age and He
 f_led_by: "TK Game Boy"
 f_rating: "0 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_5930", captured: "20060530200812", sha256: "9e37f05d296f15057e709748d3cfd781cac5ac05008e0b1f122005bf80db5b9f", wayback_url: "https://web.archive.org/web/20060530200812/http://www.toolkitzone.com/games.php?image=5930"}
 ---

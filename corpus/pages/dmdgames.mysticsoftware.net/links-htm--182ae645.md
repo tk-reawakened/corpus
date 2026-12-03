@@ -2,7 +2,7 @@
 kind: page
 id: "dmdgames.mysticsoftware.net/dmdgames.mysticsoftware.net/Links.htm"
 site: "dmdgames.mysticsoftware.net"
-title: "WELCOME TO DMD GAMES! THE DOMAIN FOR THE COOLEST PAIR OF BROTHERS, DUDE MAN AND DIPPY! HAVE FUN!"
+title: "Name: Mystic Software"
 original_url: "http://dmdgames.mysticsoftware.net/Links.htm"
 written: null
 date_confidence: "unknown"
@@ -13,14 +13,13 @@ repliers: []
 authors: []
 comments_present: 0
 f_name: "Mystic Software"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/dmdgames.mysticsoftware.net/Links.htm", captured: "20041112055339", sha256: "54764a2a7089c20b0f44c6f1ed2db747249f423d97a66827ed2e54f888fdfe31", wayback_url: "https://web.archive.org/web/20041112055339/http://dmdgames.mysticsoftware.net/Links.htm"}
 ---
 
-# WELCOME TO DMD GAMES! THE DOMAIN FOR THE COOLEST PAIR OF BROTHERS, DUDE MAN AND DIPPY! HAVE FUN!
+# Name: Mystic Software
 
-Name: Mystic Software
 Link: <http://mysticsoftware.net/>
 Info: The oldest and best TK site around
 Name: Toolkit Zone

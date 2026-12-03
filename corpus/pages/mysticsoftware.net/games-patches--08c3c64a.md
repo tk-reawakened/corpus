@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 duplicate_of: "mysticsoftware.net/mysticsoftware.net/games/patches/"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/games/patches__C_M_3BO_3DA", captured: "20220126074711", sha256: "1fb77aff1b41ec5baf97379b589e33c9a6fed2c9454d4df91c4fefad71084c10", wayback_url: "https://web.archive.org/web/20220126074711/http://www.mysticsoftware.net/games/patches/?C=M%3BO%3DA"}
 ---
@@ -64,7 +64,6 @@ source_captures:
 ![[ ]](/icons/compressed.gif)
 <pbgraphicspatch2.zip>
 2008-10-05 01:00
-41K
 ![[ ]](/icons/compressed.gif)
 <titans_update.zip>
 2008-10-05 01:00

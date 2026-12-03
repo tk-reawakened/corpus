@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_77263_amp_", captured: "20040928044443", sha256: "2d97be2a8aa0d5aa9a412ece6ab91020ca27ad782b2035c806c2f37465f11edb", wayback_url: "https://web.archive.org/web/20040928044443/http://www.toolkitzone.com/forums/viewtopic.php?p=77263&amp="}
@@ -128,6 +128,7 @@ i tryed that code and it dint work, where do i write what i want to write and st
 **Code:**
 
 ```
+
 #Method ScrollText(initx!, inity!, endy!, text$, speed!)
 
 {

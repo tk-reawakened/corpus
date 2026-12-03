@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/member/lovinoheiwajima/mindmap/index", captured: "20150808032839", sha256: "f2888974801511c96aa8bf3e99f75c201372c0d647e6a5dc2d353d57e30fafbb", wayback_url: "https://web.archive.org/web/20150808032839/http://rpgtoolkit.net/member/lovinoheiwajima/mindmap/"}
 ---
@@ -21,5 +21,5 @@ source_captures:
 
 there are no other members currently online
 [![LovinoHeiwajima](thumb/80/community/images/avatars/upload/30810_1436331151.jpg)](member/lovinoheiwajima/)
-2015 LovinoHeiwajima
+LovinoHeiwajima
 no major achievements

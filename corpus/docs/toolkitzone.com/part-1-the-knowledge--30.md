@@ -9,15 +9,15 @@ date_confidence: "exact"
 updated: null
 captured: ["20060314184313", "20060612052726", "20060612052726"]
 author: "Pezzer"
-repliers: []
-authors: ["Pezzer"]
-comments_present: 0
+repliers: ["Seafroggys", "Kabuki", "Devastation", "TK Game Boy", "JJ12121616", "lavarock09", "mattyg", "Paper"]
+authors: ["Pezzer", "Seafroggys", "Kabuki", "Devastation", "TK Game Boy", "JJ12121616", "lavarock09", "mattyg", "Paper"]
+comments_present: 11
 f_author: "Pezzer"
 f_date: "July 21, 2005, 3:58 pm"
 f_description: "Beginning of a new series from Pezzer guiding you through the basics of making good music. The opening article looks at creating a simple, original tune that people will remember."
 f_section: "Music"
 f_title: "Creating a Catchy Tune"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/library.php__mode_read_view_cadd_doc_30", captured: "20060314184313", sha256: "e3fb7771292d387258a052b24b0bfda39ce08569192ae7c32631aabeab373425", wayback_url: "https://web.archive.org/web/20060314184313/http://toolkitzone.com:80/library.php?mode=read&view=cadd&doc=30&PHPSESSID=bdcceeefceef8ff863ad82d0d089ece4"}
   - {path: "wayback/toolkitzone.com/library.php__mode_read_doc_30", captured: "20060612052726", sha256: "1f861005c9a9365f0971f6cc3e8c7392d65ddf202912dfb43fe91bc6efe4d21a", wayback_url: "https://web.archive.org/web/20060612052726/http://toolkitzone.com/library.php?mode=read&doc=30"}
@@ -26,41 +26,41 @@ source_captures:
 
 # Part 1 - The Knowledge
 
-** Creating a Catchy Tune - Music Tutorial
+**Creating a Catchy Tune - Music Tutorial
 *By Perry Swain ( aka Pezzer )*
 **Introduction:**
 Welcome to a series of tutorials made by me, where I shall guide you through some of the basics on how to create a good piece of music. This is the first part and I shall be showing you how to make a catchy tune in you music that people will remember. Remember this isn't a "get good quick" tutorial, it just shows the basics. Good luck and enjoy ;)
-Note: All music in this tutorial was made by me, you may use this music in your game. **not**
-- The eighth tone above a given pitch, with twice as many vibrations per second, or below a given pitch, with half as many vibrations. So the same note but higher or lower than the original. **Octave** [Example](http://www.intrepidmusic.co.uk/tutorial/musictutorialpart_1_mus1.mid)
-- A succession of tones. The scale generally used in Western music is the diatonic scale, consisting of whole and half steps in a specific order. **Scale** [Example](http://www.intrepidmusic.co.uk/tutorial/musictutorialpart_1_mus2.mid)
-- The speed at which a piece of music is played. **Tempo**
-- A symbol which raises the pitch of a note one-half step. Placed beside notes as a . **Sharp Note** **#**
-- A symbol which lowers the pitch of a note one-half step. Placed beside notes as a . **Flat Note** ***b***
-- This a symbol that means ignore previous sharps or flats on that note. Placed beside notes as a **Natural Note**![](http://www.intrepidmusic.co.uk/tutorial/musictutorialpart_1_natural.gif)
-- Varying degrees of loud and soft. **Dynamics**
+Note: All music in this tutorial was made by me, you may **not** use this music in your game.
+**Octave** - The eighth tone above a given pitch, with twice as many vibrations per second, or below a given pitch, with half as many vibrations. So the same note but higher or lower than the original. [Example](http://www.intrepidmusic.co.uk/tutorial/musictutorialpart_1_mus1.mid)
+**Scale** - A succession of tones. The scale generally used in Western music is the diatonic scale, consisting of whole and half steps in a specific order. [Example](http://www.intrepidmusic.co.uk/tutorial/musictutorialpart_1_mus2.mid)
+**Tempo** - The speed at which a piece of music is played.
+**Sharp Note** - A symbol which raises the pitch of a note one-half step. Placed beside notes as a **#**.
+**Flat Note** - A symbol which lowers the pitch of a note one-half step. Placed beside notes as a ***b***.
+**Natural Note** - This a symbol that means ignore previous sharps or flats on that note. Placed beside notes as a ![](http://www.intrepidmusic.co.uk/tutorial/musictutorialpart_1_natural.gif)
+**Dynamics** - Varying degrees of loud and soft.
 **What you'll need:**
 - A brain. ( no seriously )
-- Noteworthy Composer. ( a free music notation device, good for seeing the notes being played in a MIDI file, ) [link](http://www.noteworthysoftware.com/composer/evaluate.htm)
+- Noteworthy Composer. ( a free music notation device, good for seeing the notes being played in a MIDI file, [link](http://www.noteworthysoftware.com/composer/evaluate.htm) )
 - A keen ear.
 - Download Noteworthy and install it, once you have done that open it up.
-- Download this ; this is a midi file I made for a competition at my site where people had to make a song base on it and also using it. [MIDI](http://www.intrepidmusic.co.uk/Competition/Competition1.mid)
-- In Noteworthy click from the top bar. **File -> Open**
+- Download this [MIDI](http://www.intrepidmusic.co.uk/Competition/Competition1.mid); this is a midi file I made for a competition at my site where people had to make a song base on it and also using it.
+- In Noteworthy click **File -> Open** from the top bar.
 -
 Open the MIDI file from there.
 -
-. Once you have the MIDI file opened you should seen a window. Click Next, next again (you don't need to change these settings), next again, next again, and finish. You should then see the score of the file
+Once you have the MIDI file opened you should seen a window. Click Next, next again (you don't need to change these settings), next again, next again, and finish. You should then see the score of the file.
 Lets get cracking.
 If you haven't already, listen to the MIDI file. You'll notice that the first bit is just mainly the second bit repeated at a higher octave, also you';ll notice on the score the use of rhythm.
 **The 6 points to make a catchy tune:**
 1. **Repetition :**
-This is one of the most vital things to have, repetition. You may think repeating something over and over again is boring, however when done correctly, it can be affective. If you play a tune twice make the second slightly different, or higher or even play it completely backwards! *very*
+This is one of the most vital things to have, repetition. You may think repeating something over and over again is boring, however when done correctly, it can be *very* affective. If you play a tune twice make the second slightly different, or higher or even play it completely backwards!
 2. **The Notes:**
-This is the killer, the notes that you play will be a way for a person to recognise your piece. You must base your tune around a scale, and at that a good scale! Also depending on what kind of mood your trying to create you need to think whether you want a Major or a Minor tune. *always*
+This is the killer, the notes that you play will *always* be a way for a person to recognise your piece. You must base your tune around a scale, and at that a good scale! Also depending on what kind of mood your trying to create you need to think whether you want a Major or a Minor tune.
 Listen to the difference.
-**C Scale (Simple, all the white notes, happy (major), not very exciting) - *Major* [C Major Scale](http://www.intrepidmusic.co.uk/tutorial/musictutorialpart_1_mus2.mid)**
+**C *Major* Scale (Simple, all the white notes, happy (major), not very exciting) - [C Major Scale](http://www.intrepidmusic.co.uk/tutorial/musictutorialpart_1_mus2.mid)**
 ![](http://www.intrepidmusic.co.uk/tutorial/musictutorialpart_1_img2.gif)
 *above, C major 1 octave*
-**C Scale (Sad (Minor... no not that type of minor...), some sharp notes, good for lots of things) - *Minor* [C Minor Scale](http://www.intrepidmusic.co.uk/tutorial/musictutorialpart_1_mus3.mid)**
+**C *Minor* Scale (Sad (Minor... no not that type of minor...), some sharp notes, good for lots of things) - [C Minor Scale](http://www.intrepidmusic.co.uk/tutorial/musictutorialpart_1_mus3.mid)**
 ![](http://www.intrepidmusic.co.uk/tutorial/musictutorialpart_1_img3.gif)
 *above, C minor 1 octave*
 You'll notice how changing a few notes to sharps or flats you can completely change the mood of something, heard here as two versions of Mary Had a Little Lamb, the first Major and the Second Minor.
@@ -84,8 +84,8 @@ These are the instruments that should be used for supporting, or even playing th
 ![](http://www.intrepidmusic.co.uk/tutorial/musictutorialpart_1_img4.gif)
 **Woodwind Instruments (Flutes, Oboes, Clarinets, Saxophone etc...)**
 A common misconception is that Saxophones are brass instruments, they are woodwind instruments because of 1 of 2 reasons:
-Saxophones use something called a reed to produce the sound, whereas brass instruments have a metal mouth piece which they blow a raspberry (ok like a fart noise :P) into. **1.**
-The saxophone is a derivative of a clarinet, it was created by a man who played jazz but wanted his clarinet to be louder, so he added a bell (the horn on the end) to make it louder and made the whole thing out of metal. Thus the Saxophone was born. **2.**
+**1.** Saxophones use something called a reed to produce the sound, whereas brass instruments have a metal mouth piece which they blow a raspberry (ok like a fart noise :P) into.
+**2.** The saxophone is a derivative of a clarinet, it was created by a man who played jazz but wanted his clarinet to be louder, so he added a bell (the horn on the end) to make it louder and made the whole thing out of metal. Thus the Saxophone was born.
 Woodwind is great for main tunes that are not fast, I usually use them for sweet, soft melodies rather than action.
 ![](http://www.intrepidmusic.co.uk/tutorial/musictutorialpart_1_img5.gif)
 **String Instruments - Classical (Violins, Violas, Cellos and Harps) - Guitars (Distortion, Overdriven, Clean Strat, 12-stringed etc...)**
@@ -99,42 +99,53 @@ Quiet pieces can give a eerie feel, or a sad feel. Loud pieces can give an actio
 End of part 1.
 Thank you for taking the time to read this, I hope it has given you some useful tips. Stay tuned for the next part where we'll put that knowledge into practice!
 **Acknowledgments:**
-For Instrument Pictures and labels. [www.EnchantedLearning.com](http://www.EnchantedLearning.com)
+[www.EnchantedLearning.com](http://www.EnchantedLearning.com) For Instrument Pictures and labels.
 And various other image providers.
-Seafroggys
-July 21, 2005, 5:35 pm
-No percussion? You lost all respect.
-Pezzer
-July 21, 2005, 5:50 pm
-Creating a catchy melody doesn't exactly need percussion, although Glockenspiels and other hit instruments will be included in the next tutorial. :P
-Kabuki
-July 22, 2005, 1:25 am
-I think it is very good pezzer. Would have helped if you taught how to work the composer. But I like it.
-Devastation
-July 22, 2005, 3:04 am
-Pez, that's a very good tutorial :)
-TK Game Boy
-July 22, 2005, 12:00 pm
-This tutorial is so good, it gives hope. **me**
-JJ12121616
-July 22, 2005, 5:52 pm
-Should have been called "Music Theroy" It had almost nothing to do with creating the music.
-Pezzer
-July 22, 2005, 6:29 pm
-"Part 1 - The Knowledge" " Stay tuned for the next part where we'll put that knowledge into practice!", this is part one of many ;)
-lavarock09
-July 23, 2005, 11:53 am
-Nice Pez, Well Done, and JJ12121616, check out mine, it is theory
-mattyg
-July 31, 2005, 12:55 pm
-You defined a power chord wrong, a power chord is a barre chord but using the bottom 2 or 3 strings.
-Pezzer
-July 31, 2005, 7:21 pm
-I apologise, I am not a guitar player nor expert. However this is only a basic understanding tutorial and does not go into too much depth, also a power chord simplistically is a chord played on a guitar.
-Paper
-September 27, 2005, 1:25 pm
-When's the next one coming?
 Beginning of a new series from Pezzer guiding you through the basics of making good music. The opening article looks at creating a simple, original tune that people will remember.
 Jul 22, '05
 [Learn to Play Guitar[Lesson 1]](library.php?mode=read&doc=220)
 Apr 9, '05
+
+### Seafroggys · 2005-07-21 17:35 · #c1
+
+No percussion? You lost all respect.
+
+### Pezzer · 2005-07-21 17:50 · #c2
+
+Creating a catchy melody doesn't exactly need percussion, although Glockenspiels and other hit instruments will be included in the next tutorial. :P
+
+### Kabuki · 2005-07-22 01:25 · #c3
+
+I think it is very good pezzer. Would have helped if you taught how to work the composer. But I like it.
+
+### Devastation · 2005-07-22 03:04 · #c4
+
+Pez, that's a very good tutorial :)
+
+### TK Game Boy · 2005-07-22 12:00 · #c5
+
+This tutorial is so good, it gives **me** hope.
+
+### JJ12121616 · 2005-07-22 17:52 · #c6
+
+Should have been called "Music Theroy" It had almost nothing to do with creating the music.
+
+### Pezzer · 2005-07-22 18:29 · #c7
+
+"Part 1 - The Knowledge" " Stay tuned for the next part where we'll put that knowledge into practice!", this is part one of many ;)
+
+### lavarock09 · 2005-07-23 11:53 · #c8
+
+Nice Pez, Well Done, and JJ12121616, check out mine, it is theory
+
+### mattyg · 2005-07-31 12:55 · #c9
+
+You defined a power chord wrong, a power chord is a barre chord but using the bottom 2 or 3 strings.
+
+### Pezzer · 2005-07-31 19:21 · #c10
+
+I apologise, I am not a guitar player nor expert. However this is only a basic understanding tutorial and does not go into too much depth, also a power chord simplistically is a chord played on a guitar.
+
+### Paper · 2005-09-27 13:25 · #c11
+
+When's the next one coming?

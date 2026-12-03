@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/druidsoft.mysticsoftware.net/rough.htm", captured: "20030411201453", sha256: "c5fc882a46f163abd30dc551635754450a0228a49f08dc89f3c167f38932944a", wayback_url: "https://web.archive.org/web/20030411201453/http://druidsoft.mysticsoftware.net/rough.htm"}
 ---

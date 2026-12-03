@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 f_website: "Signature"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/memberlist.php__mode_viewprofile_u_548", captured: "20071209204243", sha256: "93935fae30d9538a211f44c71bcd5148313a338f6eab0019e453ce132559482d", wayback_url: "https://web.archive.org/web/20071209204243/http://forums.mysticsoftware.net/memberlist.php?mode=viewprofile&u=548"}
 ---
@@ -29,5 +29,6 @@ Viewing profile - dooms102
 **Sat Nov 03, 2007 4:29 pm**
 **none, i am not old enough...**
 **too many things to list...**
-Quote Dragonminded: "Please note that the microphone quality is something a few steps lower of microwaved ass, so don't expect production quality from this feature."
+Quote Dragonminded:
+"Please note that the microphone quality is something a few steps lower of microwaved ass, so don't expect production quality from this feature."
 ![Image](http://i127.photobucket.com/albums/p144/Xereno/LOL.gif)

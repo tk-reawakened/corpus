@@ -16,9 +16,8 @@ f_description: "The red prof.blob has gone slightly insane and has made plans to
 f_led_by: "Blob Dude"
 f_rating: "18 votes cast"
 f_status: "Full Game"
-f_toolkit_version: "2.x"
 f_website: "Impossible Productions"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__news_142", captured: "20060312090416", sha256: "0af341f823c7db5880006ee00cc4bd71b33db91e62918e6122a6a208f9d0cc5b", wayback_url: "https://web.archive.org/web/20060312090416/http://www.toolkitzone.com:80/games.php?news=142&PHPSESSID=9c75f4bd4c173937e11c3657eb4d3a44"}
 ---
@@ -29,8 +28,9 @@ February 2, 2006, 5:14 am
 Full Game
 The red prof.blob has gone slightly insane and has made plans to create a super blob. The orange prof. blob finds out about this and, as you are the closest person to him at the time, asks you to go and destroy the plans before they are put to use!
 **The Blobs: Annihilation**
-by Blob Dude **It comes soon! [I hope!]**
+**It comes soon! [I hope!]** by Blob Dude
 May 21 2004, 3:59 pm
-Hopefully soon when I'm not so busy with college I will get my head down and finish Annihilation! Before the summer holidays maybe!
+Hopefully soon when I'm not so busy with college I will get my head down and finish Annihilation!
+Before the summer holidays maybe!
 No comments.
 [![Army Barracks](games/phpThumb.php?src=../mygames/images/84/3029.jpg&w=175)](games.php?image=3029)

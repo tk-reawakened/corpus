@@ -12,12 +12,12 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-f_about: "end"
+f_about: "between"
 f_country: "helmet"
-f_size: "own"
+f_size: "named"
 f_title: "frightening"
 f_version: "cash"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/member/tk-game-boy/mindmap/index", captured: "20150429152909", sha256: "b7f713238d4c87f601fe71cd61e78639cff4ed63eef20e4e03efa02cfbbf09c0", wayback_url: "https://web.archive.org/web/20150429152909/http://rpgtoolkit.net/member/tk-game-boy/mindmap/"}
 ---
@@ -25,13 +25,11 @@ source_captures:
 # Trio of Destruction / Khin
 
 [![TK Game Boy](thumb/80/community/images/avatars/upload/304_1375551747.jpg)](member/tk-game-boy/)
-Immortal 2004 TK Game Boy
+TK Game Boy
+Immortal
 takes
-ill
-cuz
 when
 magnified
-but
 important
 probably
 scene
@@ -39,17 +37,13 @@ reason
 well
 lees
 picture
-out
 face
 states
-one
 complete
 twitter
 kinda
-two
 should
 screen
-end
 between
 lesbian
 times
@@ -59,7 +53,6 @@ tileset
 like
 heard
 trianglesquare
-man
 yeah
 next
 awful
@@ -69,12 +62,10 @@ good
 whoever
 stuff
 skull
-why
 anythings
 else
 redraw
 complex
-way
 seen
 process
 wish
@@ -84,7 +75,6 @@ looks
 most
 hurr
 ordered
-who
 what
 basic
 games
@@ -92,7 +82,6 @@ bring
 images
 object
 changes
-100
 site
 want
 thing
@@ -108,16 +97,13 @@ apartment
 ships
 bothered
 before
-gui
 copy
-say
 flexibility
 ansgram
 guess
 supposed
 love
 endings
-war
 bruce
 double
 great
@@ -151,16 +137,13 @@ pixelly
 countries
 couldnt
 think
-did
 concept
 long
 alot
 world
 total
 bringing
-new
 personality
-own
 named
 tkt2006
 social
@@ -174,7 +157,6 @@ makes
 place
 every
 bunch
-got
 around
 together
 through
@@ -204,7 +186,6 @@ action
 former
 nations
 characters
-gay
 items
 done
 expo
@@ -235,12 +216,10 @@ really
 game
 still
 tiles
-how
 nobody
 actually
 redman
 very
-ive
 gold
 tourney
 group
@@ -248,8 +227,6 @@ cares
 things
 they
 time
-hes
-job
 literally
 anyones
 each
@@ -258,6 +235,4 @@ fancy
 truly
 depending
 combat
-see
 figured
-ago

@@ -16,7 +16,7 @@ f_author_source: "Caliber Mengsk (aka Razor)"
 f_name: "Iso - City From Scratch Tut2"
 f_submitted_by: "Caliber Mengsk"
 f_website: "calibermengsk.toolkitzone.com"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/fileman.php__id_3_file_954", captured: "20060612062706", sha256: "efb75e1ff719a6b0defd2c877efdd937646785e08f230e1e7e32cd65ef93bb83", wayback_url: "https://web.archive.org/web/20060612062706/http://www.toolkitzone.com/fileman.php?id=3&file=954"}
 ---
@@ -24,4 +24,3 @@ source_captures:
 # Iso - City From Scratch Tut2
 
 Large and extensive tutorial covering the creation of a city in isometric mode. Includes images to help illustrate the process.
-**Browse Sections**

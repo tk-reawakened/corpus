@@ -16,9 +16,8 @@ f_description: "The evil Blue Blob has taken over Santa's mind and made him deli
 f_led_by: "Blob Dude"
 f_rating: "3 votes cast"
 f_status: "Full Game"
-f_toolkit_version: "2.x"
 f_website: "Impossible Productions"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_95", captured: "20051030213055", sha256: "745b157771ffcfbf03f00697ca19693f09e46ea7e5d03f29cfb6c3ec3cd71cd6", wayback_url: "https://web.archive.org/web/20051030213055/http://www.toolkitzone.com/games.php?image=95"}
 ---
@@ -29,14 +28,14 @@ May 24, 2005, 11:34 am
 Full Game
 The evil Blue Blob has taken over Santa's mind and made him deliver bombs in all the presents to try blow everyone up and ruin Christmas for the world!
 **TheBlobs:Christmas Catastrophe**
-> Christmas Catastrophe Picture4 [In-Game Gallery](games.php?mode=images&view=0&game=79)
 May 11 2004, 12:03 pm
 The first town you come across in Dimaryp.
 ![Christmas Catastrophe Picture4](/mygames/images/79/95.png)
 May 28 2005, 4:51 am
 whats that slime on the floor and the gray house looks like its been chopped in the half! What going on!?
 May 28 2005, 9:34 am
-It's grass poking through the snow. -_- And imagine what the house would look like from the side. It's just abit that sticks forward.
+It's grass poking through the snow. -_-
+And imagine what the house would look like from the side. It's just abit that sticks forward.
 August 11 2005, 2:50 pm
 Um.. Why is everything on fire?
 August 11 2005, 3:27 pm

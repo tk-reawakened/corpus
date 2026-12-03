@@ -16,7 +16,7 @@ f_interests: "puters"
 f_joined: "January 28, 2004"
 f_location: "(redacted: location)"
 f_username: "John@aljo"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/blog.php__mode_view_entry_1305", captured: "20060628200058", sha256: "f658b5f3c2bdc63f3ada234e9c3831f064b6f362741396fdece5f48364acdc0a", wayback_url: "https://web.archive.org/web/20060628200058/http://toolkitzone.com:80/blog.php?mode=view&entry=1305&PHPSESSID=44bc58a5568eb5ae2253d29aa35da30b"}
 ---
@@ -29,6 +29,3 @@ September 15 2004, 10:28 am
 Cranberry Juice.
 September 15 2004, 8:49 pm
 Sometimes you make no sense, Vampz -- and I'm not talking about the unnecessary change of your name!
-![](forums/images/avatars/854920603444e76d660439.png)
-Aug 24, 2005
-Aug 18, 2005

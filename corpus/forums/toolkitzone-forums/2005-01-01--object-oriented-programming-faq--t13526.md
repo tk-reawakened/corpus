@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=13526"
 written: "2005-01-01T23:11:00"
 last_post: "2005-10-19T07:16:00"
 date_confidence: "exact"
-captured: ["20051031004906"]
+captured: ["20051031004906", "20051108154418"]
 author: "Colin"
 repliers: ["William", "Dredogol"]
 authors: ["Colin", "William", "Dredogol"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "utf-8"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_253133_amp_3Bsid_7cde889a94523dc3911efb6795047320", captured: "20051031004906", sha256: "384a9451a465839cf7b7d383b54a1e2d627ba9e5c916dc14c1d9d73184fec550", wayback_url: "https://web.archive.org/web/20051031004906/http://www.toolkitzone.com/forums/viewtopic.php?p=253133&amp%3Bsid=7cde889a94523dc3911efb6795047320"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_13526_amp_3Bsid_7cde889a94523dc3911efb6795047320", captured: "20051108154418", sha256: "a7481b30758682121671877552dfa0972d7b6d6ab40fb7270f60d9a7332cd33e", wayback_url: "https://web.archive.org/web/20051108154418/http://www.toolkitzone.com/forums/viewtopic.php?t=13526&amp%3Bsid=7cde889a94523dc3911efb6795047320"}
 links:
   - {url: "http://toolkitzone.com/library.php?mode=read&doc=127", status: "captured", local: "wayback/toolkitzone.com/library.php__mode_read_doc_127"}
   - {url: "http://toolkitzone.com/library.php?mode=read&doc=62", status: "captured", local: "wayback/toolkitzone.com/library.php__mode_read_doc_62"}

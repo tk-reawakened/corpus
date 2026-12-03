@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11296"
 written: "2004-11-12T23:30:00"
 last_post: "2004-11-29T21:40:00"
 date_confidence: "exact"
-captured: ["20050112162155"]
+captured: ["20050112162155", "20050122222938"]
 author: "Z"
 repliers: ["nova11", "nascarjake", "Mike"]
 authors: ["Z", "nova11", "nascarjake", "Mike"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_131715_amp_", captured: "20050112162155", sha256: "cbddc71dc0b019757c81d52f0c6c63d52357bcdeb5d237923cccfef40f11bdb8", wayback_url: "https://web.archive.org/web/20050112162155/http://www.toolkitzone.com/forums/viewtopic.php?p=131715&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11296_amp_", captured: "20050122222938", sha256: "a6bfa3b9d55e0b79be7ed823e4fd3f9ba731fadf3c1906362847f2a1056e98a0", wayback_url: "https://web.archive.org/web/20050122222938/http://www.toolkitzone.com/forums/viewtopic.php?t=11296&amp="}
 links:
   - {url: "http://www.zstudios.mysticsoftware.net", status: "captured", local: "wayback/mysticsoftware.net/www.zstudios.mysticsoftware.net/index-9c6c83"}
 ---

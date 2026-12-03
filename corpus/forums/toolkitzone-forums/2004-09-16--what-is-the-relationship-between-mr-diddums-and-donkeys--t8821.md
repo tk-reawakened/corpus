@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=8821"
 written: "2004-09-16T02:04:00"
 last_post: "2004-09-17T01:52:00"
 date_confidence: "exact"
-captured: ["20041228174831"]
+captured: ["20041228174831", "20050108024802"]
 author: "R043482"
 repliers: ["joao_foscarini", "seveneternal", "mr picso", "the_slasher07", "zyrshnikashnu"]
 authors: ["R043482", "joao_foscarini", "seveneternal", "mr picso", "the_slasher07", "zyrshnikashnu"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_95472_amp_", captured: "20041228174831", sha256: "cf1cd7037f19b0576b18de6adb95aea6aecec0e3399ccd36f693c5f85d7120b4", wayback_url: "https://web.archive.org/web/20041228174831/http://www.toolkitzone.com/forums/viewtopic.php?p=95472&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_8821_amp_", captured: "20050108024802", sha256: "bc8af6f0fed9175be803a7897aea2efc31fbb81daf6925b1641c7aa2dab90e77", wayback_url: "https://web.archive.org/web/20050108024802/http://www.toolkitzone.com/forums/viewtopic.php?t=8821&amp="}
 links:
   - {url: "http://www.cywh.com/ot/forum/", status: "external", local: null}
   - {url: "http://www.cywh.com/ot/forum/index.php", status: "external", local: null}

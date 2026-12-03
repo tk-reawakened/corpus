@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11972"
 written: "2004-12-01T01:46:00"
 last_post: "2004-12-05T12:36:00"
 date_confidence: "exact"
-captured: ["20050115140506"]
+captured: ["20050115140506", "20050124025634"]
 author: "pixelated"
 repliers: ["Buzzkill2000", "Koh Wei Zane", "jo_potato", "sivart", "Chamgorie Chanbear", "Bad Kids"]
 authors: ["pixelated", "Buzzkill2000", "Koh Wei Zane", "jo_potato", "sivart", "Chamgorie Chanbear", "Bad Kids"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_135035_amp_", captured: "20050115140506", sha256: "692d9e5a7c50a5e726deff7001715060060db2d8a0bc62b19ae4fe4d16a127b3", wayback_url: "https://web.archive.org/web/20050115140506/http://www.toolkitzone.com/forums/viewtopic.php?p=135035&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11972_amp_", captured: "20050124025634", sha256: "5eb907c5090b971333ff1867b16250b8028734d8891e23cd4ee0ac632d7c6209", wayback_url: "https://web.archive.org/web/20050124025634/http://www.toolkitzone.com/forums/viewtopic.php?t=11972&amp="}
 links:
   - {url: "http://toolkitzone.com/games.php?view=image&mode=view&game=466&image=1578", status: "never-captured", local: null}
   - {url: "http://toolkitzone.com/games.php?view=image&mode=view&game=466&image=1644", status: "never-captured", local: null}

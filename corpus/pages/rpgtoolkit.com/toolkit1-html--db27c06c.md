@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.com/toolkit1.html", captured: "20000902195807", sha256: "d7bcdd224d76acfb95f75b970c3ba9e0a61eb958169e54ab35625eedfea0be0f", wayback_url: "https://web.archive.org/web/20000902195807/http://rpgtoolkit.com/toolkit1.html"}
 ---
@@ -23,15 +23,15 @@ source_captures:
 Home of the RPG Toolkit Development System for the Creation and Play of your own RPG Games
 ![](images/rpgtool.jpg)
 ***RPG Toolkit Development System, 1.4***
-This is where it all started. The beginning of the RPG Toolkit. It's simple, yet powerful. It runs on pretty well anything. For a long time, this was RPG Toolkit Development System (now replaced with version 2). You will be impressed by the raw power this engine conceals. If you are looking for more power, better graphics and an easier interface, check out . **the** [version 2](toolkit2.html)
+This is where it all started. The beginning of the RPG Toolkit. It's simple, yet powerful. It runs on pretty well anything. For a long time, this was **the** RPG Toolkit Development System (now replaced with version 2). You will be impressed by the raw power this engine conceals. If you are looking for more power, better graphics and an easier interface, check out [version 2](toolkit2.html).
 ![](images/featspecs.jpg)
-- System requirements: IBM Compatible computer running MS-DOS 3 or better. Windows 3 reccomended. *Any*
+- System requirements: *Any* IBM Compatible computer running MS-DOS 3 or better. Windows 3 reccomended.
 - Files can be read by Version 2
 - Simple to use, DOS-based interface.
 - Complete flexibility in game design with RPGCode.
 - Internal fighting engine.
 - Many enemies (250) and players (30) allowed in your game.
-- game worlds. The size of your game is only limited by your available harddrive space. **Huge**
+- **Huge** game worlds. The size of your game is only limited by your available harddrive space.
 - Plays wav and midi files.
 - Many many more features.
 ***Screenshots***

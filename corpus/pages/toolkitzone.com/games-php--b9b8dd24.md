@@ -16,8 +16,7 @@ f_description: "As the King of Kartzen hunts for the Crystals of Existence, You,
 f_led_by: "Tooks"
 f_rating: "0 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_6489", captured: "20060622040433", sha256: "13f4acb98742a9a6eae52c2328ddc38fa51b82e448713c876804eccb8fcc7e5b", wayback_url: "https://web.archive.org/web/20060622040433/http://toolkitzone.com/games.php?image=6489"}
 ---

@@ -16,7 +16,7 @@ f_author_source: "Special_Relativity"
 f_name: "Carls Battle System Demo"
 f_submitted_by: "Special_Relativity"
 f_version: "DemoVer1"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/fileman.php__id_3_file_1051", captured: "20060212145652", sha256: "d7b6757cea2f4d8d76e15471679cb5013406d66cfd17b3482f2ec518ac0d0916", wayback_url: "https://web.archive.org/web/20060212145652/http://www.toolkitzone.com:80/fileman.php?id=3&file=1051&PHPSESSID=56960325ea1b48eb3bf121ef4207b37f"}
   - {path: "wayback/toolkitzone.com/fileman.php__id_7_file_1051", captured: "20060222225714", sha256: "59359ffbfd71b4a14982e09558e0be19707d9dc6a8d6dce57f027ca3ffa858ee", wayback_url: "https://web.archive.org/web/20060222225714/http://www.toolkitzone.com:80/fileman.php?id=7&file=1051&PHPSESSID=83c58fc51bb6861f454153cef6d5d2c8"}
@@ -39,4 +39,3 @@ Huh where is the battle ppl i dont dont understand this one its kind of dull
 DDL, I'm doing the same. I daresay it's useful, even if it..well...sucks.
 20 February, 2006
 wtf is that???????
-**Browse Sections**

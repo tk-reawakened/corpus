@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12452"
 written: "2004-12-11T15:35:00"
 last_post: "2004-12-18T03:06:00"
 date_confidence: "exact"
-captured: ["20050117155034"]
+captured: ["20050117155034", "20050128064912"]
 author: "lionheart"
 repliers: ["jcb020790", "Richard Cypher", "Kurt Cobain"]
 authors: ["lionheart", "jcb020790", "Richard Cypher", "Kurt Cobain"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_138082_amp_", captured: "20050117155034", sha256: "39e98d64a884c3a6c980fe4ea4dafbb756b2145611bea17651c2954742ae48e9", wayback_url: "https://web.archive.org/web/20050117155034/http://www.toolkitzone.com/forums/viewtopic.php?p=138082&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12452_amp_", captured: "20050128064912", sha256: "2f530b0898dbf9453c487dacb80eb2453a89cb6d9e922c75f405373ad178b523", wayback_url: "https://web.archive.org/web/20050128064912/http://www.toolkitzone.com:80/forums/viewtopic.php?t=12452&amp"}
 links: []
 ---
 

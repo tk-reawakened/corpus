@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/reviews/warriorlegends_seafroggys.htm", captured: "20021108202225", sha256: "e1aae6b8b28c0e93dce08847bcc55d93ba72a7ea220306acd480a60546df3c6e", wayback_url: "https://web.archive.org/web/20021108202225/http://www.mysticsoftware.net/reviews/warriorlegends_seafroggys.htm"}
 ---
@@ -32,6 +32,7 @@ source_captures:
 ![](../images/top-ne.gif)
 ![](../images/top-w.gif)
 Plug-ins
+- Savage
 ![](../images/top-e.gif)
 ![](../images/top-sw.gif)
 ![](../images/top-s.gif)
@@ -41,7 +42,8 @@ Plug-ins
 ![](../images/top-ne.gif)
 ![](../images/top-w.gif)
 **Warrior Legends (demo 2)**
-Reviewer: Seafroggys Game Author: EB Productions
+Reviewer: Seafroggys
+Game Author: EB Productions
 **Opening**
 I have never played the original Warrior Legends demo, so I have nothing to compare this interactive application with, but from what I have seen, this game has the potential to be one of the greatest Toolkit games ever made! Right now, it is excellent, opposing other 'classics' such as Never-Ending Scroll and Godiva: Alpha. Read on to see if this game is worth the 26 meg download.
 **Graphics: 3/5**
@@ -56,7 +58,8 @@ Not a lot to judge, as are most demos. It seems kinda too cliché-ish, some guy 
 There is quite a bit to do in this game. Several side quests I have not attempted, a few towns that have really no point (but are great for exploring), decent combat with the internal battle system, and lots of special moves and characters. My main guy only lost one hitpoint everytime he was attacked, and the bosses seemed a bit easy, but other then that, the battles were well balanced, especially for being so early in the game. I have not even tried out talismans, skills, and all that other goodie stuff that is included in the game, for I lacked the funds.
 **Debugging: 4/5**
 Warrior Legends was relatively bug free. The only bugs I encountered were numerous typos in characters' speech, as well as some engine bugs with the battle system.
-Good **In a Nutshell: 78%**
+**In a Nutshell: 78%**
+Good
 This Review is written by Seafroggys, dated June 10, 2002
 ![](../images/top-e.gif)
 ![](../images/top-sw.gif)

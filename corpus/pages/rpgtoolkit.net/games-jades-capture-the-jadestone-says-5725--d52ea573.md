@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/games/jades-capture-the-jadestone/says/5725/index", captured: "20150920231139", sha256: "065eb4123638b0f6db9d6be1bed09f49cd8d8a6307aa1b3f48a440af0ecf3d78", wayback_url: "https://web.archive.org/web/20150920231139/http://rpgtoolkit.net/games/jades-capture-the-jadestone/says/5725/"}
 ---

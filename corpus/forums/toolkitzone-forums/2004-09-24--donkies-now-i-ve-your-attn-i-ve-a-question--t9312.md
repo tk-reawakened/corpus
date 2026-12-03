@@ -3,7 +3,7 @@ kind: forum-thread
 id: "toolkitzone-forums/9312"
 site: "toolkitzone.com"
 board: "toolkitzone.com forums (phpBB2)"
-forum: "Cubic"
+forum: "OT Republic embassy"
 skin: "phpbb2"
 thread_id: "9312"
 title: "DONKIES!!! Now I've your ATTN I've a question"
@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=9312"
 written: "2004-09-24T21:15:00"
 last_post: "2004-09-25T05:58:00"
 date_confidence: "exact"
-captured: ["20041226085601"]
+captured: ["20041226085601", "20050108024747"]
 author: "Guest"
 repliers: ["edenane", "Asimir", "threefjefff", "Mr. Diddums", "Dark Paladin", "R043482"]
 authors: ["Guest", "edenane", "Asimir", "threefjefff", "Mr. Diddums", "Dark Paladin", "R043482"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_100122_amp_", captured: "20041226085601", sha256: "d108937c69035e53d27d6457b4ffb6cd947cc71d481ba9efb72e5c900fe0c7da", wayback_url: "https://web.archive.org/web/20041226085601/http://www.toolkitzone.com/forums/viewtopic.php?p=100122&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_9312_amp_", captured: "20050108024747", sha256: "85448493f175ad50f955aca70cd46afb040e4a4efeb4a120fbd4e79f0ae83673", wayback_url: "https://web.archive.org/web/20050108024747/http://www.toolkitzone.com/forums/viewtopic.php?t=9312&amp="}
 links:
   - {url: "http://img.photobucket.com/albums/v491/Diddums/donkey.png", status: "external", local: null}
   - {url: "http://www.toolkitzone.com/forums/images/avatars/28727278841543ef17c83c.gif", status: "never-captured", local: null}

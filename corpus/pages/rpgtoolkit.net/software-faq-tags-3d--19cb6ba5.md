@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/software/faq/tags/3d/index", captured: "20111009160948", sha256: "e2a359a4438ec695d45ce89012d69b30c675982078d7ce0b1efcaad3413f6f4a", wayback_url: "https://web.archive.org/web/20111009160948/http://rpgtoolkit.net/software/faq/tags/3d/"}
 ---

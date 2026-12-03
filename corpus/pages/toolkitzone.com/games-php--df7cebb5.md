@@ -12,9 +12,9 @@ author: "Exorcism by Neol"
 repliers: []
 authors: ["Exorcism by Neol"]
 comments_present: 0
-f_status: "All Design Development Demo Full Game Completed"
+f_status: "AllDesignDevelopmentDemoFull GameCompleted"
 f_username: "Exorcism by Neol"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__user_50", captured: "20051031040916", sha256: "f4c965a235a8818b488227b47f55f6c297f600d8a216f18f1615d0abac91e253", wayback_url: "https://web.archive.org/web/20051031040916/http://www.toolkitzone.com/games.php?user=50"}
 ---
@@ -23,28 +23,28 @@ source_captures:
 
 **GAME**
 [![Save system.](games/phpThumb.php?src=../mygames/images/313/4218.PNG&w=176&bw=2&bg=000000)](games.php?game=313)
-eternal sphere project... [eternal sphere project](games.php?game=313)
+eternal sphere project... **[ [more](games.php?game=313)]**
 **IMAGE**
 [![Heraldry: Freija](games/phpThumb.php?src=../mygames/images/69/2276.jpg&w=176&bw=2&bg=000000)](games.php?image=2276)
-Promotional Poster of Kyra Sendo... [Kyra Sendo](games.php?image=2276)
 Heraldry: Freija
+Promotional Poster of Kyra Sendo... **[ [more](games.php?image=2276)]**
 **FILE**
 [![Menu - Shop](games/phpThumb.php?src=../mygames/images/706/1704.png&w=176&bw=2&bg=000000)](games.php?file=78)
-Here is the demo of Mortalis. It includes about an hour of gameplay, the custom battle system (made in flash) and menu system, original graphics, ripped music, and flash cinema. All that good stuff.... [Mortalis Demo](games.php?file=78)
 Mortalis
+Here is the demo of Mortalis. It includes about an hour of gameplay, the custom battle system (made in flash) and menu system, original graphics, ripped music, and flash cinema. All that good stuff.... **[ [more](games.php?file=78)]**
 **SEARCH > USERNAME**
 **filters**
-All Design Development Demo Full Game Completed
-All 1.x 2.x 3.x
+AllDesignDevelopmentDemoFull GameCompleted
+All1.x2.x3.x
 last update
-All This Week Last Week This Month Last Month
+AllThis WeekLast WeekThis MonthLast Month
 min. rating
-All 4.5 4 3.5 3 2.5 2 1.5
+All4.543.532.521.5
 **extras**
 sort by
-Last Update Rating Name
+Last UpdateRatingName
 results per page
-5 10 15 20
+5101520
 August 20, 2005, 3:19 am
 status: design - toolkit: 3.x - images: 2 - pages: 0 - news: 0 - files: 0
 Description coming soon.

@@ -17,8 +17,7 @@ f_led_by: "imoan"
 f_other_members: "KYDATA"
 f_rating: "0 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__game_1537", captured: "20060321140846", sha256: "373a31eea226759eb8e99257d5a194891747411f95da1a11a1346a41f68bc8ea", wayback_url: "https://web.archive.org/web/20060321140846/http://www.toolkitzone.com:80/games.php?game=1537&PHPSESSID=b425d785ec2d7108d407c1d97d428595"}
 ---

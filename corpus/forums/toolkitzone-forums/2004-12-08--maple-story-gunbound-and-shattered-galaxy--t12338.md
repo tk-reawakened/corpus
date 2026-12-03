@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12338"
 written: "2004-12-08T22:58:00"
 last_post: "2004-12-09T12:39:00"
 date_confidence: "exact"
-captured: ["20050116235308"]
+captured: ["20050116235308", "20050125194902"]
 author: "Ross L."
 repliers: ["Rabbi May Cry", "Gnarf", "Akura_TheDragonBlader", "Moonews", "seveneternal", "Randy"]
 authors: ["Ross L.", "Rabbi May Cry", "Gnarf", "Akura_TheDragonBlader", "Moonews", "seveneternal", "Randy"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_136958_amp_", captured: "20050116235308", sha256: "3f15bcf660a5427fcbe8ab12354907a87c945fab0e18da30b44b7db4a3d72d1c", wayback_url: "https://web.archive.org/web/20050116235308/http://www.toolkitzone.com/forums/viewtopic.php?p=136958&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12338_amp_", captured: "20050125194902", sha256: "c0caee262e56329dc0e0df39604487c39d55f20021ea126fc3cf626dbe109e9c", wayback_url: "https://web.archive.org/web/20050125194902/http://www.toolkitzone.com/forums/viewtopic.php?t=12338&amp="}
 links:
   - {url: "http://gunbound.net", status: "external", local: null}
   - {url: "http://www.mapleglobal.com", status: "external", local: null}

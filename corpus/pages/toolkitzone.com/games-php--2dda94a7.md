@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__awards__page_2", captured: "20100101172853", sha256: "b221a657e5d63db78abc7543de5aee6a62431b27679e9785a38228e9a2c33c6b", wayback_url: "https://web.archive.org/web/20100101172853/http://toolkitzone.com/games.php?awards&page=2"}
 ---
@@ -47,8 +47,9 @@ Winner
 December 24th, 2006
 Keyword(s)
 All Games |- Profiles |- In-Depth |- News |- Images |- Files Have Your Say Media Jobs |- Adverts |- Resumes
-View all awards.![TBD](templates/default/images/icons/more.gif) **[Browse](games.php?awards)**
-Games that won awards. **[Rankings](games.php?mode=awards)**
+![TBD](templates/default/images/icons/more.gif) **[Browse](games.php?awards)**
+View all awards.
+Games that won awards.
 Settings
 Awards per Page
 5 10 15 20 25

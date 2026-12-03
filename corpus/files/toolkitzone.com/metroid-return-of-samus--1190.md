@@ -15,7 +15,7 @@ comments_present: 0
 f_author_source: "Ripped by Ryukenshen"
 f_name: "Metroid - Return of Samus"
 f_submitted_by: "Ryukenshen"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/fileman.php__id_5_file_1190", captured: "20051212214508", sha256: "805a02f69a5e2fdcb3ccea18072472136a3ec28b4ea7dcc0350ae40ade762446", wayback_url: "https://web.archive.org/web/20051212214508/http://www.toolkitzone.com:80/fileman.php?id=5&file=1190&PHPSESSID=76e8c6897647fa274a69a21d86f6e238"}
   - {path: "wayback/toolkitzone.com/fileman.php__id_7_file_1190", captured: "20051212214636", sha256: "ab4607abcc09a54f22d08edd048f2b8a497a245d858229488dd22d016d3b59ec", wayback_url: "https://web.archive.org/web/20051212214636/http://www.toolkitzone.com:80/fileman.php?id=7&file=1190&PHPSESSID=76e8c6897647fa274a69a21d86f6e238"}
@@ -25,4 +25,3 @@ source_captures:
 # Metroid - Return of Samus
 
 A big improvement on the other pack of 4 which we had, now a lovely 10 midis from Metroid 2. As Dan said when reviewing the last pack - they sound a little like early FF style. great stuff.
-**Browse Sections**

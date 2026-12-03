@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/zerosoft.mysticsoftware.net/Chapter_1.htm", captured: "20040811053128", sha256: "6669362f2ddbfc674476ab59abc80e2f26f50ad4672b34a35c3a7492547069dc", wayback_url: "https://web.archive.org/web/20040811053128/http://zerosoft.mysticsoftware.net/Chapter_1.htm"}
 ---
@@ -23,7 +23,7 @@ source_captures:
 A boy turns around, one of his friends calls out, "Hey stop day dreamin' JD!"
 JD sighs, "Yeh yeh...hold on will ya? I thought I herd somethin' geez" JD shrugs, "Must be hearin' things...", he returns to playing baseball with his friends.
 "...The vocies of a distant star."
-JD does a double take and he drops his baseball bat. One of his friends threw a hard pitch and pegged him right in the back of the head. JD starts rubbing the back of his head and start calling out, "Hey...that hurt you little..." JD starts toward his friend. ----------------------------------------------------------------------------------------------------
+JD does a double take and he drops his baseball bat. One of his friends threw a hard pitch and pegged him right in the back of the head. JD starts rubbing the back of his head and start calling out, "Hey...that hurt you little..." JD starts toward his friend.
 "You are the one..."
 JD turns back around, "What the hell is goin' on here..." he mumbles. He starts backing away, and before he knew it he ran into someone. He was about 5'8, 240 lbs, white T-shirt and jeans, with finger less gloves. JD was only around 4'9 and 110 lbs, he wasn't wearing a shirt because it was so hot outside. He wore simple blue jeaned shorts, he also has a neckalce made of crystalis and a bracelet on his left hand.
 "You wanna start somethin' you little bitch!?" he big burly guy yells. JD taps his necklace and conentrates his KI energy, it then turns into a crystalis sword, about 40 inches in lenght and curved, with spikes pertruding from the hand guard. He holds it forward at the burly guy, then his bracelet forms and turns into a crystalis gauntlet, with the ability to change shape. The burly guy starts backing away, "Hold on man, I didn't want a fight...geez dude..."
@@ -54,3 +54,4 @@ JD reformed his weapon back to a crystal.
 "Oh shut the fuck up..."
 Yojimbo started to laugh. "Haha...whatever, lets get out of here."
 JD and Yojimbo walked away from the bloody stage that was set, leaving the corpses of hundreds of death Toushi. JD start talking to himself, "Much more of this and I may kill myself, oh well...thats fucking life..."
+----------------------------------------------------------------------------------------------------

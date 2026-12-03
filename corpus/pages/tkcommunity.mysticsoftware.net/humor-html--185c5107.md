@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/tkcommunity.mysticsoftware.net/humor.html", captured: "20020619002658", sha256: "e6f042969caedc2fef926987e25cafa45284f60488129927ff0be4fe589d3687", wayback_url: "https://web.archive.org/web/20020619002658/http://tkcommunity.mysticsoftware.net/humor.html"}
 ---
@@ -20,7 +20,8 @@ source_captures:
 # Submitted by: Mike
 
 Signup
-Humor Here you can submit any jokes artwork poetry, etc...
+Humor
+Here you can submit any jokes artwork poetry, etc...
 *Submitted by: Mike*
 *Submitted by: Cyrus*
 *Submitted by: Gaden*
@@ -34,4 +35,3 @@ Humor Here you can submit any jokes artwork poetry, etc...
 *Submitted by: Matthew Lucas*
 ![](r043482.jpg)
 *Sbmitted by: Matthew Lucas*
-Matt72186

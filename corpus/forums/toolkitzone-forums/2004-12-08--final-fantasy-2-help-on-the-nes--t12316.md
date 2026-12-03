@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12316"
 written: "2004-12-08T10:10:00"
 last_post: "2004-12-15T03:00:00"
 date_confidence: "exact"
-captured: ["20050119211828"]
+captured: ["20050119211828", "20050125194837"]
 author: "Flicky"
 repliers: ["rpgmaster24", "Slasher", "kahless", "Brad", "Rabbi May Cry"]
 authors: ["Flicky", "rpgmaster24", "Slasher", "kahless", "Brad", "Rabbi May Cry"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_139929_amp_", captured: "20050119211828", sha256: "f8e242a29b536307e2177bcee059fd347fbf77917b04b5e554f7338a1cbcf029", wayback_url: "https://web.archive.org/web/20050119211828/http://www.toolkitzone.com/forums/viewtopic.php?p=139929&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12316_amp_", captured: "20050125194837", sha256: "6469c99161e1772ac9d7ac3e105def57778df7ba88949fab03db13432d8d8b93", wayback_url: "https://web.archive.org/web/20050125194837/http://www.toolkitzone.com/forums/viewtopic.php?t=12316&amp="}
 links: []
 ---
 

@@ -14,11 +14,10 @@ authors: ["Pickleboy11"]
 comments_present: 0
 f_description: "A game where characters come together into one world and are forced to do an evil bidding."
 f_led_by: "Pickleboy11"
-f_other_members: ", , , , , , , Greg drcrazy4 Gem_S TK Game Boy Walker-san PickleboyII Seafroggys tc"
+f_other_members: "Greg, drcrazy4, Gem_S, TK Game Boy, Walker-san, PickleboyII, Seafroggys, tc"
 f_rating: "0 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_5609", captured: "20060325050247", sha256: "f6ca4b0cf9e2f014e05cf0a7fcd16b1a6f985788c73fd82767175a86348a53fa", wayback_url: "https://web.archive.org/web/20060325050247/http://www.toolkitzone.com/games.php?image=5609"}
 ---

@@ -14,7 +14,7 @@ authors: []
 comments_present: 0
 path: "Library > Toolkit Zone"
 f_about: "The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects."
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/library.php__mode_browse_sec_5_page_5", captured: "20060222195231", sha256: "d5f985e4e1d5ff629bb318fdb136d8ba6841c32a1250061c1b43b0b121949d26", wayback_url: "https://web.archive.org/web/20060222195231/http://toolkitzone.com:80/library.php?mode=browse&sec=5&page=5&PHPSESSID=9f8ee8dc0bfefed6b4b1a364ff9c110d"}
 ---
@@ -25,11 +25,11 @@ source_captures:
 **Featured Sub-Categories**
 42 documents
 Official news for the site, archive since version 5.5 (September 1st, 2004).
-(42) **Documents**
+**Documents** (42)
 results per page
-5 10 20 30 40 50
+51020304050
 sort by
-author date added title type
+authordate addedtitletype
 Library > Toolkit Zone > News
 December 1 2004, 10:04 am
 The two week long game showcase is here once more for its Winter edition. Check it out for the latest news, images and downloads from the top community projects.
@@ -48,8 +48,8 @@ Frontpage ideas and initiatives back to the fore.
 The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects.
 **Single Keyword**
 **Search In**
-keywords author
+keywordsauthor
 **Results per Page**
-5 10 20 30 40 50
+51020304050
 **Sort By**
-author date added title type
+authordate addedtitletype

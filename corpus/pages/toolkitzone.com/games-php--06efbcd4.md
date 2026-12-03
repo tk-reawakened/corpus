@@ -17,9 +17,8 @@ f_led_by: "forensixman"
 f_other_members: "DrakeLord"
 f_rating: "2 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
 f_website: "Supernova Development"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_6688", captured: "20060706235910", sha256: "94f027a1d2b710fbf6aaed1fb3b4b60b082a8e500cf6a27b861f750d1aba99f3", wayback_url: "https://web.archive.org/web/20060706235910/http://www.toolkitzone.com/games.php?image=6688"}
 ---
@@ -30,7 +29,6 @@ June 22, 2006, 2:46 pm
 Development
 This is going to be a very original 3D RPG that encircles the dark and mysterious past of a seal and a prophecy created by an ancient wizard. A 13-year old named Zorrick must uncover the secrets left behind by this ancient figure to save his kingdom from their certain cataclysmic demise.
 **Dark Crisis: Rise of Souls**
-> Inside of House - UPDATE [In-Game Gallery](games.php?mode=images&view=0&game=1789)
 June 22 2006, 2:46 pm
 This is just an updated rendering with textures and a bed. It is still a WIP, for I am going to add a plant and a shelf, plus I have to render with shadows, but this is somewhat of a preview. BTW - this game is not dead. I am just slowly working on it as a side project. C&C!!
 No votes cast

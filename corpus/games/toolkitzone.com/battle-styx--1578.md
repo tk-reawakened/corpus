@@ -12,12 +12,12 @@ author: "doomedbluedragon"
 repliers: []
 authors: ["doomedbluedragon"]
 comments_present: 0
+f_about: "No information added."
 f_description: "You are dead. Now what? You're reincarnated into one of 16 different characters, live out your new life and try to become successful!"
 f_led_by: "doomedbluedragon"
 f_rating: "3 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__game_1578", captured: "20051212101039", sha256: "1a1b68a112baf8738e3adf4925bfa33fade579ae1f8ac77e2d60cb6d105aa205", wayback_url: "https://web.archive.org/web/20051212101039/http://www.toolkitzone.com:80/games.php?game=1578&PHPSESSID=0f0894e690d6eb001d6cf2898a84a8e0"}
   - {path: "wayback/toolkitzone.com/games.php__mode_images_game_1578", captured: "20060210091916", sha256: "d3a57c8e4cb509e1bef4b61cad5c0c8cd38ede17ec72514a0b683e18a92fd713", wayback_url: "https://web.archive.org/web/20060210091916/http://www.toolkitzone.com:80/games.php?mode=images&game=1578&PHPSESSID=6bf09da25968d3872b6451ade66e929b"}
@@ -37,13 +37,13 @@ source_captures:
 
 You are dead. Now what? You're reincarnated into one of 16 different characters, live out your new life and try to become successful!
 **Battle Styx**
-(2) **In-Game Gallery**
-thumbnails per page
-4 8 12 16 20 24
-thumbnail size
-small large
+**In-Game Gallery** (2)
 [![Limbo](games/phpThumb.php?src=../mygames/images/1578/4719.png&w=110)](games.php?image=4719)
 [![Block 1](games/phpThumb.php?src=../mygames/images/1578/4717.png&w=110)](games.php?image=4717)
 October 14, 2005
 October 14, 2005
 [![Limbo](games/phpThumb.php?src=../mygames/images/1578/4719.png&w=175)](games.php?image=4719)
+
+## Media
+
+Found a media item for this game? Then click [here](games.php?mode=media&view=report&game=1578) and tell us about it!

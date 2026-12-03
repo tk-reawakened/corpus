@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/after_10%2C000_years%2C_im_free"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "After 10,000 years, I'm free"
 original_url: "http://forums.mysticsoftware.net/art/after_10%2C000_years%2C_im_free"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/after_10%2C000_years%2C_im_free", captured: "20211205173811", sha256: "5243010ac19a4969e55e79a0895abc537fa20bcf32f276fb5ae451c4b415bcdc", wayback_url: "https://web.archive.org/web/20211205173811/http://forums.mysticsoftware.net/art/after_10%2C000_years%2C_im_free"}
 ---
 
-# - Menu ☰
+# After 10,000 years, I'm free
 
-After 10,000 years, I'm free
 [![](/i/standard/after_10,000_years,_im_free.png)](/art/after_10%2C000_years%2C_im_free?size=big)
-| [Big Version](/art/after_10%2C000_years%2C_im_free?size=big) [Download Hi-Res](/i/full/after_10,000_years,_im_free.png)
-After 10,000 years, I'm free
+[Big Version](/art/after_10%2C000_years%2C_im_free?size=big) | [Download Hi-Res](/i/full/after_10,000_years,_im_free.png)
 Drawn **April 9th, 2017**
 WE NEED STOCK FOOTAGE, NOW!
 [url=https://art.by.virmir.com/art/after_10,000_years,_im_free][img]https://art.by.virmir.com/i/thumb/after_10,000_years,_im_free.png[/img][/url]

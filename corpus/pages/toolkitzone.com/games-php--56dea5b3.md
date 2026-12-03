@@ -12,14 +12,13 @@ author: "Talyn"
 repliers: []
 authors: ["Talyn"]
 comments_present: 0
-f_description: "Everyone has a pair of wings inside them. Just waiting to be set free..."
+f_description: "Everyone has a pair of wings inside them."
 f_led_by: "Talyn"
 f_other_members: "Asimir"
 f_rating: "21 votes cast"
 f_status: "Demo"
-f_toolkit_version: "2.x"
 f_website: "Keiras Castle"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__gpage_469", captured: "20051231072307", sha256: "0d4ea3f642337256d795955b7530d42cc06079c03c51cc70f7617b759cd45587", wayback_url: "https://web.archive.org/web/20051231072307/http://www.toolkitzone.com:80/games.php?gpage=469&PHPSESSID=5982bf8aaff21eed900cc26c17272325"}
 ---
@@ -28,9 +27,10 @@ source_captures:
 
 November 17, 2005, 9:57 am
 Demo
-Everyone has a pair of wings inside them. Just waiting to be set free...
+Everyone has a pair of wings inside them.
+Just waiting to be set free...
 **Andromeda Sky - Angel Tears**
-by Talyn **The Battle System**
+**The Battle System** by Talyn
 February 20 2005, 6:03 pm
 The battle system started out life as a shoddy little number key pressing system with no cursor input at all. Oh how things have changed. The new system is fully cursor based with almost every area of the system Dynamic in some way. The features are as follows:
 - Fully graphical system

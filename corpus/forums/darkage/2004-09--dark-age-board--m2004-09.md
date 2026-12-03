@@ -20,8 +20,8 @@ pages_present: []
 pages_total: null
 posts_per_page: null
 complete: null
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/mysticsoftware.net/darkage.mysticsoftware.net/viewmessage.php__id_1147_comefrom_-8", captured: "20050325210802", sha256: "c5b86326631cf9d2e9b2f03026af6c389a6c46f0e2745e61abc16efe43c81a2e", wayback_url: "https://web.archive.org/web/20050325210802/http://darkage.mysticsoftware.net/viewmessage.php?id=1147&comefrom=-8"}
@@ -37,22 +37,35 @@ links: []
 
 **Very nice...**
 
-*(no text captured)*
+I'm lovin the new MP3 preview. Xorlak, you ever consider making commercial version of DA-EX with custom everything, and making a free version, the way  your curently doing it?
 
 ### Xorlak · 2004-09-03 11:20 · #M-1153
 
 **Hmmm...**
 
-*(no text captured)*
+That's not a bad idea.  I'll think about it after I get this version done.
 
 ### Xorlak · 2004-09-27 21:17 · #M-1204
 
 **Well...**
 
-Ah... Where'd Mortis's theme come from, then? -nt- -- The Eternal EoN Zelda I dungeon theme -nt -- KSNiloc Thanks. -- dreammakermaster
+They're all technically ripped, but I edited/remixed a lot of them.  The ones I edited a lot are:
+ApproachingEvil.mid
+DrkMnt.mid
+Mortis.mid
+Mortis2.mid
+And some I just made minor changes (i.e. swaped insturments around):
+doomcstl.mid
+ff1twn.mid
+ff1dead.mid
+ff1temp.mid
+ff2bsDarkAge.mid
+ff3decisive.mid
+lodbs2.mid
+I think that's it.  Also, I did make the sea sound effects MIDI myself (sea.mid) but I don't think that counts (heh...).
 
 ### The Eternal EoN · 2004-09-27 21:54 · #M-1227
 
 **Ah... Where'd Mortis's theme come from, then? -nt-**
 
-Zelda I dungeon theme -nt -- KSNiloc
+*(no text captured)*

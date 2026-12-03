@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/tag/pokemon"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Tag: pokemon"
 original_url: "http://forums.mysticsoftware.net/tag/pokemon"
 written: null
 date_confidence: "unknown"
@@ -12,15 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/tag/pokemon", captured: "20220518125935", sha256: "23646b85ccf34e141e9d44239eb0f983088a039315b0ea4db6f49b4ce0a0b627", wayback_url: "https://web.archive.org/web/20220518125935/http://forums.mysticsoftware.net/tag/pokemon"}
 ---
 
-# - Menu ☰
+# Tag: pokemon
 
-Tag: pokemon
-Page: 1 2 3 4 5 6
 [![](/i/thumb/goodra_brew.png)](/art/goodra_brew)
 [![](/i/thumb/alternate_mystery_dungeon_virmirs_3.png)](/art/alternate_mystery_dungeon_virmirs_3)
 [![](/i/thumb/alternate_mystery_dungeon_virmirs_2.png)](/art/alternate_mystery_dungeon_virmirs_2)
@@ -55,4 +53,3 @@ Page: 1 2 3 4 5 6
 [![](/i/thumb/anti-valentines_2020.png)](/art/anti-valentines_2020)
 [![](/i/thumb/chat_doodles_232020.png)](/art/chat_doodles_232020)
 [![](/i/thumb/primavirmireon.png)](/art/primavirmireon)
-Page: 1 2 3 4 5 6

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=23077"
 written: "2005-09-01T00:44:00"
 last_post: "2005-09-01T02:37:00"
 date_confidence: "exact"
-captured: ["20051031004721"]
+captured: ["20051031004721", "20051105122714"]
 author: "storywriter"
 repliers: ["AAV"]
 authors: ["storywriter", "AAV"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "utf-8"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_252705_amp_3Bsid_9d4e085ad8bac9cac2011b8a4ac71b2a", captured: "20051031004721", sha256: "9f67cd14047655b0be9d0cffc474875478f9d0f9e8e015a8ca7776a9bc985f34", wayback_url: "https://web.archive.org/web/20051031004721/http://www.toolkitzone.com/forums/viewtopic.php?p=252705&amp%3Bsid=9d4e085ad8bac9cac2011b8a4ac71b2a"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_23077_amp_3Bsid_9d4e085ad8bac9cac2011b8a4ac71b2a", captured: "20051105122714", sha256: "57b79629d5c5bf531f7b30f562f5e220aa78a82c94e6ce461b4f163c2e119b9f", wayback_url: "https://web.archive.org/web/20051105122714/http://www.toolkitzone.com/forums/viewtopic.php?t=23077&amp%3Bsid=9d4e085ad8bac9cac2011b8a4ac71b2a"}
 links: []
 ---
 

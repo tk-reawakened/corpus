@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/sniv-tail"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Sniv-tail"
 original_url: "http://forums.mysticsoftware.net/art/sniv-tail"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/sniv-tail", captured: "20210510190947", sha256: "6f9f88fc4c5baa54e9ee38f9261d9ce8426aba66d395ae4c896fa3dd8be61007", wayback_url: "https://web.archive.org/web/20210510190947/http://forums.mysticsoftware.net/art/sniv-tail"}
 ---
 
-# - Menu ☰
+# Sniv-tail
 
-Sniv-tail
 [![](/i/standard/sniv-tail.png)](/art/sniv-tail?size=big)
-| [Big Version](/art/sniv-tail?size=big) [Download Hi-Res](/i/full/sniv-tail.png)
-Sniv-tail
+[Big Version](/art/sniv-tail?size=big) | [Download Hi-Res](/i/full/sniv-tail.png)
 Drawn **May 3rd, 2021**
 Started playing Gates to Infinity recently.
 [url=https://art.by.virmir.com/art/sniv-tail][img]https://art.by.virmir.com/i/thumb/sniv-tail.png[/img][/url]

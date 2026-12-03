@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=2971"
 written: "2004-05-07T15:39:00"
 last_post: "2004-05-09T11:23:00"
 date_confidence: "exact"
-captured: ["20050119211620"]
+captured: ["20050119211620", "20050129185519"]
 author: "Xavier"
 repliers: ["Dan", "Euix", "neiltaco", "DEXTER", "Pezzer"]
 authors: ["Xavier", "Dan", "Euix", "neiltaco", "DEXTER", "Pezzer"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_30532_amp_", captured: "20050119211620", sha256: "63ea26d9fd64dc83db15d89b5a17d62bca3d2afcc3352412e6f53f54d6128726", wayback_url: "https://web.archive.org/web/20050119211620/http://www.toolkitzone.com/forums/viewtopic.php?p=30532&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_2971_amp_", captured: "20050129185519", sha256: "11c12ad119535788672fa3f23d4eba9ffdf289e73e63c7bd881d747b63914a13", wayback_url: "https://web.archive.org/web/20050129185519/http://www.toolkitzone.com/forums/viewtopic.php?t=2971&amp="}
 links:
   - {url: "http://www.toolkitzone.com/img/misc/browse.gif", status: "never-captured", local: null}
   - {url: "http://www.toolkitzone.com/img/misc/editor.gif", status: "never-captured", local: null}

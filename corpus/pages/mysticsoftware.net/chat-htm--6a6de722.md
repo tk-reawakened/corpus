@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/chat.htm", captured: "20021109014447", sha256: "26ae09e1456ce00c109c559ad6d3bdf6d873bff30f8128accabd2e60d89aecbd", wayback_url: "https://web.archive.org/web/20021109014447/http://www.mysticsoftware.net/chat.htm"}
 ---

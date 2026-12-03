@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/reviews/ff_mysterystone_hyren.htm", captured: "20020816120855", sha256: "8272da3a1b190cdfb2a60ab3de4ad8e817735abcb5727999f560fa2c62db3ecd", wayback_url: "https://web.archive.org/web/20020816120855/http://www.mysticsoftware.net/reviews/ff_mysterystone_hyren.htm"}
 ---
@@ -32,6 +32,7 @@ source_captures:
 ![](../images/top-ne.gif)
 ![](../images/top-w.gif)
 Plug-ins
+- Savage
 ![](../images/top-e.gif)
 ![](../images/top-sw.gif)
 ![](../images/top-s.gif)
@@ -41,11 +42,13 @@ Plug-ins
 ![](../images/top-ne.gif)
 ![](../images/top-w.gif)
 **Final Fantasy: the Mystery Stone**
-Reviewer: Hyren Game Author: Daniel Halloway
+Reviewer: Hyren
+Game Author: Daniel Halloway
 **Story 3/10**
 I'm sorry, but the only story I saw was a guy's mom making dinner.
 **Graphics 9/10**
-The bitmaps were pretty good and the tiles were awsome. I think they were original too. Boards were done well and they fit together.
+The bitmaps were pretty good and the tiles were awsome. I think they were original too.
+Boards were done well and they fit together.
 **Music 4/10**
 There were four songs. I swear, I heard one in Dustball. One was default in the RPG Toolkit. The battle music was from Final Fantasy IX. The intro was original, I think.
 **Enemies 6/10**

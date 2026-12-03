@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=6965"
 written: "2004-08-10T08:51:00"
 last_post: "2004-08-14T17:08:00"
 date_confidence: "exact"
-captured: ["20040824064646", "20040915043355"]
+captured: ["20040824064646", "20040831163504", "20040915043355"]
 author: "matt72186"
 repliers: ["Marc", "Browser", "seveneternal", "TK Game Boy", "xXPurgatoryXx", "Xavier"]
 authors: ["matt72186", "Marc", "Browser", "seveneternal", "TK Game Boy", "xXPurgatoryXx", "Xavier"]
@@ -20,12 +20,13 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_73035_amp_", captured: "20040824064646", sha256: "1c6e65e6eb2e2ab5d844a5c5e176258864e98a572d79d6dff46bb7a18ef10cc1", wayback_url: "https://web.archive.org/web/20040824064646/http://www.toolkitzone.com/forums/viewtopic.php?p=73035&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_75320_amp_", captured: "20040915043355", sha256: "fdc405a8112d34feb69dde08de0c78a872dc7ca6c2dc198ca7026be60f0c575c", wayback_url: "https://web.archive.org/web/20040915043355/http://www.toolkitzone.com/forums/viewtopic.php?p=75320&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_6965_amp_", captured: "20040831163504", sha256: "177eafb0f133c0a3ec7c18687b1c848e6495a0d30283b3ec5a6dfb08030f217b", wayback_url: "https://web.archive.org/web/20040831163504/http://www.toolkitzone.com/forums/viewtopic.php?t=6965&amp="}
 links:
   - {url: "http://img17.exs.cx/img17/3476/Drink7E.jpg", status: "external", local: null}
   - {url: "http://jupiter.walagata.com/w/tkgameboy/tkrant_soon.gif", status: "external", local: null}
@@ -179,7 +180,7 @@ _________________
 
 I agree. If you can understand what you wrote, then you don't need to read it. They have to know 2 + 2, before you teach them what 4 is.
 _________________
-It's a chance to strike back at the critical brotherhood and give each his comeuppance for evaluative sins of the past - Judith
+“It's a chance to strike back at the critical brotherhood and give each his comeuppance for evaluative sins of the past” - Judith
 
 ### Xavier · 2004-08-12 12:35 · #B73892
 
@@ -197,4 +198,4 @@ _________________
 
 Hey, cool, I want to see it when it's done.
 _________________
-It's a chance to strike back at the critical brotherhood and give each his comeuppance for evaluative sins of the past - Judith
+“It's a chance to strike back at the critical brotherhood and give each his comeuppance for evaluative sins of the past” - Judith

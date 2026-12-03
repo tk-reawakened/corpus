@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=23429"
 written: "2005-09-11T12:17:00"
 last_post: "2005-09-11T12:17:00"
 date_confidence: "exact"
-captured: ["20051108172306"]
+captured: ["20051101025304", "20051108172306"]
 author: "J35us"
 repliers: []
 authors: ["J35us"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "utf-8"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_256326_amp_3Bsid_2d4b9306af6d1b871ab294752492fbe1", captured: "20051108172306", sha256: "365a5905d2d578d3d601fae5f8e49b7ce747ba71f2d46c2711243e7aef63beaa", wayback_url: "https://web.archive.org/web/20051108172306/http://www.toolkitzone.com/forums/viewtopic.php?p=256326&amp%3Bsid=2d4b9306af6d1b871ab294752492fbe1"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_23429_amp_3Bhighlight__amp_3Bsid_2d4b9306af6d1b871ab294752492fbe1", captured: "20051101025304", sha256: "ba370b898aa4bab864d035659850ad7dd408521a47d4bff941c0ef575f8e14ba", wayback_url: "https://web.archive.org/web/20051101025304/http://www.toolkitzone.com/forums/viewtopic.php?t=23429&amp%3Bhighlight=&amp%3Bsid=2d4b9306af6d1b871ab294752492fbe1"}
 links: []
 ---
 

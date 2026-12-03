@@ -11,17 +11,17 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=10393"
 written: "2004-10-20T12:27:00"
 last_post: "2005-03-21T07:20:00"
 date_confidence: "exact"
-captured: ["20050119034231", "20050318105815", "20050319035015", "20050321161004", "20050321161633", "20050326002659", "20050329203201", "20050329203217", "20050331000012", "20050331013305"]
+captured: ["20050119034231", "20050121023641", "20050318105815", "20050319035015", "20050320051443", "20050321161004", "20050321161633", "20050326002659", "20050329203201", "20050329203217", "20050331000012", "20050331013305"]
 author: "Frei"
-repliers: ["khin", "Ross L.", "Devastation", "Sevat Syvalluis", "blackpanther6389", "ligayasu", "akura davis", "worgfell"]
-authors: ["Frei", "khin", "Ross L.", "Devastation", "Sevat Syvalluis", "blackpanther6389", "ligayasu", "akura davis", "worgfell"]
-posts_present: 21
+repliers: ["Ross L.", "machsprinter", "khin", "ligayasu", "eternal gladiator", "Sevat Syvalluis", "Devastation", "blackpanther6389", "akura davis", "worgfell"]
+authors: ["Frei", "Ross L.", "machsprinter", "khin", "ligayasu", "eternal gladiator", "Sevat Syvalluis", "Devastation", "blackpanther6389", "akura davis", "worgfell"]
+posts_present: 34
 pages_present: [1, 2, 3]
 pages_total: 3
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_113563", captured: "20050331013305", sha256: "adad28ceeb5f0f205dadbcba612c20004c4d8c36ef070e7c8932483a45d482a4", wayback_url: "https://web.archive.org/web/20050331013305/http://www.toolkitzone.com/forums/viewtopic.php?p=113563"}
@@ -34,14 +34,19 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_180285", captured: "20050319035015", sha256: "3a4b15cffbbf4ede49acd88ef62e6aa03db396d46c4364020c1e7100a87b1b28", wayback_url: "https://web.archive.org/web/20050319035015/http://www.toolkitzone.com/forums/viewtopic.php?p=180285"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_180285_amp_", captured: "20050318105815", sha256: "70692beffb7959bf24f7a820bd03527ea74579ad25549624b1bdc8843a58a499", wayback_url: "https://web.archive.org/web/20050318105815/http://www.toolkitzone.com/forums/viewtopic.php?p=180285&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_182616_amp_", captured: "20050331000012", sha256: "d1977b49114ea15a08920769c538690ac23d2e6c806ce16bacf844bedda435f8", wayback_url: "https://web.archive.org/web/20050331000012/http://www.toolkitzone.com/forums/viewtopic.php?p=182616&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_10393", captured: "20050320051443", sha256: "2c675038230721cc9d19cbeed1834f92f34b3f63e102df277b7c8822227ca314", wayback_url: "https://web.archive.org/web/20050320051443/http://www.toolkitzone.com/forums/viewtopic.php?t=10393"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_10393_amp_", captured: "20050121023641", sha256: "f1baa110bcb3120ff018070d560bd9a1e6eaac94cc947c23a95e7ff128a00e62", wayback_url: "https://web.archive.org/web/20050121023641/http://www.toolkitzone.com/forums/viewtopic.php?t=10393&amp="}
 links:
   - {url: "http://img.photobucket.com/albums/v444/ligayasu/flag.jpg", status: "external", local: null}
+  - {url: "http://img37.exs.cx/img37/1267/clansign.png", status: "external", local: null}
+  - {url: "http://img78.exs.cx/img78/1267/clansign.png", status: "external", local: null}
   - {url: "http://img92.exs.cx/img92/2936/mvclansign.png", status: "external", local: null}
   - {url: "http://jupiter.walagata.com/w/brent329/clansign.png", status: "external", local: null}
   - {url: "http://www.icestormcity.com/piarts/heraldry/GD/GD_bases.jpg", status: "external", local: null}
   - {url: "http://www.icestormcity.com/piarts/heraldry/GD/GDmap_legend.gif", status: "external", local: null}
   - {url: "http://www.icestormcity.com/piarts/heraldry/GD/GDmap_top_grid1.jpg", status: "external", local: null}
   - {url: "http://www.icestormcity.com/piarts/heraldry/GD/GDmap_view1.jpg", status: "external", local: null}
+  - {url: "http://www.toolkitzone.com/stuff/files/3204/Bleeding%20Garden.JPG", status: "never-captured", local: null}
 ---
 
 # CLANS TAKE YOUR POSITION!!!
@@ -71,6 +76,59 @@ CROISSANS can only place their base on MAGICK CONTINENT. When research is comple
 For 3dsmax users with version 5.1 or lower or any 3d modeller that can export *.3DS files, you can submit your own base design. Send the 3dsmax file (*.max) or *.3DS to (redacted: email), or give me a link.
 That is all...for now...
 
+### Ross L. · 2004-10-20 16:05 · #B113639
+
+Ok I am reserving 12 x 16 for my Sector Frei. Here is my flag: ![](http://img37.exs.cx/img37/1267/clansign.png) I wasn't sure what you meant by clan signs being white. >.< If you need me to change it, PM me. It might be easier for both of us if we chatted on AIM. Razz
+
+### machsprinter · 2004-10-20 18:39 · #B113707
+
+i'll have mine shortly...the school comps can't display the map (what type of file is it...gif?) also, i'm not liking that "white sign" thing...we should be able to make them with any colors.
+all right, im claiming land 8x12...in the really forested penisula in the sw
+
+### khin · 2004-10-20 22:26 · #B113889
+
+alright. i'll have Frei scratch the "white" sign idea. Just make sure that the colors you use is readable/comprehensive.
+The file is a JPG. I'm gonna ask Frei to put up a GIF instead for faster download.
+
+### Frei · 2004-10-20 23:46 · #B113981
+
+Ross: There's no 16 on the verticals, do you mean 16x12? You're human sector 6 anyways, so i'm guessing it's dry land. I got your flag, it's cool with me. Smile
+
+### Ross L. · 2004-10-21 00:02 · #B113995
+
+YAY!!!! Ok. Frei have you read my post on Reucians yet?
+
+### Frei · 2004-10-21 00:20 · #B114011
+
+No, where is it? Smile
+
+### ligayasu · 2004-10-21 02:22 · #B114138
+
+lol its very confusing.
+I'm not good at this
+
+### Ross L. · 2004-10-21 17:59 · #B114475
+
+Ok Frei I have officially switched to Reucian to even out the playing field. Wink Since I switched , I am going to have to move the base. 4 X 16 is mountains right? If yes, then I'll move there. Very Happy I am going to see if I can help althradcuol make a marker and find a place to set up shop. ^^
+
+### machsprinter · 2004-10-21 20:43 · #B114578
+
+Ze flag for ze clan uv ami...my flag for Bleeding Garden: ![](http://www.toolkitzone.com/stuff/files/3204/Bleeding%20Garden.JPG)
+
+### Ross L. · 2004-10-21 20:49 · #B114586
+
+Ok I redid my flag to my new race color: ![](http://img78.exs.cx/img78/1267/clansign.png) ^^
+*EDIT* Redid it. It looked like trash and so I decided to make a whole new one. ^^
+
+### eternal gladiator · 2004-10-21 20:52 · #B114593
+
+**machsprinter wrote:**
+
+> Ze flag for ze clan uv ami...my flag for Bleeding Garden: ![](http://www.toolkitzone.com/stuff/files/3204/Bleeding%20Garden.JPG)
+>
+
+umm good Confused
+
 ### khin · 2004-10-22 07:20 · #B115122
 
 Those who have established their territory may now begin "wandering". The map will soon be updated for skirmish battles(still programming them).
@@ -81,6 +139,14 @@ Your action should be logical to your location. Those in forested areas can eith
 That should give everyone additional income. This is an individual effort.
 For rules about movement, go to the site. the Rules have been updated.
 Questions, clarifications, and suggestions should be PMed to me only. I don't want to lengthen this thread. Let others see the map.
+
+### Sevat Syvalluis · 2004-10-22 12:49 · #B115169
+
+8 down 11 across (the spot under the N^ sign)
+
+### eternal gladiator · 2004-10-22 12:58 · #B115171
+
+*buzzzzz* WRONG that's dry land
 
 ### Ross L. · 2004-10-23 07:06 · #B115691
 

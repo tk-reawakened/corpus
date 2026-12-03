@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=23083"
 written: "2005-09-01T02:24:00"
 last_post: "2005-09-01T12:32:00"
 date_confidence: "exact"
-captured: ["20051031004748"]
+captured: ["20051031004748", "20051105130838"]
 author: "Tao-Kun"
 repliers: ["AAV", "venstor", "Ryukenshen"]
 authors: ["Tao-Kun", "AAV", "venstor", "Ryukenshen"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_252774_amp_3Bsid_7c95990c6f37ba05cb8f6df4fafb4745", captured: "20051031004748", sha256: "8f68c5fc3fd988f009332dc0f706e6f5b317d08b32451989527c14cc6a00c856", wayback_url: "https://web.archive.org/web/20051031004748/http://www.toolkitzone.com/forums/viewtopic.php?p=252774&amp%3Bsid=7c95990c6f37ba05cb8f6df4fafb4745"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_23083_amp_3Bsid_7c95990c6f37ba05cb8f6df4fafb4745", captured: "20051105130838", sha256: "8a2c2fea1e3e5139fa51b791ad484ece37cf5643471cd416d3d50d07d14e5aaf", wayback_url: "https://web.archive.org/web/20051105130838/http://www.toolkitzone.com/forums/viewtopic.php?t=23083&amp%3Bsid=7c95990c6f37ba05cb8f6df4fafb4745"}
 links:
   - {url: "http://www.toolkitzone.com/games.php?image=4194", status: "captured", local: "wayback/toolkitzone.com/games.php__image_4194"}
   - {url: "http://www.toolkitzone.com/games.php?image=4277", status: "captured", local: "wayback/toolkitzone.com/games.php__image_4277"}

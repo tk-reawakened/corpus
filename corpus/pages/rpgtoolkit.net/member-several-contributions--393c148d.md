@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/member/several/contributions/index", captured: "20130222053709", sha256: "8caa5995ae393d951d4105b88bff24e5219649524c5401404b6ae96a84fa7124", wayback_url: "https://web.archive.org/web/20130222053709/http://rpgtoolkit.net/member/several/contributions/"}
 ---
@@ -20,4 +20,5 @@ source_captures:
 # Eternal Sphere / EB
 
 [![Several](thumb/80/community/images/avatars/upload/15954_1297446033.PNG)](member/several/)
-Immortal 2007 Several
+Several
+Immortal

@@ -17,9 +17,8 @@ f_led_by: "Serge"
 f_other_members: "Devastation"
 f_rating: "44 votes cast"
 f_status: "Demo"
-f_toolkit_version: "3.x"
 f_website: "Starflare Productions"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_6804", captured: "20060714180043", sha256: "837ab716257705c766810090fb37574e5071db6e81b7d0989f68a87c6334752e", wayback_url: "https://web.archive.org/web/20060714180043/http://toolkitzone.com/games.php?image=6804"}
 ---

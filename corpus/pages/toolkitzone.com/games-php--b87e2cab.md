@@ -17,8 +17,7 @@ f_led_by: "The_Sleeping_Dragon"
 f_other_members: "Setu_Firestorm"
 f_rating: "8 votes cast"
 f_status: "Demo"
-f_toolkit_version: "2.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_2182", captured: "20051018050557", sha256: "c9b6e3943d5cef47cea6c2651e3ba4b8f417a0411ea870abb4c01eb8c98aad7d", wayback_url: "https://web.archive.org/web/20051018050557/http://www.toolkitzone.com/games.php?image=2182"}
 ---

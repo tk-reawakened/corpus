@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=8232"
 written: "2004-09-04T23:14:00"
 last_post: "2004-09-06T03:42:00"
 date_confidence: "exact"
-captured: ["20050120120008"]
+captured: ["20050120120008", "20050130235617"]
 author: "Guest"
 repliers: ["Xavier", "dark_dether"]
 authors: ["Guest", "Xavier", "dark_dether"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_88443_amp_", captured: "20050120120008", sha256: "54e494b00a34f87ea8211bb951d739277f9cefb12d3dd1fb6ac36b24baa29e67", wayback_url: "https://web.archive.org/web/20050120120008/http://www.toolkitzone.com/forums/viewtopic.php?p=88443&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_8232_amp_", captured: "20050130235617", sha256: "e324d983943dde7fec95a78df99ed11b7dd6852b0404bf2ed7e90b7bfef9ba0b", wayback_url: "https://web.archive.org/web/20050130235617/http://www.toolkitzone.com/forums/viewtopic.php?t=8232&amp="}
 links:
   - {url: "http://ftp.toolkitgames.com", status: "external", local: null}
 ---

@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/sierra_example_-_ink"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Sierra Example - Ink"
 original_url: "http://forums.mysticsoftware.net/art/sierra_example_-_ink"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/sierra_example_-_ink", captured: "20210922073807", sha256: "d95ff14e239766893c73a60adb277bb79fc906416e4ea2cd057253991f20e182", wayback_url: "https://web.archive.org/web/20210922073807/http://forums.mysticsoftware.net/art/sierra_example_-_ink"}
 ---
 
-# - Menu ☰
+# Sierra Example - Ink
 
-Sierra Example - Ink
 [![](/i/standard/sierra_example_-_ink.png)](/art/sierra_example_-_ink?size=big)
-| [Big Version](/art/sierra_example_-_ink?size=big) [Download Hi-Res](/i/full/sierra_example_-_ink.png)
-Sierra Example - Ink
+[Big Version](/art/sierra_example_-_ink?size=big) | [Download Hi-Res](/i/full/sierra_example_-_ink.png)
 Drawn **December 20th, 2015**
 [url=https://art.by.virmir.com/art/sierra_example_-_ink][img]https://art.by.virmir.com/i/thumb/sierra_example_-_ink.png[/img][/url]
 <a href="https://art.by.virmir.com/art/sierra_example_-_ink" target="_blank"><img src="https://art.by.virmir.com/i/thumb/sierra_example_-_ink.png" border="0" title="Sierra Example - Ink" /></a>

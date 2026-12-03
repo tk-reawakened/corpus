@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/the_large_legend_of_melbucon%2C_page_29"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "The Large Legend of Melbucon, page 29"
 original_url: "http://forums.mysticsoftware.net/art/the_large_legend_of_melbucon%2C_page_29"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/the_large_legend_of_melbucon%2C_page_29", captured: "20220123120845", sha256: "0adec3ade555a9616650c82d693156a724a523047304318e2b60dfae6c9a8ee9", wayback_url: "https://web.archive.org/web/20220123120845/http://forums.mysticsoftware.net/art/the_large_legend_of_melbucon%2C_page_29"}
 ---
 
-# - Menu ☰
+# The Large Legend of Melbucon, page 29
 
-The Large Legend of Melbucon, page 29
 [![](/i/standard/the_large_legend_of_melbucon,_page_29.png)](/art/the_large_legend_of_melbucon%2C_page_29?size=big)
-| [Big Version](/art/the_large_legend_of_melbucon%2C_page_29?size=big) [Download Hi-Res](/i/full/the_large_legend_of_melbucon,_page_29.png)
-The Large Legend of Melbucon, page 29
+[Big Version](/art/the_large_legend_of_melbucon%2C_page_29?size=big) | [Download Hi-Res](/i/full/the_large_legend_of_melbucon,_page_29.png)
 Drawn **August 4th, 2019**
 Be sure to impostor only people who wear loose fitting clothing.
 [url=https://art.by.virmir.com/art/the_large_legend_of_melbucon,_page_29][img]https://art.by.virmir.com/i/thumb/the_large_legend_of_melbucon,_page_29.png[/img][/url]

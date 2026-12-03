@@ -12,17 +12,18 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.com/dev_repo/docs/distribFAQ.htm", captured: "20010410012114", sha256: "a5dbac726ba0a7edf95b7799f2f5345bf68854920402514c99fe1ea864084b03", wayback_url: "https://web.archive.org/web/20010410012114/http://rpgtoolkit.com/dev_repo/docs/distribFAQ.htm"}
 ---
 
 # Updated August 7, 1999
 
-RPG Toolkit Development System, Version 2.07, (beta 7)**
+**
 Preparing A Game For Distribution
 *
 Covers:
+RPG Toolkit Development System, Version 2.07, (beta 7)
 You can use the Setup utility to automatically prepare a game for distribution. In order to use it properly, you must have the program pkzip25.exe, installed into your \Toolkit2\Zip\ directory. You can download pkzip from Awesome Software's website.
 Alternatively, you can manually prepare a game for distribution. To do so, follow these steps...
 ***
@@ -37,7 +38,7 @@ First of all, your game requires the Trans2.exe program in order to run. I sugge
 >
 > 256RGB.pal *The palette definition file. Required by all version 1 files.*
 >
-> Eula.txt *Legal info. You distribute this file, unaltered. **must***
+> Eula.txt *Legal info. You **must** distribute this file, unaltered.*
 >
 > System.prg *RPGCode system library.*
 >
@@ -65,7 +66,8 @@ If you don’t include these files, people who try to play your game will get al
 ***
 Step 2: Copying your game.
 OK, so that’s the basic Trans2 program and everything that it requires. Now it’s time to actually copy your game into your new directory...
-Copy the \Toolkit2\Main\ directory. This contains your main file. If you look at the \Toolkit2\Game\ directory, you’ll see that it has a number of subdirectories. Inside these subdirectories is where your game is actually stored. Just copy \Toolkit2\Game\gamename\ (where gamename is the name of your game-- it will be a directory). Within that directory, you will find the following...
+Copy the \Toolkit2\Main\ directory. This contains your main file.
+If you look at the \Toolkit2\Game\ directory, you’ll see that it has a number of subdirectories. Inside these subdirectories is where your game is actually stored. Just copy \Toolkit2\Game\gamename\ (where gamename is the name of your game-- it will be a directory). Within that directory, you will find the following...
 *
 >
 \Bitmap\ *Where bitmaps are stored.*
@@ -86,9 +88,9 @@ Step 3: Zip up the files
 The next step is to put your game into a zip file. To do this, you need a program like WinZip, but you can also do it with any other file compression program. I’ll explain how to do it with WinZip...
 ![](Image17.png)
 First, go into WinZip, and select ‘New Archive’ from the ‘File’ menu. It will ask you for a filename for the new archive. Give it one, and remember what directory you put it in. This will open up a new window asking you what files you want to put into your zip file. In the file dialogue, locate your directory (c:\Jewel, or whatever), and go into it. Below the list of directories is a ‘File Name’ box. Put *.* into this box.
-Make sure the following options is turned on: ‘Include Subdirectories’. Make sure ‘Include extra folder info’ is turned on (actually, that’s more a matter of preference). Then hit the button labeled ‘Add With Wildcards’. This will compress all of your files, and create a new zipped up file, ready to use. **not**
+Make sure the following options is turned on: ‘Include Subdirectories’. Make sure ‘Include extra folder info’ is **not** turned on (actually, that’s more a matter of preference). Then hit the button labeled ‘Add With Wildcards’. This will compress all of your files, and create a new zipped up file, ready to use.
 The zipped up file is the file that you will upload onto your website, put on a disk, or whatever. It includes all the files required to play your game.
-That’s all. If you have any questions, don’t hesitate to email me ((redacted: email)). Remember to abide by the rules of distribution as outlined in the file ‘eula.txt’- you may not distribute games . **commercially**
+That’s all. If you have any questions, don’t hesitate to email me ((redacted: email)). Remember to abide by the rules of distribution as outlined in the file ‘eula.txt’- you may not distribute games **commercially**.
 Christopher B. Matthews
 April 10, 1999.
 *Updated August 7, 1999*

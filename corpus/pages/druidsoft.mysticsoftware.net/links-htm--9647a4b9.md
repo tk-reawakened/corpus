@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/druidsoft.mysticsoftware.net/links.htm", captured: "20030411165051", sha256: "bc31b73e98ee54c819913d80b974aa418a7546bf07e6de165032515732b47ee0", wayback_url: "https://web.archive.org/web/20030411165051/http://druidsoft.mysticsoftware.net/links.htm"}
   - {path: "wayback/mysticsoftware.net/druidsoft.mysticsoftware.net/links.htm-3dcbd1", captured: "20030411165051", sha256: "bc31b73e98ee54c819913d80b974aa418a7546bf07e6de165032515732b47ee0", wayback_url: "https://web.archive.org/web/20030411165051/http://druidsoft.mysticsoftware.net/links.htm"}

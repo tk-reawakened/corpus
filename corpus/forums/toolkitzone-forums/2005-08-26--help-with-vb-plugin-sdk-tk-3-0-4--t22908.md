@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=22908"
 written: "2005-08-26T22:09:00"
 last_post: "2005-08-27T18:29:00"
 date_confidence: "exact"
-captured: ["20051031004329", "20051107035140"]
+captured: ["20051031004329", "20051105130610", "20051107035140"]
 author: "Dragen"
 repliers: ["Colin", "Notsosuperhero"]
 authors: ["Dragen", "Colin", "Notsosuperhero"]
@@ -20,12 +20,13 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "utf-8"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_250917_amp_3Bsid_cb94da1e2d09364c6250c0f48102d2e0", captured: "20051107035140", sha256: "ea985fafc707b05d22bacb1b80ffa8407179534efbab65c5ff9ac3738065407d", wayback_url: "https://web.archive.org/web/20051107035140/http://www.toolkitzone.com/forums/viewtopic.php?p=250917&amp%3Bsid=cb94da1e2d09364c6250c0f48102d2e0"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_251000_amp_3Bsid_9cb115aff7d3b8ba5814f106b2283f26", captured: "20051031004329", sha256: "ca80969ff9beb76bbfb18a7c15595b85002547527b64a926e63f810b4f598513", wayback_url: "https://web.archive.org/web/20051031004329/http://www.toolkitzone.com/forums/viewtopic.php?p=251000&amp%3Bsid=9cb115aff7d3b8ba5814f106b2283f26"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_22908_amp_3Bsid_9cb115aff7d3b8ba5814f106b2283f26", captured: "20051105130610", sha256: "ffdcc0d301b44f8e5a6d7ea7662c8e085c6cccbae5af58afd0655025e3ceb92f", wayback_url: "https://web.archive.org/web/20051105130610/http://www.toolkitzone.com/forums/viewtopic.php?t=22908&amp%3Bsid=9cb115aff7d3b8ba5814f106b2283f26"}
 links:
   - {url: "http://www.bloodshed.net/devcpp.html", status: "external", local: null}
 ---

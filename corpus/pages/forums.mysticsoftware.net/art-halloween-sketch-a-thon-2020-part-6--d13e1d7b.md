@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/halloween_sketch-a-thon_2020,_part_6"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Halloween Sketch-a-Thon 2020, part 6"
 original_url: "http://forums.mysticsoftware.net/art/halloween_sketch-a-thon_2020,_part_6"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/halloween_sketch-a-thon_2020,_part_6", captured: "20210510182554", sha256: "58269c1ae2b56161973d32c2fb000f3f99dae67715b0a73ea0d1182aaec3f697", wayback_url: "https://web.archive.org/web/20210510182554/http://forums.mysticsoftware.net/art/halloween_sketch-a-thon_2020,_part_6"}
 ---
 
-# - Menu ☰
+# Halloween Sketch-a-Thon 2020, part 6
 
-Halloween Sketch-a-Thon 2020, part 6
 [![](/i/standard/halloween_sketch-a-thon_2020,_part_6.png)](/art/halloween_sketch-a-thon_2020%2C_part_6?size=big)
-| [Big Version](/art/halloween_sketch-a-thon_2020%2C_part_6?size=big) [Download Hi-Res](/i/full/halloween_sketch-a-thon_2020,_part_6.png)
-Halloween Sketch-a-Thon 2020, part 6
+[Big Version](/art/halloween_sketch-a-thon_2020%2C_part_6?size=big) | [Download Hi-Res](/i/full/halloween_sketch-a-thon_2020,_part_6.png)
 Drawn **October 26th, 2020**
 **Tags:** [max](/tag/max) [nguruvilu](/tag/nguruvilu) [snake](/tag/snake) [scaring](/tag/scaring) [children](/tag/children) [snow](/tag/snow) [human](/tag/human) [squirrel](/tag/squirrel) [transformation](/tag/transformation) [spellbook](/tag/spellbook) [magic](/tag/magic) [nuts](/tag/nuts) [kiruno](/tag/kiruno) [kitsune](/tag/kitsune) [virmir](/tag/virmir) [mask](/tag/mask) [tail](/tag/tail) [joshua](/tag/joshua) [fat](/tag/fat) [fox](/tag/fox) [belly](/tag/belly) [candy](/tag/candy) [pregnant](/tag/pregnant) [wolf](/tag/wolf) [airking](/tag/airking) [oliver](/tag/oliver) [wizard](/tag/wizard) [costume](/tag/costume) [jake](/tag/jake) [dog](/tag/dog) [two-headed](/tag/two-headed) [fusion](/tag/fusion) [ash](/tag/ash) [dragon](/tag/dragon) [micro](/tag/micro) [small](/tag/small) [pumpkin](/tag/pumpkin) [bucket](/tag/bucket) [halloween](/tag/halloween) [sketch-a-thon](/tag/sketch-a-thon) [2020](/tag/2020)
 [url=https://art.by.virmir.com/art/halloween_sketch-a-thon_2020,_part_6][img]https://art.by.virmir.com/i/thumb/halloween_sketch-a-thon_2020,_part_6.png[/img][/url]

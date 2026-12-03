@@ -16,8 +16,7 @@ f_description: "When a powerful race from the future creates a world, there is b
 f_led_by: "Internet? whats that?"
 f_rating: "4 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_6515_view_cadd", captured: "20060619132022", sha256: "9362d3997ece5852eea47fdcb86220cd6a2d0a75962129ad599bbc60365da137", wayback_url: "https://web.archive.org/web/20060619132022/http://toolkitzone.com/games.php?image=6515&view=cadd"}
 ---
@@ -29,5 +28,6 @@ Design
 When a powerful race from the future creates a world, there is bound to be consequences. Their "dogs", the humans, cant take it anymore. In a last ditch effort for freedom, they genetically modify themselves. After a long war, they finally win, but now, there is a civil war among themselves. Can a single hero end the reign of chaos over the land? Or will they need help from old enemies?
 **Reign Of Chaos**
 **Add Feedback - Error(s) Encountered**
-You must login to add a comment. Please wait while you are taken back to the image...
+You must login to add a comment.
+Please wait while you are taken back to the image...
 [![finished start menu](games/phpThumb.php?src=../mygames/images/2058/6515.PNG&w=175)](games.php?image=6515)

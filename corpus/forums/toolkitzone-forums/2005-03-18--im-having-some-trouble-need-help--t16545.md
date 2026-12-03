@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=16545"
 written: "2005-03-18T04:34:00"
 last_post: "2005-03-18T17:46:00"
 date_confidence: "exact"
-captured: ["20050318130231", "20050323023313", "20050323023822", "20050323023826", "20050323221635", "20050323221737", "20050323221950"]
+captured: ["20050318130231", "20050323023313", "20050323023822", "20050323023826", "20050323221612", "20050323221635", "20050323221737", "20050323221950"]
 author: "YSayianZ IIXII"
 repliers: ["Colin", "God", "Dominea", "Pezzer", "Spyder", "R043482", "Plasmius"]
 authors: ["YSayianZ IIXII", "Colin", "God", "Dominea", "Pezzer", "Spyder", "R043482", "Plasmius"]
@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_182107", captured: "20050323023822", sha256: "a05d73aa7182cf3cfc5c6a5d76fb23e885faaf09f23480f42175cb1d22613bfc", wayback_url: "https://web.archive.org/web/20050323023822/http://www.toolkitzone.com/forums/viewtopic.php?p=182107"}
@@ -31,6 +31,7 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_182113_amp_", captured: "20050323221950", sha256: "68def506dd5454e6c6e162261bddc8e007738a53ce09f26dd68487929f79a3db", wayback_url: "https://web.archive.org/web/20050323221950/http://www.toolkitzone.com/forums/viewtopic.php?p=182113&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_182122_amp_", captured: "20050323221737", sha256: "17b5ec95cd34af136834cb483ee9fb4844786ff0f3629def6ba08e9292ec17e1", wayback_url: "https://web.archive.org/web/20050323221737/http://www.toolkitzone.com/forums/viewtopic.php?p=182122&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_182136_amp_", captured: "20050323221635", sha256: "75c9fe16643d3d10a7d835d23bdd1427dc4af3a56e363b6ef0233462f4679c73", wayback_url: "https://web.archive.org/web/20050323221635/http://www.toolkitzone.com/forums/viewtopic.php?p=182136&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_16545_amp_", captured: "20050323221612", sha256: "0e51e72c4c9823cd5df8acb7bc8044b0bb5038be06263c0d205bd4d5fb1b8162", wayback_url: "https://web.archive.org/web/20050323221612/http://www.toolkitzone.com/forums/viewtopic.php?t=16545&amp="}
 links:
   - {url: "http://tiger.census.gov/cgi-bin/mapgen?lon=-73.9846&lat=40.7488&wid=.45&ht=.3&iht=300&iwd=450&mark=-73.9846,40.7488,redball,205.188.116.21%20services%20this%20area%20-%20New%20York,%20NY;", status: "external", local: null}
 ---

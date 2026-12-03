@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/lugia_problem"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Lugia Problem"
 original_url: "http://forums.mysticsoftware.net/art/lugia_problem"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/lugia_problem", captured: "20220123123502", sha256: "52e5ce9882adc8dba6ca85cad599ed3c467a30ff665a017bb77ae9f4c3b67a3d", wayback_url: "https://web.archive.org/web/20220123123502/http://forums.mysticsoftware.net/art/lugia_problem"}
 ---
 
-# - Menu ☰
+# Lugia Problem
 
-Lugia Problem
 [![](/i/standard/lugia_problem.png)](/art/lugia_problem?size=big)
-| [Big Version](/art/lugia_problem?size=big) [Download Hi-Res](/i/full/lugia_problem.png)
-Lugia Problem
+[Big Version](/art/lugia_problem?size=big) | [Download Hi-Res](/i/full/lugia_problem.png)
 Drawn **September 23rd, 2019**
 Don't sleep with a Silver Wing under your pillow.
 [url=https://art.by.virmir.com/art/lugia_problem][img]https://art.by.virmir.com/i/thumb/lugia_problem.png[/img][/url]

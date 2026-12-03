@@ -22,7 +22,7 @@ f_occupation: "Student/Musician/Lazy bum"
 f_rank: "Member"
 f_rankings: "No rankings."
 f_username: "datwonguy"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/community.php__user_27541", captured: "20100101190831", sha256: "c8062f77b318c9519710e4dbb509d6684af18b5ad7a0f4d699239c3ace89fee4", wayback_url: "https://web.archive.org/web/20100101190831/http://toolkitzone.com/community.php?user=27541"}
 ---
@@ -30,10 +30,5 @@ source_captures:
 # datwonguy
 
 ![Avatar](forum/images/avatars/11774565494ae3c3b02863a.png)
-**Sex:**
-Male
-**About Me:**
 I'm not as funny as I pretend to be.
-**AIM:**
-**YIM:**
 Posted on Thursday 11.53pm, October 29th, 2009

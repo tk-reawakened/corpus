@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=15837"
 written: "2005-03-01T21:42:00"
 last_post: "2005-03-18T19:23:00"
 date_confidence: "exact"
-captured: ["20050328001801", "20050328001806", "20050328001810", "20050328001821", "20050328001826", "20050328001830", "20050328001841", "20050328001905", "20050330235844", "20050330235934"]
+captured: ["20050320051435", "20050328001801", "20050328001806", "20050328001810", "20050328001821", "20050328001826", "20050328001830", "20050328001841", "20050328001905", "20050330235730", "20050330235844", "20050330235934"]
 author: "Frei"
 repliers: ["Dominea", "eternal gladiator", "ifreet", "Slasher", "Ross L.", "Cesque", "Dredogol", "angelis", "reignofmagic"]
 authors: ["Frei", "Dominea", "eternal gladiator", "ifreet", "Slasher", "Ross L.", "Cesque", "Dredogol", "angelis", "reignofmagic"]
@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_173864_amp_", captured: "20050328001801", sha256: "164af6a9165229aae087d9fbbdac4a6743ba63ca82dd73875b763e273d052e48", wayback_url: "https://web.archive.org/web/20050328001801/http://www.toolkitzone.com/forums/viewtopic.php?p=173864&amp="}
@@ -34,6 +34,8 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_175185_amp_", captured: "20050328001905", sha256: "8496247454924046179fc1d065ee37a21e61ccb907cd1f75f948e8dc4d4722b9", wayback_url: "https://web.archive.org/web/20050328001905/http://www.toolkitzone.com/forums/viewtopic.php?p=175185&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_182216_amp_", captured: "20050330235844", sha256: "e00168f30721e6458ab72a022df07510240af29241faee51bd9b3309834f74e4", wayback_url: "https://web.archive.org/web/20050330235844/http://www.toolkitzone.com/forums/viewtopic.php?p=182216&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_182308_amp_", captured: "20050330235934", sha256: "26a11b32b949d79f99eac0ba270db97b52a279334502bf2e9a1ea834198ac7fa", wayback_url: "https://web.archive.org/web/20050330235934/http://www.toolkitzone.com/forums/viewtopic.php?p=182308&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_15837", captured: "20050320051435", sha256: "6be9cb98039ca624bf3bb0e4f78ec5ba6274889772580f95b0dd1bd52bbed397", wayback_url: "https://web.archive.org/web/20050320051435/http://www.toolkitzone.com/forums/viewtopic.php?t=15837"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_15837_amp_", captured: "20050330235730", sha256: "66656a012f49a3be432ab8a32875f9bfb35984dd0ebc4b6b82eb280ce03c647f", wayback_url: "https://web.archive.org/web/20050330235730/http://www.toolkitzone.com/forums/viewtopic.php?t=15837&amp="}
 links:
   - {url: "http://www.icestormcity.com/frei927/anita_sketch.jpg", status: "external", local: null}
   - {url: "http://www.icestormcity.com/frei927/distant_sketch.jpg", status: "external", local: null}

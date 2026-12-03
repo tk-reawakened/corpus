@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11095"
 written: "2004-11-07T15:09:00"
 last_post: "2004-11-07T19:19:00"
 date_confidence: "exact"
-captured: ["20050110142749"]
+captured: ["20050110142749", "20050122095159"]
 author: "ShadowBane"
 repliers: ["Gnarf"]
 authors: ["ShadowBane", "Gnarf"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_122393_amp_", captured: "20050110142749", sha256: "d65b4aa6b8667577ab9fb8323fba9961037be5e6a0909bb9b568be73353f8781", wayback_url: "https://web.archive.org/web/20050110142749/http://www.toolkitzone.com/forums/viewtopic.php?p=122393&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11095_amp_", captured: "20050122095159", sha256: "3300064ec5daa98b1c69bd795d25e3e2a854ec2ec1303742e22ca101f96227e0", wayback_url: "https://web.archive.org/web/20050122095159/http://www.toolkitzone.com/forums/viewtopic.php?t=11095&amp="}
 links:
   - {url: "http://cbstutor.mysticsoftware.net/index.htm", status: "captured", local: "wayback/mysticsoftware.net/cbstutor.mysticsoftware.net/index.htm"}
   - {url: "http://toolkitzone.com/forums/viewtopic.php?t=10775", status: "never-captured", local: null}

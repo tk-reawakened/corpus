@@ -20,8 +20,8 @@ pages_present: []
 pages_total: null
 posts_per_page: null
 complete: null
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forum/viewtopic.php__p_379306", captured: "20070302170739", sha256: "f6eb172ed73119a7481b94735d1ac99943292d6ce5ae2b6edbe9b1ba61b106d0", wayback_url: "https://web.archive.org/web/20070302170739/http://www.toolkitzone.com/forum/viewtopic.php?p=379306"}
@@ -38,8 +38,8 @@ links: []
 hAnm! = animation("firery Explosion.anm",25,150)
 ```
 
-Thats the code I got
-I have 2 problems I get this when I run it Warning: Animation () only returns a value in a thread-- animation("fiery Explosion.anm",25,150) And The animation doesnt show up were its supposed to be I first tried Tiles then I tried Pixels but both are in the wrong spot unless I did my math wrong
+That’s the code I got
+I have 2 problems I get this when I run it Warning: Animation () only returns a value in a thread-- animation("fiery Explosion.anm",25,150) And The animation doesn’t show up were its supposed to be I first tried Tiles then I tried Pixels but both are in the wrong spot unless I did my math wrong
 
 ### decker666 · 2007-02-12 21:31 · #K379300
 

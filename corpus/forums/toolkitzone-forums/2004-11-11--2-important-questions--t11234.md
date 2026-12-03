@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11234"
 written: "2004-11-11T03:20:00"
 last_post: "2004-11-11T16:24:00"
 date_confidence: "exact"
-captured: ["20050110142813"]
+captured: ["20050110142813", "20050122095407"]
 author: "forsaken"
 repliers: ["RDemusX"]
 authors: ["forsaken", "RDemusX"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_123901_amp_", captured: "20050110142813", sha256: "2df394decb24c8c943ac3cd1015baaa07adba4e95cbef1e276f992b8d5f980c8", wayback_url: "https://web.archive.org/web/20050110142813/http://www.toolkitzone.com/forums/viewtopic.php?p=123901&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11234_amp_", captured: "20050122095407", sha256: "3495d1b0099c467aa7049872e5cd4f1fb6152fc0429bbe6f1dbf97a6476808e8", wayback_url: "https://web.archive.org/web/20050122095407/http://www.toolkitzone.com:80/forums/viewtopic.php?t=11234&amp"}
 links: []
 ---
 
@@ -55,6 +56,7 @@ I don't use the cursor map command in TK 3. I have problems with it. I use my ol
 **Code:**
 
 ```
+
 ***main shop window***
 
 #method shop(item1$,item2$,item3$)
@@ -186,6 +188,7 @@ I don't use the cursor map command in TK 3. I have problems with it. I use my ol
        }
 
 }
+
 ```
 
 ***THAT WILL BE THE MAIN SHOP PROGRAM***
@@ -194,6 +197,7 @@ I don't use the cursor map command in TK 3. I have problems with it. I use my ol
 **Code:**
 
 ```
+
 ***BUYING METHOD***
 
 ***YOU NEED TO MAKE A CURSOR THAT MOVES LIKE WE DID IN THE***
@@ -268,9 +272,11 @@ Then in the program that you want to start the shop you would do this:
 **Code:**
 
 ```
+
 #include("shop.prg")
 
 #shop(item1$,item2$,item3$)
+
 ```
 
 The #include will bring that long program for the shop and actually place it in the calling of the shop program.

@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/dolphin_solution%2C_page_2?size=big"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Dolphin Solution, page 2"
 original_url: "http://forums.mysticsoftware.net/art/dolphin_solution%2C_page_2?size=big"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/dolphin_solution%2C_page_2__size_big", captured: "20211205165504", sha256: "4d7559be6cdf337dfd55c50f27f3ef1c13040c7cd823be8643c975ecade5d891", wayback_url: "https://web.archive.org/web/20211205165504/http://forums.mysticsoftware.net/art/dolphin_solution%2C_page_2?size=big"}
 ---
 
-# - Menu ☰
+# Dolphin Solution, page 2
 
-Dolphin Solution, page 2
 [![](/i/big/dolphin_solution,_page_2.png)](/art/dolphin_solution%2C_page_2)
-| [Small Version](/art/dolphin_solution%2C_page_2) [Download Hi-Res](/i/full/dolphin_solution,_page_2.png)
-Dolphin Solution, page 2
+[Small Version](/art/dolphin_solution%2C_page_2) | [Download Hi-Res](/i/full/dolphin_solution,_page_2.png)
 Drawn **June 7th, 2021**
 Never trust free goggles.
 [url=https://art.by.virmir.com/art/dolphin_solution,_page_2][img]https://art.by.virmir.com/i/thumb/dolphin_solution,_page_2.png[/img][/url]

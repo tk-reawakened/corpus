@@ -15,8 +15,7 @@ comments_present: 0
 f_author_source: "Cedrick Bryan Sagum"
 f_name: "CBS III"
 f_submitted_by: "Cedrick Bryan Sagum"
-f_version: "1.2"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/fileman.php__id_3_file_1031", captured: "20060213041131", sha256: "35db2bf692c9553afdca5f73572defe2e374c7b41e60e1afad7447d702a9a6d6", wayback_url: "https://web.archive.org/web/20060213041131/http://www.toolkitzone.com:80/fileman.php?id=3&file=1031&PHPSESSID=56960325ea1b48eb3bf121ef4207b37f"}
   - {path: "wayback/toolkitzone.com/fileman.php__id_5_file_1031", captured: "20060222192921", sha256: "29178ee1bf6f432a264a0aa2c0133d5f70b68eedad897ab746b92499cb1f0125", wayback_url: "https://web.archive.org/web/20060222192921/http://www.toolkitzone.com:80/fileman.php?id=5&file=1031&PHPSESSID=56960325ea1b48eb3bf121ef4207b37f"}
@@ -32,4 +31,3 @@ These are great tutorials!
 ABSOLUTE QUALITY. Well done my son!!!
 01 April, 2005
 that was great, you have done well my child!
-**Browse Sections**

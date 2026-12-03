@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/tag/lucile"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Tag: lucile"
 original_url: "http://forums.mysticsoftware.net/tag/lucile"
 written: null
 date_confidence: "unknown"
@@ -12,15 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/tag/lucile", captured: "20210922093055", sha256: "0410fc4b51cc0e2e5268a3993dfa33e3280460bd13c20331cf8311e01f851966", wayback_url: "https://web.archive.org/web/20210922093055/http://forums.mysticsoftware.net/tag/lucile"}
 ---
 
-# - Menu ☰
+# Tag: lucile
 
-Tag: lucile
-Page: 1 2 3 4 5 6 7 8 9
 [![](/i/thumb/maras_alternate_plan.png)](/art/maras_alternate_plan)
 [![](/i/thumb/full_incense.png)](/art/full_incense)
 [![](/i/thumb/sake.png)](/art/sake)
@@ -51,4 +49,3 @@ Page: 1 2 3 4 5 6 7 8 9
 [![](/i/thumb/epidemic,_page_13.png)](/art/epidemic%2C_page_13)
 [![](/i/thumb/epidemic,_page_12.png)](/art/epidemic%2C_page_12)
 [![](/i/thumb/epidemic,_page_11.png)](/art/epidemic%2C_page_11)
-Page: 1 2 3 4 5 6 7 8 9

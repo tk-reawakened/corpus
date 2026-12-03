@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=30530"
 written: "2006-06-13T19:31:00"
 last_post: "2006-06-14T15:35:00"
 date_confidence: "exact"
-captured: ["20060628062515"]
+captured: ["20060628062011", "20060628062515"]
 author: "SuperIsoRPG"
 repliers: ["phantom_x1986", "Colin", "Khin"]
 authors: ["SuperIsoRPG", "phantom_x1986", "Colin", "Khin"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_327389_amp_3Bsid_7d08da24988c57a13ad3b528728759c8", captured: "20060628062515", sha256: "853d3a08c233dc5058b0ff5d72fd066bad2ca216e8e1bf2875c4068828dcb5d3", wayback_url: "https://web.archive.org/web/20060628062515/http://toolkitzone.com/forums/viewtopic.php?p=327389&amp%3Bsid=7d08da24988c57a13ad3b528728759c8"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_30530_amp_3Bsid_7d08da24988c57a13ad3b528728759c8", captured: "20060628062011", sha256: "5046d63673aa997a74c37ca09d96a3ff8567d29808c3c3f56067742d294b2edc", wayback_url: "https://web.archive.org/web/20060628062011/http://toolkitzone.com/forums/viewtopic.php?t=30530&amp%3Bsid=7d08da24988c57a13ad3b528728759c8"}
 links: []
 ---
 

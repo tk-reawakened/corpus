@@ -12,14 +12,13 @@ author: "Talyn"
 repliers: []
 authors: ["Talyn"]
 comments_present: 0
-f_description: "Everyone has a pair of wings inside them. Just waiting to be set free..."
+f_description: "Everyone has a pair of wings inside them."
 f_led_by: "Talyn"
 f_other_members: "Asimir"
 f_rating: "21 votes cast"
 f_status: "Demo"
-f_toolkit_version: "2.x"
 f_website: "Keiras Castle"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_802", captured: "20051231072331", sha256: "1c66a2e044643c23c20eedde9d1df4052b92b4983184468df984acda97ee43a6", wayback_url: "https://web.archive.org/web/20051231072331/http://www.toolkitzone.com/games.php?image=802"}
 ---
@@ -28,7 +27,8 @@ source_captures:
 
 November 17, 2005, 9:57 am
 Demo
-Everyone has a pair of wings inside them. Just waiting to be set free...
+Everyone has a pair of wings inside them.
+Just waiting to be set free...
 **Andromeda Sky - Angel Tears**
 February 2 2005, 8:45 am
 This is the main title screen which you are presented with at the start of Demo 1.
@@ -36,7 +36,9 @@ This is the main title screen which you are presented with at the start of Demo 
 August 5 2004, 7:08 pm
 WOW that looks fantastic so far really great cant wait to see more. Hey check out my game so far its not much YET but well see how it goes. It's called Chroniclegends. Leave a comment please and you can be honest just tell me how it is. But really wow your game is looking good keep it up bud.
 August 16 2004, 5:32 pm
-it looks great!!! try to make ur new/load/quit buttons different and use orange cursive insted just an idea Keep up the great work
+it looks great!!! try to make ur new/load/quit buttons different and use orange cursive insted
+just an idea
+Keep up the great work
 August 18 2004, 11:00 am
 I agree wit' ya travis. Also, I would suggest trying a cursor-based system, but instead of the typical finger, I think using the orange border of the current buttons as a cursor, heh.
 September 8 2005, 5:18 pm

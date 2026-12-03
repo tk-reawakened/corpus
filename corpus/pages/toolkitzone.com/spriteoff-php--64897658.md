@@ -2,7 +2,7 @@
 kind: page
 id: "toolkitzone.com/toolkitzone.com/spriteoff.php"
 site: "toolkitzone.com"
-title: "Password:"
+title: "Submission Deadline:"
 original_url: "http://www.toolkitzone.com/spriteoff.php"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,20 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/spriteoff.php", captured: "20080127132158", sha256: "105338638d03e3aa6d9b911448888374f90b7fbc078e4c6c7074836a0973caed", wayback_url: "https://web.archive.org/web/20080127132158/http://www.toolkitzone.com/spriteoff.php"}
 ---
 
-# Password:
+# Submission Deadline:
 
 Quarter-Finals
-: The Underdog **Sprite Concept**
-28th January, 10pm GMT **Submission Deadline:**
-30th January, 10th GMT **Voting Deadline:**
+**Sprite Concept**:
+The Underdog
+**Submission Deadline:**
+28th January, 10pm GMT
+**Voting Deadline:**
+30th January, 10th GMT
 Sprite Offs
 Moo Of Doom
 G_Dragon

@@ -21,7 +21,7 @@ f_occupation: "none"
 f_rank: "Member"
 f_rankings: "No rankings."
 f_username: "Cloud Strife"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/community.php__user_12936", captured: "20100101191601", sha256: "27fc0471988f721a53ef4ed358b6df8da1835e6f8795465d209c723bb40e46e5", wayback_url: "https://web.archive.org/web/20100101191601/http://toolkitzone.com/community.php?user=12936"}
 ---

@@ -2,7 +2,7 @@
 kind: page
 id: "darkage.mysticsoftware.net/darkage.mysticsoftware.net/user.php?mode=6&name=Montai"
 site: "darkage.mysticsoftware.net"
-title: "Dark Age Message Board"
+title: "Montai"
 original_url: "http://darkage.mysticsoftware.net/user.php?mode=6&name=Montai"
 written: null
 date_confidence: "unknown"
@@ -13,15 +13,16 @@ repliers: []
 authors: []
 comments_present: 0
 f_email: "(redacted: email)"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/darkage.mysticsoftware.net/user.php__mode_6_name_Montai", captured: "20050504050759", sha256: "a97b992978a48fcd1733043ab6ef53f231f33f9947a8c45a0825f95b876352ef", wayback_url: "https://web.archive.org/web/20050504050759/http://darkage.mysticsoftware.net/user.php?mode=6&name=Montai"}
 ---
 
-# Dark Age Message Board
+# Montai
 
-(redacted: name) Cleveland, Ohio![](DA2_banner2.jpg)
 ![](avatars/crono.gif)
-** Montai
+**Montai
 Member since: February 9th, 2004
+(redacted: name)
+Cleveland, Ohio
 (redacted: name)

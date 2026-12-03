@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12350"
 written: "2004-12-09T01:16:00"
 last_post: "2004-12-09T02:34:00"
 date_confidence: "exact"
-captured: ["20050116235240"]
+captured: ["20050116235240", "20050125194921"]
 author: "Demon Bane"
 repliers: ["phishit", "Bad Kids"]
 authors: ["Demon Bane", "phishit", "Bad Kids"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_136791_amp_", captured: "20050116235240", sha256: "4613bb65e56cc198f81537036487da686f5a56026b380e228f2eb0bb40f63a00", wayback_url: "https://web.archive.org/web/20050116235240/http://www.toolkitzone.com/forums/viewtopic.php?p=136791&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12350_amp_", captured: "20050125194921", sha256: "c0ccea81cb3b24ec2920e20889e0bdf6ddefff20f3e2757908d8504c6b866697", wayback_url: "https://web.archive.org/web/20050125194921/http://www.toolkitzone.com/forums/viewtopic.php?t=12350&amp="}
 links:
   - {url: "http://img.photobucket.com/albums/v606/Slyk/house1.jpg", status: "external", local: null}
 ---

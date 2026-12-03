@@ -12,9 +12,8 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-duplicate_of: "rpgtoolkit.net/rpgtoolkit.net/community/articles/"
 path: "rpgtoolkit.net > devlog > live feed"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/devlog/index", captured: "20110219053658", sha256: "26e8b183b70428f8e0c39613c47c80ae716ade58098d3e9e38b3be6a47c96972", wayback_url: "https://web.archive.org/web/20110219053658/http://rpgtoolkit.net/devlog/"}
 ---

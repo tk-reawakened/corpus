@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=18320"
 written: "2005-04-27T18:40:00"
 last_post: "2005-05-15T17:46:00"
 date_confidence: "exact"
-captured: ["20051103220150"]
+captured: ["20051031065246", "20051103220150"]
 author: "Spike2_70"
 repliers: ["lavarock09", "SonodroidStar", "ob211"]
 authors: ["Spike2_70", "lavarock09", "SonodroidStar", "ob211"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "utf-8"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_207500_amp_3Bsid_7a756daddd94b481c1a0ae68fde4b02a", captured: "20051103220150", sha256: "526e25522dc766551266a1632a20d735312ec52a6e01f8fd20fe203d80256aaa", wayback_url: "https://web.archive.org/web/20051103220150/http://www.toolkitzone.com/forums/viewtopic.php?p=207500&amp%3Bsid=7a756daddd94b481c1a0ae68fde4b02a"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_18320_amp_3Bsid_7a756daddd94b481c1a0ae68fde4b02a", captured: "20051031065246", sha256: "9a4280206a3dcf59a677111aeb3d1ff33817802b247fe0ebbc1d054549b75d0f", wayback_url: "https://web.archive.org/web/20051031065246/http://www.toolkitzone.com/forums/viewtopic.php?t=18320&amp%3Bsid=7a756daddd94b481c1a0ae68fde4b02a"}
 links: []
 ---
 

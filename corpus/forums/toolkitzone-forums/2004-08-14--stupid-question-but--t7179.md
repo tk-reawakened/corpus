@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 2
 posts_per_page: 15
 complete: false
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps:
   - {page: 2, start: 16, end: 30, url: "http://toolkitzone.com/forums/viewtopic.php?t=7179&start=15", reason: "never-captured"}
 source_captures:
@@ -80,7 +80,7 @@ You have to use the
 #push(d!, "Whoever")
 #eraseplayer("Whoever")
 _________________
-It's a chance to strike back at the critical brotherhood and give each his comeuppance for evaluative sins of the past - Judith
+“It's a chance to strike back at the critical brotherhood and give each his comeuppance for evaluative sins of the past” - Judith
 
 ### nova11 · 2004-08-15 14:55 · #B75850
 
@@ -127,6 +127,7 @@ For a conversation I used this sort of thing:
 **Code:**
 
 ```
+
 #send("example.brd",15,10,1)
 
 #putplayer("Tao",15,10,1)
@@ -168,6 +169,7 @@ As for your original question about starting with characters already in your par
 **Code:**
 
 ```
+
 #addplayer("Kiran")
 
 #addplayer("Geo")

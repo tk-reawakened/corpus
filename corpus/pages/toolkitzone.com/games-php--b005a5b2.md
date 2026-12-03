@@ -16,9 +16,8 @@ f_description: "The first from the the four-volume HERALDRY series. The game pro
 f_led_by: "khin"
 f_rating: "41 votes cast"
 f_status: "Demo"
-f_toolkit_version: "3.x"
 f_website: "Pigments Arts Company"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__post_64_bm_true", captured: "20050325113658", sha256: "e04fd34224471104135f5ad4313343dbf80fdf5b20c464d7f7dd60755b96b059", wayback_url: "https://web.archive.org/web/20050325113658/http://www.toolkitzone.com:80/games.php?post=64&PHPSESSID=3605250452432953efa1ff97935bec2f&bm=true"}
 ---
@@ -31,6 +30,7 @@ The first from the the four-volume HERALDRY series. The game promises to raise t
 **Heraldry: Freija**
 **The Envy**
 February 27 2005, 5:17 pm
-Beautiful does not describe this game well enough. This game is already the next big thing-enjoy your fifteen minutes of fame, Pigment Arts! The graphics of this game are so amazing that it feels like my computer screen would disappear and I would melt into this magical cartoon world you have created. Admirably astounding.
+Beautiful does not describe this game well enough. This game is already the next big thing-enjoy your fifteen minutes of fame, Pigment Arts!
+The graphics of this game are so amazing that it feels like my computer screen would disappear and I would melt into this magical cartoon world you have created. Admirably astounding.
 No Replies
 [![Aryx Garden](games/phpThumb.php?src=../mygames/images/69/2066.jpg&w=175)](games.php?image=2066)

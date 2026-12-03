@@ -14,12 +14,11 @@ authors: ["Xavier"]
 comments_present: 0
 f_author_source: "Triuken"
 f_description: "This plugin adds much needed TrueType font support as well as introducing other useful commands."
-f_downloads: "432"
 f_name: "Misc Pack"
 f_size: "69.5 kb"
 f_submitted_by: "Xavier"
 f_version: "0.5.1"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/fileman.php__id_3_file_158", captured: "20041030001534", sha256: "b9f3b9dbed387401e5afaacf1abae589533cfd5fbc683bed9c6b2fc3b056672a", wayback_url: "https://web.archive.org/web/20041030001534/http://www.toolkitzone.com/fileman.php?id=3&file=158"}
   - {path: "wayback/toolkitzone.com/fileman.php__id_5_file_158", captured: "20041104193449", sha256: "6e7584ea389a404ec3fd602b9822e67ef495c29f7d8c1ec58c22c7fc4101b18c", wayback_url: "https://web.archive.org/web/20041104193449/http://www.toolkitzone.com/fileman.php?id=5&file=158"}

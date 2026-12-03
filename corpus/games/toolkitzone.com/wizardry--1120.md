@@ -16,8 +16,7 @@ f_description: "Grandson of the great wizard Merlin, you set off an adventure to
 f_led_by: "Kiren"
 f_rating: "2 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__game_1120", captured: "20051212100358", sha256: "17f3908576b3419682f9be82d2474d545b72b26b68a601a1d9033953fc0919ee", wayback_url: "https://web.archive.org/web/20051212100358/http://www.toolkitzone.com:80/games.php?game=1120&PHPSESSID=8c7ee41dc7f1e89b977dd70d4175adc0"}
 ---

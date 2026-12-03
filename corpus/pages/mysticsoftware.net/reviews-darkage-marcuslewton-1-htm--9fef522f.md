@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/reviews/darkage_marcuslewton_1.htm", captured: "20020812060009", sha256: "c394e84067a2070226633f251471bae56089b31cb48cd46f6110ff729c4a92c7", wayback_url: "https://web.archive.org/web/20020812060009/http://www.mysticsoftware.net/reviews/darkage_marcuslewton_1.htm"}
 ---
@@ -32,6 +32,7 @@ source_captures:
 ![](../images/top-ne.gif)
 ![](../images/top-w.gif)
 Plug-ins
+- Savage
 ![](../images/top-e.gif)
 ![](../images/top-sw.gif)
 ![](../images/top-s.gif)
@@ -41,11 +42,13 @@ Plug-ins
 ![](../images/top-ne.gif)
 ![](../images/top-w.gif)
 **Dark Age**
-Reviewer: Marcus Lewton Game Author: Xorlak
-**[Previous] [ ] [ ] [ ] [ ] [ ] [1](darkage_marcuslewton_1.htm) [2](darkage_marcuslewton_2.htm) [3](darkage_marcuslewton_3.htm) [4](darkage_marcuslewton_4.htm) [Next](darkage_marcuslewton_2.htm)**
+Reviewer: Marcus Lewton
+Game Author: Xorlak
 Here is what you've all been waiting for; it's the first ever-full picture review for one of the most popular toolkit games ever created. In this review I will cover all aspects of the game from graphics to originality. If you would like to know more information about this game and would like to know where to download it simply type in on your web browser http://darkage.mysticsoftware.net. Don't forget to check out the first ever preview for Dark Age 2 with the latest up to date screenshots. If your wondering "What's the point of reading this review when I can just go and visit the official website?" I'll tell you, basically the official website is more of an advertisement feature and gives you details and pictures of the actual game but the question you really want to know is "Is this game worth downloading?" well I'll tell you, if you read on… Anyway enough of the chitchat let's get on with the first ever project for the game Dark Age.
 **Story, What's it all about? (10/10)**
-Dark Age by far has one of the most original and complex storylines ever created in the RPG toolkit community. The story contains all of the elements a true RPG game sure contain, from love, hate, betrayal and tragedy. Ok, so we know the story contains, but what is it about? Well I'll tell you… The kingdoms of Varda and Celena have been at war off and on for centuries. The militant Varda has built up quite an army as a result. But this is not another war story. Vance, a skilful yet passive general of Varda's army, notices an increase in violent behaviour from his king, Fredrick, and in particular, another Varda general named Mortis. With the recent peace treaty between the two sparring nations in effect, Fredrick seems to be using his military more and more for internal affairs, such as stealing from the Wizard Palace for not paying taxes. Vance doesn't mind the increased activity; it's his job after all. But his co-general, Mortis, has been becoming increasingly harder to deal with. Vance and Mortis have accepted greater responsibility since the death of the head general, Walter, and Vance is feeling the extra stress. On top of that, a deadly dragon has been spotted in the mountains near Varda Castle... The characters have really wicked names but what do they look like…
+Dark Age by far has one of the most original and complex storylines ever created in the RPG toolkit community. The story contains all of the elements a true RPG game sure contain, from love, hate, betrayal and tragedy. Ok, so we know the story contains, but what is it about? Well I'll tell you…
+The kingdoms of Varda and Celena have been at war off and on for centuries. The militant Varda has built up quite an army as a result. But this is not another war story. Vance, a skilful yet passive general of Varda's army, notices an increase in violent behaviour from his king, Fredrick, and in particular, another Varda general named Mortis. With the recent peace treaty between the two sparring nations in effect, Fredrick seems to be using his military more and more for internal affairs, such as stealing from the Wizard Palace for not paying taxes. Vance doesn't mind the increased activity; it's his job after all. But his co-general, Mortis, has been becoming increasingly harder to deal with. Vance and Mortis have accepted greater responsibility since the death of the head general, Walter, and Vance is feeling the extra stress. On top of that, a deadly dragon has been spotted in the mountains near Varda Castle...
+The characters have really wicked names but what do they look like…
 ![](../images/darkage_review5.gif)
 ![](../images/darkage_review6.gif)
 ![](../images/darkage_review7.gif)
@@ -71,11 +74,18 @@ All of the boards through out Dark Age are very nicely done. Each board contains
 **Wouldn't like to be him…**
 As you can see each board is highly detailed and contains some of the most advance programs. If you look at the image below you can see that Xorlak (The producer of Dark Age) mixed the tiles very well to produce a shadow effect and he also managed to obtain that dim red impression to make the royal carpet look alive.
 **A castle from Dark Age**
-** That's Vance the
-** main character walking down the red carpet. Xorlak drew all the main characters from scratch.
+**That's Vance the
+**main character
+walking down
+the red carpet.
+Xorlak drew all
+the main characters
+from scratch.
 ![](../images/darkage_review4.gif)
-** Can you see the red carpet? Nicely done, eh?
-**[Previous] [ ] [ ] [ ] [ ] [ ] [1](darkage_marcuslewton_1.htm) [2](darkage_marcuslewton_2.htm) [3](darkage_marcuslewton_3.htm) [4](darkage_marcuslewton_4.htm) [Next](darkage_marcuslewton_2.htm)**
+**Can you
+see the
+red carpet?
+Nicely done, eh?
 ![](../images/top-e.gif)
 ![](../images/top-sw.gif)
 ![](../images/top-s.gif)

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=8528"
 written: "2004-09-11T12:12:00"
 last_post: "2004-09-13T19:43:00"
 date_confidence: "exact"
-captured: ["20041228174911"]
+captured: ["20041228174911", "20050107060527"]
 author: "Puffball"
 repliers: ["IQsoftware", "THeanimeguy", "Guest"]
 authors: ["Puffball", "IQsoftware", "THeanimeguy", "Guest"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_93174_amp_", captured: "20041228174911", sha256: "61426aae19c0580225623bf385ae9ca5b81d88834401003c5fb85a1a04ee4332", wayback_url: "https://web.archive.org/web/20041228174911/http://www.toolkitzone.com/forums/viewtopic.php?p=93174&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_8528_amp_", captured: "20050107060527", sha256: "b6551aed5903c586738d01516fc735c79405780174f4b273b2963b431adef79d", wayback_url: "https://web.archive.org/web/20050107060527/http://www.toolkitzone.com/forums/viewtopic.php?t=8528&amp="}
 links:
   - {url: "http://s88917960.onlinehome.us/misc/donkey.jpg", status: "external", local: null}
 ---

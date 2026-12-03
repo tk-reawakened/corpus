@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/iqsoftware.mysticsoftware.net/index", captured: "20040925223426", sha256: "29b3c7f064f9f351182f98fe597571d0cfd5891db36a5c4be4c7ed767587ab64", wayback_url: "https://web.archive.org/web/20040925223426/http://iqsoftware.mysticsoftware.net/"}
   - {path: "wayback/mysticsoftware.net/iqsoftware.mysticsoftware.net/index-70534e", captured: "20040925223426", sha256: "29b3c7f064f9f351182f98fe597571d0cfd5891db36a5c4be4c7ed767587ab64", wayback_url: "https://web.archive.org/web/20040925223426/http://iqsoftware.mysticsoftware.net/"}

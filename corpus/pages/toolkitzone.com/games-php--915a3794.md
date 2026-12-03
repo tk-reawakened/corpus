@@ -12,12 +12,11 @@ author: "Moonews"
 repliers: []
 authors: ["Moonews"]
 comments_present: 0
-f_description: "(Coming Soon) (...Maybe)"
+f_description: "(Coming Soon)"
 f_led_by: "Moonews"
 f_rating: "6 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_4666", captured: "20051212012328", sha256: "733a80534fd8e54bc047a9bba1a2be2a522ca832393cebcdb2f426207619e8a3", wayback_url: "https://web.archive.org/web/20051212012328/http://www.toolkitzone.com/games.php?image=4666"}
 ---
@@ -26,7 +25,8 @@ source_captures:
 
 October 19, 2005, 11:06 pm
 Design
-(Coming Soon) (...Maybe)
+(Coming Soon)
+(...Maybe)
 **Danger the Dingo**
 October 6 2005, 9:15 pm
 Outside of the Inn, where Danger's house used to be.

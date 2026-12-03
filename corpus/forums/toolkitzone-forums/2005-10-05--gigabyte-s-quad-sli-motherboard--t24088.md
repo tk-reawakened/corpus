@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=24088"
 written: "2005-10-05T11:25:00"
 last_post: "2005-10-06T16:00:00"
 date_confidence: "exact"
-captured: ["20060111131809"]
+captured: ["20060111105732", "20060111131809"]
 author: "Spyder"
 repliers: ["EB"]
 authors: ["Spyder", "EB"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_262872_amp_3Bsid_4324174f595c7258485ba558b2f120f0", captured: "20060111131809", sha256: "5a2bbe7dd207f2092a35fea23478e50f202a9843e5ae3262fc951f9ed1dbbf6c", wayback_url: "https://web.archive.org/web/20060111131809/http://www.toolkitzone.com/forums/viewtopic.php?p=262872&amp%3Bsid=4324174f595c7258485ba558b2f120f0"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_24088_amp_3Bsid_4324174f595c7258485ba558b2f120f0", captured: "20060111105732", sha256: "7e214d0463305a067fd991bb69d8c110152943dad34681e62f2a6e8272e24e3a", wayback_url: "https://web.archive.org/web/20060111105732/http://www.toolkitzone.com/forums/viewtopic.php?t=24088&amp%3Bsid=4324174f595c7258485ba558b2f120f0"}
 links:
   - {url: "http://www.tomshardware.com/motherboard/20051004/index.html", status: "external", local: null}
 ---

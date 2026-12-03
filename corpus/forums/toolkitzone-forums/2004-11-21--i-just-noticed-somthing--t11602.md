@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11602"
 written: "2004-11-21T04:27:00"
 last_post: "2004-11-21T21:23:00"
 date_confidence: "exact"
-captured: ["20050111163111"]
+captured: ["20050111163111", "20050122223247"]
 author: "eternal gladiator"
 repliers: ["Spyder", "Chamgorie Chanbear"]
 authors: ["eternal gladiator", "Spyder", "Chamgorie Chanbear"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_128074_amp_", captured: "20050111163111", sha256: "c0d298b08cc34dd4013cd6dc175294c4203ec041a37e9213235a62c76b2ec14a", wayback_url: "https://web.archive.org/web/20050111163111/http://www.toolkitzone.com/forums/viewtopic.php?p=128074&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11602_amp_", captured: "20050122223247", sha256: "e3e9dd16735487ab03b6621b2cd9ce94e9859f5f53f718bd05c1a84066452287", wayback_url: "https://web.archive.org/web/20050122223247/http://www.toolkitzone.com/forums/viewtopic.php?t=11602&amp="}
 links: []
 ---
 

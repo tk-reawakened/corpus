@@ -3,7 +3,7 @@ kind: forum-thread
 id: "toolkitzone-forums/9853"
 site: "toolkitzone.com"
 board: "toolkitzone.com forums (phpBB2)"
-forum: "toolkit universe"
+forum: "Art"
 skin: "phpbb2"
 thread_id: "9853"
 title: "stupid sketch"
@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=9853"
 written: "2004-10-07T11:23:00"
 last_post: "2004-10-10T15:55:00"
 date_confidence: "exact"
-captured: ["20050109004450", "20050412125924", "20050412131137", "20050412131316", "20050412131548", "20050412131825", "20050412132040", "20050412132329", "20051030010046", "20051030232819", "20051031072105", "20051101034139", "20051105131448", "20051107041243", "20051112095931"]
+captured: ["20050109004450", "20050410210815", "20050412125924", "20050412131137", "20050412131316", "20050412131548", "20050412131825", "20050412132040", "20050412132329", "20051030010046", "20051030232819", "20051031063321", "20051031072105", "20051101034139", "20051105131448", "20051107041243", "20051112095931", "20051112104458", "20051112113442"]
 author: "threefjefff"
 repliers: ["Kratos", "TK Game Boy", "Colosseus", "Slasher", "R043482"]
 authors: ["threefjefff", "Kratos", "TK Game Boy", "Colosseus", "Slasher", "R043482"]
@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_106361_amp_", captured: "20050412131316", sha256: "977ec8861e7d6e0da8c634db253eb61ce4fe57fa6caf13014cdaf2f57ec4fd29", wayback_url: "https://web.archive.org/web/20050412131316/http://www.toolkitzone.com/forums/viewtopic.php?p=106361&amp="}
@@ -39,6 +39,10 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_108030_amp_3Bsid_255dbd0de0c9f90decd4121dbff40168", captured: "20051031072105", sha256: "4185d97c84da6b566111b2972fb88b695c0bb4351eb5e732cdcaa3e2dc819a2c", wayback_url: "https://web.archive.org/web/20051031072105/http://www.toolkitzone.com/forums/viewtopic.php?p=108030&amp%3Bsid=255dbd0de0c9f90decd4121dbff40168"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_108102", captured: "20050412125924", sha256: "04cd98a804261566e54fdd7f602afe28027d798789860d7aa3c0f04e67be9a9a", wayback_url: "https://web.archive.org/web/20050412125924/http://www.toolkitzone.com/forums/viewtopic.php?p=108102"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_108102_amp_", captured: "20050109004450", sha256: "a2fa65a524e78fe1e19d12b9584aa31b641159c9fc9cd6ecc38db9faddfc974b", wayback_url: "https://web.archive.org/web/20050109004450/http://www.toolkitzone.com/forums/viewtopic.php?p=108102&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_9853_amp_", captured: "20050410210815", sha256: "65dc74fc5dada6e104ce8f07568f936b058a77aa0da7ee97356d73e5b5e06aab", wayback_url: "https://web.archive.org/web/20050410210815/http://www.toolkitzone.com/forums/viewtopic.php?t=9853&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_9853_amp_3Bsid_d7529b08a9dc8d6bf5bc4ae761fe4ff2", captured: "20051031063321", sha256: "27d8f39f7ba9ff9ce0fa3dbfcece8557b117230802bf2c239b1a7819fb2df090", wayback_url: "https://web.archive.org/web/20051031063321/http://www.toolkitzone.com/forums/viewtopic.php?t=9853&amp%3Bsid=d7529b08a9dc8d6bf5bc4ae761fe4ff2"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_9853_amp_3Bview_next_amp_3Bsid_255dbd0de0c9f90decd4121dbff40168", captured: "20051112104458", sha256: "4c6e8a0d66343f6d2f8d2fea0f4d40d4c0cff4cbf1d14f6fc0599eb1ed4e7941", wayback_url: "https://web.archive.org/web/20051112104458/http://www.toolkitzone.com/forums/viewtopic.php?t=9853&amp%3Bview=next&amp%3Bsid=255dbd0de0c9f90decd4121dbff40168"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_9853_amp_3Bview_previous_amp_3Bsid_255dbd0de0c9f90decd4121dbff40168", captured: "20051112113442", sha256: "18c859f82836aadb7087c847ab0e127ced9212334f10b157af5fe4ae8038d214", wayback_url: "https://web.archive.org/web/20051112113442/http://www.toolkitzone.com/forums/viewtopic.php?t=9853&amp%3Bview=previous&amp%3Bsid=255dbd0de0c9f90decd4121dbff40168"}
 links:
   - {url: "http://www.toolkitzone.com/stuff/files/2322/tkzgame.PNG", status: "never-captured", local: null}
   - {url: "http://www.toolkitzone.com/stuff/files/341/Red%20X.PNG", status: "never-captured", local: null}

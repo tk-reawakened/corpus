@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=6800"
 written: "2004-08-06T16:35:00"
 last_post: "2004-08-19T17:03:00"
 date_confidence: "exact"
-captured: ["20040821193213", "20040915043700"]
+captured: ["20040821193213", "20040827042626", "20040915043700"]
 author: "Master Tamer"
 repliers: ["Eternal EoN", "Bad Kids", "Marc", "RPG fan #1", "Ross L.", "nova11", "Angel of Death", "the_slasher07"]
 authors: ["Master Tamer", "Eternal EoN", "Bad Kids", "Marc", "RPG fan #1", "Ross L.", "nova11", "Angel of Death", "the_slasher07"]
@@ -20,12 +20,13 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_70973_amp_", captured: "20040821193213", sha256: "b2052fb9265d9e144050522df2a62fd7659a9bdbb9488658f4c4e08d68b48016", wayback_url: "https://web.archive.org/web/20040821193213/http://www.toolkitzone.com/forums/viewtopic.php?p=70973&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_75314_amp_", captured: "20040915043700", sha256: "60a09c7b6708c6c96ef10b5f3a0b0c7f839703b1f49727312fdda53edf7c79b9", wayback_url: "https://web.archive.org/web/20040915043700/http://www.toolkitzone.com/forums/viewtopic.php?p=75314&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_6800_amp_", captured: "20040827042626", sha256: "98c99030a6d81508be4d04905a819df6fbc168817ce403bc283c9b40734d2a5f", wayback_url: "https://web.archive.org/web/20040827042626/http://www.toolkitzone.com/forums/viewtopic.php?t=6800&amp="}
 links:
   - {url: "http://eon.ssxh.net", status: "external", local: null}
   - {url: "http://eon.ssxh.net/expo_ffurybanner.png", status: "external", local: null}

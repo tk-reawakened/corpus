@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12030"
 written: "2004-12-01T22:40:00"
 last_post: "2004-12-01T23:33:00"
 date_confidence: "exact"
-captured: ["20050113181806"]
+captured: ["20050113181806", "20050124155212"]
 author: "zzz"
 repliers: ["Levi", "nova11"]
 authors: ["zzz", "Levi", "nova11"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_133175_amp_", captured: "20050113181806", sha256: "4c0e346c0dbb164d15b8c066c9fcb9b4e4b9a28c3b3262a9609ee78b9ced7ee2", wayback_url: "https://web.archive.org/web/20050113181806/http://www.toolkitzone.com/forums/viewtopic.php?p=133175&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12030_amp_", captured: "20050124155212", sha256: "f64418812799b8cfb6627d89a78d281608a61510c545d428ce113f6294c53300", wayback_url: "https://web.archive.org/web/20050124155212/http://www.toolkitzone.com/forums/viewtopic.php?t=12030&amp="}
 links:
   - {url: "http://gaminghybrid.com", status: "external", local: null}
 ---

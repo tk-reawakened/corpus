@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/virumiru_poses"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Virumiru Poses"
 original_url: "http://forums.mysticsoftware.net/art/virumiru_poses"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/virumiru_poses", captured: "20211205170555", sha256: "75290ca3f78158a9b5b6f37fad1c04b335b89f9032b70df467a0199fcb041fb4", wayback_url: "https://web.archive.org/web/20211205170555/http://forums.mysticsoftware.net/art/virumiru_poses"}
 ---
 
-# - Menu ☰
+# Virumiru Poses
 
-Virumiru Poses
 [![](/i/standard/virumiru_poses.png)](/art/virumiru_poses?size=big)
-| [Big Version](/art/virumiru_poses?size=big) [Download Hi-Res](/i/full/virumiru_poses.png)
-Virumiru Poses
+[Big Version](/art/virumiru_poses?size=big) | [Download Hi-Res](/i/full/virumiru_poses.png)
 Drawn **February 4th, 2019**
 Figured I should draw some modern Virumiru.
 [url=https://art.by.virmir.com/art/virumiru_poses][img]https://art.by.virmir.com/i/thumb/virumiru_poses.png[/img][/url]

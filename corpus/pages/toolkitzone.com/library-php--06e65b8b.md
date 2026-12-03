@@ -14,7 +14,7 @@ authors: []
 comments_present: 0
 path: "Library > Community"
 f_about: "The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects."
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/library.php__mode_browse_sec_2_page_4", captured: "20051218064125", sha256: "bf6da7df26081f22e9fda5a1982bf01b87add334e8a4bd317065cca505d50de6", wayback_url: "https://web.archive.org/web/20051218064125/http://toolkitzone.com:80/library.php?mode=browse&sec=2&page=4&PHPSESSID=d41d80fa3f3a3bbcf8de2df172ec3afb"}
 ---
@@ -23,11 +23,11 @@ source_captures:
 
 **Library > Community**
 **Sub-Categories**
-(37) **Documents**
+**Documents** (37)
 results per page
-5 10 20 30 40 50
+51020304050
 sort by
-author date added title type
+authordate addedtitletype
 Library > Community > A Weekly Word
 March 31 2005, 8:35 am
 New weekly column from author and film maker (redacted: name), who each week will be choosing a word to summarise a topic before discussing it. This week it's boredom and the entertainment business.
@@ -46,8 +46,8 @@ The final article on the mainland towns of Meridian, The City of Jasper. It is v
 The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects.
 **Single Keyword**
 **Search In**
-keywords author
+keywordsauthor
 **Results per Page**
-5 10 20 30 40 50
+51020304050
 **Sort By**
-author date added title type
+authordate addedtitletype

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=10441"
 written: "2004-10-21T04:59:00"
 last_post: "2004-10-22T01:37:00"
 date_confidence: "exact"
-captured: ["20041226085714"]
+captured: ["20041226085714", "20041228174534"]
 author: "Gnarf"
 repliers: ["Colin", "matt72186", "khin", "Levi", "Marc", "sivart"]
 authors: ["Gnarf", "Colin", "matt72186", "khin", "Levi", "Marc", "sivart"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_114941_amp_", captured: "20041226085714", sha256: "adb3cdc60d443a1df360510537c4661180beee072ffa2e034726c547b962c102", wayback_url: "https://web.archive.org/web/20041226085714/http://www.toolkitzone.com/forums/viewtopic.php?p=114941&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_10441_amp_", captured: "20041228174534", sha256: "34a54c53a25e9adac5f0d0975ec1db0990fa921dc21ad977aa61e7f21ac4d4f8", wayback_url: "https://web.archive.org/web/20041228174534/http://www.toolkitzone.com/forums/viewtopic.php?t=10441&amp="}
 links:
   - {url: "http://www.darkBASIC.com", status: "external", local: null}
 ---
@@ -82,6 +83,7 @@ We declare them like so:
 **Code:**
 
 ```
+
 const float Pi;
 
 int radius;
@@ -92,6 +94,7 @@ Using them in our program...
 **Code:**
 
 ```
+
 #include<iostream.h>
 
 void main(){
@@ -114,6 +117,7 @@ If you try to modify the value of Pi, you'll recieve a compiler error. Constant 
 **Code:**
 
 ```
+
 #include<iostream.h>
 
 void main(){
@@ -149,6 +153,7 @@ There are more, but i guess they should be in the book you are reading. These es
 **Code:**
 
 ```
+
 cout<<"First Line"<<"\n"<<"second line";
 ```
 
@@ -157,6 +162,7 @@ or
 **Code:**
 
 ```
+
 cout<<"First Line\nsecond line";
 ```
 
@@ -178,6 +184,7 @@ That means that for every variable that you use, you are borrowing a specific am
 **Code:**
 
 ```
+
 #include<iostream.h>
 
 void main(){

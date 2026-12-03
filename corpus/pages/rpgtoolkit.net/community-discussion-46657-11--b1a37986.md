@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 duplicate_of: "rpgtoolkit.net/rpgtoolkit.net/community/discussion/15515/6"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/community/discussion/46657/11", captured: "20150428180522", sha256: "eebd1ef86204fc2aa387ede46ec990f196b36c495e8f423a3cdf0e1b88d9f340", wayback_url: "https://web.archive.org/web/20150428180522/http://rpgtoolkit.net/community/discussion/46657/11"}
 ---

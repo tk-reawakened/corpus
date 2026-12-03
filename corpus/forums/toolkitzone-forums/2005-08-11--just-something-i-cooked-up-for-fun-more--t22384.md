@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=22384"
 written: "2005-08-11T20:39:00"
 last_post: "2005-08-11T20:39:00"
 date_confidence: "exact"
-captured: ["20051105132725"]
+captured: ["20051030230526", "20051105132725"]
 author: "Zap!"
 repliers: []
 authors: ["Zap!"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "utf-8"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_244434_amp_3Bsid_702f0057493fe7116bccd33a0c130177", captured: "20051105132725", sha256: "9c482d51d933efc9179c7555e68aed7a1ae1174ed6fdd5729e540162fd39d121", wayback_url: "https://web.archive.org/web/20051105132725/http://www.toolkitzone.com/forums/viewtopic.php?p=244434&amp%3Bsid=702f0057493fe7116bccd33a0c130177"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_22384_amp_3Bsid_702f0057493fe7116bccd33a0c130177", captured: "20051030230526", sha256: "085e0630bb6ffc49e316267a0dcad82338398b0fae3d5e519804dc4459ba975d", wayback_url: "https://web.archive.org/web/20051030230526/http://www.toolkitzone.com/forums/viewtopic.php?t=22384&amp%3Bsid=702f0057493fe7116bccd33a0c130177"}
 links: []
 ---
 

@@ -3,7 +3,7 @@ kind: forum-thread
 id: "toolkitzone-forums/16987"
 site: "toolkitzone.com"
 board: "toolkitzone.com forums (phpBB2)"
-forum: "music"
+forum: "Media"
 skin: "phpbb2"
 thread_id: "16987"
 title: "Might aswell share some stuff"
@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=16987"
 written: "2005-03-27T16:19:00"
 last_post: "2005-04-06T19:47:00"
 date_confidence: "exact"
-captured: ["20050406054043", "20050414101255", "20051031000450", "20051031000526", "20051107044305", "20051107053126", "20051112074540", "20051112080932", "20051112084158", "20051112093022", "20051112094145"]
+captured: ["20050406054043", "20050408222109", "20050414101255", "20051031000450", "20051031000526", "20051103230117", "20051105124155", "20051107044305", "20051107053126", "20051112074540", "20051112080932", "20051112084158", "20051112093022", "20051112094145"]
 author: "Chaos"
 repliers: ["RDemusX", "seveneternal", "Pezzer", "Devastation", "Oyerth"]
 authors: ["Chaos", "RDemusX", "seveneternal", "Pezzer", "Devastation", "Oyerth"]
@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_186542_amp_3Bsid_1f615e9332d7c0915c07622951e8e1ff", captured: "20051107044305", sha256: "249df4fc9f4f38bc44d4c4ee5a03c68fe8847dc09abfceda956527ea51e87622", wayback_url: "https://web.archive.org/web/20051107044305/http://www.toolkitzone.com/forums/viewtopic.php?p=186542&amp%3Bsid=1f615e9332d7c0915c07622951e8e1ff"}
@@ -35,6 +35,9 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_189738_amp_3Bsid_1f615e9332d7c0915c07622951e8e1ff", captured: "20051112094145", sha256: "f6420f00593272f9103e5a573516c722e02d21b711c45cc06cd1477cb30c35e0", wayback_url: "https://web.archive.org/web/20051112094145/http://www.toolkitzone.com/forums/viewtopic.php?p=189738&amp%3Bsid=1f615e9332d7c0915c07622951e8e1ff"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_191247", captured: "20051107053126", sha256: "c3f8d728da3a8bbfd654a7ab8c46ffb806c5da193bf6397d659b7ccab9ca50c2", wayback_url: "https://web.archive.org/web/20051107053126/http://www.toolkitzone.com/forums/viewtopic.php?p=191247"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_191247_amp_", captured: "20050414101255", sha256: "c1a48195bc5e2861bcb5dd0961288aa64abb7bfea5256ad0296e9fab0b56d6a4", wayback_url: "https://web.archive.org/web/20050414101255/http://www.toolkitzone.com/forums/viewtopic.php?p=191247&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_16987_amp_", captured: "20050408222109", sha256: "e74a9014788c72a27dffd9d7be3c60e6eda2a86e504e55ba107fd9143fc02637", wayback_url: "https://web.archive.org/web/20050408222109/http://www.toolkitzone.com/forums/viewtopic.php?t=16987&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_16987_amp_3Bsid_1f615e9332d7c0915c07622951e8e1ff", captured: "20051105124155", sha256: "413c22fd970d4390ee0c1ba35574494e41c9ca91e7a730f8362fd850dd66e12c", wayback_url: "https://web.archive.org/web/20051105124155/http://www.toolkitzone.com/forums/viewtopic.php?t=16987&amp%3Bsid=1f615e9332d7c0915c07622951e8e1ff"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_16987_amp_3Bview_next_amp_3Bsid_1f615e9332d7c0915c07622951e8e1ff", captured: "20051103230117", sha256: "65ee2b7b2b23fab9e1c48de4c9b606dca91b75167fbff71ab69933d3fb184ee7", wayback_url: "https://web.archive.org/web/20051103230117/http://www.toolkitzone.com/forums/viewtopic.php?t=16987&amp%3Bview=next&amp%3Bsid=1f615e9332d7c0915c07622951e8e1ff"}
 links:
   - {url: "http://soulforge.indreams-studios.com/music/endless/wma/pianooverture.WMA", status: "external", local: null}
   - {url: "http://soulforge.indreams-studios.com/music/wma/Chaos%20-%20Elite%20Nations%20-%20On%20The%20Warpath.WMA", status: "external", local: null}

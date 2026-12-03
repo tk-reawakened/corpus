@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/too_much_taur"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Too Much Taur"
 original_url: "http://forums.mysticsoftware.net/art/too_much_taur"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/too_much_taur", captured: "20211024093410", sha256: "4487a2a0ddede9a70791872c7a464f6d4f6986c8b1df5e239ceecb88a9f3e945", wayback_url: "https://web.archive.org/web/20211024093410/http://forums.mysticsoftware.net/art/too_much_taur"}
 ---
 
-# - Menu ☰
+# Too Much Taur
 
-Too Much Taur
 [![](/i/standard/too_much_taur.png)](/art/too_much_taur?size=big)
-| [Big Version](/art/too_much_taur?size=big) [Download Hi-Res](/i/full/too_much_taur.png)
-Too Much Taur
+[Big Version](/art/too_much_taur?size=big) | [Download Hi-Res](/i/full/too_much_taur.png)
 Drawn **June 14th, 2020**
 Need to use the taur spells in moderation.
 [url=https://art.by.virmir.com/art/too_much_taur][img]https://art.by.virmir.com/i/thumb/too_much_taur.png[/img][/url]

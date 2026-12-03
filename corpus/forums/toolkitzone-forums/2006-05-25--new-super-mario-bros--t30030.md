@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=30030"
 written: "2006-05-25T16:44:00"
 last_post: "2006-05-31T10:53:00"
 date_confidence: "exact"
-captured: ["20060612051724"]
+captured: ["20060612051250", "20060612051724", "20060612051840"]
 author: "Tyr Anasazi"
 repliers: ["Montai", "Spyder", "Gnarf", "Bad Kids", "AAV", "zzz", "Hamster", "Ryukenshen"]
 authors: ["Tyr Anasazi", "Montai", "Spyder", "Gnarf", "Bad Kids", "AAV", "zzz", "Hamster", "Ryukenshen"]
@@ -20,11 +20,13 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_323934", captured: "20060612051724", sha256: "bdabe97becae83c21883a297237f65ad8b5a67ee5ba306a3511cd8a064400654", wayback_url: "https://web.archive.org/web/20060612051724/http://www.toolkitzone.com/forums/viewtopic.php?p=323934"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_29844_view_previous", captured: "20060612051250", sha256: "9ba4f8ef4933ba1d76f60644287ac68fcee869f8eb7c154df2e707260ca03817", wayback_url: "https://web.archive.org/web/20060612051250/http://www.toolkitzone.com/forums/viewtopic.php?t=29844&view=previous"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_30021_view_next", captured: "20060612051840", sha256: "eae9a3f1fa0960c70744ba33287e011a54a946fd588a765a77cc2a8e449b4505", wayback_url: "https://web.archive.org/web/20060612051840/http://www.toolkitzone.com/forums/viewtopic.php?t=30021&view=next"}
 links: []
 ---
 

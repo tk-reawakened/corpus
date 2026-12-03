@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 duplicate_of: "rpgtoolkit.net/rpgtoolkit.net/community/guilds/artist/"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net-asof2016/community/toolkit/questions/index", captured: "20110504063810", sha256: "4d17b57e5d854c209eb1be92732c4c8f91efc2a3968f4f7c93a364d6577c67d3", wayback_url: "https://web.archive.org/web/20110504063810/http://rpgtoolkit.net/community/toolkit/questions/"}
   - {path: "wayback/rpgtoolkit.net/community/toolkit/questions/index", captured: "20110504063810", sha256: "4d17b57e5d854c209eb1be92732c4c8f91efc2a3968f4f7c93a364d6577c67d3", wayback_url: "https://web.archive.org/web/20110504063810/http://rpgtoolkit.net/community/toolkit/questions/"}

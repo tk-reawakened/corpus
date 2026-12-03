@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=7176"
 written: "2004-08-14T21:25:00"
 last_post: "2004-08-15T18:09:00"
 date_confidence: "exact"
-captured: ["20040912085440", "20040915043301"]
+captured: ["20040912085440", "20040915043301", "20040918235600"]
 author: "zzz"
 repliers: ["xXPurgatoryXx", "DEXTER", "Gnarf", "soc", "Angel of Death", "seveneternal", "Cesque", "Buzzkill2000"]
 authors: ["zzz", "xXPurgatoryXx", "DEXTER", "Gnarf", "soc", "Angel of Death", "seveneternal", "Cesque", "Buzzkill2000"]
@@ -20,12 +20,13 @@ pages_present: [1, 2]
 pages_total: 2
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_75624_amp_", captured: "20040912085440", sha256: "0f50dffdc6254a7b7115f5eb7a26549812b0dc1e901a04979ab874260db99b51", wayback_url: "https://web.archive.org/web/20040912085440/http://www.toolkitzone.com/forums/viewtopic.php?p=75624&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_75972_amp_", captured: "20040915043301", sha256: "93b34f5f64668b1e218ef3adb37a74a69fbcfd8efb8a457d760b149cf2fede27", wayback_url: "https://web.archive.org/web/20040915043301/http://www.toolkitzone.com/forums/viewtopic.php?p=75972&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_7176_amp_", captured: "20040918235600", sha256: "05ec20d984dd14bbf0c2dcc7f785665e0336f4b5fe5d67df968e1f85cdec9c62", wayback_url: "https://web.archive.org/web/20040918235600/http://www.toolkitzone.com/forums/viewtopic.php?t=7176&amp="}
 links:
   - {url: "http://cesque.mysticsoftware.net", status: "captured", local: "wayback/mysticsoftware.net/cesque.mysticsoftware.net/index-8f86c8"}
   - {url: "http://free.hostdepartment.com/t/tk_cafe/", status: "external", local: null}
@@ -70,7 +71,7 @@ Thanks to Khin for the avatar Wink
 Uhm...
 You need more to show. How do you get up and down?!
 _________________
-It's a chance to strike back at the critical brotherhood and give each his comeuppance for evaluative sins of the past - Judith
+“It's a chance to strike back at the critical brotherhood and give each his comeuppance for evaluative sins of the past” - Judith
 
 ### zzz · 2004-08-14 21:31 · #B75464
 

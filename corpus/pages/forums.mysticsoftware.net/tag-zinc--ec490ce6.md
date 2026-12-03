@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/tag/zinc"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Tag: zinc"
 original_url: "http://forums.mysticsoftware.net/tag/zinc"
 written: null
 date_confidence: "unknown"
@@ -12,15 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/tag/zinc", captured: "20220123120921", sha256: "693e73228b2678c51715e65454d58e68792471b41cf3f836788c57df315a7b1f", wayback_url: "https://web.archive.org/web/20220123120921/http://forums.mysticsoftware.net/tag/zinc"}
 ---
 
-# - Menu ☰
+# Tag: zinc
 
-Tag: zinc
-Page: 1
 [![](/i/thumb/mystery_dungeon_doodles.png)](/art/mystery_dungeon_doodles)
 [![](/i/thumb/disagreement.png)](/art/disagreement)
 [![](/i/thumb/how_pokeballs_work.png)](/art/how_pokeballs_work)
@@ -50,4 +48,3 @@ Page: 1
 [![](/i/thumb/apprentice_program.png)](/art/apprentice_program)
 [![](/i/thumb/zinc_face.png)](/art/zinc_face)
 [![](/i/thumb/zinc.png)](/art/zinc)
-Page: 1

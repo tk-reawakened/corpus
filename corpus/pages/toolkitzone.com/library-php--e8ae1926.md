@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 f_about: "The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects."
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/library.php__user_310", captured: "20051031043951", sha256: "da78ca998a2ae96e8936f07f9bb7f192f3ee8173825e2bbb3a08e959a87ca090", wayback_url: "https://web.archive.org/web/20051031043951/http://www.toolkitzone.com/library.php?user=310"}
 ---
@@ -26,8 +26,8 @@ The guest writer for the internetless Occasionally_Correct this week is Asimir, 
 The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects.
 **Single Keyword**
 **Search In**
-keywords author
+keywordsauthor
 **Results per Page**
-5 10 20 30 40 50
+51020304050
 **Sort By**
-author date added title type
+authordate addedtitletype

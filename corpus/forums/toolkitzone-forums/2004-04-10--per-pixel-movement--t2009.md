@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=2009"
 written: "2004-04-10T21:57:00"
 last_post: "2004-08-15T07:18:00"
 date_confidence: "exact"
-captured: ["20040925162046"]
+captured: ["20040925162046", "20040928044330"]
 author: "Dash"
 repliers: ["gcn_zelda", "Occasionally_Correct", "vUnit321", "Nick"]
 authors: ["Dash", "gcn_zelda", "Occasionally_Correct", "vUnit321", "Nick"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_75755_amp_", captured: "20040925162046", sha256: "235159c527dc6861ad2ce3b1a0333fceefb31d527fa2d178a84fefda9a482a51", wayback_url: "https://web.archive.org/web/20040925162046/http://www.toolkitzone.com/forums/viewtopic.php?p=75755&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_2009_amp_", captured: "20040928044330", sha256: "cb40f5205b8d7c3a1f42e164f2d2d759419b6bcd39790e81cc51aa0ed46256ac", wayback_url: "https://web.archive.org/web/20040928044330/http://www.toolkitzone.com/forums/viewtopic.php?t=2009&amp="}
 links:
   - {url: "http://cywh.com/ot/", status: "external", local: null}
   - {url: "http://rpgtoolkithole.000k2.com/images/antianti.png", status: "external", local: null}

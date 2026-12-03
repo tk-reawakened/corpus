@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11688"
 written: "2004-11-23T07:16:00"
 last_post: "2004-12-28T23:18:00"
 date_confidence: "exact"
-captured: ["20050113181614"]
+captured: ["20050113181614", "20050123145308"]
 author: "Levi"
 repliers: ["matt72186", "zyrshnikashnu", "nascarjake", "nova11", "Pearljammin"]
 authors: ["Levi", "matt72186", "zyrshnikashnu", "nascarjake", "nova11", "Pearljammin"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_132247_amp_", captured: "20050113181614", sha256: "847b122d8af6ed15dbdfe23ac45587cb54111f3394fb4162635c0f2f30606912", wayback_url: "https://web.archive.org/web/20050113181614/http://www.toolkitzone.com/forums/viewtopic.php?p=132247&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11688_amp_", captured: "20050123145308", sha256: "b00f5d90153966ac06915dbc31bb16f12c8755511109a333322a7b363ac59f44", wayback_url: "https://web.archive.org/web/20050123145308/http://www.toolkitzone.com/forums/viewtopic.php?t=11688&amp="}
 links:
   - {url: "http://www.levisfiction.tk", status: "external", local: null}
 ---

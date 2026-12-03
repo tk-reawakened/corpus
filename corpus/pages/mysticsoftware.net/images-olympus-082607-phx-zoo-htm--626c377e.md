@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/images/olympus/082607/phx_zoo.htm", captured: "20081120073549", sha256: "405d6580a1431047bfedc436ca9d07e4f0b911991f0619661e411a9c91766a81", wayback_url: "https://web.archive.org/web/20081120073549/http://www.mysticsoftware.net/images/olympus/082607/phx_zoo.htm"}
 ---

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12551"
 written: "2004-12-13T05:13:00"
 last_post: "2004-12-15T02:27:00"
 date_confidence: "exact"
-captured: ["20050119211757"]
+captured: ["20050119211757", "20050129185541"]
 author: "Bad Kids"
 repliers: ["Koh Wei Zane", "mr picso", "Compugeek", "tacofernandez"]
 authors: ["Bad Kids", "Koh Wei Zane", "mr picso", "Compugeek", "tacofernandez"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_139882_amp_", captured: "20050119211757", sha256: "d12cdc5cf8a0d762d6e028667e3c4b821de85ac8edc02cef82a8fc420fc23d64", wayback_url: "https://web.archive.org/web/20050119211757/http://www.toolkitzone.com/forums/viewtopic.php?p=139882&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12551_amp_", captured: "20050129185541", sha256: "ea45e30fab3c9e994a85a43c39ae6893f37640b4ce597096ced4c8ef6d424be9", wayback_url: "https://web.archive.org/web/20050129185541/http://www.toolkitzone.com/forums/viewtopic.php?t=12551&amp="}
 links:
   - {url: "http://invisionfree.com/forums/support/index.php?s=f9bf211cbee91c269025172b4d36b379&showtopic=98524", status: "external", local: null}
   - {url: "http://www.jms101.btinternet.co.uk/basic_sets/misc/santa/sad.gif", status: "external", local: null}

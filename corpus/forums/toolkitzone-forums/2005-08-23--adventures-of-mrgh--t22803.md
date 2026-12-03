@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=22803"
 written: "2005-08-23T23:45:00"
 last_post: "2005-08-24T23:31:00"
 date_confidence: "exact"
-captured: ["20051107121004"]
+captured: ["20051031070106", "20051107121004"]
 author: "hazard-9"
 repliers: ["TK Game Boy", "phishit", "Aegyss", "zzz", "JuanK_CorP", "darth duck", "Slasher"]
 authors: ["hazard-9", "TK Game Boy", "phishit", "Aegyss", "zzz", "JuanK_CorP", "darth duck", "Slasher"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "utf-8"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_249807_amp_3Bsid_3dfec6c696c575ddb43b3703dbb81065", captured: "20051107121004", sha256: "5c9c3d71db189c0f13a44e53eb478ec9bb1937f6d3028d74a97e87bf1bd82bc5", wayback_url: "https://web.archive.org/web/20051107121004/http://www.toolkitzone.com/forums/viewtopic.php?p=249807&amp%3Bsid=3dfec6c696c575ddb43b3703dbb81065"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_22803_amp_3Bsid_3dfec6c696c575ddb43b3703dbb81065", captured: "20051031070106", sha256: "2dcd18657a4c0b235f0e4f5e4bb66b18f28af8a7dc04cc0e14c54f9670b62674", wayback_url: "https://web.archive.org/web/20051031070106/http://www.toolkitzone.com/forums/viewtopic.php?t=22803&amp%3Bsid=3dfec6c696c575ddb43b3703dbb81065"}
 links: []
 ---
 

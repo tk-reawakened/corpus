@@ -3,7 +3,7 @@ kind: forum-thread
 id: "toolkitzone-forums/7029"
 site: "toolkitzone.com"
 board: "toolkitzone.com forums (phpBB2)"
-forum: "suggestions &amp; bugs"
+forum: "toolkit 3.x"
 skin: "phpbb2"
 thread_id: "7029"
 title: "Music and Sound flexibility..."
@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=7029"
 written: "2004-08-12T01:05:00"
 last_post: "2004-08-13T14:16:00"
 date_confidence: "exact"
-captured: ["20040906182311", "20040923105412"]
+captured: ["20040906182311", "20040907230913", "20040923105412"]
 author: "Marz"
 repliers: ["Frankster_13", "G_Dragon", "KasiTL", "Moonews"]
 authors: ["Marz", "Frankster_13", "G_Dragon", "KasiTL", "Moonews"]
@@ -20,12 +20,13 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_74108_amp_", captured: "20040906182311", sha256: "2a5ccd77a73b5f5a9a9c460b568cb88729399bb8146ad7e1119fd44f9be63028", wayback_url: "https://web.archive.org/web/20040906182311/http://www.toolkitzone.com/forums/viewtopic.php?p=74108&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_74662_amp_", captured: "20040923105412", sha256: "8159fe4567c15812c97b41aae32e167d9c32846cc555f1f3f0214eb75b57a2e3", wayback_url: "https://web.archive.org/web/20040923105412/http://www.toolkitzone.com/forums/viewtopic.php?p=74662&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_7029_amp_", captured: "20040907230913", sha256: "aa6c1bd8a33d774f941a934a351a70f5bfd6129572bf7afd6e653471310eac23", wayback_url: "https://web.archive.org/web/20040907230913/http://www.toolkitzone.com/forums/viewtopic.php?t=7029&amp="}
 links:
   - {url: "http://images.neopets.com/pets/80by80/zafara_darigan_happy.gif", status: "external", local: null}
   - {url: "http://www.cywh.com/disc.php?forum=5/", status: "external", local: null}

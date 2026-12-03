@@ -2,7 +2,7 @@
 kind: page
 id: "otr.mysticsoftware.net/otr.mysticsoftware.net/?i=view_members"
 site: "otr.mysticsoftware.net"
-title: "Never Eat Shredded Wheat"
+title: "- Kaiser Diddums"
 original_url: "http://otr.mysticsoftware.net/?i=view_members"
 written: null
 date_confidence: "unknown"
@@ -12,20 +12,18 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/otr.mysticsoftware.net/__i_view_members_amp_3BPHPSESSID_2c550dbba7dc584ff38024ff0ee63abf", captured: "20060113175307", sha256: "c5b6e3dcf08dbbedf067f600a57d0297cee2000a9f847d2832f54fe2f2808f16", wayback_url: "https://web.archive.org/web/20060113175307/http://otr.mysticsoftware.net/?i=view_members&amp%3BPHPSESSID=2c550dbba7dc584ff38024ff0ee63abf"}
   - {path: "wayback/mysticsoftware.net/otr.mysticsoftware.net/__i_view_members", captured: "20070227192150", sha256: "f149858296c19c4472410f90deb91f14bac0bf1ce9dc8e77d9ce60ddc286c0f0", wayback_url: "https://web.archive.org/web/20070227192150/http://otr.mysticsoftware.net/?i=view_members"}
 ---
 
-# Never Eat Shredded Wheat
+# - Kaiser Diddums
 
-- Diddums Kaiser
-- Asimir Führer
-- Colin Kanzler
+- Führer Asimir
+- Kanzler Colin
 - Ersuis
 - Oyerth
-- Rob
 - matt72186
 - Artemis
 - R043482
@@ -45,9 +43,7 @@ source_captures:
 - gcn_zelda
 - jello
 - zyrshnikashnu
-- Dan
 - Dr. Sleepy Time
-- J.M
 - Joao
 - Aminaga
 - Marz
@@ -69,7 +65,6 @@ source_captures:
 - Gurgan Dellik
 - Mark of the Dragon
 - Gopher Gus
-- p90
 - Aminaga_Reborn
 - Admin
 - Cornholio
@@ -87,7 +82,6 @@ source_captures:
 - Gogopants
 - icalledfrog
 - Randy
-- DrJ
 - Lawck
 - Flamencos
 - Kayla
@@ -97,6 +91,5 @@ source_captures:
 - phantom_x1986
 - jeIIo
 - Tyr Anasazi
-- JtK
 - ivanlucrazy
 - Malegnis

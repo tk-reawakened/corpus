@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=7770"
 written: "2004-08-27T04:57:00"
 last_post: "2004-09-20T02:33:00"
 date_confidence: "exact"
-captured: ["20050121023658"]
+captured: ["20050121023658", "20050130235753"]
 author: "Seafroggys"
 repliers: ["Ages of the Dark", "Dark Paladin", "Cesque", "Spyder"]
 authors: ["Seafroggys", "Ages of the Dark", "Dark Paladin", "Cesque", "Spyder"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_97383_amp_", captured: "20050121023658", sha256: "ca4bced0b5097750ff5159a83c82495309c43a0861fcc45e78d5d9b4c3cf6440", wayback_url: "https://web.archive.org/web/20050121023658/http://www.toolkitzone.com/forums/viewtopic.php?p=97383&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_7770_amp_", captured: "20050130235753", sha256: "ef2a2cfc7fbf481d0483be7acd417c2c905c97b02c49869264db139bf8645ec3", wayback_url: "https://web.archive.org/web/20050130235753/http://www.toolkitzone.com/forums/viewtopic.php?t=7770&amp="}
 links: []
 ---
 

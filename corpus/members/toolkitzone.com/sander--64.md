@@ -20,7 +20,7 @@ f_location: "(redacted: location)"
 f_occupation: "School"
 f_rank: "Member"
 f_username: "Sander"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/community.php__user_64", captured: "20070107111643", sha256: "9d4bfdac59d6b29639e001893de7e605907bc284c8108508ef565e0d55f29c00", wayback_url: "https://web.archive.org/web/20070107111643/http://toolkitzone.com/community.php?user=64"}
 ---
@@ -28,16 +28,9 @@ source_captures:
 # Sander
 
 ![Avatar](forum/images/avatars/154619151444da81b92d247.png)
-**Sex:**
-Male
-**Awards:**
 Total of 15 places and 38 users.
-**MSN:**
-(redacted: email)
 ![Box](templates/default/images/icons/more.gif) **Awards (6)**
-My Awards
 [![Thumb](../thumb.php?src=vault/contests/23.png&iar=1&aoe=1&bw=1&h=80)](../community.php?award=16)
-Winner
 [![Thumb](../thumb.php?src=vault/contests/22.png&iar=1&aoe=1&bw=1&h=80)](../community.php?award=27)
 Runner-Up
 [![Thumb](../thumb.php?src=vault/contests/17.png&iar=1&aoe=1&bw=1&h=80)](../community.php?award=22)

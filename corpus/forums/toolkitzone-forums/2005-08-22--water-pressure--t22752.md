@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=22752"
 written: "2005-08-22T03:32:00"
 last_post: "2005-08-23T04:06:00"
 date_confidence: "exact"
-captured: ["20051107040527"]
+captured: ["20051107040527", "20051112082724"]
 author: "Montai"
 repliers: ["Ross L.", "Ivan", "seveneternal", "Ryukenshen", "Slasher", "TK Game Boy"]
 authors: ["Montai", "Ross L.", "Ivan", "seveneternal", "Ryukenshen", "Slasher", "TK Game Boy"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_249300_amp_3Bsid_3dfec6c696c575ddb43b3703dbb81065", captured: "20051107040527", sha256: "377eb8886078271d4e06d8da49ae4bbe3ee129562b796e1da968c2c4671e4292", wayback_url: "https://web.archive.org/web/20051107040527/http://www.toolkitzone.com/forums/viewtopic.php?p=249300&amp%3Bsid=3dfec6c696c575ddb43b3703dbb81065"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_22752_amp_3Bsid_3dfec6c696c575ddb43b3703dbb81065", captured: "20051112082724", sha256: "a87c9ed219414da56d7ad14bed54223678f406badd63e129db72e1ea6d67b522", wayback_url: "https://web.archive.org/web/20051112082724/http://www.toolkitzone.com/forums/viewtopic.php?t=22752&amp%3Bsid=3dfec6c696c575ddb43b3703dbb81065"}
 links:
   - {url: "http://www.toolkitzone.com/stuff/files/39/Water%20Press.JPG", status: "never-captured", local: null}
 ---

@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/tag/goggles"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Tag: goggles"
 original_url: "http://forums.mysticsoftware.net/tag/goggles"
 written: null
 date_confidence: "unknown"
@@ -12,15 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/tag/goggles", captured: "20210922085943", sha256: "710a3bda8db23a0e034842a955e3ddd6da3b01754d55f107378870e0e909ca49", wayback_url: "https://web.archive.org/web/20210922085943/http://forums.mysticsoftware.net/tag/goggles"}
 ---
 
-# - Menu ☰
+# Tag: goggles
 
-Tag: goggles
-Page: 1
 [![](/i/thumb/dolphin_solution,_page_16.png)](/art/dolphin_solution%2C_page_16)
 [![](/i/thumb/dolphin_solution,_page_15.png)](/art/dolphin_solution%2C_page_15)
 [![](/i/thumb/dolphin_solution,_page_14.png)](/art/dolphin_solution%2C_page_14)
@@ -52,4 +50,3 @@ Page: 1
 [![](/i/thumb/goggles.png)](/art/goggles)
 [![](/i/thumb/creator-unreal.png)](/art/creator-unreal)
 [![](/i/thumb/virbot.png)](/art/virbot)
-Page: 1

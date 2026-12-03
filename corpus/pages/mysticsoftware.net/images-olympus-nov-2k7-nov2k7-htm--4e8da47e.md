@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/images/olympus/nov_2k7/nov2k7.htm", captured: "20081120070308", sha256: "d4994874541df7d8904d2e34c8c9c6593c190bf3ebd6ee584011cd665b547032", wayback_url: "https://web.archive.org/web/20081120070308/http://www.mysticsoftware.net/images/olympus/nov_2k7/nov2k7.htm"}
 ---

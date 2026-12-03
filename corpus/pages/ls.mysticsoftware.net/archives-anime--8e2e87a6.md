@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/ls.mysticsoftware.net/archives/anime/index", captured: "20060825053615", sha256: "f065ce3a7e772c4f73fc9b6cc5785a0b983a7437b3cccd821b8a79872e6ba809", wayback_url: "https://web.archive.org/web/20060825053615/http://ls.mysticsoftware.net/archives/anime/"}
 ---

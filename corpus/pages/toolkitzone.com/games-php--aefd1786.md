@@ -14,12 +14,10 @@ authors: ["Khin"]
 comments_present: 0
 f_description: "The first from the the four-volume HERALDRY series. The game promises to raise the standards of RPG TOOLKIT games--graphically, and gameplay-wise. You play the role of Freija Moonault, a highschool kickout and daughter of the great Moonault carthographers. As Freija, your goal is to rediscover the world and disprove of the historical lies that your government has fed to the people."
 f_led_by: "Khin"
-f_other_members: ", , ashe Frei angelis"
 f_rating: "197 votes cast"
 f_status: "Demo"
-f_toolkit_version: "3.x"
 f_website: "Pigments Arts Company"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_2065", captured: "20060615175525", sha256: "4f0358d7ee96ae17229a69522db31cd5632ddcf52dfd8974ed6496300421e8de", wayback_url: "https://web.archive.org/web/20060615175525/http://www.toolkitzone.com/games.php?image=2065"}
 ---
@@ -46,11 +44,17 @@ What you don't relize is that everyboard is important. My suggestion is to take 
 March 8 2005, 6:26 am
 I think the shadows in the game are great, even the archway one (but that's just my opinion!), even if they are static.
 March 10 2005, 8:15 pm
-Khin, if you have/are a good enough programmer, you could have a jukebox plugin made, where on boards your players can choose between three or four songs for each place...It would e very nice for players that don't like one song. I'm going to see if my programmer is up to the challenge of doing it for my game, I think it is a brilliant idea. I'd also expect you, of all people, to use a custom cursor.
+Khin, if you have/are a good enough programmer, you could have a jukebox plugin made, where on boards your players can choose between three or four songs for each place...It would e very nice for players that don't like one song.
+I'm going to see if my programmer is up to the challenge of doing it for my game, I think it is a brilliant idea.
+I'd also expect you, of all people, to use a custom cursor.
 March 17 2005, 6:47 pm
-Shadows that don't move are fine. It doesn't matter =P Looks excellent, and the clock idea is very cool =)
+Shadows that don't move are fine.
+It doesn't matter =P
+Looks excellent, and the clock idea is very cool =)
 April 5 2005, 1:27 pm
-The shadow looks bad, get rid of it. Also, the kid with the glasses has too much contrast on the hair. Other than that, it's brilliant, just like all your other boards. :D
+The shadow looks bad, get rid of it.
+Also, the kid with the glasses has too much contrast on the hair.
+Other than that, it's brilliant, just like all your other boards. :D
 June 12 2005, 2:41 pm
 Number one: Khin dosen't really have to use the Jukebox. Just a Random() statement and an if clause will produce random ambient music. Number two (the one that's asked...): 1/6 realtime is actually...well, perfect. It seems fairly fast, but count 10 seconds in real life. It's not. Actually, it's pretty long. Nice touch.
 July 20 2005, 3:38 pm
@@ -60,5 +64,6 @@ I have been looking at this for quite some time and i wanted to no what u used t
 December 3 2005, 10:59 am
 Photoshop.
 December 20 2005, 6:32 pm
-Really? I asked for it for Christmas due to the fact that I'm fascinated with all of the work, Bryce 5 is another one I've been looking into... Anyways, superb job, if you want the shadow to stay, I recommend just flipping it around to the other side so it won't matter when it turns dark. Keep up the good work, thankfully there are 3 more of these planned! :)
+Really? I asked for it for Christmas due to the fact that I'm fascinated with all of the work, Bryce 5 is another one I've been looking into...
+Anyways, superb job, if you want the shadow to stay, I recommend just flipping it around to the other side so it won't matter when it turns dark. Keep up the good work, thankfully there are 3 more of these planned! :)
 [![BS: Gaining Experience](games/phpThumb.php?src=../mygames/images/69/6104.jpg&w=175)](games.php?image=6104)

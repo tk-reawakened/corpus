@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/site.php__mode_whoswho", captured: "20051018051849", sha256: "63f703f1f1e77190c87c121711f90483abe4fd420fcaecf9e1350230b408ac2e", wayback_url: "https://web.archive.org/web/20051018051849/http://www.toolkitzone.com:80/site.php?mode=whoswho&PHPSESSID=1f724a9e51cac5d156e0681f10a5493e"}
 ---
@@ -23,7 +23,7 @@ The various people involved with the running and maintaining of the site, commun
 >
 > **Creator**
 >
-> - : The original mind behind the Toolkit, and who still keeps a watching eye over the community and Toolkit. Read about the history of the Toolkit and CBM . **Christopher B. Matthews** [here](site.php?mode=history)
+> - **Christopher B. Matthews**: The original mind behind the Toolkit, and who still keeps a watching eye over the community and Toolkit. Read about the history of the Toolkit and CBM [here](site.php?mode=history).
 >
 > **Website**
 >

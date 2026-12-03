@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=30232"
 written: "2006-06-03T04:24:00"
 last_post: "2006-06-05T21:45:00"
 date_confidence: "exact"
-captured: ["20060612051316"]
+captured: ["20060612051316", "20060612052252"]
 author: "Randy"
 repliers: ["Darwin", "factualpuddle", "phantom_x1986", "Stephen"]
 authors: ["Randy", "Darwin", "factualpuddle", "phantom_x1986", "Stephen"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_325159", captured: "20060612051316", sha256: "265fbc10977489cfa4159acfd831182ca2ac886836c89da15c645d69e745029f", wayback_url: "https://web.archive.org/web/20060612051316/http://www.toolkitzone.com/forums/viewtopic.php?p=325159"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_30232", captured: "20060612052252", sha256: "fd1aeff1161724137f2b9e24cd8429b2811275af0edb9f99440df4bc3d93750e", wayback_url: "https://web.archive.org/web/20060612052252/http://www.toolkitzone.com/forums/viewtopic.php?t=30232"}
 links:
   - {url: "http://www.supload.com/sound_confirm.php?get=636178846.mp3", status: "external", local: null}
 ---

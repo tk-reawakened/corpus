@@ -2,7 +2,7 @@
 kind: game
 id: "toolkitzone.com/584"
 site: "toolkitzone.com"
-title: "Bad Kids"
+title: "bad kids"
 original_url: "http://www.toolkitzone.com/games.php?mode=images&game=584&bm=true"
 written: "2006-05-23T22:32:00"
 date_confidence: "day"
@@ -12,12 +12,12 @@ author: "Bad Kids"
 repliers: []
 authors: ["Bad Kids"]
 comments_present: 0
+f_about: "No information added."
 f_description: "Game that takes place in the 21st century, in a world of gangsters and drugs. You explore many lands with characters, and meet others. The game will include many features such as bribing cops, and stealing stuff from stores."
 f_led_by: "Bad Kids"
 f_rating: "8 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__view_file_game_584", captured: "20041112035044", sha256: "635801347f37fcdf821dfa0eef6dc1a9e32edae841fb7cebd4679985be9d8e51", wayback_url: "https://web.archive.org/web/20041112035044/http://www.toolkitzone.com/games.php?view=file&game=584"}
   - {path: "wayback/toolkitzone.com/games.php__view_news_game_584", captured: "20041113102100", sha256: "a888fbd5c92114d7b6aaa198f6cf7f3f2f44b69400e29488c9ad63004bc222f4", wayback_url: "https://web.archive.org/web/20041113102100/http://www.toolkitzone.com/games.php?view=news&game=584"}
@@ -66,11 +66,10 @@ source_captures:
   - {path: "wayback/toolkitzone.com/games.php__mode_images_game_584_bm_true", captured: "20060624225429", sha256: "daad5b6f4a0379dce921908db57949251ed381424348563b377fa817bc6efe85", wayback_url: "https://web.archive.org/web/20060624225429/http://www.toolkitzone.com/games.php?mode=images&game=584&bm=true"}
 ---
 
-# Bad Kids
+# bad kids
 
 Game that takes place in the 21st century, in a world of gangsters and drugs. You explore many lands with characters, and meet others. The game will include many features such as bribing cops, and stealing stuff from stores.
 **Bad Kids**
-4 images
 [![Outside](games/phpThumb.php?src=../mygames/images/584/6225.PNG&w=110)](games.php?image=6225)
 [![Title Screen](games/phpThumb.php?src=../mygames/images/584/4558.PNG&w=110)](games.php?image=4558)
 [![Board and BKWin!](games/phpThumb.php?src=../mygames/images/584/4557.PNG&w=110)](games.php?image=4557)
@@ -79,22 +78,81 @@ May 14, 2006
 September 23, 2005
 September 23, 2005
 September 23, 2005
-0 images
-No images in this gallery.
-1 images
 [![Checkers Mini Game](games/phpThumb.php?src=../mygames/images/584/5472.PNG&w=110)](games.php?image=5472)
 January 27, 2006
-2 images
 [![Characters and Profiles](games/phpThumb.php?src=../mygames/images/584/5141.PNG&w=110)](games.php?image=5141)
 [![Billy Sprites](games/phpThumb.php?src=../mygames/images/584/4553.PNG&w=110)](games.php?image=4553)
 December 9, 2005
 September 23, 2005
-2 images
 [![Chocolate Man](games/phpThumb.php?src=../mygames/images/584/4555.PNG&w=110)](games.php?image=4555)
 [![King Skull](games/phpThumb.php?src=../mygames/images/584/4554.PNG&w=110)](games.php?image=4554)
 September 23, 2005
 September 23, 2005
-1 images
 [![Inferno Skull Drawing](games/phpThumb.php?src=../mygames/images/584/4613.PNG&w=110)](games.php?image=4613)
 September 30, 2005
 [![Board and BKWin!](games/phpThumb.php?src=../mygames/images/584/4557.PNG&w=175)](games.php?image=4557)
+
+## Pages
+
+September 28 2005, 12:17 am
+Yes, it took a while but finally made me the perfect mwin. :D. It will be nice to get ALOT more comments so please comment on this thank. Oh and almost forgot here is a link to the image,: http://www.toolkitzone.com/games.php?image=4557... **[ [more](games.php?news=2586)]**
+
+## News
+
+**News Items** (7)
+May 23 2006, 10:29 pm
+Ok since the expos are here, I think I should be adding some game pages. :O I know I'm going to update this peice of crap :P. Expect better things. ;) *Edit* Also removed all old screenies of when I first started game....
+May 3 2006, 12:44 am
+What you guys think? It's also in my signature too :)...
+April 17 2006, 2:10 am
+I've decided to now take things into a planning stage. Why? Becuse I've decided to change the storyline a bit and re-arrange the boards....
+January 27 2006, 5:53 pm
+Prety cool eh? Also have been working on cool inc website. ...
+http://www.toolkitzone.com/games.php?image=5141...
+
+## News
+
+A game about kids. :) Click here now!
+vc joins the team
+posted on 10 November, 2004 by [Bad Kids](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=335)
+He is now an artist for bad kids.
+geting ready for the expos
+posted on 29 October, 2004 by [Bad Kids](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=335)
+So get prepared.
+bad kids team
+posted on 14 September, 2004 by [Bad Kids](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=335)
+Since BK is a private project I won't show screenshots unless for special events or you want to be on the staff. We got open slots for anyone good at a creatain thing. Finally I setup the profile and hopefuly this way I can get ppl to join. ;)
+
+## News — page 2
+
+Yes, it took a while but finally made me the perfect mwin. :D. It will be nice to get ALOT more comments so please comment on this thank. Oh and almost forgot here is a link to the image,: http://www.toolkitzone.com/games.php?image=4557...
+September 24 2005, 3:20 pm
+I'm having trouble choosing the new mwin. Well get in the discusion; http://www.toolkitzone.com/forums/viewtopic.php?t=23768...
+
+## Media
+
+Found a media item for this game? Then click [here](games.php?mode=media&view=report&game=584) and tell us about it!
+
+## Feedback
+
+**Feedback** (1)
+**TK Game Boy**
+February 2 2006, 1:59 pm
+ALl looks well.
+I am looking forward to seeing more.
+Now fill out the about page....
+1 Reply
+
+## Overview
+
+GAMES
+December 18 2004, 4:48 pm
+At http://s3.invisionfree.com/Cool_Inc_Board/index.php?showforum=64 so I'm useing this place as only a image host. ... **[ [more](games.php?news=1082)]**
+February 2, 2005
+October 31 2004, 12:32 am
+What I hope I can do.
+October 31 2004, 12:31 am
+...Under Construction
+October 28 2004, 8:21 pm
+This tells the characters and the Plot ect.
+[![Board #001 [In progress]](games/phpThumb.php?src=../mygames/images/584/1560.PNG&w=175)](games.php?image=1560)

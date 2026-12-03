@@ -2,7 +2,7 @@
 kind: page
 id: "mysticsoftware.net/mysticsoftware.net/code.php?mode=1&preference=1&type=mwin"
 site: "mysticsoftware.net"
-title: "Mystic Software"
+title: "Message Windows"
 original_url: "http://www.mysticsoftware.net/code.php?mode=1&type=mwin&preference=1"
 written: null
 date_confidence: "unknown"
@@ -12,14 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/code.php__mode_1_type_mwin_preference_1", captured: "20041117234834", sha256: "0e1512fe6c10e395115acd494b8cc69a9164191f02036673dff97cdcee09ed73", wayback_url: "https://web.archive.org/web/20041117234834/http://www.mysticsoftware.net/code.php?mode=1&type=mwin&preference=1"}
 ---
 
-# Mystic Software
+# Message Windows
 
-Message Windows
 > ![](images/smallbronze.gif) [Dragon's Eye MWin](code.php?mode=2&type=mwin&sort=0&id=59)
 > ![](images/smallbronze.gif) [Gfxless MWin](code.php?mode=2&type=mwin&sort=0&id=60)
 > ![](images/smallbronze.gif) [Jer1400's Profile MWin](code.php?mode=2&type=mwin&sort=0&id=61)

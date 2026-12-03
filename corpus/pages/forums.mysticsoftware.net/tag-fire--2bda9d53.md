@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/tag/fire"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Tag: fire"
 original_url: "http://forums.mysticsoftware.net/tag/fire"
 written: null
 date_confidence: "unknown"
@@ -12,15 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/tag/fire", captured: "20210922093119", sha256: "de886766e8413711fac6b0ab35b3dbe90e5350b96f6e6cbee25872d89ce9cb0a", wayback_url: "https://web.archive.org/web/20210922093119/http://forums.mysticsoftware.net/tag/fire"}
 ---
 
-# - Menu ☰
+# Tag: fire
 
-Tag: fire
-Page: 1 2 3
 [![](/i/thumb/rain_burn,_page_11.png)](/art/rain_burn%2C_page_11)
 [![](/i/thumb/rain_burn,_page_10.png)](/art/rain_burn%2C_page_10)
 [![](/i/thumb/rain_burn,_page_9.png)](/art/rain_burn%2C_page_9)
@@ -49,4 +47,3 @@ Page: 1 2 3
 [![](/i/thumb/nature_walk,_page_2.png)](/art/nature_walk%2C_page_2)
 [![](/i/thumb/dragon_problems,_page_59.png)](/art/dragon_problems%2C_page_59)
 [![](/i/thumb/virmare_fact_sheet.png)](/art/virmare_fact_sheet)
-Page: 1 2 3

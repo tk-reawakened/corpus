@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/virmirberus_2014_color"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Virmirberus"
 original_url: "http://forums.mysticsoftware.net/art/virmirberus_2014_color"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/virmirberus_2014_color", captured: "20220812123624", sha256: "381e6bf9f3d1f1b28d5778e90aec35bf695651eb8a449675653a88b90fe61b07", wayback_url: "https://web.archive.org/web/20220812123624/http://forums.mysticsoftware.net/art/virmirberus_2014_color"}
 ---
 
-# - Menu ☰
+# Virmirberus
 
-Virmirberus
 [![](/i/standard/virmirberus_2014_color.png)](/art/virmirberus_2014_color?size=big)
-| [Big Version](/art/virmirberus_2014_color?size=big) [Download Hi-Res](/i/full/virmirberus_2014_color.png)
-Virmirberus
+[Big Version](/art/virmirberus_2014_color?size=big) | [Download Hi-Res](/i/full/virmirberus_2014_color.png)
 Drawn **February 17th, 2014**
 Meanwhile, at the gates of fox-art-heck.
 [url=https://art.by.virmir.com/art/virmirberus_2014_color][img]https://art.by.virmir.com/i/thumb/virmirberus_2014_color.png[/img][/url]

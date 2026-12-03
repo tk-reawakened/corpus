@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 f_about: "The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects."
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/library.php__user_6803", captured: "20051221071921", sha256: "0f529420cb4bf1ba887b24f015c6abfe91ee3d2e76d4ff2533458c297fff7221", wayback_url: "https://web.archive.org/web/20051221071921/http://www.toolkitzone.com/library.php?user=6803"}
 ---
@@ -26,8 +26,8 @@ Ever wanted to jump into a time machine and explore the Roman empire? Well, look
 The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects.
 **Single Keyword**
 **Search In**
-keywords author
+keywordsauthor
 **Results per Page**
-5 10 20 30 40 50
+51020304050
 **Sort By**
-author date added title type
+authordate addedtitletype

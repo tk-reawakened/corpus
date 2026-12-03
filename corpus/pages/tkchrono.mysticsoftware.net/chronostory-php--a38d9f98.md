@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/tkchrono.mysticsoftware.net/chronostory.php", captured: "20041206021102", sha256: "de9c1a337733528a0ded139e74fc149689e16cefad4258c02ca7da02150f72ec", wayback_url: "https://web.archive.org/web/20041206021102/http://tkchrono.mysticsoftware.net/chronostory.php"}
 ---

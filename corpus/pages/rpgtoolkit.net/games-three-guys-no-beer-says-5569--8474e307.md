@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/games/three-guys-no-beer/says/5569/index", captured: "20141011064647", sha256: "e2dfead01a6d6e56cb038956c2be08cbf252a1ce6bbe482718905de67f6b435b", wayback_url: "https://web.archive.org/web/20141011064647/http://rpgtoolkit.net/games/three-guys-no-beer/says/5569/"}
 ---

@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 f_status: "Basic"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/piarts.mysticsoftware.net/HGD/GDMagic.htm", captured: "20050318000329", sha256: "1971d28beb8b11f06a13b2c23bdf5a4aa4b34745961fab5e9b6f564a57f369f1", wayback_url: "https://web.archive.org/web/20050318000329/http://piarts.mysticsoftware.net/HGD/GDMagic.htm"}
 ---
@@ -29,7 +29,6 @@ Human
 Cost: 20% current HP
 Basic Kungfu
 1(self)
-400
 20% current HP converts to additional MP
 Stun
 Basic
@@ -37,7 +36,6 @@ Spirit
 Human
 10 MP
 Basic Kungfu
-300
 Stuns the target for 3 rounds. Also degenerates target's HP by 10% each round while stunned.
 Pressure Points
 Damage
@@ -46,7 +44,6 @@ Spirit
 Human
 10 MP
 Basic Kungfu
-250
 Gives humans the ability to find their enemies' pressure points. Deals a 50% of current (target) HP damage to a target.
 Lightning Orb
 Other
@@ -56,7 +53,6 @@ Ruecian, ErthKeeper
 5 MP
 Basic Magic
 1(self)/1(opponent)
-100
 Forms a ball of lightning that the user can use to light dark areas and also doubles as a throwable weapon. Inflicts 2 Lightning damage.
 Basic Magic: Fire
 Damage
@@ -69,7 +65,6 @@ Inflicts 5 Fire damage.
 Basic Magic: Ice
 Damage
 Basic
-Ice
 Ruecian, Croissan, Jinee
 5 MP
 Basic Magic
@@ -129,7 +124,6 @@ Time
 Reucian
 10 MP
 Basic Magic
-200
 Enables a target to make 2 consecutive turns every other round.
 Slow
 Basic
@@ -137,7 +131,6 @@ Time
 Reucian
 10 MP
 Basic Magic
-200
 Target loses one turn every other round
 Cure
 Curative
@@ -146,7 +139,6 @@ Holy
 Croissan
 5 MP
 Basic Magic
-150
 Heals 20%HP
 Chi: Revitalize
 Curative
@@ -156,7 +148,6 @@ Jinee
 3 MP
 Basic Magic
 1(self)
-100
 Heals oneself 20%HP
 Chi: Channeled Revitalize
 Curative
@@ -165,7 +156,6 @@ Spirit
 Jinee
 5 MP
 Basic Magic
-200
 Heals 20%HP
 Heal
 Curative
@@ -174,7 +164,6 @@ Wind
 ErthKeeper
 5 MP
 Basic Magic
-150
 Heals 20%HP
 Nature's Breeze
 Curative
@@ -183,7 +172,6 @@ Earth
 ErthKeeper
 20 HP
 Basic Magic
-250
 Heals 20%HP
 Chi: Charged Fist
 Support
@@ -193,7 +181,6 @@ Jinee
 20 MP
 Basic Magic
 1(self)
-300
 Adds 20% STR to ATK
 Chi: Solid Body
 Support
@@ -203,7 +190,6 @@ Jinee
 20 MP
 Basic Magic
 1(self)
-250
 Adds 20% STA to DEF
 Draw Courage
 Support
@@ -212,7 +198,6 @@ Earth
 ErthKeeper
 Specified HP
 Basic Magic
-350
 Adds 20% specified amount of HP to ATK. HP amount deducted.(minimum of 1 pt)
 Bark Skin
 Support
@@ -221,7 +206,6 @@ Earth
 ErthKeeper
 Specified HP
 Basic Magic
-350
 Adds 20% specified amount of HP to DEF. HP amount deducted.(minimum of 1 pt)
 Bark Skin: Nymph Blessing
 Support
@@ -230,5 +214,4 @@ Earth
 ErthKeeper
 Specified HP
 Basic Magic
-350
 Adds 20% specified amount of HP to MDEF. HP amount deducted.(minimum of 1 pt)

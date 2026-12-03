@@ -12,12 +12,12 @@ author: "DrakeLord"
 repliers: []
 authors: ["DrakeLord"]
 comments_present: 0
+f_about: "No information added."
 f_led_by: "DrakeLord"
 f_other_members: "slipknot42388"
 f_rating: "4 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__game_1717", captured: "20060222031508", sha256: "302b4bbd7fb72f3d23dd21cf02324abb29d2e83233fa926ed570bbb9323fdf50", wayback_url: "https://web.archive.org/web/20060222031508/http://www.toolkitzone.com/games.php?game=1717"}
   - {path: "wayback/toolkitzone.com/games.php__mode_media_game_1717", captured: "20060314164012", sha256: "b6735378185a8e7017b78fdd133f7218bddd36ee3d8afc9baba8e97b96f16c53", wayback_url: "https://web.archive.org/web/20060314164012/http://toolkitzone.com:80/games.php?mode=media&game=1717&PHPSESSID=bdcceeefceef8ff863ad82d0d089ece4"}
@@ -37,11 +37,7 @@ source_captures:
 
 Anar is a boy that lost memories of his childhood. He is currently 17 and is searching for a new life. He moved to the little town of Kamara, where he may live in peace and quiet. He becomes restless and is eager to regain his memories. But how? He recalls one thing of his childhood. Memory crystals. He was obsessed with them. He concludes that he must go find 12 of them, to regain the six years worth of memories.
 **Forgotten Memories**
-(10) **In-Game Gallery**
-thumbnails per page
-4 8 12 16 20 24
-thumbnail size
-small large
+**In-Game Gallery** (10)
 [![Ithal House](games/phpThumb.php?src=../mygames/images/1717/5747.PNG&w=110)](games.php?image=5747)
 [![CBS update which one is better](games/phpThumb.php?src=../mygames/images/1717/5620.png&w=110)](games.php?image=5620)
 [![much better CBS update](games/phpThumb.php?src=../mygames/images/1717/5612.JPG&w=110)](games.php?image=5612)
@@ -59,3 +55,36 @@ January 21, 2006
 January 9, 2006
 January 7, 2006
 [![Ithal Mine](games/phpThumb.php?src=../mygames/images/1717/5746.PNG&w=175)](games.php?image=5746)
+
+## News
+
+**News Items** (5)
+February 8 2006, 6:52 pm
+The Download for FM won't be coming as soon as I planned. Thanks to slipknot, I'll finally have my own BS.
+Another delay is some bug or something with my custom Mwin. It works fine sometimes, and then on others the pic doesn't show up and th...
+February 7 2006, 11:31 pm
+Hello everyone This is slipknot42388 I just joined up with DrakeLord this week. We worked out some Ideas for a CBS so here is what you all can look forward to in it
+The Idea's for this where by DrakeLord , I'm just doing the programin...
+February 4 2006, 9:57 pm
+This is a little program where you take some wood and widdle staves, bows, etc. Anything wooden.
+Again, nothing special but still neat. I think it's also unique to most TK games....
+February 4 2006, 9:55 pm
+I've created a program that allows the player to take bars of bronze, silver, etc. and smelt them to make swords, axes, etc.
+Nothing special. Kind of neat but......
+January 7 2006, 9:21 am
+I am currently working on a clock program for FM. It's going very slow, so it won't be in the demo any time soon. Unfortunately....
+
+## Media
+
+Found a media item for this game? Then click [here](games.php?mode=media&view=report&game=1717) and tell us about it!
+
+## Images
+
+10 images
+[![Ithal Smelting/Carving Shop](games/phpThumb.php?src=../mygames/images/1717/5437.PNG&w=110)](games.php?image=5437)
+[![Ithal](games/phpThumb.php?src=../mygames/images/1717/5353.PNG&w=110)](games.php?image=5353)
+[![Route 1_night](games/phpThumb.php?src=../mygames/images/1717/5352.PNG&w=110)](games.php?image=5352)
+
+## Overview
+
+Another delay is some bug or something with my custom Mwin. It works fine sometimes, and then on others the pic doesn't show up and th... **[ [more](games.php?news=2975)]**

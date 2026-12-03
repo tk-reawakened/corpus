@@ -16,8 +16,7 @@ f_description: "A young woman awakens in the untamed forest world of Kalahan, un
 f_led_by: "venstor"
 f_rating: "60 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_3842", captured: "20060329163345", sha256: "b568fa7291800965ef7111368a693ccdcb08a9b85a314b19c1fa99d88457e8f7", wayback_url: "https://web.archive.org/web/20060329163345/http://toolkitzone.com/games.php?image=3842"}
 ---
@@ -34,5 +33,7 @@ Another variation: Small character sprites on the new field.
 August 14 2005, 12:02 am
 That looks brilliant.
 December 16 2005, 6:36 pm
-I think you should add a drop shadow under all sprites :) I whould also make the background for those profile pics white so It doesn't blend in with the mwin so much.... and also the sprites seem a little small to me :( but still miles ahead of what I could make =)
+I think you should add a drop shadow under all sprites :)
+I whould also make the background for those profile pics white so It doesn't blend in with the mwin so much.... and also the sprites seem a little small to me :(
+but still miles ahead of what I could make =)
 [![Katikal (1st Person View)](games/phpThumb.php?src=../mygames/images/58/2097.jpg&w=175)](games.php?image=2097)

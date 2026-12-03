@@ -12,12 +12,11 @@ author: "The Envy"
 repliers: []
 authors: ["The Envy"]
 comments_present: 0
+f_description: "A midiEvil Studios production that heads off the Atmagian Tales, a series where each game features a different ancient Atmagian lore."
 f_led_by: "The Envy"
-f_other_members: ", , , biscuit babe Lrin Lenton Tony_G. Kikala"
 f_rating: "9 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_2262_bm_true", captured: "20060108023103", sha256: "7c1f4d93a6e6d58cc8a3ac2c7b2fadb08faa588c22b1b206d5d0ef80a514ac2f", wayback_url: "https://web.archive.org/web/20060108023103/http://www.toolkitzone.com/games.php?image=2262&bm=true"}
 ---
@@ -26,13 +25,15 @@ source_captures:
 
 November 20, 2005, 6:04 pm
 Development
-A midiEvil Studios production that heads off the Atmagian Tales, a series where each game features a different ancient Atmagian lore. Treasure of Atmagia is about an Elf and a Werewolf's quest to find the Legendary Treasure and protect the island country of Atmagia's Golden Age from entering darker times. Along the way they meet many memorable characters, good and bad, including a dragon that becomes the third main character.
+A midiEvil Studios production that heads off the Atmagian Tales, a series where each game features a different ancient Atmagian lore.
+Treasure of Atmagia is about an Elf and a Werewolf's quest to find the Legendary Treasure and protect the island country of Atmagia's Golden Age from entering darker times. Along the way they meet many memorable characters, good and bad, including a dragon that becomes the third main character.
 **Treasure of Atmagia**
 March 22 2005, 9:42 pm
 One of the two main characters, E'li, an elf, walks with an upright posture, and unlike other characters (except elves), has a lack of movement in the chest and shoulders as he walks.
 ![E\'li Sprite](/mygames/images/875/2262.png)
 September 18 2005, 12:39 pm
-Looks good, though you might wanna think about adding darker outlines. The outlines you have now are a little light, and wash out the detail in your sprite some. Data 1-
+Looks good, though you might wanna think about adding darker outlines. The outlines you have now are a little light, and wash out the detail in your sprite some.
+Data 1-
 September 18 2005, 4:42 pm
 Done.
 September 21 2005, 1:15 pm

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11935"
 written: "2004-11-29T22:30:00"
 last_post: "2004-11-30T00:08:00"
 date_confidence: "exact"
-captured: ["20050113181710"]
+captured: ["20050113181710", "20050124025609"]
 author: "Setu_Firestorm"
 repliers: ["Nih", "Levi", "nascarjake"]
 authors: ["Setu_Firestorm", "Nih", "Levi", "nascarjake"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_131830_amp_", captured: "20050113181710", sha256: "e64fe2402beb80eb71e0630df3446ffbde16d21626a2e62a77d540aa451516d1", wayback_url: "https://web.archive.org/web/20050113181710/http://www.toolkitzone.com/forums/viewtopic.php?p=131830&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11935_amp_", captured: "20050124025609", sha256: "50dcbade234e9bd15e5a32e57e3110f82e2dc5b2c42a52bf7390075aaee13b57", wayback_url: "https://web.archive.org/web/20050124025609/http://www.toolkitzone.com/forums/viewtopic.php?t=11935&amp="}
 links:
   - {url: "http://setu.castleparadox.com/art/01-Jeremy.jpg", status: "external", local: null}
   - {url: "http://setu.castleparadox.com/art/02-Nesaru.jpg", status: "external", local: null}

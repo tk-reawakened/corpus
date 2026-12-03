@@ -19,7 +19,7 @@ f_occupation: "student"
 f_rank: "Member"
 f_rankings: "No rankings."
 f_username: "Sir Auron"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/community.php__user_9412", captured: "20070312093844", sha256: "c3bc8cb3e654ffaa6a50d7e897f11583d3e0969b52807bbec62d141f64c2f7a2", wayback_url: "https://web.archive.org/web/20070312093844/http://toolkitzone.com/community.php?user=9412"}
 ---

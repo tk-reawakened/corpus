@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=23155"
 written: "2005-09-03T03:14:00"
 last_post: "2005-09-07T00:21:00"
 date_confidence: "exact"
-captured: ["20051018073724", "20051101034339", "20060110005930", "20060110012914", "20060110014004", "20060110020720", "20060110030757"]
+captured: ["20051018073724", "20051101034339", "20051105131006", "20060110005930", "20060110012914", "20060110014004", "20060110020720", "20060110030757", "20060110051914", "20060110060059"]
 author: "storywriter"
 repliers: ["Xavier", "p90m16mp5a4", "Z"]
 authors: ["storywriter", "Xavier", "p90m16mp5a4", "Z"]
@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_253342_amp_3Bsid_a9fa9cb56c8554b64e92aeaaee2cc306", captured: "20060110012914", sha256: "1cee5b60a96965ffa5be52f958776c068f04d73a737c6d161c784a8ac9e61aa7", wayback_url: "https://web.archive.org/web/20060110012914/http://www.toolkitzone.com/forums/viewtopic.php?p=253342&amp%3Bsid=a9fa9cb56c8554b64e92aeaaee2cc306"}
@@ -31,6 +31,9 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_254475_amp_3Bsid_a9fa9cb56c8554b64e92aeaaee2cc306", captured: "20060110030757", sha256: "4c68d749a814b27255bd8fcd041e901796f0fa9043844a633e868b667693c4cb", wayback_url: "https://web.archive.org/web/20060110030757/http://www.toolkitzone.com/forums/viewtopic.php?p=254475&amp%3Bsid=a9fa9cb56c8554b64e92aeaaee2cc306"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_254531_amp_3Bsid_d58ca4aab337d78ed78a3edff9a74f43", captured: "20051018073724", sha256: "45ec71b51262ff304fde319396d3c8b46177c6a15f4179dd72b1fbecd4437657", wayback_url: "https://web.archive.org/web/20051018073724/http://www.toolkitzone.com/forums/viewtopic.php?p=254531&amp%3Bsid=d58ca4aab337d78ed78a3edff9a74f43"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_254801_amp_3Bsid_3fbefe8bbeb7e326407723096016219a", captured: "20051101034339", sha256: "c594c5c40999302751225cbbfbb95343df7df8d68e4f681496c7ed6d3e8ffca5", wayback_url: "https://web.archive.org/web/20051101034339/http://www.toolkitzone.com/forums/viewtopic.php?p=254801&amp%3Bsid=3fbefe8bbeb7e326407723096016219a"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_23155_amp_3Bsid_3fbefe8bbeb7e326407723096016219a", captured: "20051105131006", sha256: "da5f856d54a8cba201b6c7af746155815444550a72cdd5979cc61d21a040f75e", wayback_url: "https://web.archive.org/web/20051105131006/http://www.toolkitzone.com/forums/viewtopic.php?t=23155&amp%3Bsid=3fbefe8bbeb7e326407723096016219a"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_23155_amp_3Bview_next_amp_3Bsid_a9fa9cb56c8554b64e92aeaaee2cc306", captured: "20060110051914", sha256: "259eebe3fbb196c8a1c0656eb36db66244e4650b54e37583ed5a7537c0afe1bf", wayback_url: "https://web.archive.org/web/20060110051914/http://www.toolkitzone.com/forums/viewtopic.php?t=23155&amp%3Bview=next&amp%3Bsid=a9fa9cb56c8554b64e92aeaaee2cc306"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_23155_amp_3Bview_previous_amp_3Bsid_a9fa9cb56c8554b64e92aeaaee2cc306", captured: "20060110060059", sha256: "dccf491928e7edfc66f1590e69ee3d7f149a2badf4057e3d100e473ed3b6656c", wayback_url: "https://web.archive.org/web/20060110060059/http://www.toolkitzone.com/forums/viewtopic.php?t=23155&amp%3Bview=previous&amp%3Bsid=a9fa9cb56c8554b64e92aeaaee2cc306"}
 links:
   - {url: "http://tk3.toolkitzone.com", status: "captured", local: "wayback/toolkitzone.com/tk3.toolkitzone.com/index"}
   - {url: "http://tk3.toolkitzone.com/help", status: "never-captured", local: null}

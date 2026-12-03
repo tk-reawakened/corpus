@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/haraldur.mysticsoftware.net/alfheim.htm", captured: "20040211114007", sha256: "adcc67589e83c9933fa1be5012e80d357d64327dfe91208759a2fc194da0aca8", wayback_url: "https://web.archive.org/web/20040211114007/http://haraldur.mysticsoftware.net/alfheim.htm"}
 ---

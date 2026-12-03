@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12277"
 written: "2004-12-07T15:44:00"
 last_post: "2004-12-08T14:08:00"
 date_confidence: "exact"
-captured: ["20050116235116", "20050322145314"]
+captured: ["20050116235116", "20050125050715", "20050322145314"]
 author: "Sevat Syvalluis"
 repliers: ["Perdition", "zzz", "Empirial Dragon", "Levi", "Slasher", "Colosseus", "Cesque", "seveneternal"]
 authors: ["Sevat Syvalluis", "Perdition", "zzz", "Empirial Dragon", "Levi", "Slasher", "Colosseus", "Cesque", "seveneternal"]
@@ -20,12 +20,13 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_136014", captured: "20050322145314", sha256: "de832cf9cbbd2d30de135265d6992cd4219a7b528bed0759f1534071e26502b2", wayback_url: "https://web.archive.org/web/20050322145314/http://www.toolkitzone.com/forums/viewtopic.php?p=136014"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_136457_amp_", captured: "20050116235116", sha256: "c9c28118ba876e0d1187aa4eec527067a426b7b53a255b765ce7276e9f520cfa", wayback_url: "https://web.archive.org/web/20050116235116/http://www.toolkitzone.com/forums/viewtopic.php?p=136457&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12277_amp_", captured: "20050125050715", sha256: "ea171f44f747db2a2e8e55455dbbace1168592080319476f6382931b2641c4b6", wayback_url: "https://web.archive.org/web/20050125050715/http://www.toolkitzone.com/forums/viewtopic.php?t=12277&amp="}
 links:
   - {url: "http://webpages.charter.net/silentfx/Matt/phtshpDesignp2%20copy.jpg", status: "external", local: null}
 ---

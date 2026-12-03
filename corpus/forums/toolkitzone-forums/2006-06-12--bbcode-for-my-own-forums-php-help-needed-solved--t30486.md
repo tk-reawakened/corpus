@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_327370_amp_3Bsid_4a6f1d5a00106d33697c82f76115a18b", captured: "20060627020639", sha256: "614ccb69449401a15b9db6305f88be09c54f21d1d2ce3c4bbbd7f780f9471ca3", wayback_url: "https://web.archive.org/web/20060627020639/http://toolkitzone.com/forums/viewtopic.php?p=327370&amp%3Bsid=4a6f1d5a00106d33697c82f76115a18b"}
@@ -191,6 +191,7 @@ For example
 **Code:**
 
 ```
+
 '/(\[img\])(.+)(\[\/img\])/'
 
 This is the equivilent of

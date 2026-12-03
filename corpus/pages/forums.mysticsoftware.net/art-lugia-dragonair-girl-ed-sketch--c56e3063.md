@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/lugia-dragonair-girl-ed_sketch"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Lugia-Dragonair-Girl-ed (sketch)"
 original_url: "http://forums.mysticsoftware.net/art/lugia-dragonair-girl-ed_sketch"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/lugia-dragonair-girl-ed_sketch", captured: "20210510183459", sha256: "1a4758b95894a9b16fc90adaae64d929146786d84fbf5f833c7d35180e44189c", wayback_url: "https://web.archive.org/web/20210510183459/http://forums.mysticsoftware.net/art/lugia-dragonair-girl-ed_sketch"}
 ---
 
-# - Menu ☰
+# Lugia-Dragonair-Girl-ed (sketch)
 
-Lugia-Dragonair-Girl-ed (sketch)
 [![](/i/standard/lugia-dragonair-girl-ed_sketch.png)](/art/lugia-dragonair-girl-ed_sketch?size=big)
-| [Big Version](/art/lugia-dragonair-girl-ed_sketch?size=big) [Download Hi-Res](/i/full/lugia-dragonair-girl-ed_sketch.png)
-Lugia-Dragonair-Girl-ed (sketch)
+[Big Version](/art/lugia-dragonair-girl-ed_sketch?size=big) | [Download Hi-Res](/i/full/lugia-dragonair-girl-ed_sketch.png)
 Drawn **April 24th, 2021**
 Certain influences from certain individuals (Tomek/Toast/Keys/Dsarvess).
 [url=https://art.by.virmir.com/art/lugia-dragonair-girl-ed_sketch][img]https://art.by.virmir.com/i/thumb/lugia-dragonair-girl-ed_sketch.png[/img][/url]

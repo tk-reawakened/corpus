@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/tag/foxgamer01"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Tag: foxgamer01"
 original_url: "http://forums.mysticsoftware.net/tag/foxgamer01"
 written: null
 date_confidence: "unknown"
@@ -12,15 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/tag/foxgamer01", captured: "20220812110849", sha256: "9b12e9c76e5554b43540cf707dba6476b8457bebdca7c3ba01084cd0296ba246", wayback_url: "https://web.archive.org/web/20220812110849/http://forums.mysticsoftware.net/tag/foxgamer01"}
 ---
 
-# - Menu ☰
+# Tag: foxgamer01
 
-Tag: foxgamer01
-Page: 1
 [![](/i/thumb/large_kitsune_pendant.png)](/art/large_kitsune_pendant)
 [![](/i/thumb/nodachi.png)](/art/nodachi)
 [![](/i/thumb/sappy_dragons.png)](/art/sappy_dragons)
@@ -53,4 +51,3 @@ Page: 1
 [![](/i/thumb/faces_1.png)](/art/faces_1)
 [![](/i/thumb/giant_foxgamer_taur.png)](/art/giant_foxgamer_taur)
 [![](/i/thumb/foxgamer01.png)](/art/foxgamer01)
-Page: 1

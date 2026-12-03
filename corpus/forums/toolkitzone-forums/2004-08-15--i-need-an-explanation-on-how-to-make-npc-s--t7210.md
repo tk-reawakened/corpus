@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=7210"
 written: "2004-08-15T16:52:00"
 last_post: "2004-08-17T03:21:00"
 date_confidence: "exact"
-captured: ["20040915043701", "20040925162005"]
+captured: ["20040915043701", "20040918235935", "20040925162005"]
 author: "vUnit321"
 repliers: ["sims116", "bradseguin", "stanleywuu", "khaldore", "Darkswordsman", "jo_potato"]
 authors: ["vUnit321", "sims116", "bradseguin", "stanleywuu", "khaldore", "Darkswordsman", "jo_potato"]
@@ -20,12 +20,13 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_75909_amp_", captured: "20040915043701", sha256: "4466d014a74a7449af589e31d5b6483bde4be3a6eeb139fcbd8604b5ad954cb4", wayback_url: "https://web.archive.org/web/20040915043701/http://www.toolkitzone.com/forums/viewtopic.php?p=75909&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_76929_amp_", captured: "20040925162005", sha256: "f5f5d22e4fdbc83e879f22c61dd0ee4a7fd4ffa78b153c03b0b65d7fd9a35639", wayback_url: "https://web.archive.org/web/20040925162005/http://www.toolkitzone.com/forums/viewtopic.php?p=76929&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_7210_amp_", captured: "20040918235935", sha256: "2e3f5a44a2c0a1c54cac2856ba75b9e7d778655af7c23a9ba621fa7297cc3e6f", wayback_url: "https://web.archive.org/web/20040918235935/http://www.toolkitzone.com/forums/viewtopic.php?t=7210&amp="}
 links:
   - {url: "http://dontemailmeanycrap.com/avatar.gif", status: "external", local: null}
   - {url: "http://img.photobucket.com/albums/v325/brent329/sw018.gif", status: "external", local: null}

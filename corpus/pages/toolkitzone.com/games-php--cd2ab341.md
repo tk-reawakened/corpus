@@ -16,8 +16,7 @@ f_description: "In a era where kingdoms rise and fall like ocean tides, one man 
 f_led_by: "Angel-Of-Osmond"
 f_rating: "0 votes cast"
 f_status: "Demo"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_6360-64b597", captured: "20060612033308", sha256: "b0707b3165daa22fab043161501c52d98890ab0a600fbd46046c2830256b6bed", wayback_url: "https://web.archive.org/web/20060612033308/http://www.toolkitzone.com/games.php?image=6360"}
   - {path: "wayback/toolkitzone.com/games.php__image_6360", captured: "20060622120903", sha256: "b0707b3165daa22fab043161501c52d98890ab0a600fbd46046c2830256b6bed", wayback_url: "https://web.archive.org/web/20060622120903/http://toolkitzone.com/games.php?image=6360"}

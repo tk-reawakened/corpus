@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.com/AboutUs.html", captured: "20010301192053", sha256: "a3e3fd968fd806ed1d9f79de67cc98a66d21d93f4dcb272fb611e078f69efeee", wayback_url: "https://web.archive.org/web/20010301192053/http://www.mysticsoftware.com/AboutUs.html"}
 ---
@@ -21,15 +21,15 @@ source_captures:
 
 ![](images/AboutUsIcon.gif)
 >
-> ***About Mystic Software*** : Mystic Software was founded in 1984 by Philip A. Herzfeld, as a custom-software development firm. At that time we developed software for the Data General line of super minicomputers. Since then we have grown considerably. We have always been dedicated to leading-edge solutions and maintain an expert staff in a wide range of current technologies. We pride ourselves on staying not only current with industry standards and innovations, but often staying ahead of the technology pack. We have been involved in beta testing many of the now commonly used development tools, operating systems and hardware platforms.
+> ***About Mystic Software***: Mystic Software was founded in 1984 by Philip A. Herzfeld, as a custom-software development firm. At that time we developed software for the Data General line of super minicomputers. Since then we have grown considerably. We have always been dedicated to leading-edge solutions and maintain an expert staff in a wide range of current technologies. We pride ourselves on staying not only current with industry standards and innovations, but often staying ahead of the technology pack. We have been involved in beta testing many of the now commonly used development tools, operating systems and hardware platforms.
 >
-> We have an experienced staff of developers that support Windows, Windows 95/98, Windows NT, Windows 2000, Data Generals AOS/VS and Unix. We develop, enhance, and maintain applications written in Borlands Delphi (object Pascal), C, C++, Visual Basic, Java, and COBOL. In addition we create, and support corporate and/or E-commerce Web Sites and Web development using HTML, Java, DHTML, XML, ASP, Java Script, Active-X, interactivity, and multimedia for the Internet, Extranets and internal Intranets.
+> We have an experienced staff of developers that support Windows, Windows 95/98, Windows NT, Windows 2000, Data General’s AOS/VS and Unix. We develop, enhance, and maintain applications written in Borland’s Delphi (object Pascal), C, C++, Visual Basic, Java, and COBOL. In addition we create, and support corporate and/or E-commerce Web Sites and Web development using HTML, Java, DHTML, XML, ASP, Java Script, Active-X, interactivity, and multimedia for the Internet, Extranets and internal Intranets.
 >
 > We develop on, manage, administrate, and support MS SQL Server, Interbase, Infos II, MS Access, Paradox, and DBASE. We can develop, maintain, and enhance SQL Triggers and Stored Procedures in addition to fine tuning the performance of those databases.
 >
-> Our staff is also well versed with integrating various Office Suites, including Microsofts Office Suite (Word, Excel, Access, etc.) and Corels Office Suite (WordPerfect, Quattro Pro, Paradox, etc.)
+> Our staff is also well versed with integrating various Office Suites, including Microsoft’s Office Suite (Word, Excel, Access, etc.) and Corel’s Office Suite (WordPerfect, Quattro Pro, Paradox, etc.)
 >
-> In addition, we have several trained developers available to help integrate or extend various mid-range accounting packages, including Great Plains Dynamics, and Platinum Softwares SQL Platinum.
+> In addition, we have several trained developers available to help integrate or extend various mid-range accounting packages, including Great Plains’ Dynamics, and Platinum Software’s SQL Platinum.
 >
 > Our staff boasts extensive experience with applications and design for financial industries, insurance industries, medical fields, production control and distribution.
 >
@@ -86,7 +86,7 @@ Networking and IT support
 >
 > **Please contact us to see how Mystic Software can assist you**
 >
-> *We Bring Solutions to your Companys needs !*
+> *We Bring Solutions to your Company’s needs !*
 >
 [![](images/BttnOurProducts.gif)](Products.html)
 [![](images/BttnOurTeam.gif)](OurTeam.html)
@@ -94,3 +94,4 @@ Networking and IT support
 [![](images/BttnOurClients.gif)](Clients.html)
 >
 > (redacted: email)
+> (redacted: phone number)

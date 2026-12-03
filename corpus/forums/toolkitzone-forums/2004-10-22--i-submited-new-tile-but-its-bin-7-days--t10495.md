@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=10495"
 written: "2004-10-22T09:29:00"
 last_post: "2004-10-24T08:23:00"
 date_confidence: "exact"
-captured: ["20050109194051"]
+captured: ["20050109194051", "20050121203521"]
 author: "Simon Burdfield"
 repliers: ["Xavier", "Mike", "Indy", "spitfire", "Colin", "R043482", "Caliber Mengsk", "matt72186"]
 authors: ["Simon Burdfield", "Xavier", "Mike", "Indy", "spitfire", "Colin", "R043482", "Caliber Mengsk", "matt72186"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_116118_amp_", captured: "20050109194051", sha256: "68f7749e84e818db7dd009ff9f958baa635436847fdee3881ed088581561d841", wayback_url: "https://web.archive.org/web/20050109194051/http://www.toolkitzone.com/forums/viewtopic.php?p=116118&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_10495_amp_", captured: "20050121203521", sha256: "13d99558067aa8c4a07a33d092b463b26113961710976aa28d970c610a0bb30e", wayback_url: "https://web.archive.org/web/20050121203521/http://www.toolkitzone.com/forums/viewtopic.php?t=10495&amp="}
 links: []
 ---
 

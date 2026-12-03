@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/archmage_kesnar"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Archmage Kesnar"
 original_url: "http://forums.mysticsoftware.net/art/archmage_kesnar"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/archmage_kesnar", captured: "20210922083219", sha256: "9e75ff8714798394106b045f36e62147ea7babf73a901955c3dc1a6c0eaa655a", wayback_url: "https://web.archive.org/web/20210922083219/http://forums.mysticsoftware.net/art/archmage_kesnar"}
 ---
 
-# - Menu ☰
+# Archmage Kesnar
 
-Archmage Kesnar
 [![](/i/standard/archmage_kesnar.png)](/art/archmage_kesnar?size=big)
-| [Big Version](/art/archmage_kesnar?size=big) [Download Hi-Res](/i/full/archmage_kesnar.png)
-Archmage Kesnar
+[Big Version](/art/archmage_kesnar?size=big) | [Download Hi-Res](/i/full/archmage_kesnar.png)
 Drawn **February 11th, 2019**
 Does stuff like this: <http://crimsonflagcomic.com/comic.php?comicID=507>
 [url=https://art.by.virmir.com/art/archmage_kesnar][img]https://art.by.virmir.com/i/thumb/archmage_kesnar.png[/img][/url]

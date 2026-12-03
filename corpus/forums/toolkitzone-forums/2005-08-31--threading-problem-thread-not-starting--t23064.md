@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=23064"
 written: "2005-08-31T12:08:00"
 last_post: "2005-09-01T17:19:00"
 date_confidence: "exact"
-captured: ["20051107040008"]
+captured: ["20051107040008", "20051112080643"]
 author: "blanel"
 repliers: ["p90m16mp5a4"]
 authors: ["blanel", "p90m16mp5a4"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_252854_amp_3Bsid_7cde889a94523dc3911efb6795047320", captured: "20051107040008", sha256: "6dc6f546bae7448c334b7fe8d8706f61c43000a8850997d3e324baf5e3fe2541", wayback_url: "https://web.archive.org/web/20051107040008/http://www.toolkitzone.com/forums/viewtopic.php?p=252854&amp%3Bsid=7cde889a94523dc3911efb6795047320"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_23064_amp_3Bsid_7cde889a94523dc3911efb6795047320", captured: "20051112080643", sha256: "dd7d35c9e05e5fc2042239c8dace6098800afeaa00069f4a1e08dc6f3b0e99bb", wayback_url: "https://web.archive.org/web/20051112080643/http://www.toolkitzone.com/forums/viewtopic.php?t=23064&amp%3Bsid=7cde889a94523dc3911efb6795047320"}
 links: []
 ---
 
@@ -38,6 +39,7 @@ Ah well... Here goes... Be prepared for alot of code.
 **Code:**
 
 ```
+
 timeThread! = thread("c#_datetime.prg", true)
 ```
 
@@ -46,6 +48,7 @@ The above starts the time program that looks something like this:
 **Code:**
 
 ```
+
 method datetime(time$,date$)
 
 done! = 0
@@ -490,6 +493,7 @@ This program works to be threaded. It does exactly what I want it to do which is
 **Code:**
 
 ```
+
 mwin("The time is: <time$>")
 
 mwin("The date is: <date$>")
@@ -502,6 +506,7 @@ Next comes the funny part... The part that stopped working when the Time Thread 
 **Code:**
 
 ```
+
 id! = GetThreadID()
 
 prg1! = 1
@@ -776,6 +781,7 @@ This worked great untill the time code was implemented. Pos! represents the actu
 **Code:**
 
 ```
+
 #include("c#_pause.prg")
 
 mwin("HALT! WHAT ARE YOU DOING HERE?")
@@ -845,6 +851,7 @@ until (done!)
    }
 
 }
+
 ```
 
 All worked great untill the time program came... I'm thinking of removing it so everything works again but if you nice people here on TKForums could find whats wrong I would be forever thankful. Embarassed

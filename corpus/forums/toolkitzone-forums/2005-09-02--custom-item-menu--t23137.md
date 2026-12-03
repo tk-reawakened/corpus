@@ -3,7 +3,7 @@ kind: forum-thread
 id: "toolkitzone-forums/23137"
 site: "toolkitzone.com"
 board: "toolkitzone.com forums (phpBB2)"
-forum: "Code"
+forum: "Advanced Coding"
 skin: "phpbb2"
 thread_id: "23137"
 title: "Custom Item Menu"
@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=23137"
 written: "2005-09-02T18:03:00"
 last_post: "2005-10-05T20:37:00"
 date_confidence: "exact"
-captured: ["20051231090455"]
+captured: ["20051030231710", "20051231090455"]
 author: "Noob From The Grave"
 repliers: ["p90m16mp5a4", "Dont_Think_So", "ddl2829"]
 authors: ["Noob From The Grave", "p90m16mp5a4", "Dont_Think_So", "ddl2829"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_253265_amp_3Bsid_9f847637d8a3530c1ce1f2df541e63e2", captured: "20051231090455", sha256: "645e6de7e2475e93c1cd61b5ee6051d927700a6b2a743362d5545962d372e074", wayback_url: "https://web.archive.org/web/20051231090455/http://www.toolkitzone.com/forums/viewtopic.php?p=253265&amp%3Bsid=9f847637d8a3530c1ce1f2df541e63e2"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_23137_amp_3Bsid_7cde889a94523dc3911efb6795047320", captured: "20051030231710", sha256: "847a988023c367b7c7dc0081bff5b23ebe145394d51f9f8c3db4dd0e8ec4f820", wayback_url: "https://web.archive.org/web/20051030231710/http://www.toolkitzone.com/forums/viewtopic.php?t=23137&amp%3Bsid=7cde889a94523dc3911efb6795047320"}
 links: []
 ---
 

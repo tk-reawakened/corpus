@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=16527"
 written: "2005-03-17T22:10:00"
 last_post: "2005-03-21T23:47:00"
 date_confidence: "exact"
-captured: ["20050318123208", "20050320051003", "20050323023050", "20050323023204", "20050323023523", "20050323023730", "20050323023758", "20050323023802", "20050323023818", "20050330235525", "20050330235848", "20050330235952", "20050331000024"]
+captured: ["20050318123208", "20050320051003", "20050323023050", "20050323023204", "20050323023523", "20050323023730", "20050323023758", "20050323023802", "20050323023818", "20050323221742", "20050330235525", "20050330235848", "20050330235952", "20050331000024"]
 author: "Masx"
 repliers: ["RDemusX", "Flytier16", "Kabuki", "Caliber Mengsk", "Z", "Eternal EoN"]
 authors: ["Masx", "RDemusX", "Flytier16", "Kabuki", "Caliber Mengsk", "Z", "Eternal EoN"]
@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_181949_amp_", captured: "20050323023818", sha256: "798d3777162e14901272255195cdbece3a850469d4fd2d9b4b67c79cb2b80efd", wayback_url: "https://web.archive.org/web/20050323023818/http://www.toolkitzone.com/forums/viewtopic.php?p=181949&amp="}
@@ -37,6 +37,7 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_182218_amp_", captured: "20050330235848", sha256: "ec722fbcfd76cf3fcce812cf6c2b0003c05960fc8a513084e45572dffc87dfef", wayback_url: "https://web.archive.org/web/20050330235848/http://www.toolkitzone.com/forums/viewtopic.php?p=182218&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_182444_amp_", captured: "20050330235952", sha256: "31ddc5573d0dce91519ffb460994027b3e0846eb55fe9b321692a2eb914b1bf8", wayback_url: "https://web.archive.org/web/20050330235952/http://www.toolkitzone.com/forums/viewtopic.php?p=182444&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_182854_amp_", captured: "20050331000024", sha256: "a1c62fbce543c4abdeea91f0ae56abe7c15a62e84696a052812cbef3ae9ade10", wayback_url: "https://web.archive.org/web/20050331000024/http://www.toolkitzone.com/forums/viewtopic.php?p=182854&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_16527_amp_", captured: "20050323221742", sha256: "724490e9d40d343402f23448312e516c7169b74bc2cc89dd6f01274007a4d3c9", wayback_url: "https://web.archive.org/web/20050323221742/http://www.toolkitzone.com/forums/viewtopic.php?t=16527&amp="}
 links:
   - {url: "http://home.earthlink.net/~fortune270/nextech/", status: "external", local: null}
   - {url: "http://www.toolkitzone.com/games.php?mode=images&game=959", status: "captured", local: "wayback/toolkitzone.com/games.php__mode_images_game_959"}

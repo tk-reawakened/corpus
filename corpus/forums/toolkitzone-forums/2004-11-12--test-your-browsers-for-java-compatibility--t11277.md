@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11277"
 written: "2004-11-12T09:53:00"
 last_post: "2004-12-01T03:55:00"
 date_confidence: "exact"
-captured: ["20050113181542", "20050321160954", "20050321161211", "20050321161219", "20050321161601", "20050321161821", "20050321161911", "20050321162018", "20050321162023", "20050321162109", "20050321231029", "20050321231033", "20050321231321", "20050321231330", "20050321231410", "20050321231644", "20050321231707", "20050321231711", "20050321231752", "20050321231805", "20050321231836", "20050321232001", "20050321232008"]
+captured: ["20050113181542", "20050122095455", "20050321160954", "20050321161211", "20050321161219", "20050321161601", "20050321161821", "20050321161911", "20050321162018", "20050321162023", "20050321162109", "20050321231029", "20050321231033", "20050321231321", "20050321231330", "20050321231410", "20050321231644", "20050321231707", "20050321231711", "20050321231752", "20050321231805", "20050321231836", "20050321232001", "20050321232008"]
 author: "khin"
 repliers: ["Ross L.", "Sevat Syvalluis", "eternal gladiator", "machsprinter", "blackpanther6389", "zzz", "Koh Wei Zane"]
 authors: ["khin", "Ross L.", "Sevat Syvalluis", "eternal gladiator", "machsprinter", "blackpanther6389", "zzz", "Koh Wei Zane"]
@@ -20,8 +20,8 @@ pages_present: [1, 2]
 pages_total: 2
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_124257_amp_", captured: "20050321161821", sha256: "f8bf1d6e01c6d219b0bb3fe29fbf3714f05f4f4b1b5625f7acdaedf461d2dacf", wayback_url: "https://web.archive.org/web/20050321161821/http://www.toolkitzone.com/forums/viewtopic.php?p=124257&amp="}
@@ -47,6 +47,7 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_126271_amp_", captured: "20050321232008", sha256: "a22e5707798cdc07b2d9820d2bb3ab1582382e73dd492b3c9ef13556d8f22474", wayback_url: "https://web.archive.org/web/20050321232008/http://www.toolkitzone.com/forums/viewtopic.php?p=126271&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_132645", captured: "20050321231330", sha256: "28c8e2541d05a8f25b0a0c156636f08b58b7e0035b0c35894ca41e6efadada46", wayback_url: "https://web.archive.org/web/20050321231330/http://www.toolkitzone.com/forums/viewtopic.php?p=132645"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_132645_amp_", captured: "20050113181542", sha256: "80e4468f48037fb94d539f7fb972807c36f694bd2638507fde61816b2766a4c3", wayback_url: "https://web.archive.org/web/20050113181542/http://www.toolkitzone.com/forums/viewtopic.php?p=132645&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11277_amp_", captured: "20050122095455", sha256: "de5f70f34dd2856a5463905b2f2065e4fbe8469b97e1fbe6d1b148c34b7ceaa7", wayback_url: "https://web.archive.org/web/20050122095455/http://www.toolkitzone.com/forums/viewtopic.php?t=11277&amp="}
 links:
   - {url: "http://java.sun.com/j2se/1.4.2/download.html", status: "external", local: null}
   - {url: "http://piarts.netfirms.com/FreijaBSDemo/classes/FreijaBSDemo.htm", status: "external", local: null}

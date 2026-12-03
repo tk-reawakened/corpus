@@ -13,17 +13,15 @@ repliers: []
 authors: []
 comments_present: 0
 f_title: "Street Address()"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.com/order/order.html", captured: "20010210223233", sha256: "42f628253060cee56da7bb2249f726688dbf383658aa0a931baa6541222f187a", wayback_url: "https://web.archive.org/web/20010210223233/http://rpgtoolkit.com/order/order.html"}
 ---
 
 # Awesome Computing
 
-For a much nicer order form, see the
-**Awesome Computing**
 **Order Form**
-[PDF version](order.pdf)
+For a much nicer order form, see the [PDF version](order.pdf)
 Please select your currency: **United States Dollars (USD) Canadian Dollars (CAD)**
 **Check**
 **Software Title**
@@ -31,11 +29,7 @@ Please select your currency: **United States Dollars (USD) Canadian Dollars (CAD
 **Price (CAD)**
 **Quantity**
 RPG Toolkit Development System, 2.1, Powerhouse Edition (Without Manual)
-$37
-$55
 RPG Toolkit Development System, 2.1, Powerhouse Edition (With Manual)
-$56
-$80
 **Shipping** (Local sent Expresspost, International sent Air Mail)
 Local Orders (within Canada and the USA)
 + $0
@@ -54,7 +48,7 @@ City(*)
 State / Province(*)
 Zip / Postal Code (*)
 Country (*)
-**Please send this filled out order form and an money order (in USD or CAD) in the above amount to: international made out to Christopher B. Matthews**
+**Please send this filled out order form and an international money order (in USD or CAD) made out to Christopher B. Matthews in the above amount to:**
 Christopher B. Matthews
 (redacted: address)
 (redacted: address)

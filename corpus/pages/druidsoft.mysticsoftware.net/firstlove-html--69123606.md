@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/druidsoft.mysticsoftware.net/firstlove.html", captured: "20031106162010", sha256: "a8910e388f7629b9a358457e042f250d26adaf53e4d21d03aa2c43d7eeefe3bd", wayback_url: "https://web.archive.org/web/20031106162010/http://druidsoft.mysticsoftware.net/firstlove.html"}
 ---
@@ -23,9 +23,9 @@ For you...
 [First Love by Utada Hikaru](http://druidsoft.mysticsoftware.net/first_love_utada_hikaru.zip)
 Romaji Lyrics English Translation
 ```
-Saigo no kisu wa
-Tabako no flavor ga shita
-Nigakute setsunai kaori
+ Saigo no kisu wa
+ Tabako no flavor ga shita
+ Nigakute setsunai kaori
 ```
 ```
 the last kiss
@@ -33,9 +33,9 @@ tasted like tobacco
 a bitter and sad smell
 ```
 ```
-Ashita no imagoro ni wa
-Anata wa doko ni iru n' darou
-Dare wo omotte 'ru n' darou
+ Ashita no imagoro ni wa
+ Anata wa doko ni iru n' darou
+ Dare wo omotte 'ru n' darou
 ```
 ```
 tomorrow, at this time
@@ -43,13 +43,13 @@ where will you be?
 who will you be thinking about?
 ```
 ```
-You are always gonna be my love
-Itsu ka dareka to mata koi ni ochite mo
-I'll remember to love
-You taught me how
-You are always gonna be the one
-Ima wa mada kanashii love song
-Atarashii uta utaeru made
+ You are always gonna be my love
+ Itsu ka dareka to mata koi ni ochite mo
+ I'll remember to love
+ You taught me how
+ You are always gonna be the one
+ Ima wa mada kanashii love song
+ Atarashii uta utaeru made
 ```
 ```
 you are always gonna be my love
@@ -61,9 +61,9 @@ right now it's still a sad love song
 until I can sing a new song
 ```
 ```
-Tachidomaru jikan ga
-Ugoki-dasou to shite 'ru
-Wasuretaku nai koto bakari
+ Tachidomaru jikan ga
+ Ugoki-dasou to shite 'ru
+ Wasuretaku nai koto bakari
 ```
 ```
 the paused time is
@@ -71,9 +71,9 @@ about to start moving
 there's many things that I don't want to forget about
 ```
 ```
-Ashita no imagoro ni wa
-Watashi wa kitto naite 'ru
-Anata wo omotte 'ru n' darou
+ Ashita no imagoro ni wa
+ Watashi wa kitto naite 'ru
+ Anata wo omotte 'ru n' darou
 ```
 ```
 tomorrow, at this time
@@ -81,12 +81,12 @@ I will probably be crying
 I will probably be thinking about you
 ```
 ```
-You will always be inside my heart
-Itsu mo anata dake no basho ga aru kara
-I hope that I have a place in your heart too
-Now and forever you are still the one
-Ima wa mada kanashii love song
-Atarashii uta utaeru made
+ You will always be inside my heart
+ Itsu mo anata dake no basho ga aru kara
+ I hope that I have a place in your heart too
+ Now and forever you are still the one
+ Ima wa mada kanashii love song
+ Atarashii uta utaeru made
 ```
 ```
 you will always be inside my heart
@@ -97,13 +97,13 @@ right now it's still a sad love song
 until I can sing a new song
 ```
 ```
-You are always gonna be my love
-Itsu ka dareka to mata koi ni ochite mo
-I'll remember to love
-You taught me how
-You are always gonna be the one
-Mada kanashii love song
-Now and forever...
+ You are always gonna be my love
+ Itsu ka dareka to mata koi ni ochite mo
+ I'll remember to love
+ You taught me how
+ You are always gonna be the one
+ Mada kanashii love song
+ Now and forever...
 ```
 ```
 you are always gonna be my love

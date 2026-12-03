@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/quick_disguise"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Quick Disguise"
 original_url: "http://forums.mysticsoftware.net/art/quick_disguise"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/quick_disguise", captured: "20211024091850", sha256: "1756d4a18173720f31c256b7426daf462aa48cec4920dbca6e38d88d211247d5", wayback_url: "https://web.archive.org/web/20211024091850/http://forums.mysticsoftware.net/art/quick_disguise"}
 ---
 
-# - Menu ☰
+# Quick Disguise
 
-Quick Disguise
 [![](/i/standard/quick_disguise.png)](/art/quick_disguise?size=big)
-| [Big Version](/art/quick_disguise?size=big) [Download Hi-Res](/i/full/quick_disguise.png)
-Quick Disguise
+[Big Version](/art/quick_disguise?size=big) | [Download Hi-Res](/i/full/quick_disguise.png)
 Drawn **March 30th, 2020**
 Just helping Tomek1000 fit in.
 [url=https://art.by.virmir.com/art/quick_disguise][img]https://art.by.virmir.com/i/thumb/quick_disguise.png[/img][/url]

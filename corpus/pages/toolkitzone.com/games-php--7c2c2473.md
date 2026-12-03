@@ -17,9 +17,8 @@ f_led_by: "????"
 f_other_members: "Furipu"
 f_rating: "0 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
 f_website: "DarkScar Games"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__news_2507", captured: "20051107034329", sha256: "a1806acb1102c0fb2ccb11cac70062c535247b230d25e2b02c83c284ee9f7e40", wayback_url: "https://web.archive.org/web/20051107034329/http://www.toolkitzone.com:80/games.php?news=2507&PHPSESSID=f94a958cb47362e9983916984c751696"}
 ---
@@ -30,7 +29,7 @@ October 28, 2005, 8:15 pm
 Development
 A Game about Heroes and monkeys
 **Heroes of the Lost Monkey**
-by ???? **Graphics,Graphics**
+**Graphics,Graphics** by ????
 September 9 2005, 9:31 pm
 Well we have started on the graphics, we are still working on the systems too, we don't have much, but we are getting there, stay tuned
 No comments.

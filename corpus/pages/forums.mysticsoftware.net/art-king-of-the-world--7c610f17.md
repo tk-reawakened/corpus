@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/king_of_the_world"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "King of the World"
 original_url: "http://forums.mysticsoftware.net/art/king_of_the_world"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/king_of_the_world", captured: "20211024093145", sha256: "f0ad141e1b09a122c503af34a01cbb1237efc5e8a388f975c28996e61265e698", wayback_url: "https://web.archive.org/web/20211024093145/http://forums.mysticsoftware.net/art/king_of_the_world"}
 ---
 
-# - Menu ☰
+# King of the World
 
-King of the World
 [![](/i/standard/king_of_the_world.png)](/art/king_of_the_world?size=big)
-| [Big Version](/art/king_of_the_world?size=big) [Download Hi-Res](/i/full/king_of_the_world.png)
-King of the World
+[Big Version](/art/king_of_the_world?size=big) | [Download Hi-Res](/i/full/king_of_the_world.png)
 Drawn **November 18th, 2016**
 Second commission for Desmond!
 [url=https://art.by.virmir.com/art/king_of_the_world][img]https://art.by.virmir.com/i/thumb/king_of_the_world.png[/img][/url]

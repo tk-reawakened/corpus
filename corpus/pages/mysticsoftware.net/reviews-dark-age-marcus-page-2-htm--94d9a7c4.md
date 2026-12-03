@@ -13,7 +13,7 @@ repliers: []
 authors: ["Reviewer:"]
 comments_present: 0
 f_author: "Reviewer:"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/reviews/DarK_Age_Marcus_Page_2.htm", captured: "20040420074135", sha256: "85aa377fedbd285b5d0df0ab863ed9165201369c11eea6ec9ccceeeabcece62c", wayback_url: "https://web.archive.org/web/20040420074135/http://mysticsoftware.net/reviews/DarK_Age_Marcus_Page_2.htm"}
 ---
@@ -42,10 +42,11 @@ The battles in Dark Age are pretty impressive and have special effects in such a
 [![](../images/darkage_project/darkage_review12.gif)](http://darkage.mysticsoftware.net/screenshot2.jpg)
 [![](../images/darkage_project/darkage_review13.gif)](http://darkage.mysticsoftware.net/screenshot1.jpg)
 **Very creative enemies**
-** wouldn't want to run Into these guys!
+**wouldn't want to run
+Into these guys!
 **meet the so solid crew!**
 Pretty impressive, huh? Regrettably Xorlak uses the default battle system but if any of you have actually tried programming your own battles system you know how frustrating and difficult it actually is! So unfortunately despite Xorlak's excellent effort to produce the highest quality battle system, I can't give full marks but I can give a total score of 8/10
-** This is one of the spectacular special moves!
+**This is one of the spectacular special moves!
 ![](../images/darkage_project/darkage_review14.gif)
 Enemies:
 10/10
@@ -66,4 +67,5 @@ Resource Section
 New Files
 Updated Files
 ![](../images/statistics.png)
+in 800x600x32 or higher resolution.
 Mystic Software (HTML) v2.0

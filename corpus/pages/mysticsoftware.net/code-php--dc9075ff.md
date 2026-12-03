@@ -2,7 +2,7 @@
 kind: page
 id: "mysticsoftware.net/mysticsoftware.net/code.php?mode=1&preference=1&type=editors"
 site: "mysticsoftware.net"
-title: "Mystic Software"
+title: "Editors"
 original_url: "http://www.mysticsoftware.net/code.php?mode=1&type=editors&preference=1"
 written: null
 date_confidence: "unknown"
@@ -12,14 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/code.php__mode_1_type_editors_preference_1", captured: "20040905074655", sha256: "e16b37e386549b2bb658efad5e21204dc8cd63ca2eb41eb8d31655f59eb3b563", wayback_url: "https://web.archive.org/web/20040905074655/http://www.mysticsoftware.net/code.php?mode=1&type=editors&preference=1"}
 ---
 
-# Mystic Software
+# Editors
 
-Editors
 > ![](images/smallsilver.gif) [Euphoria](code.php?mode=2&type=editors&sort=0&id=102)
 > ![](images/smallbronze.gif) [FontEd](code.php?mode=2&type=editors&sort=0&id=103)
 > ![](images/smallsilver.gif) [MenuBuild](code.php?mode=2&type=editors&sort=0&id=104)

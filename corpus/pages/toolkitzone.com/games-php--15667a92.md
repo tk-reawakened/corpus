@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__view_browse_mode_view_status_3", captured: "20040903231617", sha256: "5e462f969177cec6f0bceb759609d0c2b84cbbbf00ba9e8d84048e4f7f9a0215", wayback_url: "https://web.archive.org/web/20040903231617/http://www.toolkitzone.com/games.php?view=browse&mode=view&status=3"}
 ---
@@ -20,10 +20,10 @@ source_captures:
 # sort
 
 **sort by**
-title last update
+titlelast update
 **results per page**
-10 20 30 40 50
-(4) **games**
+1020304050
+**games** (4)
 last update on 30 August, 2004, game by [Doc_Wellsy](forums/profile.php?mode=viewprofile&u=36)
 The original full game, finished in 2001 - a bit dated now, but bug fixed for this re-release. Originally designed as a zelda spoof rip off, the game contains some amusing moments. http://www.wellsy.geahost.com/gendin.exe
 last update on 09 August, 2004, game by [Kahn](forums/profile.php?mode=viewprofile&u=1790)

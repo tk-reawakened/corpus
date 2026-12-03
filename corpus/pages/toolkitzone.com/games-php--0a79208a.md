@@ -16,8 +16,7 @@ f_description: "A young woman awakens in the untamed forest world of Kalahan, un
 f_led_by: "venstor"
 f_rating: "57 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__gpage_118", captured: "20060209231106", sha256: "cee072b1f3db5b31dc5ef3397c164f6fcea5b7f82d5c45d6cc9a77d1dee89f72", wayback_url: "https://web.archive.org/web/20060209231106/http://www.toolkitzone.com:80/games.php?gpage=118&PHPSESSID=869056dcb25a523f5baf9d3745505efe"}
 ---
@@ -28,7 +27,7 @@ January 31, 2006, 4:32 pm
 Development
 A young woman awakens in the untamed forest world of Kalahan, unsure of her origin or purpose. Along with a band of fast friends, she'll embark on a mission of self-discovery, and indeed, discover the very nature of the cosmos.
 **Illicit Soul**
-by venstor **What's Coming in the Demo**
+**What's Coming in the Demo** by venstor
 June 15 2004, 3:34 pm
 I've been making RPGs on paper for years, so I've got complete games sitting around in my head, but once you realize how much work it is to draw tilesets and program, you have to set realistic goals. That said, here's what I plan to include in the first demo:
 Five areas:

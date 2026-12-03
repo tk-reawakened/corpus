@@ -16,8 +16,7 @@ f_description: "When an evil man named Dark Evil sends his minion out to destroy
 f_led_by: "Trent"
 f_rating: "23 votes cast"
 f_status: "Demo"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_126", captured: "20060323235305", sha256: "29cbfa74f85d06f1e47b6acca06b0f183d8c9175c4e3e19fe89e7c5d7e7c93d6", wayback_url: "https://web.archive.org/web/20060323235305/http://toolkitzone.com/games.php?image=126"}
 ---

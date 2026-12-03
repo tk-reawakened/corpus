@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/charisma_sword%2C_page_1?size=big"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Charisma Sword, Page 1"
 original_url: "http://forums.mysticsoftware.net/art/charisma_sword%2C_page_1?size=big"
 written: null
 date_confidence: "unknown"
@@ -12,19 +12,18 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/charisma_sword%2C_page_1__size_big", captured: "20211024091536", sha256: "3bb8a178f6f6e6dee22f33b805c6bad1281d671701caccd94d9d7be9383c93e1", wayback_url: "https://web.archive.org/web/20211024091536/http://forums.mysticsoftware.net/art/charisma_sword%2C_page_1?size=big"}
 ---
 
-# - Menu ☰
+# Charisma Sword, Page 1
 
-Charisma Sword, Page 1
 [![](/i/big/charisma_sword,_page_1.png)](/art/charisma_sword%2C_page_1)
-| [Small Version](/art/charisma_sword%2C_page_1) [Download Hi-Res](/i/full/charisma_sword,_page_1.png)
-Charisma Sword, Page 1
+[Small Version](/art/charisma_sword%2C_page_1) | [Download Hi-Res](/i/full/charisma_sword,_page_1.png)
 Drawn **June 22nd, 2020**
-Just a quick eight page thing. Sometimes you need to improvise.
+Just a quick eight page thing.
+Sometimes you need to improvise.
 [url=https://art.by.virmir.com/art/charisma_sword,_page_1][img]https://art.by.virmir.com/i/thumb/charisma_sword,_page_1.png[/img][/url]
 <a href="https://art.by.virmir.com/art/charisma_sword,_page_1" target="_blank"><img src="https://art.by.virmir.com/i/thumb/charisma_sword,_page_1.png" border="0" title="Charisma Sword, Page 1" /></a>
 [virart]charisma_sword,_page_1.png[/virart]

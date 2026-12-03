@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=27784"
 written: "2006-02-26T05:28:00"
 last_post: "2006-02-26T05:28:00"
 date_confidence: "exact"
-captured: ["20060612043204"]
+captured: ["20060612043204", "20060612043631"]
 author: "Scott92002000"
 repliers: []
 authors: ["Scott92002000"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_301776", captured: "20060612043204", sha256: "59c75b200241afc8e826883dff6596e721133b459cc039c8cd873edbf2cbaa3c", wayback_url: "https://web.archive.org/web/20060612043204/http://www.toolkitzone.com/forums/viewtopic.php?p=301776"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_27784", captured: "20060612043631", sha256: "a936d879d0b88f61d89a044be1ab7e1dcaed656b25db78d577a0a8c4db8a7aae", wayback_url: "https://web.archive.org/web/20060612043631/http://www.toolkitzone.com/forums/viewtopic.php?t=27784"}
 links:
   - {url: "http://www.toolkitzone.com/stuff/files/5244/lock.png", status: "never-captured", local: null}
 ---

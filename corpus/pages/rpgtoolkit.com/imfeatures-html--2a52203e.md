@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.com-asof2005/imfeatures.html", captured: "20010630032511", sha256: "861373a39dad4a5e8c12b60e66c8f4fb74c66dd434dd85151eb09ddfb7b32400", wayback_url: "https://web.archive.org/web/20010630032511/http://www.rpgtoolkit.com/imfeatures.html"}
   - {path: "wayback/rpgtoolkit.com/imfeatures.html", captured: "20030420174910", sha256: "0418c2e95a66f0592ab3fe7509f8f94ff8b8ba7b5b221a6f3d714e41e9e9e5c6", wayback_url: "https://web.archive.org/web/20030420174910/http://www.rpgtoolkit.com/imfeatures.html"}

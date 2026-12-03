@@ -16,8 +16,7 @@ f_description: "Rune Denver is a game that I am creating with mostly ripped tile
 f_led_by: "forensixman"
 f_rating: "0 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_6542", captured: "20060612014906", sha256: "928ddb3d4dc73b22fc7878736a8438b9b4cc34ecb1cc9cef99961c46571a9818", wayback_url: "https://web.archive.org/web/20060612014906/http://www.toolkitzone.com/games.php?image=6542"}
 ---

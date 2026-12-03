@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 f_about: "The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects."
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/library.php__user_5650", captured: "20051212074914", sha256: "437d84f8cf74c53ac3adea204548fc795135d0af336d6161855a583a2f05bb27", wayback_url: "https://web.archive.org/web/20051212074914/http://www.toolkitzone.com/library.php?user=5650"}
 ---
@@ -26,8 +26,8 @@ Article from lavarock beginning on the basics of the keyboard; the notes.
 The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects.
 **Single Keyword**
 **Search In**
-keywords author
+keywordsauthor
 **Results per Page**
-5 10 20 30 40 50
+51020304050
 **Sort By**
-author date added title type
+authordate addedtitletype

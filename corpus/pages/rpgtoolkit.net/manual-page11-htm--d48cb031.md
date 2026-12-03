@@ -2,7 +2,7 @@
 kind: page
 id: "rpgtoolkit.net/rpgtoolkit.net/manual/page11.htm"
 site: "rpgtoolkit.net"
-title: "[ ]Toolbars"
+title: "[ Toolbars ]"
 original_url: "http://rpgtoolkit.net/manual/page11.htm"
 written: null
 date_confidence: "unknown"
@@ -12,15 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/manual/page11.htm", captured: "20120618020341", sha256: "76a4815890c64c8e3e5c82b9b24805763d395a97575f69ceab7cfdac0574ad20", wayback_url: "https://web.archive.org/web/20120618020341/http://rpgtoolkit.net/manual/page11.htm"}
 ---
 
-# [ ]Toolbars
+# [ Toolbars ]
 
 Tile Bitmap Basics
-A tile bitmap (*.tbm) is a rectangle of tiles grouped together much like a board, and used to construct an image that is split between tiles, for instance a player frame that is 64x32 pixels in size. Tile bitmaps can be used like standard image files in many Toolkit image commands, and can be used for (*.bkg) and frames. [battle backgrounds](pageed_background.htm) [animation](page10.htm)
+A tile bitmap (*.tbm) is a rectangle of tiles grouped together much like a board, and used to construct an image that is split between tiles, for instance a player frame that is 64x32 pixels in size. Tile bitmaps can be used like standard image files in many Toolkit image commands, and can be used for [battle backgrounds](pageed_background.htm) (*.bkg) and [animation](page10.htm) frames.
 Most important is their use in animations, since a tile bitmap is the only way of putting multiple tiles in an animation frame. In this way, a tile bitmap must be created for each frame of the animation.
 To create a tile bitmap, firstly set the image to the required size using the size option in the lower toolbar. Next, select the required tiles through the "Select Tile" button in the left-hand toolbar, or through the tileset browser in the right-hand toolbar, and click the image to set the tile. Note that tile bitmaps are stored in the \Bitmap folder rather than the \Tiles folder.
 Around The Editor

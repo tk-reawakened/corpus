@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12078"
 written: "2004-12-03T05:20:00"
 last_post: "2004-12-05T00:09:00"
 date_confidence: "exact"
-captured: ["20050114192045"]
+captured: ["20050114192045", "20050124155432"]
 author: "RDemusX"
 repliers: ["Richard Cypher", "forsaken", "Dont_Think_So", "Koh Wei Zane", "phishit", "Nih", "Caliber Mengsk", "khin", "Delano"]
 authors: ["RDemusX", "Richard Cypher", "forsaken", "Dont_Think_So", "Koh Wei Zane", "phishit", "Nih", "Caliber Mengsk", "khin", "Delano"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_134744_amp_", captured: "20050114192045", sha256: "e3fbc6bff417503aa4d3c7de23b7e1c36017174665c25f465a0eda16ad658f8d", wayback_url: "https://web.archive.org/web/20050114192045/http://www.toolkitzone.com/forums/viewtopic.php?p=134744&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12078_amp_", captured: "20050124155432", sha256: "3c4e5339994bea333a574ffae864c95e3974763782504e04ebf900a080d19e64", wayback_url: "https://web.archive.org/web/20050124155432/http://www.toolkitzone.com/forums/viewtopic.php?t=12078&amp="}
 links:
   - {url: "http://img.photobucket.com/albums/v293/rdemusx/sleep1.gif", status: "external", local: null}
 ---

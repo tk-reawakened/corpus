@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/software/faq/tags/sell/index", captured: "20150920184120", sha256: "73d1c2d15d13b77e189ee7a052a904a4108e78ef06ec391b4eea014d3e3e1c61", wayback_url: "https://web.archive.org/web/20150920184120/http://rpgtoolkit.net/software/faq/tags/sell/"}
 ---

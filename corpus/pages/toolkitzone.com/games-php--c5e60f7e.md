@@ -12,9 +12,9 @@ author: "Land of Destiny by Z"
 repliers: []
 authors: ["Land of Destiny by Z"]
 comments_present: 0
-f_status: "All Design Development Demo Full Game Completed"
+f_status: "AllDesignDevelopmentDemoFull GameCompleted"
 f_username: "Land of Destiny by Z"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__user_3094", captured: "20051112094005", sha256: "85f4e9143bca17270ec00b6513ca8f282080b05f47d4fb243bb965ebe94f56b2", wayback_url: "https://web.archive.org/web/20051112094005/http://www.toolkitzone.com/games.php?user=3094"}
 ---
@@ -23,28 +23,28 @@ source_captures:
 
 **GAME**
 [![Updated equip screen.](games/phpThumb.php?src=../mygames/images/313/4219.PNG&w=176&bw=2&bg=000000)](games.php?game=313)
-eternal sphere project... [eternal sphere project](games.php?game=313)
+eternal sphere project... **[ [more](games.php?game=313)]**
 **IMAGE**
 [![Quintessence](games/phpThumb.php?src=../mygames/images/100/327.jpg&w=176&bw=2&bg=000000)](games.php?image=327)
-A screen from the first village, demonstrating the use of the message window. The textures and components are all original except for the roof at the bottom which is a real texture. The board was made entirely in Paint Shop Pro 6, and the sprites in ... [Thatched Cottage](games.php?image=327)
 Quintessence
+A screen from the first village, demonstrating the use of the message window. The textures and components are all original except for the roof at the bottom which is a real texture. The board was made entirely in Paint Shop Pro 6, and the sprites in ... **[ [more](games.php?image=327)]**
 **FILE**
 [![Red Dragon](games/phpThumb.php?src=../mygames/images/1015/2528.jpg&w=176&bw=2&bg=000000)](games.php?file=189)
-The full featured remake of the original Dark Age. Features a brand new battle and menu system, extra sidequests, many graphical improvements, and high quality MP3s by Rueben.... [Dark Age EX](games.php?file=189)
 Dark Age EX
+The full featured remake of the original Dark Age. Features a brand new battle and menu system, extra sidequests, many graphical improvements, and high quality MP3s by Rueben.... **[ [more](games.php?file=189)]**
 **SEARCH > USERNAME**
 **filters**
-All Design Development Demo Full Game Completed
-All 1.x 2.x 3.x
+AllDesignDevelopmentDemoFull GameCompleted
+All1.x2.x3.x
 last update
-All This Week Last Week This Month Last Month
+AllThis WeekLast WeekThis MonthLast Month
 min. rating
-All 4.5 4 3.5 3 2.5 2 1.5
+All4.543.532.521.5
 **extras**
 sort by
-Last Update Rating Name
+Last UpdateRatingName
 results per page
-5 10 15 20
+5101520
 November 7, 2005, 9:34 pm
 status: design - toolkit: 3.x - images: 14 - pages: 1 - news: 31 - files: 4
 Its about a boy who has to save his people from monsters, More in-depth story inside, It has Revenge,action, blood, monsters,more revenge and lots of NPC's . Check it out here!!!

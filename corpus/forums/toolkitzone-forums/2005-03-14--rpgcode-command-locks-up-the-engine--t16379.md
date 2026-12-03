@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=16379"
 written: "2005-03-14T15:40:00"
 last_post: "2005-03-15T15:04:00"
 date_confidence: "exact"
-captured: ["20050325132129"]
+captured: ["20050325132129", "20050326002618"]
 author: "Akura_TheDragonBlader"
 repliers: ["AlienDude", "Occasionally_Correct", "Colin"]
 authors: ["Akura_TheDragonBlader", "AlienDude", "Occasionally_Correct", "Colin"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_180852_amp_", captured: "20050325132129", sha256: "df532e67d55765d1fd6b7a93bfdfe58fc715fa06f4b520bf9b853c1324b933b7", wayback_url: "https://web.archive.org/web/20050325132129/http://toolkitzone.com/forums/viewtopic.php?p=180852&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_16379_amp_", captured: "20050326002618", sha256: "9b24afb8a3d0203c2dd7121518ed6acf804864adee4caa5fea6e55ed6fa4c154", wayback_url: "https://web.archive.org/web/20050326002618/http://toolkitzone.com/forums/viewtopic.php?t=16379&amp="}
 links: []
 ---
 
@@ -59,6 +60,7 @@ Try this:
 **Code:**
 
 ```
+
 Method ArraySwapLiteral(array$, index1!, index2!)
 
 {

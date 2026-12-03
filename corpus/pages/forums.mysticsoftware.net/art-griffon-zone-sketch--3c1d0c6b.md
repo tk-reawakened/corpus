@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/griffon_zone_sketch"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Griffon Zone (Sketch)"
 original_url: "http://forums.mysticsoftware.net/art/griffon_zone_sketch"
 written: null
 date_confidence: "unknown"
@@ -12,19 +12,18 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/griffon_zone_sketch", captured: "20211024091811", sha256: "de25b8b3d861c08a48e981e6c3f9b5488ab22b50bc907ea9298a42f7c145770c", wayback_url: "https://web.archive.org/web/20211024091811/http://forums.mysticsoftware.net/art/griffon_zone_sketch"}
 ---
 
-# - Menu ☰
+# Griffon Zone (Sketch)
 
-Griffon Zone (Sketch)
 [![](/i/standard/griffon_zone_sketch.png)](/art/griffon_zone_sketch?size=big)
-| [Big Version](/art/griffon_zone_sketch?size=big) [Download Hi-Res](/i/full/griffon_zone_sketch.png)
-Griffon Zone (Sketch)
+[Big Version](/art/griffon_zone_sketch?size=big) | [Download Hi-Res](/i/full/griffon_zone_sketch.png)
 Drawn **September 7th, 2014**
-Kouryuu has flown into restricted air space. You must be at least 50% giant bird monster to fly here. Incidentally, anyone can cast this spell by flying around a target and shouting "Griffon, gryphon, griffin!" You just need to spell it right.
+Kouryuu has flown into restricted air space. You must be at least 50% giant bird monster to fly here.
+Incidentally, anyone can cast this spell by flying around a target and shouting "Griffon, gryphon, griffin!" You just need to spell it right.
 [url=https://art.by.virmir.com/art/griffon_zone_sketch][img]https://art.by.virmir.com/i/thumb/griffon_zone_sketch.png[/img][/url]
 <a href="https://art.by.virmir.com/art/griffon_zone_sketch" target="_blank"><img src="https://art.by.virmir.com/i/thumb/griffon_zone_sketch.png" border="0" title="Griffon Zone (Sketch)" /></a>
 [virart]griffon_zone_sketch.png[/virart]

@@ -14,12 +14,10 @@ authors: ["Khin"]
 comments_present: 0
 f_description: "The first from the the four-volume HERALDRY series. The game promises to raise the standards of RPG TOOLKIT games--graphically, and gameplay-wise. You play the role of Freija Moonault, a highschool kickout and daughter of the great Moonault carthographers. As Freija, your goal is to rediscover the world and disprove of the historical lies that your government has fed to the people."
 f_led_by: "Khin"
-f_other_members: ", , ashe Frei angelis"
 f_rating: "195 votes cast"
 f_status: "Demo"
-f_toolkit_version: "3.x"
 f_website: "Pigments Arts Company"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_287", captured: "20060612024916", sha256: "6eb32b28b36506eecd25b75c915c3983c1f25b63a4fc109130e5bbe5d5014a81", wayback_url: "https://web.archive.org/web/20060612024916/http://www.toolkitzone.com/games.php?image=287"}
 ---
@@ -42,11 +40,14 @@ Avathar, I was dropping hints on you, to join your team, since I don't know when
 April 22 2005, 11:18 pm
 Your ... It's unbelievable... omfg... ... ...
 April 27 2005, 7:49 am
-It looks really good but I've noticed something. On the blue house the lower part of the chimley is to the left, thenthe chimley stack at the top is on the right. If this is supposed to be like that then say but it just confuses me. Great job otherwise. :)
+It looks really good but I've noticed something.
+On the blue house the lower part of the chimley is to the left, thenthe chimley stack at the top is on the right.
+If this is supposed to be like that then say but it just confuses me. Great job otherwise. :)
 April 27 2005, 9:10 pm
 The thing you see to the left is just a beam...more like a foundation pillar ;)
 August 15 2005, 6:46 pm
-OOOO... Side scrollage!
+OOOO...
+Side scrollage!
 February 10 2006, 4:40 pm
 Three words: you...are...amazing.
 February 25 2006, 9:07 am

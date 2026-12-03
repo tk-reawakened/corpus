@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/musical_buff,_page_2"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Musical Buff, page 2"
 original_url: "http://forums.mysticsoftware.net/art/musical_buff,_page_2"
 written: null
 date_confidence: "unknown"
@@ -12,19 +12,17 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/musical_buff,_page_2", captured: "20220123120730", sha256: "54e7e4278bddc2849565b563e897aef011763366df71866301eeb48759515f72", wayback_url: "https://web.archive.org/web/20220123120730/http://forums.mysticsoftware.net/art/musical_buff,_page_2"}
 ---
 
-# - Menu ☰
+# Musical Buff, page 2
 
-Musical Buff, page 2
 [![](/i/standard/musical_buff,_page_2.png)](/art/musical_buff%2C_page_2?size=big)
-| [Big Version](/art/musical_buff%2C_page_2?size=big) [Download Hi-Res](/i/full/musical_buff,_page_2.png)
-Musical Buff, page 2
+[Big Version](/art/musical_buff%2C_page_2?size=big) | [Download Hi-Res](/i/full/musical_buff,_page_2.png)
 Drawn **July 1st, 2017**
-Collaboration with Joltink! Sketch by myself, ink/color by him. |
+Collaboration with Joltink! Sketch by myself, ink/color by him.
 [url=https://art.by.virmir.com/art/musical_buff,_page_2][img]https://art.by.virmir.com/i/thumb/musical_buff,_page_2.png[/img][/url]
 <a href="https://art.by.virmir.com/art/musical_buff,_page_2" target="_blank"><img src="https://art.by.virmir.com/i/thumb/musical_buff,_page_2.png" border="0" title="Musical Buff, page 2" /></a>
 [virart]musical_buff,_page_2.png[/virart]

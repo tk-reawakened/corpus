@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11803"
 written: "2004-11-26T20:25:00"
 last_post: "2004-11-27T23:13:00"
 date_confidence: "exact"
-captured: ["20041226222714"]
+captured: ["20041226222714", "20050102201204"]
 author: "Talyn"
 repliers: ["Spyder", "Nick"]
 authors: ["Talyn", "Spyder", "Nick"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_131011_amp_", captured: "20041226222714", sha256: "ada1095769cd231bd39b0868b5cb97c5525975de882a0567f81faf923cad9b04", wayback_url: "https://web.archive.org/web/20041226222714/http://www.toolkitzone.com/forums/viewtopic.php?p=131011&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11803_amp_", captured: "20050102201204", sha256: "44636e5584e28b9a7f510655f4581692c4d555e82c7b9b7562b9cfe8d772d5f2", wayback_url: "https://web.archive.org/web/20050102201204/http://www.toolkitzone.com/forums/viewtopic.php?t=11803&amp="}
 links:
   - {url: "http://www.mozilla.org/products/firefox/", status: "external", local: null}
   - {url: "http://www.mozilla.org/products/thunderbird/", status: "external", local: null}

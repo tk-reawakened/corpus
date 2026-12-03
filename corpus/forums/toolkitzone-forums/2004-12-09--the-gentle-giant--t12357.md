@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12357"
 written: "2004-12-09T04:03:00"
 last_post: "2004-12-09T23:15:00"
 date_confidence: "exact"
-captured: ["20050117155026"]
+captured: ["20050117155026", "20050125194926"]
 author: "Gnarf"
 repliers: ["seveneternal", "Zap!", "khin", "Dark Solar Boy"]
 authors: ["Gnarf", "seveneternal", "Zap!", "khin", "Dark Solar Boy"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_137146_amp_", captured: "20050117155026", sha256: "e48fe34b4fce875e3166465445530bdbeccd0e97d73a9a99dc5809b1c118d506", wayback_url: "https://web.archive.org/web/20050117155026/http://www.toolkitzone.com/forums/viewtopic.php?p=137146&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12357_amp_", captured: "20050125194926", sha256: "42361279960ab239c4d2d02f0ccd6cc663f4a1e2d5f11fc3aba401af44d933c2", wayback_url: "https://web.archive.org/web/20050125194926/http://www.toolkitzone.com/forums/viewtopic.php?t=12357&amp="}
 links:
   - {url: "http://img69.exs.cx/img69/7513/gentlegiant0jn.th.png", status: "external", local: null}
   - {url: "http://img69.exs.cx/my.php?loc=img69&image=gentlegiant0jn.png", status: "external", local: null}

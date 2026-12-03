@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 duplicate_of: "mrgoldsoft.mysticsoftware.net/mrgoldsoft.mysticsoftware.net/shack/test.php"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/mrgoldsoft.mysticsoftware.net/shack/test.php__mode_6_file_files_2Fselectionprompt.prg", captured: "20030610135325", sha256: "f7f2c9109ac87cf77bd6a1a83d68e959a5e5e438ecf402a35acd33beab17e3cb", wayback_url: "https://web.archive.org/web/20030610135325/http://mrgoldsoft.mysticsoftware.net/shack/test.php?mode=6&file=files%2Fselectionprompt.prg"}
 ---

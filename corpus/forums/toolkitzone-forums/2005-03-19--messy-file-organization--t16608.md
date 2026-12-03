@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=16608"
 written: "2005-03-19T18:36:00"
 last_post: "2005-03-19T18:39:00"
 date_confidence: "exact"
-captured: ["20050326002707"]
+captured: ["20050326002707", "20050326002804"]
 author: "RDemusX"
 repliers: ["Colin"]
 authors: ["RDemusX", "Colin"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_182732_amp_", captured: "20050326002707", sha256: "441242c6f3fb413cadc1c1375acf153cf786195e6b9da454c8fd89bab0314b4e", wayback_url: "https://web.archive.org/web/20050326002707/http://toolkitzone.com/forums/viewtopic.php?p=182732&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_16608_amp_", captured: "20050326002804", sha256: "b522b4b072d2dd5bd97c116f8c5d924e1881ae011e67daecfbf946456c2b8321", wayback_url: "https://web.archive.org/web/20050326002804/http://toolkitzone.com/forums/viewtopic.php?t=16608&amp="}
 links: []
 ---
 

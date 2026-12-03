@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11272"
 written: "2004-11-12T03:15:00"
 last_post: "2004-11-13T23:40:00"
 date_confidence: "exact"
-captured: ["20050110143109"]
+captured: ["20050110143109", "20050122095451"]
 author: "reignofmagic"
 repliers: ["Dont_Think_So", "Asimir", "catwhowalksbyhimself"]
 authors: ["reignofmagic", "Dont_Think_So", "Asimir", "catwhowalksbyhimself"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_124907_amp_", captured: "20050110143109", sha256: "1263af7049112bef424be0f1841f5812002d5f7a247a1f04d4d7406be63c11c4", wayback_url: "https://web.archive.org/web/20050110143109/http://www.toolkitzone.com/forums/viewtopic.php?p=124907&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11272_amp_", captured: "20050122095451", sha256: "298c8d06751f241c5cc89bbd302c5dc718769e93f30208ac018c2159a2ff57a7", wayback_url: "https://web.archive.org/web/20050122095451/http://www.toolkitzone.com/forums/viewtopic.php?t=11272&amp="}
 links: []
 ---
 

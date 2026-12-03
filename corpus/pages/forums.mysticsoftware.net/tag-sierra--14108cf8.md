@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/tag/sierra"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Tag: sierra"
 original_url: "http://forums.mysticsoftware.net/tag/sierra"
 written: null
 date_confidence: "unknown"
@@ -12,15 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/tag/sierra", captured: "20220812111536", sha256: "c0902a02cfbb34b7f614a251f4a8fa1b53574a9aa223574a029028d667703fe2", wayback_url: "https://web.archive.org/web/20220812111536/http://forums.mysticsoftware.net/tag/sierra"}
 ---
 
-# - Menu ☰
+# Tag: sierra
 
-Tag: sierra
-Page: 1 2
 [![](/i/thumb/sierra_quetz.png)](/art/sierra_quetz)
 [![](/i/thumb/bubble_trap.png)](/art/bubble_trap)
 [![](/i/thumb/black_and_white_crimson_flag_ad.png)](/art/black_and_white_crimson_flag_ad)
@@ -55,4 +53,3 @@ Page: 1 2
 [![](/i/thumb/sierra_summon-taur.png)](/art/sierra_summon-taur)
 [![](/i/thumb/sierra_marilith.png)](/art/sierra_marilith)
 [![](/i/thumb/sierra_pooltoy.png)](/art/sierra_pooltoy)
-Page: 1 2

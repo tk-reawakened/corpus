@@ -14,11 +14,9 @@ authors: ["SonodroidStar"]
 comments_present: 0
 f_description: "The second Dream Land... duh! More comfortable than Dream Land, much harder, too! I'm fill you guy half way in on info later :p It's got a 'version 2' feeling to it, too! (whatever that is...) Anyway, everything but some tiles are going to be custom made. The demo should be finished in less than a week if I ever stop programing my battle system..."
 f_led_by: "SonodroidStar"
-f_other_members: ", , , Xorlak Pezzer Gem_S PickleboyII"
 f_rating: "0 votes cast"
 f_status: "Demo"
-f_toolkit_version: "2.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__game_1415", captured: "20051210170620", sha256: "9878ff55ad8cd41366e09ab0db46fe011cdfcd6762200976a649d1ff13f8b1b8", wayback_url: "https://web.archive.org/web/20051210170620/http://www.toolkitzone.com:80/games.php?game=1415&PHPSESSID=34d9506eec020b99f6326bd2c7822fcb"}
   - {path: "wayback/toolkitzone.com/games.php__mode_files_game_1415", captured: "20060216024844", sha256: "e64a35dc51e161a910131ad9f26db2e8efb4b88396c403ded903a9743385495e", wayback_url: "https://web.archive.org/web/20060216024844/http://www.toolkitzone.com:80/games.php?mode=files&game=1415&PHPSESSID=34d9506eec020b99f6326bd2c7822fcb"}
@@ -38,24 +36,47 @@ source_captures:
 
 The second Dream Land... duh! More comfortable than Dream Land, much harder, too! I'm fill you guy half way in on info later :p It's got a 'version 2' feeling to it, too! (whatever that is...) Anyway, everything but some tiles are going to be custom made. The demo should be finished in less than a week if I ever stop programing my battle system...
 **Dream Land 2**
-2 images
 [![Mihinotto Battle](games/phpThumb.php?src=../mygames/images/1415/4704.JPG&w=110)](games.php?image=4704)
 [![Player vs Dark Keg](games/phpThumb.php?src=../mygames/images/1415/4703.JPG&w=110)](games.php?image=4703)
 October 11, 2005
 October 11, 2005
-0 images
-No images in this gallery.
-0 images
-No images in this gallery.
-3 images
 [![Main character](games/phpThumb.php?src=../mygames/images/1415/3928.GIF&w=110)](games.php?image=3928)
 [![CJ](games/phpThumb.php?src=../mygames/images/1415/3927.JPG&w=110)](games.php?image=3927)
 [![Zoro (Zolo)](games/phpThumb.php?src=../mygames/images/1415/3926.JPG&w=110)](games.php?image=3926)
 August 4, 2005
 August 4, 2005
 August 4, 2005
-0 images
-No images in this gallery.
-0 images
-No images in this gallery.
 [![Mihinotto Battle](games/phpThumb.php?src=../mygames/images/1415/4704.JPG&w=175)](games.php?image=4704)
+
+## About
+
+**Main Story (Main character)**
+Last Updated: August 7 2005, 6:38 pm
+The story is the Dream Land portals are trying to be locked and the main character has to try and stop the one who is trying to lock them. Why? Without the Dream Land portals, no one will be able to sleep. And when they aren't prepared to fight back, the evil dude will attack and conquer the world... (this is starting to sound like something Gem_S will do...)
+**Main Story (secret character)**
+Last Updated: August 7 2005, 6:41 pm
+For the secret character *coughhackcoughcjhackhackcough*, he has to try and find the 'guy' he knows that has 'legendary' powers. If he doesn't stop him in time, then he'll destroy the world! (that sounds like senseless destruction...) since he (the guy the secret character knows) can't control his powers, he can't do anything to stop this from happening. Will the secret character save the world? (only if you beat the real 'final boss' eight times... yeah, alot)
+
+## News
+
+**News Items** (3)
+December 1 2005, 9:56 am
+Young Link is an unlockable character. But I had forgoten how to get him... all I remember is having to call him on the cell phone. Before that, a complete black appears. If I can find my file with Young Link, I'll give ya a screenshot....
+December 1 2005, 9:33 am
+I'll try and put the original demo of Dream Land 2 into the expo... if my FTP thing starts working... Will update if it works....
+October 10 2005, 2:17 pm
+Since I wanted to get farther in the demo, I figured most people would also want to. So due to that, the demo will have 2 more stages for you to go to, making it longer for it to come....
+
+## Media
+
+Found a media item for this game? Then click [here](games.php?mode=media&view=report&game=1415) and tell us about it!
+
+## Overview
+
+Young Link is an unlockable character. But I had forgoten how to get him... all I remember is having to call him on the cell phone. Before that, a complete black appears. If I can find my file with Young Link, I'll give ya a screenshot.... **[ [more](games.php?news=2764)]**
+January 25 2006, 3:08 pm
+
+## mode=files, view=1
+
+**Demo Folder** (1)
+Done with demo, enjoy!...

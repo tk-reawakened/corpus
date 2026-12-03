@@ -2,7 +2,7 @@
 kind: page
 id: "mysticsoftware.net/mysticsoftware.net/code.php?mode=1&preference=1&type=misc"
 site: "mysticsoftware.net"
-title: "Mystic Software"
+title: "Misc Programs"
 original_url: "http://www.mysticsoftware.net/code.php?mode=1&type=misc&preference=1"
 written: null
 date_confidence: "unknown"
@@ -12,14 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/code.php__mode_1_type_misc_preference_1", captured: "20040905075255", sha256: "3c168a1675e1267c335527b3c3ebda78bc34223fa09ec0fa06e0da5db20cacfb", wayback_url: "https://web.archive.org/web/20040905075255/http://www.mysticsoftware.net/code.php?mode=1&type=misc&preference=1"}
 ---
 
-# Mystic Software
+# Misc Programs
 
-Misc Programs
 > ![](images/smallsilver.gif) [Advanced Items](code.php?mode=2&type=misc&sort=0&id=73)
 > ![](images/smallbronze.gif) [After Battle Stats](code.php?mode=2&type=misc&sort=0&id=74)
 > ![](images/smallgold.gif) [Card Games](code.php?mode=2&type=misc&sort=0&id=75)

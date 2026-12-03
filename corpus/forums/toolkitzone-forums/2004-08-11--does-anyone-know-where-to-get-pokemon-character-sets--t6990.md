@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=6990"
 written: "2004-08-11T02:19:00"
 last_post: "2004-08-14T00:50:00"
 date_confidence: "exact"
-captured: ["20040818045522", "20040824064942", "20040915043048"]
+captured: ["20040818045522", "20040824064942", "20040831163751", "20040915043048"]
 author: "rdemusx"
 repliers: ["seveneternal", "MrB", "xXPurgatoryXx", "Asimir", "zzz", "Nick", "Angel of Death", "Nih", "Kyra", "Gn@rf", "Ross L.", "Gnarf", "Z", "TK Game Boy", "serpentine lord", "Marc", "R043482"]
 authors: ["rdemusx", "seveneternal", "MrB", "xXPurgatoryXx", "Asimir", "zzz", "Nick", "Angel of Death", "Nih", "Kyra", "Gn@rf", "Ross L.", "Gnarf", "Z", "TK Game Boy", "serpentine lord", "Marc", "R043482"]
@@ -20,13 +20,14 @@ pages_present: [1, 2]
 pages_total: 2
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_73045_amp_", captured: "20040818045522", sha256: "21e7b09e046d866ae99cff64da4bd9479c753d1d7449c21ddde8d9086ad152e8", wayback_url: "https://web.archive.org/web/20040818045522/http://www.toolkitzone.com/forums/viewtopic.php?p=73045&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_73082_amp_", captured: "20040824064942", sha256: "79d21fbefed50db98e08b3d78ace1d5d2c338b2346a2268f00d416ecffd0a91a", wayback_url: "https://web.archive.org/web/20040824064942/http://www.toolkitzone.com/forums/viewtopic.php?p=73082&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_74979_amp_", captured: "20040915043048", sha256: "14f0583b2124bd5f05cc4d8458595f2908cd81869689342a0073db4c7a0baef4", wayback_url: "https://web.archive.org/web/20040915043048/http://www.toolkitzone.com/forums/viewtopic.php?p=74979&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_6990_amp_", captured: "20040831163751", sha256: "995f8ea0249f05219557c821baf9a035e95e18bc0317d089e35dd09811dd3961", wayback_url: "https://web.archive.org/web/20040831163751/http://www.toolkitzone.com/forums/viewtopic.php?t=6990&amp="}
 links:
   - {url: "http://free.hostdepartment.com/t/tk_cafe/", status: "external", local: null}
   - {url: "http://gamestudio43.mysticsoftware.net/general/innerres486.gif", status: "captured", local: "wayback/mysticsoftware.net/gamestudio43.mysticsoftware.net/general/innerres486.gif"}
@@ -122,7 +123,7 @@ Relax man. Join the [tkg_gaming forums](http://www.mg.geahost.com/tkgforum).
 
 Your not fooling anyone.
 _________________
-It's a chance to strike back at the critical brotherhood and give each his comeuppance for evaluative sins of the past - Judith
+“It's a chance to strike back at the critical brotherhood and give each his comeuppance for evaluative sins of the past” - Judith
 
 ### Asimir · 2004-08-11 02:30 · #B73034
 
@@ -136,7 +137,7 @@ I once invented an inflatable dictionary, but it turned out that Michael Barrymo
 
 Take a joke, you suck.
 _________________
-It's a chance to strike back at the critical brotherhood and give each his comeuppance for evaluative sins of the past - Judith
+“It's a chance to strike back at the critical brotherhood and give each his comeuppance for evaluative sins of the past” - Judith
 
 ### Asimir · 2004-08-11 02:41 · #B73045
 

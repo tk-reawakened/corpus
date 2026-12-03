@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/tag/tg"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Tag: tg"
 original_url: "http://forums.mysticsoftware.net/tag/tg"
 written: null
 date_confidence: "unknown"
@@ -12,15 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/tag/tg", captured: "20211205170510", sha256: "19ed35fe5bae7c954344d3f2607c4489cd5917a0cd3f5b97129a906e6aef3ba5", wayback_url: "https://web.archive.org/web/20211205170510/http://forums.mysticsoftware.net/tag/tg"}
 ---
 
-# - Menu ☰
+# Tag: tg
 
-Tag: tg
-Page: 1 2
 [![](/i/thumb/tomek_meets_mara.png)](/art/tomek_meets_mara)
 [![](/i/thumb/eastern_dragoness_powers.png)](/art/eastern_dragoness_powers)
 [![](/i/thumb/sake.png)](/art/sake)
@@ -50,4 +48,3 @@ Page: 1 2
 [![](/i/thumb/opposite_gender_alt_box.png)](/art/opposite_gender_alt_box)
 [![](/i/thumb/wand_lesson.png)](/art/wand_lesson)
 [![](/i/thumb/la_purse.png)](/art/la_purse)
-Page: 1 2

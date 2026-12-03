@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/charisma_sword%2C_page_4"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Charisma Sword, Page 4"
 original_url: "http://forums.mysticsoftware.net/art/charisma_sword%2C_page_4"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/charisma_sword%2C_page_4", captured: "20210725054547", sha256: "dae2b01bdc76f287c2325eb2f25b746a15ee7c55045ee88050c6736c89755bf0", wayback_url: "https://web.archive.org/web/20210725054547/http://forums.mysticsoftware.net/art/charisma_sword%2C_page_4"}
 ---
 
-# - Menu ☰
+# Charisma Sword, Page 4
 
-Charisma Sword, Page 4
 [![](/i/standard/charisma_sword,_page_4.png)](/art/charisma_sword%2C_page_4?size=big)
-| [Big Version](/art/charisma_sword%2C_page_4?size=big) [Download Hi-Res](/i/full/charisma_sword,_page_4.png)
-Charisma Sword, Page 4
+[Big Version](/art/charisma_sword%2C_page_4?size=big) | [Download Hi-Res](/i/full/charisma_sword,_page_4.png)
 Drawn **June 28th, 2020**
 Dizzzzzy~
 [url=https://art.by.virmir.com/art/charisma_sword,_page_4][img]https://art.by.virmir.com/i/thumb/charisma_sword,_page_4.png[/img][/url]

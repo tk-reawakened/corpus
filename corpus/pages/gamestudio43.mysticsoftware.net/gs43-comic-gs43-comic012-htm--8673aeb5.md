@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/gamestudio43.mysticsoftware.net/gs43_comic/gs43_comic012.htm", captured: "20040926193218", sha256: "868a2ed3a30b2f5a7ac1f9a59853b92c16552b11571f7743bde8f1fc29ec31fb", wayback_url: "https://web.archive.org/web/20040926193218/http://gamestudio43.mysticsoftware.net/gs43_comic/gs43_comic012.htm"}
 ---

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=30247"
 written: "2006-06-04T04:13:00"
 last_post: "2006-06-04T18:23:00"
 date_confidence: "exact"
-captured: ["20060612043640"]
+captured: ["20060612043559", "20060612043640"]
 author: "Kiki"
 repliers: ["factualpuddle", "Khin", "Scott92002000", "Quake"]
 authors: ["Kiki", "factualpuddle", "Khin", "Scott92002000", "Quake"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_324958", captured: "20060612043640", sha256: "f8eeb6038cecdf872adfc7b611293fc2f7e90523923c2dddbcc17f00bab86b70", wayback_url: "https://web.archive.org/web/20060612043640/http://www.toolkitzone.com/forums/viewtopic.php?p=324958"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_30247", captured: "20060612043559", sha256: "c5e4209cf12d84b25c2772fbcc3712a3f59d26fb42ced08d80e7b8cb00a270d1", wayback_url: "https://web.archive.org/web/20060612043559/http://www.toolkitzone.com/forums/viewtopic.php?t=30247"}
 links: []
 ---
 

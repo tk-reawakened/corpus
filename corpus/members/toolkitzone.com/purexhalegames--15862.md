@@ -21,15 +21,11 @@ f_occupation: "CEO/lead game designer"
 f_rank: "Member"
 f_rankings: "No rankings."
 f_username: "purexhalegames"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/community.php__user_15862", captured: "20070303165617", sha256: "b1ecdec397b0c325308d514878d6bbc362ecc3c00636c470dc825a5adc0895a2", wayback_url: "https://web.archive.org/web/20070303165617/http://www.toolkitzone.com/community.php?user=15862"}
 ---
 
 # purexhalegames
 
-**Sex:**
-Male
-**MSN:**
-(redacted: email)
-Who's Online: , , , , , , , , , , , [bexta](community.php?user=15731) [Devastation](community.php?user=4234) [Diinn](community.php?user=15882) [EB](community.php?user=84) [gcn_zelda](community.php?user=18) [gta_fido](community.php?user=13474) [JTM](community.php?user=15884) [Lukkas](community.php?user=12945) [Occasionally_Correct](community.php?user=94) [seveneternal](community.php?user=1377) [Shadow Eden](community.php?user=15706) [Talyn](community.php?user=1395)
+Who's Online: [bexta](community.php?user=15731), [Devastation](community.php?user=4234), [Diinn](community.php?user=15882), [EB](community.php?user=84), [gcn_zelda](community.php?user=18), [gta_fido](community.php?user=13474), [JTM](community.php?user=15884), [Lukkas](community.php?user=12945), [Occasionally_Correct](community.php?user=94), [seveneternal](community.php?user=1377), [Shadow Eden](community.php?user=15706), [Talyn](community.php?user=1395)

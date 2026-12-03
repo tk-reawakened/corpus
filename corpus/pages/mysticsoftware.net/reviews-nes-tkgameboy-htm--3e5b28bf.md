@@ -12,7 +12,8 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+f_website: "<http://ChicoGames.cjb.net/>"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/reviews/nes_tkgameboy.htm", captured: "20020818191825", sha256: "0ae2be6f5c1b5553ad9b5b4c55d79a2a5222ba826f9ba46d1d7ea231b4dcb152", wayback_url: "https://web.archive.org/web/20020818191825/http://www.mysticsoftware.net/reviews/nes_tkgameboy.htm"}
 ---
@@ -32,6 +33,7 @@ source_captures:
 ![](../images/top-ne.gif)
 ![](../images/top-w.gif)
 Plug-ins
+- Savage
 ![](../images/top-e.gif)
 ![](../images/top-sw.gif)
 ![](../images/top-s.gif)
@@ -41,8 +43,9 @@ Plug-ins
 ![](../images/top-ne.gif)
 ![](../images/top-w.gif)
 **Never Ending Scroll**
-Reviewer: TK Game Boy Game Author: White Divine Web Site:
-<http://ChicoGames.cjb.net/>
+Reviewer: TK Game Boy
+Game Author: White Divine
+Web Site: <http://ChicoGames.cjb.net/>
 Never Ending Scroll is a cool game with original music and graphics. The graphics seem to originate from the original NES system (except for the enemies) but the game play is SNES quality (according to me).
 **Graphics-**
 The graphics are excellent. They are drawn greatly. They are bright yet not colorful. The enemies are greatly drawn (by mouse I think). The animations are also greatly drawn and set.

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=23060"
 written: "2005-08-31T00:16:00"
 last_post: "2005-09-07T00:27:00"
 date_confidence: "exact"
-captured: ["20051031005300"]
+captured: ["20051031005300", "20051107041219"]
 author: "Ryukenshen"
 repliers: ["hazard-9", "Noob From The Grave", "venstor", "phishit", "Kiren", "I_Cant_Believe_Its_Me", "Z"]
 authors: ["Ryukenshen", "hazard-9", "Noob From The Grave", "venstor", "phishit", "Kiren", "I_Cant_Believe_Its_Me", "Z"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_254812_amp_3Bsid_0303a14d5c3df7baace12a78a8459c7f", captured: "20051031005300", sha256: "f6e277d5850a7006fed1b3cbea8c7556086560cfea945ee0aba7079da0e1fd86", wayback_url: "https://web.archive.org/web/20051031005300/http://www.toolkitzone.com/forums/viewtopic.php?p=254812&amp%3Bsid=0303a14d5c3df7baace12a78a8459c7f"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_23060_amp_3Bsid_0303a14d5c3df7baace12a78a8459c7f", captured: "20051107041219", sha256: "e5f92dd196f206a460c33645ac9ab133f2f38e3deee537426eb2aacdf3e7803d", wayback_url: "https://web.archive.org/web/20051107041219/http://www.toolkitzone.com/forums/viewtopic.php?t=23060&amp%3Bsid=0303a14d5c3df7baace12a78a8459c7f"}
 links:
   - {url: "http://www.toolkitzone.com/games.php?image=4266", status: "never-captured", local: null}
 ---

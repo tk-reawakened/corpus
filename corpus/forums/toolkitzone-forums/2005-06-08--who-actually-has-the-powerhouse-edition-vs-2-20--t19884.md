@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=19884"
 written: "2005-06-08T00:05:00"
 last_post: "2005-10-26T08:14:00"
 date_confidence: "exact"
-captured: ["20051107110045", "20060307210045"]
+captured: ["20051029102120", "20051107110045", "20060307210045"]
 author: "Firestorm2005"
 repliers: ["Joao", "MrB", "justinmc87", "vpresrufus", "Brad", "Talyn", "CG-I", "Walker-san"]
 authors: ["Firestorm2005", "Joao", "MrB", "justinmc87", "vpresrufus", "Brad", "Talyn", "CG-I", "Walker-san"]
@@ -20,12 +20,13 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_227768_amp_3Bsid_7a756daddd94b481c1a0ae68fde4b02a", captured: "20051107110045", sha256: "ac0eeb1ce5eb62632ca78f51addc77ec7b9c47e3d8629bdb27ec07c8b70b150f", wayback_url: "https://web.archive.org/web/20051107110045/http://www.toolkitzone.com/forums/viewtopic.php?p=227768&amp%3Bsid=7a756daddd94b481c1a0ae68fde4b02a"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_266753_amp_3Bsid_06e0f790333e23d2463ff11405c7f78a", captured: "20060307210045", sha256: "2986461fe0d9e1df8711d49101abae648b9a4db3bc19ad8bcd7ce6f3300af5e9", wayback_url: "https://web.archive.org/web/20060307210045/http://toolkitzone.com/forums/viewtopic.php?p=266753&amp%3Bsid=06e0f790333e23d2463ff11405c7f78a"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_19884_amp_3Bsid_7a756daddd94b481c1a0ae68fde4b02a", captured: "20051029102120", sha256: "b1d8c231981e390a4bf7959eb6f99a14d2888f3385312f082effeb058523a9bf", wayback_url: "https://web.archive.org/web/20051029102120/http://www.toolkitzone.com/forums/viewtopic.php?t=19884&amp%3Bsid=7a756daddd94b481c1a0ae68fde4b02a"}
 links:
   - {url: "http://www.toolkitzone.com/stuff/files/2988/Certificate.JPG", status: "captured", local: "wayback/toolkitzone.com/stuff/files/2988/Certificate.JPG"}
 ---

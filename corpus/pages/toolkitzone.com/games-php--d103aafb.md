@@ -17,8 +17,7 @@ f_led_by: "The_Sleeping_Dragon"
 f_other_members: "Setu_Firestorm"
 f_rating: "8 votes cast"
 f_status: "Demo"
-f_toolkit_version: "2.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__news_421", captured: "20051107124836", sha256: "01b6e8c6004af7e2a16039b22a3d38836a6333662d439c6c7f7b1aa93b880787", wayback_url: "https://web.archive.org/web/20051107124836/http://www.toolkitzone.com:80/games.php?news=421&PHPSESSID=fc090f98f1330ee6f7a81b0b02b37b8d"}
 ---
@@ -29,7 +28,7 @@ June 5, 2005, 11:11 am
 Demo
 The First Dragon Alliance Game. Custom Menu. Custom BS. Set in a world where all belief in magic is surpressed allowing you to fully customise characters and freely explore this world
 **Forbidden Beliefs**
-by The_Sleeping_Dragon **over 100 downloads!!!**
+**over 100 downloads!!!** by The_Sleeping_Dragon
 July 18 2004, 3:22 pm
 i'm gone 2 weeks and FB tops 100!!!! thx you every one but i am a bit disapointed with the feedback. or lack of it
 No comments.

@@ -16,8 +16,7 @@ f_description: "Aside from the JoD Tutorial project im making my own .This tutor
 f_led_by: "Fayt_Zelpher"
 f_rating: "0 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__game_1078", captured: "20051226164139", sha256: "2357eac9845d425ee74aed224ae32ba4e12339b143d39a5580152aecc3b04fd1", wayback_url: "https://web.archive.org/web/20051226164139/http://www.toolkitzone.com:80/games.php?game=1078&PHPSESSID=70b0d2bf889b92a0c9e70dd7ebdfad9f"}
 ---
@@ -26,4 +25,3 @@ source_captures:
 
 Aside from the JoD Tutorial project im making my own .This tutorial explains the basics of RPG Toolkit in a fun way other than the user's guide and JoD.If anyone would like to paticipate in this then PM me
 **Tutorial FZ Version**
-No images added.

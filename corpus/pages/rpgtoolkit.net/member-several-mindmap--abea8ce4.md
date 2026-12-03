@@ -15,7 +15,7 @@ comments_present: 0
 f_about: "21st"
 f_name: "style"
 f_website: "picture"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/member/several/mindmap/index", captured: "20130222003227", sha256: "85850fc4a3548026c5e4a1180618ecb880d7ca970b5bc2ab891a18f7b83bb6f1", wayback_url: "https://web.archive.org/web/20130222003227/http://rpgtoolkit.net/member/several/mindmap/"}
 ---
@@ -23,7 +23,8 @@ source_captures:
 # Unknown Game
 
 [![Several](thumb/80/community/images/avatars/upload/15954_1297446033.PNG)](member/several/)
-Immortal 2007 Several
+Several
+Immortal
 picture
 build
 castle
@@ -38,23 +39,17 @@ alone
 should
 similar
 wouldnt
-how
 look
-but
 pokemon
 houses
 little
 poor
 make
 predictions
-fix
 people
-com
 first
 21st
-tho
 shoot
-let
 hottyne
 style
 looks
@@ -62,10 +57,8 @@ other
 windows
 listen
 offline
-lot
 second
 basic
-out
 titles
 pranked
 things
@@ -78,10 +71,8 @@ hooked
 ruined
 7legionarmy
 updates
-tk3
 jackyboy
 interesting
-www
 game
 called
 amazing
@@ -108,8 +99,6 @@ acra
 places
 seen
 notice
-who
-eta
 under
 longer
 sketch
@@ -131,13 +120,9 @@ hahahah
 several
 also
 made
-yea
-off
-bat
 they
 more
 something
-wow
 inspired
 expansion
 post
@@ -145,19 +130,15 @@ ipad
 recall
 cool
 away
-lol
 somethingoranother
-yet
 down
 continue
 learned
 even
 unsupported
-one
 fire
 survivor
 didnt
-far
 find
 most
 funny
@@ -170,11 +151,7 @@ going
 word
 normally
 prankdial
-try
 love
-see
-ive
-guy
 jeez
 same
 matter
@@ -197,18 +174,14 @@ looking
 enjoy
 what
 pick
-new
 stats
-2001
 design
 plugins
 pull
 book
 server
 quot
-any
 anyone
 never
 friends
 like
-ill

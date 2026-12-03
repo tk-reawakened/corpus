@@ -12,12 +12,11 @@ author: "misticatol"
 repliers: []
 authors: ["misticatol"]
 comments_present: 0
-f_description: "A roman legionnaire is betryed and turns on his own country. (Note:this game isnt historicly acurate.)"
+f_description: "A roman legionnaire is betryed and turns on his own country."
 f_led_by: "misticatol"
 f_rating: "0 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__news_3557", captured: "20060709170222", sha256: "42b8651001c8337a49d3e2f2c1bbacff65332e068dbaf14ea23ec05fa85a09b7", wayback_url: "https://web.archive.org/web/20060709170222/http://toolkitzone.com:80/games.php?news=3557&PHPSESSID=791c6df67d51ddcefe299c1fee2b9cdd"}
 ---
@@ -26,9 +25,10 @@ source_captures:
 
 July 7, 2006, 3:45 pm
 Development
-A roman legionnaire is betryed and turns on his own country. (Note:this game isnt historicly acurate.)
+A roman legionnaire is betryed and turns on his own country.
+(Note:this game isnt historicly acurate.)
 **legionnaire**
-by misticatol **Movie!**
+**Movie!** by misticatol
 July 7 2006, 2:41 pm
 I have a freind who makes home movies and, im helping him so one day I asked him, "if I can make a script will you help me make a move?" he said yes so legionare will now be a movie and, a game. Unfortunatly hes bookek for 2-3 years so legionaire will be a side project for him. the relse date is about 2 years from now.
 July 8 2006, 12:44 am

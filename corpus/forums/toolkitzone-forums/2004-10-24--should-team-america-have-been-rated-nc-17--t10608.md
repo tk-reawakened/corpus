@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=10608"
 written: "2004-10-24T21:47:00"
 last_post: "2004-10-26T02:32:00"
 date_confidence: "exact"
-captured: ["20050109194111"]
+captured: ["20050109194111", "20050121203650"]
 author: "ForeverNoobish"
 repliers: ["blackpanther6389", "QuickCat", "Slim", "Ersuis", "Rueben"]
 authors: ["ForeverNoobish", "blackpanther6389", "QuickCat", "Slim", "Ersuis", "Rueben"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_117114_amp_", captured: "20050109194111", sha256: "48eef0aa213ae603adc159c8f821b3a048e1c3406620ca409bb60a0019c4abf3", wayback_url: "https://web.archive.org/web/20050109194111/http://www.toolkitzone.com/forums/viewtopic.php?p=117114&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_10608_amp_", captured: "20050121203650", sha256: "1bc7ff8dd39810119b4fc7cba6a5b70fb99516a160a01008e4d4956f0d66d581", wayback_url: "https://web.archive.org/web/20050121203650/http://www.toolkitzone.com/forums/viewtopic.php?t=10608&amp="}
 links:
   - {url: "http://www.cnn.com/2004/SHOWBIZ/Movies/10/06/leisure.teamamerica.reut/", status: "external", local: null}
 ---

@@ -2,7 +2,7 @@
 kind: page
 id: "mysticsoftware.net/mysticsoftware.net/submit.php"
 site: "mysticsoftware.net"
-title: "Mystic Software"
+title: "Submit a Resource"
 original_url: "http://mysticsoftware.net/submit.php"
 written: null
 date_confidence: "unknown"
@@ -13,14 +13,13 @@ repliers: []
 authors: []
 comments_present: 0
 f_description: "File"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/submit.php", captured: "20040504142328", sha256: "bad9ad5d4472e459a43c50a2ed0a8fc9e09c7451a2a360e82037d3fc6c3edd55", wayback_url: "https://web.archive.org/web/20040504142328/http://mysticsoftware.net/submit.php"}
 ---
 
-# Mystic Software
+# Submit a Resource
 
-Submit a Resource
 File
 Submission Guidelines
 - File should be some type of resource that is either compatible with the RPG Toolkit or helps in RPG creation in some way.

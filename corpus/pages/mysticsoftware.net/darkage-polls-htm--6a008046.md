@@ -12,14 +12,14 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/darkage/polls.htm", captured: "20031027132749", sha256: "9a6dfc017b7ef945f11cb9d2ddc527206b0524af4c41c9b2cd3dc15a58e04ef3", wayback_url: "https://web.archive.org/web/20031027132749/http://www.mysticsoftware.net/darkage/polls.htm"}
 ---
 
 # Poll Result Archive
 
-<p>Inline frames are not supported by your browser! Use Internet Explorer for the best results. (Or click <a href="menu.htm">here</a> for the menu that should have appeared on the left.)
+&lt;p&gt;Inline frames are not supported by your browser! Use Internet Explorer for the best results. (Or click &lt;a href="menu.htm"&gt;here&lt;/a&gt; for the menu that should have appeared on the left.)
 Poll Result Archive
 September 2003
 ![](poll23.gif)

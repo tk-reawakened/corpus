@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=15293"
 written: "2005-02-16T00:23:00"
 last_post: "2005-02-22T01:03:00"
 date_confidence: "exact"
-captured: ["20050326002546", "20050326002935", "20050326002939", "20050326002943", "20050326002946", "20050326002952", "20050326002959", "20050326003019", "20050326003023", "20050326003052", "20050326003055", "20050326003100", "20050326003103", "20050328001420", "20050328001440"]
+captured: ["20050320051546", "20050326002546", "20050326002935", "20050326002939", "20050326002943", "20050326002946", "20050326002952", "20050326002959", "20050326003019", "20050326003023", "20050326003052", "20050326003055", "20050326003100", "20050326003103", "20050328001420", "20050328001440", "20050330235705"]
 author: "codenothing"
 repliers: ["Indy", "Pearljammin", "Gnarf", "Perdition", "angelis", "Z"]
 authors: ["codenothing", "Indy", "Pearljammin", "Gnarf", "Perdition", "angelis", "Z"]
@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 2
 posts_per_page: 15
 complete: false
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps:
   - {page: 2, start: 16, end: 30, url: "http://toolkitzone.com/forums/viewtopic.php?t=15293&start=15", reason: "never-captured"}
 source_captures:
@@ -40,6 +40,8 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_168666_amp_", captured: "20050326003103", sha256: "f5dafd9b3ba6f70ebe0a4461964b9dbb2fa14d8467bf89c26692e4ae23a07cb7", wayback_url: "https://web.archive.org/web/20050326003103/http://www.toolkitzone.com/forums/viewtopic.php?p=168666&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_170191_amp_", captured: "20050328001440", sha256: "f27af2dab3641dd15bf464d891f81a363de9768cdfa2e851ec4130320ff58e3b", wayback_url: "https://web.archive.org/web/20050328001440/http://www.toolkitzone.com/forums/viewtopic.php?p=170191&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_170533_amp_", captured: "20050328001420", sha256: "684c62bc06beac46a59a1d722483b2c85d40f2f17aac62fd5b27724c371133bc", wayback_url: "https://web.archive.org/web/20050328001420/http://www.toolkitzone.com/forums/viewtopic.php?p=170533&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_15293", captured: "20050320051546", sha256: "3f8e8dc2a9203d20126da47ee88ed65f2bcb11d67d85ab26c211b56a13f1e5cd", wayback_url: "https://web.archive.org/web/20050320051546/http://www.toolkitzone.com/forums/viewtopic.php?t=15293"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_15293_amp_", captured: "20050330235705", sha256: "a968eef9db1e042dd7546480f3ac9932c6e49cc90ed9e733067dbed933ad4f9f", wayback_url: "https://web.archive.org/web/20050330235705/http://www.toolkitzone.com/forums/viewtopic.php?t=15293&amp="}
 links:
   - {url: "http://img113.exs.cx/img113/519/romance10bx.jpg", status: "external", local: null}
   - {url: "http://img148.exs.cx/img148/3092/springcleaning3wa.jpg", status: "external", local: null}

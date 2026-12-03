@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=415"
 written: "2004-02-21T04:56:00"
 last_post: "2004-08-18T04:03:00"
 date_confidence: "exact"
-captured: ["20040928044538"]
+captured: ["20040928044346", "20040928044538"]
 author: "Alex0Xander"
 repliers: ["KSNiloc", "Danny 666"]
 authors: ["Alex0Xander", "KSNiloc", "Danny 666"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_77482_amp_", captured: "20040928044538", sha256: "15c33a8da22801a5519501fcaf0b17d63a97e6ab32b79c0fc6c46dc6e8ac2ae2", wayback_url: "https://web.archive.org/web/20040928044538/http://www.toolkitzone.com/forums/viewtopic.php?p=77482&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_415_amp_", captured: "20040928044346", sha256: "b1dd54824005d58aaed1c3eeed647e8b59c870f6d6eddcea0b9406c2113fc5bf", wayback_url: "https://web.archive.org/web/20040928044346/http://www.toolkitzone.com/forums/viewtopic.php?t=415&amp="}
 links:
   - {url: "http://thanian-nation.com/oy/asimir.jpg", status: "external", local: null}
 ---

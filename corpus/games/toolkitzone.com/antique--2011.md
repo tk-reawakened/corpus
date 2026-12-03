@@ -3,7 +3,7 @@ kind: game
 id: "toolkitzone.com/2011"
 site: "toolkitzone.com"
 title: "Antique"
-original_url: "http://www.toolkitzone.com/games.php?mode=images&game=2011"
+original_url: "http://www.toolkitzone.com/games.php?mode=news&game=2011&page=3"
 written: "2006-06-13T11:16:00"
 date_confidence: "day"
 updated: "2006-06-13T11:16:00"
@@ -12,13 +12,12 @@ author: "Icbim"
 repliers: []
 authors: ["Icbim"]
 comments_present: 0
-f_description: "The mind has gotten the best of Irvine, my best friend of 17 years. What has led him to believe I would strive to become better... What has led him to believe that I want to make him know who is better? Irvine is gone. Jelousy has led him to his end....and that will live down its poetry... never"
+f_description: "The mind has gotten the best of Irvine, my best friend of 17 years. What has led him to believe I would strive to become better... What has led him to believe that I want to make him know who is better? Irvine is gone. Jelousy has led him to his end....and that will never live down its poetry..."
 f_led_by: "Icbim"
 f_rating: "4 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
 f_website: "COMING SOON"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__game_2011_bm_true", captured: "20060619164109", sha256: "95c5144fb43d43236711c3f63b004b81b2f73121a5e2ecccc72b7c8b97ba6a47", wayback_url: "https://web.archive.org/web/20060619164109/http://www.toolkitzone.com/games.php?game=2011&bm=true"}
   - {path: "wayback/toolkitzone.com/games.php__mode_news_game_2011", captured: "20060619164915", sha256: "56626792e1895e6a327414eb18b51807bf03055fa2999aa113695f764681ac45", wayback_url: "https://web.archive.org/web/20060619164915/http://www.toolkitzone.com:80/games.php?mode=news&game=2011&PHPSESSID=5b5a0887bdeb05936541990d99ff4ca5"}
@@ -58,29 +57,107 @@ source_captures:
 
 # Antique
 
-*The mind has gotten the best of Irvine, my best friend of 17 years. What has led him to believe I would strive to become better... What has led him to believe that I want to make him know who is better? Irvine is gone. Jelousy has led him to his end....and that will live down its poetry... **never***
+*The mind has gotten the best of Irvine, my best friend of 17 years. What has led him to believe I would strive to become better... What has led him to believe that I want to make him know who is better? Irvine is gone. Jelousy has led him to his end....and that will **never** live down its poetry...*
 **Antique**
-3 images
-[![Ingame Mwin Shot 02](games/phpThumb.php?src=../mygames/images/2011/6369.PNG&w=110)](games.php?image=6369)
+**News Items** (15)
+May 27 2006, 8:09 am
+I figured out a way I can make things a tad bit easier going in my board making process...And that is to do half in photoshop and half in paint/graphics gale.
+In the photoshop portion, I will be creating the ground tiles as for it's al...
+May 26 2006, 9:18 pm
+Yeah, the whole board mess isn't going so great and isn't as exciting as I thought it'd be...See...my sprite isnt fitting in that well so i'm just gonna go try and make some tilesets or pixel up some boards er something.
+Right now i'm ...
+May 24 2006, 6:36 pm
+I'm moving onto the first board, just so I have something to run around on besides the start board when I have my sprite fully functional and when i'm testing the battle system (which is currently, as of today, in planning).
+I'm gonna ...
+May 22 2006, 6:43 pm
+There's one image uploaded of a front view of the main character Reck. Not completed just yet though...just layed out his outline and his basic colours. Still looking to fix his stance to how i want it.
+Also, some more info:
+I'v...
+May 21 2006, 11:25 am
+Yessss, a banner. It's really simple but I like it's looks.
+You'll also notice a website over there with the link saying "Coming Soon!". It'll just take you to the banner of my new team :o.
+Later on today you can expect ...
+[![Irvine South Sprite](games/phpThumb.php?src=../mygames/images/2011/6465.png&w=175)](games.php?image=6465)
+
+## About
+
+**How Antique Came About**
+Last Updated: May 25 2006, 9:55 pm
+Well, as with every one of my other game ideas, there has to be a starting point of where I came upon the idea. When I was away from toolkitzone I experienced a game that i've always wanted to play, Ragnarok Online. It inspired me on something to do with army and from there on I took it on paper and made soemthing interesting of my own.
+I love to make a game with twists and turns so I take Irvine, the main characters best friend, and pretty much throw him around as a tool between this story as the roots of the main evil...This takes you through 4 chapters dealing with many different parts of the story as Reck confronts Irvine as his enemy and Reck discovers stuff about his past with the Antiques and even more that I cant reveal...All leading down to the dramatic fifth chapter which ends it all.
+Between all that you know already is just on paper and cant be revealed until you play the game yourself...or pry the information from my cold dead fingers...either or ;P. You will meet some pretty cool characters like a sly fox carrying a walking stick and wearing a tuxedo named Sorath or a mysterious man who wanders about the land wherever Irvine goes. His name cant be revealed in this chapter, but believe me, there are plenty more characters where that came from.
+Well, I hope you stick around to view much more to come of the newest addition to the Aqua Drop Studios, Icbim idea vault and welcome it with open arms. Enjoy, Antique.
+
+## Pages
+
+**Pages** (3)
+May 25 2006, 9:45 pm
+All of the what is planned to be seen in this game!...
+May 25 2006, 9:42 pm
+A days work on Antique is recorded in here when done. Why not check it out?...
+May 21 2006, 2:32 pm
+The story behind Antique....
+
+## News
+
+June 13 2006, 11:16 am
+I'm celebrating the day that's about to come for this project. I named it Screenshot Tsunami 06!
+Here soon i'm about to do something i've never done for one of my projects and that is post over 5 screenshots in one day. Well, with FWE....
+June 12 2006, 9:31 am
+But the screenshots are almost here! I need to make a new tree, some more plants...and, well...anymore that I feel is nescessary. That does include a stone fence thing as well as some bridge tiles and a gate. Alot of work but if I put time into it, I...
+June 11 2006, 9:52 am
+You heard right. Woke up very early this morning due to a loud thunder storm and couldn't get back to sleep...so I got up and did some programming and pixeling.
+Programmin's not going so hot right now....My battle system isn't function...
+June 10 2006, 9:24 am
+Yes, yes, y-e-s... You hear it so-!
+The game is under fast production now! With that being said, I have no choice but to split up the news in 4 different categorys, 3 in which you know.
+**Music:**
+Music!...
+June 8 2006, 8:40 pm
+I'm serious! The CBS documents in the rescources section of the site really do help...I just dont think they're meant for tk3. Nothing a little updating cant fix, though.
+I've gotten to work on my battle system...Just the basics down s...
+
+## News — page 2
+
+June 7 2006, 9:39 pm
+Yes... summer break has got me up off of my lazy ass and doing something! I've been pixeling all day long, and finally has some stuff to show. I've updated a mwin shot with some more stuff like a stone walkway and some trimmed hedges around the trees...
+June 2 2006, 6:38 am
+Not much has been going on because of exams...But it'll be over with in a days worth of work.
+I have been doing a bunch of pixeling behinds ya'lls back, HAR HAR :P.
+I've managed to make multiple rock and flower tiles and...
+May 31 2006, 6:29 am
+Come and support antique and FWE under Aqua Drop Studios showcase at the expo. Everything's setup besides the pending banner for the showcase.
+I'm having a little confidence in this game...we'll....starting to. I'm still working on my ...
+May 29 2006, 8:23 pm
+Yeah man! You heard me.come.and.visit.us.at.the.expo.!
+Well, anyways, :P... For the past two day's I've been pixeling up board stuff as well as tweaking with the sprite...Finally finishing up his first frame in south view.....It's pret...
+May 28 2006, 2:17 pm
+Well, I picked this one up over at my cousins.
+He's working on alot of project stories and planning left and right...He just never gets on :P. Well, he starts up a notepad document and starts making like a walk through guide for his ga...
+
+## Media
+
+Found a media item for this game? Then click [here](games.php?mode=media&view=report&game=2011) and tell us about it!
+[![Ingame Mwin Shot 02](games/phpThumb.php?src=../mygames/images/2011/6369.PNG&w=175)](games.php?image=6369)
+
+## Images
+
 [![Ingame Mwin Shot 01](games/phpThumb.php?src=../mygames/images/2011/6364.PNG&w=110)](games.php?image=6364)
 [![Title Screen](games/phpThumb.php?src=../mygames/images/2011/6304.png&w=110)](games.php?image=6304)
 May 29, 2006
 May 28, 2006
 May 22, 2006
-1 images
 [![Forest Battle Background (WIP)](games/phpThumb.php?src=../mygames/images/2011/6502.PNG&w=110)](games.php?image=6502)
 June 8, 2006
-1 images
 [![MWin](games/phpThumb.php?src=../mygames/images/2011/6359.png&w=110)](games.php?image=6359)
-May 28, 2006
-2 images
-[![Irvine South Sprite](games/phpThumb.php?src=../mygames/images/2011/6465.png&w=110)](games.php?image=6465)
 [![(WIP) Reck Front Sprite](games/phpThumb.php?src=../mygames/images/2011/6294.PNG&w=110)](games.php?image=6294)
 June 4, 2006
 May 21, 2006
-1 images
 [![Happy Reck Profile (WIP)](games/phpThumb.php?src=../mygames/images/2011/6361.png&w=110)](games.php?image=6361)
-May 28, 2006
-0 images
-No images in this gallery.
-[![Happy Reck Profile (WIP)](games/phpThumb.php?src=../mygames/images/2011/6361.png&w=175)](games.php?image=6361)
+
+## Overview
+
+Here soon i'm about to do something i've never done for one of my projects and that is post over 5 screenshots in one day. Well, with FWE.... **[ [more](games.php?news=3431)]**
+All of the what is planned to be seen in this game!
+A days work on Antique is recorded in here when done. Why not check it out?
+The story behind Antique.

@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/gamestudio43.mysticsoftware.net/links.htm", captured: "20040413201048", sha256: "d7f6702257f987933a33869e2b4b21bc6f9457581c5329db7944d6b4def6600a", wayback_url: "https://web.archive.org/web/20040413201048/http://gamestudio43.mysticsoftware.net/links.htm"}
   - {path: "wayback/mysticsoftware.net/gamestudio43.mysticsoftware.net/links.htm-2fbff1", captured: "20040413201048", sha256: "d7f6702257f987933a33869e2b4b21bc6f9457581c5329db7944d6b4def6600a", wayback_url: "https://web.archive.org/web/20040413201048/http://gamestudio43.mysticsoftware.net/links.htm"}

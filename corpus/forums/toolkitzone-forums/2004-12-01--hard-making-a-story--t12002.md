@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12002"
 written: "2004-12-01T13:21:00"
 last_post: "2004-12-22T06:16:00"
 date_confidence: "exact"
-captured: ["20050119034238"]
+captured: ["20050119034238", "20050124155220"]
 author: "Battlebunny0"
 repliers: ["st_jimmy", "eternal gladiator", "Slasher", "Brad"]
 authors: ["Battlebunny0", "st_jimmy", "eternal gladiator", "Slasher", "Brad"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_139532_amp_", captured: "20050119034238", sha256: "8bb5b7939ed9f784c10481044726b0bbe74150e6984d0a3b7e08a1545cacecc8", wayback_url: "https://web.archive.org/web/20050119034238/http://www.toolkitzone.com/forums/viewtopic.php?p=139532&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12002_amp_", captured: "20050124155220", sha256: "551a178c1b0ce962e718fb204ee79f457f61136d8ea48917a5fdc3973aa47e47", wayback_url: "https://web.archive.org/web/20050124155220/http://www.toolkitzone.com/forums/viewtopic.php?t=12002&amp="}
 links: []
 ---
 

@@ -7,7 +7,7 @@ original_url: "http://www.toolkitzone.com/fileman.php?id=3&file=184"
 written: null
 date_confidence: "unknown"
 updated: null
-captured: ["20041108021302", "20041113220419"]
+captured: ["20041108021302", "20041113220419", "20041115023007"]
 author: "Woozy"
 repliers: []
 authors: ["Woozy"]
@@ -17,10 +17,11 @@ f_description: "Not the most flexible of prompts made, nor very novice friendly.
 f_name: "Custom Prompt"
 f_size: "21.7 kb"
 f_submitted_by: "Woozy"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/fileman.php__id_3_file_184", captured: "20041108021302", sha256: "56629712f47e893e7d64bbb8954043eccde2b6b0998ee5267704eba47c4ab520", wayback_url: "https://web.archive.org/web/20041108021302/http://www.toolkitzone.com/fileman.php?id=3&file=184"}
   - {path: "wayback/toolkitzone.com/fileman.php__id_5_file_184", captured: "20041113220419", sha256: "1cab00ee253a88994bead2ac475ec5c6f70d2714a8a093c4fa6d3f8f2ef244f5", wayback_url: "https://web.archive.org/web/20041113220419/http://www.toolkitzone.com/fileman.php?id=5&file=184"}
+  - {path: "wayback/toolkitzone.com/fileman.php__id_7_file_184", captured: "20041115023007", sha256: "ecc3785cdcbc47100c8f563062191a712a5f542ca12a0530d46cbaf23e840b58", wayback_url: "https://web.archive.org/web/20041115023007/http://www.toolkitzone.com/fileman.php?id=7&file=184"}
 ---
 
 # Custom Prompt

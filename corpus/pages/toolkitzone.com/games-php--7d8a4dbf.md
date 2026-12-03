@@ -12,12 +12,11 @@ author: "zeno"
 repliers: []
 authors: ["zeno"]
 comments_present: 0
-f_description: "Elemental powers are your key to success... This is the sequel to \"The Dark Alliance\""
+f_description: "Elemental powers are your key to success..."
 f_led_by: "zeno"
 f_rating: "2 votes cast"
 f_status: "Demo"
-f_toolkit_version: "2.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__file_148", captured: "20060208131310", sha256: "2cf17bd8997f526e00bb45bfb482da9025ba0bf3db74e24787e68a00c9013c0d", wayback_url: "https://web.archive.org/web/20060208131310/http://www.toolkitzone.com:80/games.php?file=148&PHPSESSID=34d9506eec020b99f6326bd2c7822fcb"}
 ---
@@ -26,15 +25,23 @@ source_captures:
 
 December 29, 2005, 4:07 pm
 Demo
-Elemental powers are your key to success... This is the sequel to "The Dark Alliance"
+Elemental powers are your key to success...
+This is the sequel to "The Dark Alliance"
 **League of Darkness**
 December 29 2005, 4:07 pm
-This is the final demo....hope you enjoy the new features! Please make sure you download the patch: http://www.toolkitzone.com/games.php?file=352&dl=true
-(16) **Download Tracker**
+This is the final demo....hope you enjoy the new features!
+Please make sure you download the patch:
+http://www.toolkitzone.com/games.php?file=352&dl=true
+**Download Tracker** (16)
 v = has voted on file | f = given project feedback | c = commented on file
-, , , , , , , , , (v), , (vc), , , , (c) [akura davis](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=2951) [Avathar](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=4606) [decker666](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=5071) [Destructino](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=5624) [Draconis](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=9793) [DraqonKnight](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=9938) [Forsense](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=6792) [Kurt Cobain](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=4537) [lizzyhock](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=9433) [MSAdmin.](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=5378) [NexTech](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=5987) [THeanimeguy](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=4201) [TK Apprentice](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=1137) [Treefrog_programmer](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=6921) [Xavier](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=6) [zeno](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=644)
+[akura davis](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=2951), [Avathar](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=4606), [decker666](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=5071), [Destructino](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=5624), [Draconis](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=9793), [DraqonKnight](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=9938), [Forsense](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=6792), [Kurt Cobain](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=4537), [lizzyhock](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=9433), [MSAdmin.](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=5378) (v), [NexTech](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=5987), [THeanimeguy](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=4201) (vc), [TK Apprentice](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=1137), [Treefrog_programmer](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=6921), [Xavier](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=6), [zeno](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=644) (c)
 May 29 2005, 11:47 am
-May I sudgest a few things: 1.) STOP RIPPPING GRAPHICS!!! I SAW ABOUT 10 RIPPED PACKS AND YOU DIDN'T GIVE IT CREDIT AT THE END CREDITS!!! 2.) Right near the end have a better cut-scene then: "I killed your friend" "You bastard." It's a rip-off from south park. 3.) Try putting
+May I sudgest a few things:
+1.) STOP RIPPPING GRAPHICS!!! I SAW ABOUT 10 RIPPED PACKS AND YOU DIDN'T GIVE IT CREDIT AT THE END CREDITS!!!
+2.) Right near the end have a better cut-scene then: "I killed your friend" "You bastard." It's a rip-off from south park.
+3.) Try putting
 June 5 2005, 6:48 pm
-o and what is the problem with my ending scene.... (your probably the first to get to the end...) many people couldn't even figure out how to go down into the stupid cave lol
+o and what is the problem with my ending scene....
+(your probably the first to get to the end...) many people couldn't even figure out how to go down into the stupid cave
+lol
 [![Custom Message Window](games/phpThumb.php?src=../mygames/images/677/2069.JPG&w=175)](games.php?image=2069)

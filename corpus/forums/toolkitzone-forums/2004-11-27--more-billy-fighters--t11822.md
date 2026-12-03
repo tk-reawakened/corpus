@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11822"
 written: "2004-11-27T04:18:00"
 last_post: "2004-12-02T00:47:00"
 date_confidence: "exact"
-captured: ["20050113181432"]
+captured: ["20050113181432", "20050123145520"]
 author: "Bad Kids"
 repliers: ["Moo Of Doom", "Nick", "nascarjake"]
 authors: ["Bad Kids", "Moo Of Doom", "Nick", "nascarjake"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_133265_amp_", captured: "20050113181432", sha256: "1f7a579e8cfddd155b0156da228e16302c92ffcff475aa96f0cad86b9c1bfe44", wayback_url: "https://web.archive.org/web/20050113181432/http://www.toolkitzone.com:80/forums/viewtopic.php?p=133265&amp"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11822_amp_", captured: "20050123145520", sha256: "7e308d67683ab91f1b9dd7a06f079d9be81534cfff5e4d200e6f03124424b960", wayback_url: "https://web.archive.org/web/20050123145520/http://www.toolkitzone.com/forums/viewtopic.php?t=11822&amp="}
 links:
   - {url: "http://www.toolkitzone.com/games.php?view=image&mode=view&game=584&image=1635", status: "never-captured", local: null}
 ---

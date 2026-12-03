@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/holiday_special,_page_34"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Holiday Special, page 34"
 original_url: "http://forums.mysticsoftware.net/art/holiday_special,_page_34"
 written: null
 date_confidence: "unknown"
@@ -12,15 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/holiday_special,_page_34", captured: "20210615030239", sha256: "4d7c3ee33ac749eb642cfd789c728130faa0898b5cb86321b5d36dc2418cff2d", wayback_url: "https://web.archive.org/web/20210615030239/http://forums.mysticsoftware.net/art/holiday_special,_page_34"}
 ---
 
-# - Menu ☰
+# Holiday Special, page 34
 
-Holiday Special, page 34
-Holiday Special, page 34
 Drawn **April 3rd, 2021**
 The Prance is strong.
 [url=https://art.by.virmir.com/art/holiday_special,_page_34][img]https://art.by.virmir.com/i/thumb/holiday_special,_page_34.png[/img][/url]

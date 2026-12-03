@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12269"
 written: "2004-12-07T05:37:00"
 last_post: "2004-12-08T05:11:00"
 date_confidence: "exact"
-captured: ["20050116235103"]
+captured: ["20050116235103", "20050125050655"]
 author: "ForeverNoobish"
 repliers: ["Seafroggys"]
 authors: ["ForeverNoobish", "Seafroggys"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_136390_amp_", captured: "20050116235103", sha256: "22bce32ea48d5296ebc7f6548fef76b8ebc132e54ce1d34d96f353434f32219d", wayback_url: "https://web.archive.org/web/20050116235103/http://www.toolkitzone.com/forums/viewtopic.php?p=136390&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12269_amp_", captured: "20050125050655", sha256: "d0524d4d93b2d0b4289963e62785895bcd86f446fc256319d91c991fdf25709c", wayback_url: "https://web.archive.org/web/20050125050655/http://www.toolkitzone.com/forums/viewtopic.php?t=12269&amp="}
 links:
   - {url: "http://www.latimes.com/news/nationworld/nation/la-na-guam5dec05,1,365959.story", status: "external", local: null}
 ---

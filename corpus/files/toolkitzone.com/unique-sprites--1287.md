@@ -15,7 +15,7 @@ comments_present: 0
 f_author_source: "Unknown"
 f_name: "Unique Sprites"
 f_submitted_by: "xboteb13"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/fileman.php__id_3_file_1287", captured: "20060507191000", sha256: "219f928431bd765fcf973ee8b8127c6789c6a577ea4cf288d2e15c3ef0287d6a", wayback_url: "https://web.archive.org/web/20060507191000/http://www.toolkitzone.com:80/fileman.php?id=3&file=1287&PHPSESSID=011674fc1cbf94560bb4749213a6b271"}
   - {path: "wayback/toolkitzone.com/fileman.php__id_5_file_1287", captured: "20060519091736", sha256: "34c61b72f031dcbd0de7cf13e785223888249f2fbd4586bfe48172a84bdc989b", wayback_url: "https://web.archive.org/web/20060519091736/http://www.toolkitzone.com:80/fileman.php?id=5&file=1287&PHPSESSID=011674fc1cbf94560bb4749213a6b271"}
@@ -27,4 +27,3 @@ source_captures:
 ![](games/phpThumb.php?src=../fileman/images/495.PNG&iar=on&w=200&bw=2&bg=000000)
 **Unique Sprites**
 Three sets of 32x32 sprites, single stance and therefore limited in use, of unknown origin. (670 tiles)
-**Browse Sections**

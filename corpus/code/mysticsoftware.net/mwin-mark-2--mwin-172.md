@@ -13,7 +13,7 @@ repliers: []
 authors: ["Galaton"]
 comments_present: 0
 submitted_by: "Galaton"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/code.php__mode_2_type_mwin_sort_0_id_172", captured: "20041130131827", sha256: "5de152125855dd359b57b21c1aa9eb3eb2be9e05d389ca8b5f510d9f43884569", wayback_url: "https://web.archive.org/web/20041130131827/http://www.mysticsoftware.net/code.php?mode=2&type=mwin&sort=0&id=172"}
 ---
@@ -23,5 +23,6 @@ source_captures:
 Message Windows
 Mwin Mark 2
 This is my first Mwin prg. And it's quite easy to understand!
-- Submitted by: Galaton - - Size: 41970 bytes - -
-**- [Download](uploads/Mwin MK2.zip)**
+- Submitted by: Galaton -
+- Size: 41970 bytes -
+- **[Download](uploads/Mwin MK2.zip) -**

@@ -14,7 +14,7 @@ authors: []
 comments_present: 0
 f_rank: "Manager"
 f_status: "Alive"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/dmdgames.mysticsoftware.net/index", captured: "20041109025322", sha256: "efb927229aaef1b5fb92fddfbe495afa357d818e6e142763bc2e75b19a662895", wayback_url: "https://web.archive.org/web/20041109025322/http://dmdgames.mysticsoftware.net/"}
   - {path: "wayback/mysticsoftware.net/dmdgames.mysticsoftware.net/index-ffb5a0", captured: "20041109025322", sha256: "efb927229aaef1b5fb92fddfbe495afa357d818e6e142763bc2e75b19a662895", wayback_url: "https://web.archive.org/web/20041109025322/http://dmdgames.mysticsoftware.net/"}

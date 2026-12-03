@@ -12,14 +12,14 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/piarts.mysticsoftware.net/HGD/GDMembers.htm", captured: "20050318000430", sha256: "a417912711faa6acae6f19d27b8281866ceb479e05e37016875cfe908491d85a", wayback_url: "https://web.archive.org/web/20050318000430/http://piarts.mysticsoftware.net/HGD/GDMembers.htm"}
 ---
 
 # Current Members
 
-TKZ Name Game Name Race Clan Job Skill
+TKZ Name Game Name Race Clan Skill
 worgfell
 tageo
 Dragon name: kyradd
@@ -35,16 +35,13 @@ Xavin Warriors
 Horns(Leader)
 Crest Magick
 eternal gladiator
-Erm
 ErthKeeper
 Bleeding Gardens
 Sai(Leader)
 Regeneration
-zzz
 Tralem
 ErthKeeper
 Bleeding Gardens
-Nai
 Plant Manipulation
 akura davis
 Akura Hattocary
@@ -90,7 +87,6 @@ Mirag-vor-sath
 Djinn
 Teleportation
 Albel_the_Wicked
-Neo
 Jinee
 Mirag-vor-sath
 Aspis

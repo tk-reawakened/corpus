@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/magical_snowy"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Magical Snowy"
 original_url: "http://forums.mysticsoftware.net/art/magical_snowy"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/magical_snowy", captured: "20210922081927", sha256: "a2ea94d8d670e8f5ff0af795a9d75be0c40bb4967268120c68106071f081b018", wayback_url: "https://web.archive.org/web/20210922081927/http://forums.mysticsoftware.net/art/magical_snowy"}
 ---
 
-# - Menu ☰
+# Magical Snowy
 
-Magical Snowy
 [![](/i/standard/magical_snowy.png)](/art/magical_snowy?size=big)
-| [Big Version](/art/magical_snowy?size=big) [Download Hi-Res](/i/full/magical_snowy.png)
-Magical Snowy
+[Big Version](/art/magical_snowy?size=big) | [Download Hi-Res](/i/full/magical_snowy.png)
 Drawn **July 6th, 2020**
 Doodle for Kimera!
 [url=https://art.by.virmir.com/art/magical_snowy][img]https://art.by.virmir.com/i/thumb/magical_snowy.png[/img][/url]

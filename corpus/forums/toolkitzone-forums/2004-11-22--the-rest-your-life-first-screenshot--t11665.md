@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11665"
 written: "2004-11-22T23:26:00"
 last_post: "2004-11-24T09:43:00"
 date_confidence: "exact"
-captured: ["20050112161835"]
+captured: ["20041215093118", "20050112161835", "20050123145211"]
 author: "Unelemented"
 repliers: ["nova11", "Nih", "Dark_sage"]
 authors: ["Unelemented", "nova11", "Nih", "Dark_sage"]
@@ -20,11 +20,13 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_129338_amp_", captured: "20050112161835", sha256: "24219c8075a41e4f8c53c1b08f289792a246ace41754d0b2408ad295e20de99d", wayback_url: "https://web.archive.org/web/20050112161835/http://www.toolkitzone.com/forums/viewtopic.php?p=129338&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11665", captured: "20041215093118", sha256: "f6bbb1d416b89576abc5c28d4aff916baa926ad25acca2cb8479585fb80c6ebb", wayback_url: "https://web.archive.org/web/20041215093118/http://www.toolkitzone.com/forums/viewtopic.php?t=11665"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11665_amp_", captured: "20050123145211", sha256: "dd3c92f08652b11f85e9a7cdfe7e9a1327908adc50d9f456103fe90a0c9865e8", wayback_url: "https://web.archive.org/web/20050123145211/http://www.toolkitzone.com/forums/viewtopic.php?t=11665&amp="}
 links:
   - {url: "http://www.toolkitzone.com/games.php?view=image&mode=view&game=682&image=1615", status: "never-captured", local: null}
 ---

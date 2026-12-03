@@ -12,14 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/haraldur.mysticsoftware.net/darknewage.htm", captured: "20040211114611", sha256: "c9696bff668fe7cd8f2bd5e21be464031186474d4de72844bfa820aa7bb1b268", wayback_url: "https://web.archive.org/web/20040211114611/http://haraldur.mysticsoftware.net/darknewage.htm"}
 ---
 
 # Dark New Age
 
-** Story:
+**
+Story:
 **Game:**
 **Dark New Age:**
 **Haraldur presents...**

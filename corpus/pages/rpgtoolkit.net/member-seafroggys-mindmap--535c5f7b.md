@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 f_country: "japanese"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/member/seafroggys/mindmap/index", captured: "20150429114549", sha256: "8cd46fb4c1c24f5d0d85c3f5aae36d72805c79dbad3e007f77ddb406768357f9", wayback_url: "https://web.archive.org/web/20150429114549/http://rpgtoolkit.net/member/seafroggys/mindmap/"}
 ---
@@ -21,7 +21,8 @@ source_captures:
 # Eternal Sphere / EB
 
 [![Seafroggys](thumb/80/community/images/avatars/upload/141_1333507216.GIF)](member/seafroggys/)
-Official Reviewer, Musician Guild 2004 Seafroggys
+Seafroggys
+Official Reviewer, Musician Guild
 bush
 society
 life
@@ -42,7 +43,6 @@ newbies
 wood
 peoples
 energy
-mic
 former
 government
 firefly
@@ -58,8 +58,6 @@ bunch
 over
 editor
 rise
-gun
-heh
 short
 play
 grain
@@ -78,7 +76,6 @@ glad
 damage
 19th
 theory
-met
 content
 area
 bible
@@ -89,14 +86,12 @@ family
 random
 scientists
 downtown
-men
 modern
 paladin
 tiles
 generation
 copy
 scenario
-run
 rate
 facebook
 design
@@ -109,7 +104,6 @@ appreciate
 motion
 settled
 toolkitzone
-2003
 underground
 itself
 single
@@ -119,19 +113,15 @@ rest
 north
 houses
 policies
-law
 born
 shell
 parts
-gay
 stop
 walls
 river
-win
 paid
 available
 d793
-wed
 instead
 amazing
 learned
@@ -141,7 +131,6 @@ meant
 should
 library
 farms
-map
 vote
 radio
 curious
@@ -159,15 +148,12 @@ existed
 budget
 variety
 murder
-url
 quote
-ins
 thread
 attack
 based
 universe
 medieval
-ago
 killing
 obligated
 rule
@@ -176,7 +162,6 @@ fighter
 group
 absolutely
 teams
-fix
 become
 skills
 mage
@@ -186,22 +171,18 @@ school
 laws
 minecraft
 degree
-etc
 minimum
 christians
 hand
 still
 watching
-tax
 recent
 approach
 sword
-png
 actively
 killed
 putting
 body
-gig
 living
 losing
 effects
@@ -209,7 +190,6 @@ business
 prefer
 romney
 creating
-but
 september
 decent
 balance
@@ -248,7 +228,6 @@ places
 professional
 reality
 marriage
-2001
 listen
 warming
 power

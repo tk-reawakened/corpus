@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12188"
 written: "2004-12-05T16:46:00"
 last_post: "2004-12-05T16:46:00"
 date_confidence: "exact"
-captured: ["20050115140546"]
+captured: ["20050115140546", "20050125050443"]
 author: "The_Sleeping_Dragon"
 repliers: []
 authors: ["The_Sleeping_Dragon"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_135083_amp_", captured: "20050115140546", sha256: "e520548d24912058d0bb56c0ae53ed419e356dbe4571eb54ecb28e2997700250", wayback_url: "https://web.archive.org/web/20050115140546/http://www.toolkitzone.com/forums/viewtopic.php?p=135083&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12188_amp_", captured: "20050125050443", sha256: "43bd87ca060062e55da482b800ce89cade7c5894f7cb07ac46fcddb17bf680ea", wayback_url: "https://web.archive.org/web/20050125050443/http://www.toolkitzone.com/forums/viewtopic.php?t=12188&amp="}
 links:
   - {url: "http://thanian-nation.com/expo/viewtopic.php?p=950#950", status: "external", local: null}
 ---

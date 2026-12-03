@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 duplicate_of: "zerosoft.mysticsoftware.net/zerosoft.mysticsoftware.net/"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/zerosoft.mysticsoftware.net/index.htm", captured: "20040414182936", sha256: "bd7b4987d145b48ca444db095b367dc347a5a7add83823f31a3f8025a51c0c23", wayback_url: "https://web.archive.org/web/20040414182936/http://zerosoft.mysticsoftware.net/index.htm"}
   - {path: "wayback/mysticsoftware.net/zerosoft.mysticsoftware.net/index.htm-1cfe8d", captured: "20040414182936", sha256: "bd7b4987d145b48ca444db095b367dc347a5a7add83823f31a3f8025a51c0c23", wayback_url: "https://web.archive.org/web/20040414182936/http://zerosoft.mysticsoftware.net/index.htm"}

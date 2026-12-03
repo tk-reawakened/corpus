@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=24332"
 written: "2005-10-15T23:14:00"
 last_post: "2005-10-17T14:30:00"
 date_confidence: "exact"
-captured: ["20060112040115"]
+captured: ["20060112005321", "20060112040115"]
 author: "Xantan"
 repliers: ["Colin"]
 authors: ["Xantan", "Colin"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_265006_amp_3Bsid_676513d1a6980aeb9bf37b2b4364333e", captured: "20060112040115", sha256: "811231016dfa0d281b777bdf8a0cea40aa569e4a4a4ad1812c7ff3b34e23ac0c", wayback_url: "https://web.archive.org/web/20060112040115/http://www.toolkitzone.com/forums/viewtopic.php?p=265006&amp%3Bsid=676513d1a6980aeb9bf37b2b4364333e"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_24332_amp_3Bsid_676513d1a6980aeb9bf37b2b4364333e", captured: "20060112005321", sha256: "5a6bac8009ea880114ccff61d0702172062d96df0f1d1a35d6dd0f949f813cb4", wayback_url: "https://web.archive.org/web/20060112005321/http://www.toolkitzone.com/forums/viewtopic.php?t=24332&amp%3Bsid=676513d1a6980aeb9bf37b2b4364333e"}
 links: []
 ---
 
@@ -36,7 +37,7 @@ Is it possible that someone can make a plugin where you, instead of building an 
 
 ### Colin · 2005-10-16 03:37 · #B264801
 
-No  just no.
+No — just no.
 
 ### Xantan · 2005-10-17 14:30 · #B265006
 

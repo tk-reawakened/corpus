@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=30487"
 written: "2006-06-12T19:08:00"
 last_post: "2006-06-14T15:51:00"
 date_confidence: "exact"
-captured: ["20060614122645", "20060619050727", "20060627020613", "20060627062747"]
+captured: ["20060614122645", "20060619050727", "20060621140231", "20060627020613", "20060627062747", "20060628061853", "20060628062629", "20060628062730"]
 author: "Ekamp"
 repliers: ["Mick", "SuperIsoRPG", "Icbim", "greybara", "EzekielRemirez", "phantom_x1986", "Spyder", "Xzar", "Colin", "factualpuddle", "forensixman", "peace", "Ryukenshen", "Xavier"]
 authors: ["Ekamp", "Mick", "SuperIsoRPG", "Icbim", "greybara", "EzekielRemirez", "phantom_x1986", "Spyder", "Xzar", "Colin", "factualpuddle", "forensixman", "peace", "Ryukenshen", "Xavier"]
@@ -20,14 +20,18 @@ pages_present: [1, 2]
 pages_total: 2
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_326977_amp_3Bsid_bb4f8ca0dc1551f09ebf35d7de828ede", captured: "20060614122645", sha256: "a92ff90b49c17f5f7fd8fb9d8e26a80a4c0f6e5da4fe16e546efb2a9b55e612f", wayback_url: "https://web.archive.org/web/20060614122645/http://toolkitzone.com/forums/viewtopic.php?p=326977&amp%3Bsid=bb4f8ca0dc1551f09ebf35d7de828ede"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_327363_amp_3Bsid_4a6f1d5a00106d33697c82f76115a18b", captured: "20060627020613", sha256: "24129de7740858a26d3318e524a07b3a7ba5779175ed14aa93baf1c61caa5ee6", wayback_url: "https://web.archive.org/web/20060627020613/http://toolkitzone.com/forums/viewtopic.php?p=327363&amp%3Bsid=4a6f1d5a00106d33697c82f76115a18b"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_327382_amp_3Bsid_a1a05948c06fffdb9634aaf9bfbd77e0", captured: "20060627062747", sha256: "085486ef0540eed33a5e8af4e166867736a857b09399c667cad04ec7c8d6b75d", wayback_url: "https://web.archive.org/web/20060627062747/http://toolkitzone.com/forums/viewtopic.php?p=327382&amp%3Bsid=a1a05948c06fffdb9634aaf9bfbd77e0"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_327419_amp_3Bsid_cd9f43d9186c9e39d55b863ced3a4ece", captured: "20060619050727", sha256: "1bc822a5fff295362ee792ba384b671684bc87c9c0a2e3e90795bdc535315c5c", wayback_url: "https://web.archive.org/web/20060619050727/http://toolkitzone.com/forums/viewtopic.php?p=327419&amp%3Bsid=cd9f43d9186c9e39d55b863ced3a4ece"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_30487", captured: "20060621140231", sha256: "69064ba586bf39336905c3042e3be7ea7f1fd24f84a39d5110590fc683429274", wayback_url: "https://web.archive.org/web/20060621140231/http://toolkitzone.com/forums/viewtopic.php?t=30487"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_30487_amp_3Bsid_7d08da24988c57a13ad3b528728759c8", captured: "20060628061853", sha256: "b631fa4e929a0ed5f407310fa4bd38d2ff9d34d2c2c9cbf0785296078d05bcb7", wayback_url: "https://web.archive.org/web/20060628061853/http://toolkitzone.com/forums/viewtopic.php?t=30487&amp%3Bsid=7d08da24988c57a13ad3b528728759c8"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_30487_amp_3Bstart_0_amp_3Bsid_7d08da24988c57a13ad3b528728759c8", captured: "20060628062629", sha256: "81bb6ddfc82ecc49c2f86023fedee6ad63258e31a0c1fa7fdea1fc1b1658dd8e", wayback_url: "https://web.archive.org/web/20060628062629/http://toolkitzone.com/forums/viewtopic.php?t=30487&amp%3Bstart=0&amp%3Bsid=7d08da24988c57a13ad3b528728759c8"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_30487_amp_3Bstart_15_amp_3Bsid_7d08da24988c57a13ad3b528728759c8", captured: "20060628062730", sha256: "a0a683f064e7b040dd4f5d61e56468fad631171a34868da663ade71fc33e5994", wayback_url: "https://web.archive.org/web/20060628062730/http://toolkitzone.com/forums/viewtopic.php?t=30487&amp%3Bstart=15&amp%3Bsid=7d08da24988c57a13ad3b528728759c8"}
 links:
   - {url: "http://tk3.toolkitzone.com/help/?page=5#tile_grabber", status: "captured", local: "wayback/toolkitzone.com/tk3.toolkitzone.com/help__page_5"}
 ---

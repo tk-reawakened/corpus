@@ -12,14 +12,14 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.com/disclaimer.html", captured: "20010411074824", sha256: "1e69aa04a3303f36430c2fa5ba2c03560de88d96859b1b3565f0cb9fe049212b", wayback_url: "https://web.archive.org/web/20010411074824/http://rpgtoolkit.com/disclaimer.html"}
 ---
 
 # Disclaimer
 
-<a href="http://click.go2net.com/adclick?cid=0002cc3e0f5e301400000000&area=DIR.ISPTOOLS&site=VA&shape=banner"><img src="http://images.go2net.com/go2net/ads/200103/0033.gif" border="0"></a>
+&lt;a href="http://click.go2net.com/adclick?cid=0002cc3e0f5e301400000000&amp;area=DIR.ISPTOOLS&amp;site=VA&amp;shape=banner"&gt;&lt;img src="http://images.go2net.com/go2net/ads/200103/0033.gif" border="0"&gt;&lt;/a&gt;
 Home of the RPG Toolkit Development System for the Creation and Play of your own RPG Games
 **Disclaimer**
 Please read this important information...

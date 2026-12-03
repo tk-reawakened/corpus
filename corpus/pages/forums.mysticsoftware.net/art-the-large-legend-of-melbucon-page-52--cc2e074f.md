@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/the_large_legend_of_melbucon,_page_52"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "The Large Legend of Melbucon, page 52"
 original_url: "http://forums.mysticsoftware.net/art/the_large_legend_of_melbucon,_page_52"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/the_large_legend_of_melbucon,_page_52", captured: "20211205173552", sha256: "e20d0d5e9c51c8de60923ed3627a6ce79127e02be8fa578b17abedaaed67b628", wayback_url: "https://web.archive.org/web/20211205173552/http://forums.mysticsoftware.net/art/the_large_legend_of_melbucon,_page_52"}
 ---
 
-# - Menu ☰
+# The Large Legend of Melbucon, page 52
 
-The Large Legend of Melbucon, page 52
 [![](/i/standard/the_large_legend_of_melbucon,_page_52.png)](/art/the_large_legend_of_melbucon%2C_page_52?size=big)
-| [Big Version](/art/the_large_legend_of_melbucon%2C_page_52?size=big) [Download Hi-Res](/i/full/the_large_legend_of_melbucon,_page_52.png)
-The Large Legend of Melbucon, page 52
+[Big Version](/art/the_large_legend_of_melbucon%2C_page_52?size=big) | [Download Hi-Res](/i/full/the_large_legend_of_melbucon,_page_52.png)
 Drawn **October 27th, 2019**
 Item drops are just not that great.
 [url=https://art.by.virmir.com/art/the_large_legend_of_melbucon,_page_52][img]https://art.by.virmir.com/i/thumb/the_large_legend_of_melbucon,_page_52.png[/img][/url]

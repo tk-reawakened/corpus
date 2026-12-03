@@ -16,8 +16,7 @@ f_description: "you are the sudent of a wizard"
 f_led_by: "tc"
 f_rating: "3 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_2671", captured: "20060314102641", sha256: "2de80864b2ff71878478583d355a7f115ed1f37ff41082231818bd5e475ad9ee", wayback_url: "https://web.archive.org/web/20060314102641/http://www.toolkitzone.com/games.php?image=2671"}
 ---

@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/reviews/dustball_doddyuk.htm", captured: "20020816115621", sha256: "e3969128aeeedfb23d5817d2d7d99be833d87c6ab16a8f985316652c2716eff9", wayback_url: "https://web.archive.org/web/20020816115621/http://www.mysticsoftware.net/reviews/dustball_doddyuk.htm"}
 ---
@@ -32,6 +32,7 @@ source_captures:
 ![](../images/top-ne.gif)
 ![](../images/top-w.gif)
 Plug-ins
+- Savage
 ![](../images/top-e.gif)
 ![](../images/top-sw.gif)
 ![](../images/top-s.gif)
@@ -41,7 +42,8 @@ Plug-ins
 ![](../images/top-ne.gif)
 ![](../images/top-w.gif)
 **Dustball**
-Reviewer: DoddyUK Game Author: Sophia
+Reviewer: DoddyUK
+Game Author: Sophia
 Heralded as one of the greatest TK games ever, we shall see whether I think it lives up to the hype.
 **What's it about?**
 Strange one this... This story follows a puss-in-boots-type talking cat called DustBall in his quest to mach up his new friend James with the Princess.
@@ -58,7 +60,8 @@ Pretty much so. There's nothing too special in this department apart from the me
 The sound department is very good, if not a tad quiet. Not having played Chrono Trigger, I am in no position to justif TKZ's comments, however I think I have heard the "enemy dead" sound effect in MD Sonic 2 (Switch box in 2 player mode). Also, the Hanabi tune from FFVII also lurks around in this game. Apart from that, again very good.
 **Music: 4/5**
 **In a nutshell...**
-There is no word powerful enough to say how I feel about this game. It may be a tad on the cutesy side, but hell, THIS IS THE GREATEST TOOLKIT GAME EVER!!! DOWNLOAD IT NOW, AND THAT'S AN ORDER! This Review is written by DoddyUK, dated May 25, 2002
+There is no word powerful enough to say how I feel about this game. It may be a tad on the cutesy side, but hell, THIS IS THE GREATEST TOOLKIT GAME EVER!!! DOWNLOAD IT NOW, AND THAT'S AN ORDER!
+This Review is written by DoddyUK, dated May 25, 2002
 ![](../images/top-e.gif)
 ![](../images/top-sw.gif)
 ![](../images/top-s.gif)

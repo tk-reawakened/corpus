@@ -20,7 +20,7 @@ f_location: "(redacted: location)"
 f_rank: "Member"
 f_rankings: "No rankings."
 f_username: "Ghetto Samurai"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/community.php__user_14002", captured: "20070308131151", sha256: "287fe105de6f7bdd1747ea07b71aced519e77eface67d115bbf431f8b7034bb7", wayback_url: "https://web.archive.org/web/20070308131151/http://toolkitzone.com/community.php?user=14002"}
 ---

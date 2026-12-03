@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=24217"
 written: "2005-10-10T16:10:00"
 last_post: "2005-10-12T11:33:00"
 date_confidence: "exact"
-captured: ["20060111132507"]
+captured: ["20060111110143", "20060111132507"]
 author: "TK Apprentice"
 repliers: ["Charlie", "Mick", "Zap!", "zzz", "zyrshnikashnu", "Colosseus"]
 authors: ["TK Apprentice", "Charlie", "Mick", "Zap!", "zzz", "zyrshnikashnu", "Colosseus"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "utf-8"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_264181_amp_3Bsid_66f7a85c64583cbb779004febec1e1c5", captured: "20060111132507", sha256: "0e937875f7250a1a9b49e125c4c2f24f697d4855d0c1fd79bf8f500a443ae797", wayback_url: "https://web.archive.org/web/20060111132507/http://www.toolkitzone.com/forums/viewtopic.php?p=264181&amp%3Bsid=66f7a85c64583cbb779004febec1e1c5"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_24217_amp_3Bsid_66f7a85c64583cbb779004febec1e1c5", captured: "20060111110143", sha256: "ba011bf9c2c9f6698cf2f6e989fd31fad55e9a8a74faf3c89286830b5bbe623c", wayback_url: "https://web.archive.org/web/20060111110143/http://www.toolkitzone.com/forums/viewtopic.php?t=24217&amp%3Bsid=66f7a85c64583cbb779004febec1e1c5"}
 links: []
 ---
 

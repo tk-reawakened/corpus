@@ -9,10 +9,10 @@ date_confidence: "unknown"
 updated: null
 captured: ["20100102020113"]
 author: null
-repliers: []
-authors: []
-comments_present: 0
-converter_version: "1"
+repliers: ["Pudge", "pensuke", "zeryx28"]
+authors: ["Pudge", "pensuke", "zeryx28"]
+comments_present: 3
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_5953", captured: "20100102020113", sha256: "e8ef43fae1df1bb2a46766ed31576aff80bc1ffeec57a3e89143eb9610cd7c4a", wayback_url: "https://web.archive.org/web/20100102020113/http://toolkitzone.com/games.php?image=5953"}
 ---
@@ -20,19 +20,30 @@ source_captures:
 # 7 votes cast.
 
 Browse
-Posted on by (3 ) Areaconcept 1
-**Sunday 2.57am, March 19th 2006** **[seveneternal](community.php?user=1377)**
-I decided to sketch concepts for every town/area to put in the game for the map interface as well as practice. A view from a quiet part of an island town.TBD
+Areaconcept 1
+Posted on **Sunday 2.57am, March 19th 2006** by **[seveneternal](community.php?user=1377)**
+(3 comments)
+I decided to sketch concepts for every town/area to put in the game for the map interface as well as practice. :)
+A view from a quiet part of an island town.
 ![TBD](templates/default/images/icons/rating_blue_5.gif)
 *7 votes cast.*
 ![Click for more details.](vault/games/images/5953.jpg)
-cool!
-best art I've ever seen in my life! I cant wait to play this game!
-[![TBD](thumb.php?src=forum/images/avatars/87909383545d7e484aae96.gif&w=60&h=60&iar=false&bw=1)](forum/profile.php?mode=viewprofile&u=14920)
-I like both the concept and the techniques used. How do you get the leafy fringes to look so soft? You should seriously consider writing a tutorial on this.TBD
 Keyword(s)
 All Games |- Profiles |- In-Depth |- News |- Images |- Files Have Your Say Media Jobs |- Adverts |- Resumes
-Ranked out of 42 ( )
 54 says
-[5th](games.php?say&mode=ranking)![Non-Mover](templates/default/images/icons/games/rank_non.gif)
+Ranked [5th](games.php?say&mode=ranking) out of 42 ( ![Non-Mover](templates/default/images/icons/games/rank_non.gif) )
 Game Menu
+All about the game.
+Play it, rate it, say it!
+
+### Pudge · 2006-05-06 10:03 · #c1
+
+cool!
+
+### pensuke · 2006-10-29 04:14 · #c2
+
+best art I've ever seen in my life! I cant wait to play this game!
+
+### zeryx28 · 2007-01-04 00:28 · #c3
+
+I like both the concept and the techniques used. How do you get the leafy fringes to look so soft? You should seriously consider writing a tutorial on this. :D

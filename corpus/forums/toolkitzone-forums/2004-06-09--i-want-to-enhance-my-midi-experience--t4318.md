@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=4318"
 written: "2004-06-09T19:45:00"
 last_post: "2004-07-17T14:59:00"
 date_confidence: "exact"
-captured: ["20040920062934"]
+captured: ["20040920062934", "20040928044402"]
 author: "TKGB"
 repliers: ["Marc", "gcn_zelda", "Randy", "Eternal EoN", "DarkwinterDreams", "threefjefff", "Grant", "Rueben", "Chaos"]
 authors: ["TKGB", "Marc", "gcn_zelda", "Randy", "Eternal EoN", "DarkwinterDreams", "threefjefff", "Grant", "Rueben", "Chaos"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_60544_amp_", captured: "20040920062934", sha256: "0b129c4496625dc5a8fc74fa1210ac3325ed3db366f6eb7af7048353176b7777", wayback_url: "https://web.archive.org/web/20040920062934/http://www.toolkitzone.com/forums/viewtopic.php?p=60544&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_4318_amp_", captured: "20040928044402", sha256: "8c5feb66287aa581638e3dcefd3fd23ccc9e46d0d7126e5217ee3e5d85d1bbdc", wayback_url: "https://web.archive.org/web/20040928044402/http://www.toolkitzone.com/forums/viewtopic.php?t=4318&amp="}
 links:
   - {url: "http://cywh.com/disc.php?forum=5", status: "external", local: null}
   - {url: "http://cywh.com/ot/", status: "external", local: null}

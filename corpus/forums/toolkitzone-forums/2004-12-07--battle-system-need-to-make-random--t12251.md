@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12251"
 written: "2004-12-07T00:04:00"
 last_post: "2004-12-07T03:15:00"
 date_confidence: "exact"
-captured: ["20041215093855", "20050116084203", "20050116084239", "20050116084243", "20050116084251", "20050116084403", "20050116084407", "20050116084415", "20050116084420", "20050116084423", "20050116084444", "20050116084448", "20050116084500", "20050116084520"]
+captured: ["20041215093855", "20050116084203", "20050116084239", "20050116084243", "20050116084251", "20050116084403", "20050116084407", "20050116084415", "20050116084420", "20050116084423", "20050116084444", "20050116084448", "20050116084500", "20050116084520", "20050125050619"]
 author: "Demon Bane"
 repliers: ["Dont_Think_So", "Levi", "Colin", "p90m16mp5a4"]
 authors: ["Demon Bane", "Dont_Think_So", "Levi", "Colin", "p90m16mp5a4"]
@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_135733_amp_", captured: "20050116084239", sha256: "0aa2b6830741d48bff18b926d1725371c5973ff677af09315c93c2e9879c2bc8", wayback_url: "https://web.archive.org/web/20050116084239/http://www.toolkitzone.com:80/forums/viewtopic.php?p=135733&amp"}
@@ -38,6 +38,7 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_135813_amp_", captured: "20050116084448", sha256: "9e7732ba833c37dc4b34337969546e056dccf7bcd2d652a727d679ee119fff0e", wayback_url: "https://web.archive.org/web/20050116084448/http://www.toolkitzone.com/forums/viewtopic.php?p=135813&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_135818_amp_", captured: "20050116084500", sha256: "7d7edfa07d14af6d2c2cbbc02a4ddf8e328937de683695d130ccbe232c898013", wayback_url: "https://web.archive.org/web/20050116084500/http://www.toolkitzone.com/forums/viewtopic.php?p=135818&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_135888_amp_", captured: "20050116084520", sha256: "ecc769b2a1af5021ac988fcee05d26458a2356f1e9b704fe1eee29711c33c2ec", wayback_url: "https://web.archive.org/web/20050116084520/http://www.toolkitzone.com/forums/viewtopic.php?p=135888&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12251_amp_", captured: "20050125050619", sha256: "cdc8b09625f00c02fe469628f14d8b66628c6a2e4b7945484e001232fcf0d1fe", wayback_url: "https://web.archive.org/web/20050125050619/http://www.toolkitzone.com/forums/viewtopic.php?t=12251&amp="}
 links:
   - {url: "http://sourceforge.net/projects/rpgtoolkit/", status: "external", local: null}
 ---

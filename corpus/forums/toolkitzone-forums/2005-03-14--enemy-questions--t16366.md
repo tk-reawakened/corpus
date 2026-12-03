@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=16366"
 written: "2005-03-14T01:00:00"
 last_post: "2005-03-16T00:41:00"
 date_confidence: "exact"
-captured: ["20050317184911"]
+captured: ["20050317184911", "20050317201548"]
 author: "War Torn"
 repliers: ["spitfire", "Juggernaut", "Flytier16"]
 authors: ["War Torn", "spitfire", "Juggernaut", "Flytier16"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_180197_amp_", captured: "20050317184911", sha256: "ed9cc3017209d9366668b9d44ef9431d20f5b94f7ddfcc6431f91fb985151dbc", wayback_url: "https://web.archive.org/web/20050317184911/http://www.toolkitzone.com/forums/viewtopic.php?p=180197&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_16366_amp_", captured: "20050317201548", sha256: "b8969156728f752dc92eb11e57560a8752597745bad298fd090dd1b31e3466dc", wayback_url: "https://web.archive.org/web/20050317201548/http://www.toolkitzone.com/forums/viewtopic.php?t=16366&amp="}
 links: []
 ---
 

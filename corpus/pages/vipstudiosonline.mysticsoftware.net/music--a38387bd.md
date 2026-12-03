@@ -12,12 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/vipstudiosonline.mysticsoftware.net/music__D_A", captured: "20030814142126", sha256: "f8ce2a9358000b9db1ee145a85b31578e036642caa43f8af8c759361302d27c9", wayback_url: "https://web.archive.org/web/20030814142126/http://vipstudiosonline.mysticsoftware.net/music/?D=A"}
 ---
 
 # Index of /music
 
-10-Aug-2003 16:09 -![](/icons/blank.gif) Name Last modified Size Description
-![[DIR]](/icons/back.gif) Parent Directory
+```
+![](/icons/blank.gif) Name                    Last modified       Size  Description
+---
+![[DIR]](/icons/back.gif) Parent Directory        10-Aug-2003 16:09      -
+```

@@ -12,13 +12,12 @@ author: "catwhowalksbyhimself"
 repliers: []
 authors: ["catwhowalksbyhimself"]
 comments_present: 0
+f_about: "No information added."
 f_description: "A superhero rpg in which a group of teenagers are kidnapped and supjected to experiments which give them various superpowers. Escaping, they join a secret government strike force to stop their former captors."
 f_led_by: "catwhowalksbyhimself"
-f_other_members: ", , , Mikeman RPGLand2000 mad_matty VIperX21"
 f_rating: "2 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__game_406", captured: "20060212211715", sha256: "c15106ad70041868ad25d4d4c07aba33126bcb63d7704428f3f425f6675d4f36", wayback_url: "https://web.archive.org/web/20060212211715/http://www.toolkitzone.com:80/games.php?game=406&PHPSESSID=08324c50999ce563216639a359033ab8"}
   - {path: "wayback/toolkitzone.com/games.php__mode_pages_game_406", captured: "20060306211357", sha256: "340a45f9ce54cbbc408de1b6c311bbf0fd2d3f09deb7017389fe8266fb08c2a6", wayback_url: "https://web.archive.org/web/20060306211357/http://www.toolkitzone.com:80/games.php?mode=pages&game=406&PHPSESSID=08324c50999ce563216639a359033ab8"}
@@ -38,7 +37,8 @@ source_captures:
 A superhero rpg in which a group of teenagers are kidnapped and supjected to experiments which give them various superpowers. Escaping, they join a secret government strike force to stop their former captors.
 **Labrinth 13**
 July 21 2005, 10:48 am
-The battle system has finally begun development. With it, new bugs regarding the menu system have been uncovered and fixed and some of my previous work is being improved upon. Most significant is the new custom character file system w...
+The battle system has finally begun development. With it, new bugs regarding the menu system have been uncovered and fixed and some of my previous work is being improved upon.
+Most significant is the new custom character file system w... **[ [more](games.php?news=2204)]**
 [![Equip Menu](games/phpThumb.php?src=../mygames/images/406/1809.jpg&w=110)](games.php?image=1809)
 [![New Save/Load System](games/phpThumb.php?src=../mygames/images/406/1531.jpg&w=110)](games.php?image=1531)
 [![New Menu](games/phpThumb.php?src=../mygames/images/406/1530.jpg&w=110)](games.php?image=1530)
@@ -54,3 +54,34 @@ A More detailed list of features for this game. (In progress)
 December 4 2004, 6:39 pm
 An introduction the cast of Labrinth 13
 [![Havock Concept 1](games/phpThumb.php?src=../mygames/images/406/1253.jpg&w=175)](games.php?image=1253)
+
+## Pages
+
+**Pages** (4)
+The Labrinth 13 team members...
+A More detailed list of features for this game. (In progress)...
+An introduction the cast of Labrinth 13...
+July 21 2004, 1:24 pm
+For several years, a secret government group code named Argonaut has been hunting a misterious and secret group of scientists tied to a great many coporations, governments, and terrorist organizations. This group, code named Minotaur, has been doing illegal experments on animals and humans in a number of hidden underground facilities code-named labrinths. The leadership of Minotaur is believed to be hiding in the heavily-armed Labrinth 13, but its location is still unknown. The experiments are aimed at creating super-soldiers with fantastic powers, to be sold to the highest bidder. A group of teenage experiments escape and join Argonaut, freeing other experiments along the way, in an attempt to stop Minotaur once and for all....
+
+## News
+
+**News Items** (23)
+Most significant is the new custom character file system w...
+June 17 2005, 2:45 pm
+Sorry folks about my long absense. I have been busy doing some mod work for the superhero strategy game/RPG Freedom Force. I will get back to work on this as soon as I locate something I need....
+April 10 2005, 2:27 pm
+I am back. Not much has been done recently, partly because a new patch has allowed me to play Freedom Force again. With 3.06 released, it is time to get back to work on this game. The menu system is just about done, so it is time for the battle sy...
+January 31 2005, 4:29 pm
+Mikeman has agreed to compose music for this game. Yay!...
+December 4 2004, 6:38 pm
+I have just used the IO commands to create my own methods allowing for easy create of files contain custom item states. I even have a program that will automatically generate them for you. The stats used can easily be adapted for any use. Will be ...
+
+## Media
+
+Found a media item for this game? Then click [here](games.php?mode=media&view=report&game=406) and tell us about it!
+
+## Images
+
+11 images
+[![Psycho Sprite](games/phpThumb.php?src=../mygames/images/406/948.gif&w=175)](games.php?image=948)

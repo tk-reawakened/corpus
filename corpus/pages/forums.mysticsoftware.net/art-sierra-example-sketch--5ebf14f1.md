@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/sierra_example_-_sketch"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Sierra Example - Sketch"
 original_url: "http://forums.mysticsoftware.net/art/sierra_example_-_sketch"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/sierra_example_-_sketch", captured: "20210922084253", sha256: "fac46dadd327fcc41f01e18194e19c1fefca3441a1ab5bef7c24a533bec5ffa9", wayback_url: "https://web.archive.org/web/20210922084253/http://forums.mysticsoftware.net/art/sierra_example_-_sketch"}
 ---
 
-# - Menu ☰
+# Sierra Example - Sketch
 
-Sierra Example - Sketch
 [![](/i/standard/sierra_example_-_sketch.png)](/art/sierra_example_-_sketch?size=big)
-| [Big Version](/art/sierra_example_-_sketch?size=big) [Download Hi-Res](/i/full/sierra_example_-_sketch.png)
-Sierra Example - Sketch
+[Big Version](/art/sierra_example_-_sketch?size=big) | [Download Hi-Res](/i/full/sierra_example_-_sketch.png)
 Drawn **December 20th, 2015**
 [url=https://art.by.virmir.com/art/sierra_example_-_sketch][img]https://art.by.virmir.com/i/thumb/sierra_example_-_sketch.png[/img][/url]
 <a href="https://art.by.virmir.com/art/sierra_example_-_sketch" target="_blank"><img src="https://art.by.virmir.com/i/thumb/sierra_example_-_sketch.png" border="0" title="Sierra Example - Sketch" /></a>

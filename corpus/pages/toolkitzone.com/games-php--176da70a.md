@@ -16,8 +16,7 @@ f_description: "My old game was doing good, but it along with many other program
 f_led_by: "Myth"
 f_rating: "0 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_6907", captured: "20060720113447", sha256: "e60501a98e0496c1a393b96c577fb5a5246777a87e5a776eb7027e8d6805711e", wayback_url: "https://web.archive.org/web/20060720113447/http://www.toolkitzone.com/games.php?image=6907"}
 ---

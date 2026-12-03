@@ -12,12 +12,12 @@ author: "tc"
 repliers: []
 authors: ["tc"]
 comments_present: 0
+f_about: "No information added."
 f_description: "i'm creating a game and going to use al kind of things from other games, only the story is from my. in the game you play with link and the first person you meet it is ash ketchum how tell you to go to prof oak"
 f_led_by: "tc"
 f_rating: "0 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__game_988", captured: "20060304144421", sha256: "6f35f47d31f918c0df8a19d4abd7ccd9f36f7d83ed449630df4745f8143d2f2f", wayback_url: "https://web.archive.org/web/20060304144421/http://www.toolkitzone.com:80/games.php?game=988&PHPSESSID=b425d785ec2d7108d407c1d97d428595"}
   - {path: "wayback/toolkitzone.com/games.php__mode_news_game_988", captured: "20060313152722", sha256: "43f0a42fd276a5d6d2cbfefe99df7ccf2b83a75f7553f780bfccf20fb80a3de5", wayback_url: "https://web.archive.org/web/20060313152722/http://www.toolkitzone.com:80/games.php?mode=news&game=988&PHPSESSID=b425d785ec2d7108d407c1d97d428595"}
@@ -36,12 +36,4 @@ source_captures:
 
 i'm creating a game and going to use al kind of things from other games, only the story is from my. in the game you play with link and the first person you meet it is ash ketchum how tell you to go to prof oak
 **riboff**
-Found a media item for this game? Then click and tell us about it! [here](games.php?mode=media&view=report&game=988)
-**Review Media**
-0 items
-**Preview Media**
-0 items
-**Interview Media**
-0 items
-**Other Media**
-0 items
+Found a media item for this game? Then click [here](games.php?mode=media&view=report&game=988) and tell us about it!

@@ -12,13 +12,13 @@ author: "Tao-Kun"
 repliers: []
 authors: ["Tao-Kun"]
 comments_present: 0
+f_about: "No information added."
 f_description: "Legion, an Imperial guard, has been sent to investigate a recent disturbance near Mt. Gagazet. After getting his airship shot down, Legion must now rely on his training to get the the base near Mt. Gagazet. What will Legion Uncover on his joureny there?"
 f_led_by: "Tao-Kun"
 f_rating: "8 votes cast"
 f_status: "Demo"
-f_toolkit_version: "3.x"
 f_website: "Imagine Studio"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__game_1428", captured: "20051212100720", sha256: "69b59a5e76d5f4cde3be39669b24a05517d224552ad58795c65fddb9e11e6fac", wayback_url: "https://web.archive.org/web/20051212100720/http://www.toolkitzone.com:80/games.php?game=1428&PHPSESSID=a7fb51847f3e2bd4669eb2d3b10fbc94"}
   - {path: "wayback/toolkitzone.com/games.php__game_1428_bm_true", captured: "20060214060350", sha256: "e3dbd5e76793d954cd541f288c5cf6c7f6ca4b31de51ee0a254ce9f26219f55a", wayback_url: "https://web.archive.org/web/20060214060350/http://www.toolkitzone.com/games.php?game=1428&bm=true"}
@@ -46,15 +46,36 @@ September 16, 2005
 August 24, 2005
 August 24, 2005
 August 23, 2005
-0 images
-No images in this gallery.
-0 images
-No images in this gallery.
-0 images
-No images in this gallery.
-0 images
-No images in this gallery.
-1 images
 [![Eco System: Tracker Battle](games/phpThumb.php?src=../mygames/images/1428/4008.gif&w=110)](games.php?image=4008)
 August 10, 2005
 [![Chapter 2 - Starting point](games/phpThumb.php?src=../mygames/images/1428/4159.gif&w=175)](games.php?image=4159)
+
+## News
+
+**News Items** (2)
+August 20 2005, 10:59 pm
+The game is up and ready tp play. Just check it out whenever you get the chance. The next series won't be as bad, because I will design the battle system and menu system myself. Just tell me what you think of the story line so far....
+August 18 2005, 9:00 pm
+After 3 weeks of working, I completed the game. IT isn't notthing speical, jsut the introduction to the main story line. The game does contain alot of errors due to the engine, but in future series of the game, I will just program my own battle sys...
+
+## Media
+
+Found a media item for this game? Then click [here](games.php?mode=media&view=report&game=1428) and tell us about it!
+[![ECO System: Tracker](games/phpThumb.php?src=../mygames/images/1428/4006.gif&w=175)](games.php?image=4006)
+
+## Feedback
+
+**Feedback** (2)
+***insert name here***
+January 11 2006, 8:29 pm
+On the first board the main charcters graphics were blank, but i liked the graphics....
+**drcrazy4**
+September 6 2005, 11:07 am
+i didn't actually download this cus of the filesize and it takes longer to download an exe file...
+3 Replies
+
+## Overview
+
+The game is up and ready tp play. Just check it out whenever you get the chance. The next series won't be as bad, because I will design the battle system and menu system myself. Just tell me what you think of the story line so far.... **[ [more](games.php?news=2405)]**
+September 27 2005, 5:58 pm
+Legion, an Imperial guard, has been sent to investigate a recent disturbance near Mt. Gagazet. After getting his airship shot down, Legion must now rely on his training to get the the base near Mt. Gagazet. What will Legion Uncover on his joureny the... **[ [more](games.php?file=291)]**

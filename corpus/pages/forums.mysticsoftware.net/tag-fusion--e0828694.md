@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/tag/fusion"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Tag: fusion"
 original_url: "http://forums.mysticsoftware.net/tag/fusion"
 written: null
 date_confidence: "unknown"
@@ -12,15 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/tag/fusion", captured: "20211205172934", sha256: "fed4dc4bcf32d781360471dd37e995dfe85e9a4afdb8eb00cc43f00bca15556e", wayback_url: "https://web.archive.org/web/20211205172934/http://forums.mysticsoftware.net/tag/fusion"}
 ---
 
-# - Menu ☰
+# Tag: fusion
 
-Tag: fusion
-Page: 1 2
 [![](/i/thumb/primavirmireon_reference.png)](/art/primavirmireon_reference)
 [![](/i/thumb/teleportation_circle_problems.png)](/art/teleportation_circle_problems)
 [![](/i/thumb/foxbunnyroo_hexafusion.png)](/art/foxbunnyroo_hexafusion)
@@ -48,4 +46,3 @@ Page: 1 2
 [![](/i/thumb/incompatibility.png)](/art/incompatibility)
 [![](/i/thumb/two_heads_are_better_than.png)](/art/two_heads_are_better_than)
 [![](/i/thumb/power_gloves_46.png)](/art/power_gloves_46)
-Page: 1 2

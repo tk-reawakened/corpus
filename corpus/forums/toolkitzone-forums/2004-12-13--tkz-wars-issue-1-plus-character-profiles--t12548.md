@@ -8,32 +8,152 @@ skin: "phpbb2"
 thread_id: "12548"
 title: "TKZ Wars --- Issue 1. Plus, character profiles."
 original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12548"
-written: "2004-12-13T21:22:00"
+written: "2004-12-13T04:30:00"
 last_post: "2004-12-18T01:54:00"
 date_confidence: "exact"
-captured: ["20050119211745"]
-author: "blackpanther6389"
-repliers: ["seveneternal", "Slasher", "tacofernandez", "eternal gladiator", "Horizon", "sivart"]
-authors: ["blackpanther6389", "seveneternal", "Slasher", "tacofernandez", "eternal gladiator", "Horizon", "sivart"]
-posts_present: 15
-pages_present: [2]
+captured: ["20050119211745", "20050128065241", "20050323090537"]
+author: "Slasher"
+repliers: ["machsprinter", "khin", "blackpanther6389", "mr picso", "Perdition", "Ross L.", "Alex0Xander", "Cesque", "seveneternal", "tacofernandez", "eternal gladiator", "Horizon", "sivart"]
+authors: ["Slasher", "machsprinter", "khin", "blackpanther6389", "mr picso", "Perdition", "Ross L.", "Alex0Xander", "Cesque", "seveneternal", "tacofernandez", "eternal gladiator", "Horizon", "sivart"]
+posts_present: 30
+pages_present: [1, 2]
 pages_total: 3
 posts_per_page: 15
 complete: false
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps:
-  - {page: 1, start: 1, end: 15, url: "http://toolkitzone.com/forums/viewtopic.php?t=12548", reason: "capture-failed"}
   - {page: 3, start: 31, end: 45, url: "http://toolkitzone.com/forums/viewtopic.php?t=12548&start=30", reason: "never-captured"}
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_139870_amp_", captured: "20050119211745", sha256: "fb08ac41c6fb8968906a3352c25b83dd45a859ed8628105cabe95da34b83edc4", wayback_url: "https://web.archive.org/web/20050119211745/http://www.toolkitzone.com/forums/viewtopic.php?p=139870&amp="}
-links: []
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12548_amp_", captured: "20050128065241", sha256: "fd3afb422ef974b950d785f99d9cb551ef40c236a712118c6de317067e763779", wayback_url: "https://web.archive.org/web/20050128065241/http://www.toolkitzone.com/forums/viewtopic.php?t=12548&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12548_start_0", captured: "20050323090537", sha256: "5e8b4074e00fd4c067db76e61304bb7d0294d1a98503561bfb091545e4f40758", wayback_url: "https://web.archive.org/web/20050323090537/http://toolkitzone.com/forums/viewtopic.php?t=12548&start=0"}
+links:
+  - {url: "http://img10.exs.cx/img10/1559/scan178.jpg", status: "external", local: null}
+  - {url: "http://img10.exs.cx/img10/3962/scan0009.jpg", status: "external", local: null}
+  - {url: "http://img10.exs.cx/img10/681/scan177.jpg", status: "external", local: null}
+  - {url: "http://img10.exs.cx/img10/7838/scan179.jpg", status: "external", local: null}
+  - {url: "http://img112.exs.cx/img112/1482/scan00094ko.jpg", status: "external", local: null}
+  - {url: "http://img112.exs.cx/img112/1523/scan00089oh.jpg", status: "external", local: null}
+  - {url: "http://img112.exs.cx/img112/2820/scan00065ti.jpg", status: "external", local: null}
+  - {url: "http://img112.exs.cx/img112/3825/scan00076cr.jpg", status: "external", local: null}
+  - {url: "http://img112.exs.cx/img112/3826/scan00053uq.jpg", status: "external", local: null}
+  - {url: "http://img112.exs.cx/img112/4213/scan00016oe.jpg", status: "external", local: null}
+  - {url: "http://img112.exs.cx/img112/473/scan00119fq.jpg", status: "external", local: null}
+  - {url: "http://img112.exs.cx/img112/6707/scan00107sc.jpg", status: "external", local: null}
+  - {url: "http://img112.exs.cx/img112/7599/scan00034gm.jpg", status: "external", local: null}
+  - {url: "http://img112.exs.cx/img112/8619/scan00122uj.jpg", status: "external", local: null}
+  - {url: "http://img112.exs.cx/img112/9079/scan00027lw.jpg", status: "external", local: null}
+  - {url: "http://img112.exs.cx/img112/9620/scan00044vv.jpg", status: "external", local: null}
 ---
 
 # TKZ Wars --- Issue 1. Plus, character profiles.
 
-> [!missing] gap:1-15 · http://toolkitzone.com/forums/viewtopic.php?t=12548 · capture-failed
-> Page 1 of 3 was not recovered.
+### Slasher · 2004-12-13 04:30 · #B138940
+
+Phew...the full comic. Enjoy ^_^
+Cover
+![](http://img10.exs.cx/img10/681/scan177.jpg)
+Introduction
+![](http://img10.exs.cx/img10/3962/scan0009.jpg)
+Page 1
+![](http://img10.exs.cx/img10/1559/scan178.jpg)
+Page 2
+![](http://img10.exs.cx/img10/7838/scan179.jpg)
+Page 3
+![](http://img112.exs.cx/img112/4213/scan00016oe.jpg)
+Page 4
+![](http://img112.exs.cx/img112/9079/scan00027lw.jpg)
+Page 5
+![](http://img112.exs.cx/img112/7599/scan00034gm.jpg)
+Hold on.
+
+### Slasher · 2004-12-13 04:33 · #B138942
+
+Page 6
+![](http://img112.exs.cx/img112/9620/scan00044vv.jpg)
+Page 7
+![](http://img112.exs.cx/img112/3826/scan00053uq.jpg)
+Page 8
+![](http://img112.exs.cx/img112/2820/scan00065ti.jpg)
+Fin~ It's currently 11:31 PM where I am, so I made the deadline.
+Character Profiles coming up. Hold on.
+
+### Slasher · 2004-12-13 04:38 · #B138943
+
+Black Panther6389
+![](http://img112.exs.cx/img112/3825/scan00076cr.jpg)
+Eternal Gladiator, Perdition, Sivart, and Mr. Pisco
+![](http://img112.exs.cx/img112/1523/scan00089oh.jpg)
+ArchGaden, TacoFernandez, and CodeNothing
+![](http://img112.exs.cx/img112/1482/scan00094ko.jpg)
+MachSprinter and Seveneternal
+![](http://img112.exs.cx/img112/6707/scan00107sc.jpg)
+Gnarf, ZZZ, Abramowski, and SSJ4R
+![](http://img112.exs.cx/img112/473/scan00119fq.jpg)
+...I'll PM you all your pictures just in case you don't see this thread. Oh, and one more thing I just wanted to show...
+
+### Slasher · 2004-12-13 04:40 · #B138944
+
+Shadow Dancer
+Sorry, I just think this is better than anything I've ever done, and I had to post it. C & C, please. Thanks for your patience, all. Next issue --- probably a week from now. 'Night.
+![](http://img112.exs.cx/img112/8619/scan00122uj.jpg)
+
+### machsprinter · 2004-12-13 04:45 · #B138945
+
+i love the 7e robot, and for some reason EG's sword is just WAY too cool-looking =P seriously, that kicks ass...they all do! excellent work slasher, and you made the dealine by 29 minutes!
+
+### khin · 2004-12-13 05:22 · #B138953
+
+oh i didn't know perdition was a girl...
+nice comic Wink
+
+### blackpanther6389 · 2004-12-13 05:41 · #B138965
+
+LMAO!. Very nice, I love the shorts lol that cracks me up.
+
+### mr picso · 2004-12-13 05:45 · #B138968
+
+That's awesome, this one's going to be quite interesting.
+PS: Huzzah! I'm in a comic thing!
+PPS: I agree that the Eternal Gladiator sword is totally awesome.
+PPPS: Heh, seveneternal is a girl. Diss.
+PPPPS: Man, that's a lot of post scripts.
+
+### blackpanther6389 · 2004-12-13 06:00 · #B138975
+
+You did a good job with everyone, its all so nice. Cant wait to see what happens next in the comic. The part that is up there is funny, very nice job Slasher I love it. Wink
+
+### Perdition · 2004-12-13 06:22 · #B138979
+
+Definitely worth the wait. Nice job sticking closely to the avatars.
+
+### Ross L. · 2004-12-13 10:36 · #B138996
+
+LOL!!!!! Very nice!!! Where am I? Razz *sigh* On the sidelines again it seems.... nice job on my bro's character, the Bubble Bobble dude. The SS4 part stands for Super Saiyan(-jin) form 4 (yes he was a DBZ nut and still kindof is) So a transformation sometime would be a perfect pun. Razz
+BTW your final picture looks very good. The hairstyle reminds me of Vegetto from DBZ Buu Saga. Wink
+
+### Alex0Xander · 2004-12-13 14:22 · #B139027
+
+=] I throroughly enjoyed that. I did'nt know perdition was a girl >.<
+I especially liked how MrG invited Horizon back to his place, hes such a player.
+ALso know that I'm working on a comic myself, finished the first yesterday and will be posting this afternoon. It's called
+"Crime does not pay, much" and is about different crimes (involving TK members) and how the law deals with them. The first one is "Murder, and I must admit it makes no sense, but tis funny!
+
+### blackpanther6389 · 2004-12-13 15:26 · #B139036
+
+There are some very talented people in this community. Some dont even realize it. This is like one of my favorited pieces I have seen in a long time, because it involves all of the different TK members and their avatars and how it is incorporated into this comice of the TK community. Very Happy
+
+### Cesque · 2004-12-13 16:06 · #B139054
+
+Nice. Mangaesque. In some parts unreadable.
+Ambramowski? Sounds like a jew of polish origins, guessing from last name.
+
+### Slasher · 2004-12-13 20:28 · #B139092
+
+...I just hope the pictures weren't displeasing to anyone -_-
+Ross. L, I have your picture, but the problem was, I couldn't find the page -_-' I have it now, though, so I'll scan it later.
+Thanks for your comments everyone --- you will be in the comic, some day or another.
 
 ### blackpanther6389 · 2004-12-13 21:22 · #B139116
 

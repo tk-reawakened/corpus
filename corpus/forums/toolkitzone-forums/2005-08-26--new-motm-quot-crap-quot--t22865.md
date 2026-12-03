@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=22865"
 written: "2005-08-26T00:39:00"
 last_post: "2005-08-26T18:22:00"
 date_confidence: "exact"
-captured: ["20051018072710", "20060114162219", "20060114183022", "20060114183223", "20060114183246", "20060114183310", "20060114183334", "20060114183359", "20060114183423", "20060114183448", "20060114183515", "20060114183653"]
+captured: ["20051018072710", "20051105130514", "20060114162219", "20060114183022", "20060114183223", "20060114183246", "20060114183310", "20060114183334", "20060114183359", "20060114183423", "20060114183448", "20060114183515", "20060114183653", "20060115014400", "20060115040741"]
 author: "RDemusX"
 repliers: ["zyrshnikashnu", "Cypher", "Chilvan", "Ross L.", "Moonews", "AAV", "Khin", "darth duck", "Tao-Kun", "FZ", "Z", "Delano"]
 authors: ["RDemusX", "zyrshnikashnu", "Cypher", "Chilvan", "Ross L.", "Moonews", "AAV", "Khin", "darth duck", "Tao-Kun", "FZ", "Z", "Delano"]
@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_250191_amp_3Bsid_0a5e6769e317d9e3989a5c9322e52b79", captured: "20060114183022", sha256: "3f213e8a2cc64900b43eb07ef73c3109e3d5344f3f92049aad1287694faaeaf8", wayback_url: "https://web.archive.org/web/20060114183022/http://www.toolkitzone.com/forums/viewtopic.php?p=250191&amp%3Bsid=0a5e6769e317d9e3989a5c9322e52b79"}
@@ -36,6 +36,9 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_250438_amp_3Bsid_0a5e6769e317d9e3989a5c9322e52b79", captured: "20060114183653", sha256: "7884fa6dd35fb71d77ce4170d94c14164c7638f05c681d68b65624fef3a37314", wayback_url: "https://web.archive.org/web/20060114183653/http://www.toolkitzone.com/forums/viewtopic.php?p=250438&amp%3Bsid=0a5e6769e317d9e3989a5c9322e52b79"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_250463", captured: "20060114162219", sha256: "f9a8a83304676b913cf96a55e0bc82e22b4ac61136116666f2c857bdd43a16f3", wayback_url: "https://web.archive.org/web/20060114162219/http://www.toolkitzone.com/forums/viewtopic.php?p=250463"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_250463_amp_3Bsid_7c95990c6f37ba05cb8f6df4fafb4745", captured: "20051018072710", sha256: "dd7bc894a0a967ed32b11ed12d1374acda8c7628b228a0cebbc2395e2d1ffdcc", wayback_url: "https://web.archive.org/web/20051018072710/http://www.toolkitzone.com/forums/viewtopic.php?p=250463&amp%3Bsid=7c95990c6f37ba05cb8f6df4fafb4745"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_22865_amp_3Bsid_7c95990c6f37ba05cb8f6df4fafb4745", captured: "20051105130514", sha256: "ebcafd0ad9a1094ddb23fd561d8fd66935e175417bb17dc525eef8234e6212e9", wayback_url: "https://web.archive.org/web/20051105130514/http://www.toolkitzone.com/forums/viewtopic.php?t=22865&amp%3Bsid=7c95990c6f37ba05cb8f6df4fafb4745"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_22865_amp_3Bview_next_amp_3Bsid_0a5e6769e317d9e3989a5c9322e52b79", captured: "20060115014400", sha256: "aaaeb54d72e88ee88a4c2a7d5f0b7ad85ed4e7eb00d01e7def0c9c6dd9b092a1", wayback_url: "https://web.archive.org/web/20060115014400/http://www.toolkitzone.com/forums/viewtopic.php?t=22865&amp%3Bview=next&amp%3Bsid=0a5e6769e317d9e3989a5c9322e52b79"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_22865_amp_3Bview_previous_amp_3Bsid_0a5e6769e317d9e3989a5c9322e52b79", captured: "20060115040741", sha256: "49be1a14109c561153dbeb7a41e406c80e6bc0a76c270dc358af5dc7c10329ce", wayback_url: "https://web.archive.org/web/20060115040741/http://www.toolkitzone.com/forums/viewtopic.php?t=22865&amp%3Bview=previous&amp%3Bsid=0a5e6769e317d9e3989a5c9322e52b79"}
 links:
   - {url: "http://www.toolkitzone.com/games.php?image=4188", status: "captured", local: "wayback/toolkitzone.com/games.php__image_4188"}
   - {url: "http://www.toolkitzone.com/games.php?image=4189", status: "captured", local: "wayback/toolkitzone.com/games.php__image_4189"}

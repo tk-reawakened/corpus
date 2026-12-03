@@ -2,7 +2,7 @@
 kind: page
 id: "rpgtoolkit.net/rpgtoolkit.net/manual/page23.htm"
 site: "rpgtoolkit.net"
-title: "— Frequently Asked Questions Troubleshooting"
+title: "Troubleshooting — Frequently Asked Questions"
 original_url: "http://rpgtoolkit.net/manual/page23.htm"
 written: null
 date_confidence: "unknown"
@@ -12,18 +12,18 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/manual/page23.htm", captured: "20120617003549", sha256: "8af5b4b9b1e042f1847085fa2ffcad30b13fa0044cab07bc72b7073c83f5321b", wayback_url: "https://web.archive.org/web/20120617003549/http://rpgtoolkit.net/manual/page23.htm"}
 ---
 
-# — Frequently Asked Questions Troubleshooting
+# Troubleshooting — Frequently Asked Questions
 
-This is a collection of common questions on the Toolkit and game-making. Technical problems can be found separately in . If you can't find what you're looking for, then please post a question in the support forums at . This list is under constant revision; feel free to submit your questions (with answers) in the same forums. [Technical Issues](page25.htm) [ToolkitZone](http://toolkitzone.com)
-GeneralEditorRPGCodeGameplayOpen Source and Development [Technical Issues](page25.htm)
+This is a collection of common questions on the Toolkit and game-making. Technical problems can be found separately in [Technical Issues](page25.htm). If you can't find what you're looking for, then please post a question in the support forums at [ToolkitZone](http://toolkitzone.com). This list is under constant revision; feel free to submit your questions (with answers) in the same forums.
+General Editor RPGCode Gameplay Open Source and Development [Technical Issues](page25.htm)
 General
 Can I use the Toolkit to create an online game or MMORPG (massive, multiplayer online RPG)?
-Generally speaking, no. Technically it is possible through , but it has not yet been achieved. More information can be found in a TKZ article . [plugins](page18.4.htm#adv.e) [here](http://toolkitzone.com/library.php?mode=read&doc=88)
+Generally speaking, no. Technically it is possible through [plugins](page18.4.htm#adv.e), but it has not yet been achieved. More information can be found in a TKZ article [here](http://toolkitzone.com/library.php?mode=read&doc=88).
 Can I play/edit a Toolkit version 2 game with Toolkit version 3?
 Yes—although you may have to edit some parts of your programs and remake some of your game files.
 To start, copy your game files from your Toolkit2\Game folder to the Toolkit3\Game and the main game file from Toolkit2\Main to Toolkit3\Main—make sure you keep a copy of the old files in case anything goes wrong. As a precaution, open your game files in the TK3 editor and resave them to convert their format to TK3; specifically for character, item, board and animation files (tiles and programs do not require conversion). You may find in the case of characters and items you need to reconstruct the file completely.
@@ -32,9 +32,9 @@ Editor
 I made a (insert object here) but it doesn't work!
 This is quite a common complaint, and a lot of the time it's due to the object not being saved before test-running the game. Try hitting "Save All" in the toolbar before testing. It might not always be the case though! Of course, you should consult the relevant editor help page too.
 How do I make walking graphics for characters/items/enemies?
-In TK3, movement graphics have to be created using (*.anm). One animation has to be created for each direction (that you want the player/item to move in) or action. To make an animation, load its editor and click the white box to add an image for the first frame. Use the toolbar buttons to add more frames. [Animations](page10.htm)
+In TK3, movement graphics have to be created using [Animations](page10.htm) (*.anm). One animation has to be created for each direction (that you want the player/item to move in) or action. To make an animation, load its editor and click the white box to add an image for the first frame. Use the toolbar buttons to add more frames.
 How do I place more than one tile in an animation frame?
-Each frame can only hold one "image", so you need to make an image out of the tiles you want in the frame—a . To make a tile bitmap (*.tbm), load its editor and resize the image to the required dimensions. Then add tiles to it as you would the board editor. Tile bitmaps can be selected as images for animation frames. [Tile Bitmap](page11.htm)
+Each frame can only hold one "image", so you need to make an image out of the tiles you want in the frame—a [Tile Bitmap](page11.htm). To make a tile bitmap (*.tbm), load its editor and resize the image to the required dimensions. Then add tiles to it as you would the board editor. Tile bitmaps can be selected as images for animation frames.
 How do I make an NPC walk around?
 In Tk3, an NPC (non-player character) is an Item with walking graphics. After creating and animating the NPC, check the "Board Driven" option to let this item be active on a board and click the corresponding "Edit". For "Program to run while item is on board" select "wander.prg" for basic wandering, or you can write a more complex routine using the PushItem() command and a loop. Then place the item on a board (RPGCode > Set Item in the board editor).
 How do I make a door that sends the player to another board?
@@ -43,24 +43,24 @@ I've made a warp tile, but nothing happens when I walk on it!
 There are several possibilities:
 - Check you saved the board before testing.
 - Check that the target board exists and the details were typed in correctly.
-- Check that the Warp Tile has been set that the player is walking on. *on the same layer*
+- Check that the Warp Tile has been set *on the same layer* that the player is walking on.
 - If your player appears at the edge or corner of a board, check the target coordinates of the warp tile (warp tiles are just standard programs of the form warpxxx.prg where xxx is a number)
 RPGCode
 Is the TK2 * comment still valid?
 To a degree.
 The comment used in TK1–2, *, was picked by Christopher B. Matthews when long term development was not a consideration. It managed to stay throughout all TK2 releases because of that version's simple line-by-line RPGCode parser. With the introduction of a much more elaborate, less restrictive, parser in recent TK3 releases, the *, due to it being the multiplication operator, can no longer be successfully understood as well as in TK2. For whole-line comments, it will continue to function in the foreseeable future, but we recommend consistent usage of the far superior // comment.
 What's this I hear about not using branch?
-Because performs an unconditional jump to what could possibly be a whole other area of a program, it creates illogical, unreadable, and unmaintainable code. It is generally regarded as a very poor programming practice, and is never required in favour of more friendly language features (e.g., ). A more detailed answer can be found in the famous essay , by Edsger W. Dijkstra. *branch* [loops *while*](page18.2.htm#con.while) [*Go To Statement Considered Harmful*](http://acm.org/classics/oct95)
+Because *branch* performs an unconditional jump to what could possibly be a whole other area of a program, it creates illogical, unreadable, and unmaintainable code. It is generally regarded as a very poor programming practice, and is never required in favour of more friendly language features (e.g., [*while* loops](page18.2.htm#con.while)). A more detailed answer can be found in the famous essay [*Go To Statement Considered Harmful*](http://acm.org/classics/oct95), by Edsger W. Dijkstra.
 Gameplay
 I've made a board and a player, but when I test-run my game, my player and/or board doesn't appear!
 My player moves really slowly; what's wrong?
-Player speeds are dependent on a number of factors. Firstly, as of all players and items can have individual speeds assigned to them in the Graphics window of their editors. The value here is a delay, in seconds, rather than a speed so lower numbers correspond to faster movement. A value of between 0.05 and 0.2 is recommended, but you can set any value you wish. [3.0.5](page29.htm#3.0.5)
-This is an absolute value and the Toolkit will endeavour to move the object as this speed on all machines. However, it may be the case that your pc is unable to match this speed, in which case it will run them as close to it as possible. A way to gauge the performance of your pc is through the frames-per-second rate (fps) of the engine. This can be seen in windowed mode by enabling the option in the of the . A low fps (< 20) is indicative of the pc running at maximum capacity. [graphics tab](page3.htm#graphics) [Main File Editor](page3.htm)
+Player speeds are dependent on a number of factors. Firstly, as of [3.0.5](page29.htm#3.0.5) all players and items can have individual speeds assigned to them in the Graphics window of their editors. The value here is a delay, in seconds, rather than a speed so lower numbers correspond to faster movement. A value of between 0.05 and 0.2 is recommended, but you can set any value you wish.
+This is an absolute value and the Toolkit will endeavour to move the object as this speed on all machines. However, it may be the case that your pc is unable to match this speed, in which case it will run them as close to it as possible. A way to gauge the performance of your pc is through the frames-per-second rate (fps) of the engine. This can be seen in windowed mode by enabling the option in the [graphics tab](page3.htm#graphics) of the [Main File Editor](page3.htm). A low fps (< 20) is indicative of the pc running at maximum capacity.
 One other option that you may be tempted to use is GameSpeed(), and its main file option. One cause of slow movement may be the fact this is set to a low value; set it at zero for unaffected gameplay. If your pc is running at capacity, increasing GameSpeed() won't have any effect on movement.
 What's GameSpeed() for then, if it should be set at zero?
 The idea of GameSpeed() is that it gives the players a mechanism for altering the speed of your game. For instance, you could create a menu option with a graphic slider, or a run-time program with associated keys to increase or decrease the setting.
 Open Source and Development
 Where can I download the source code?
-The SourceForge page, , contains the latest official sources. The current development source can be found . [sourceforge.net/projects/rpgtoolkit](http://sourceforge.net/projects/rpgtoolkit) [here](http://tk3.toolkitzone.com/source)
+The SourceForge page, [sourceforge.net/projects/rpgtoolkit](http://sourceforge.net/projects/rpgtoolkit), contains the latest official sources. The current development source can be found [here](http://tk3.toolkitzone.com/source).
 May I sell my game made with Toolkit 3?
 You are free to sell games you make in the RPG Toolkit (Version 3.0.x). You must, however, give credit for the use of the RPG Toolkit itself. You must either own all resources used in your game or have full permission from the author of the resources to use them in a commercial product.

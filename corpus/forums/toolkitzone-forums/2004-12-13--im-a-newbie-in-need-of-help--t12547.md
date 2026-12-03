@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12547"
 written: "2004-12-13T03:35:00"
 last_post: "2004-12-22T05:28:00"
 date_confidence: "exact"
-captured: ["20041228072738"]
+captured: ["20041228072738", "20050107060536"]
 author: "joeAHOYmel"
 repliers: ["Allan@Aljo", "John@aljo", "arcticsalem", "Caliber Mengsk", "Kurt Cobain", "Brad", "RpgMaker", "MightyLink"]
 authors: ["joeAHOYmel", "Allan@Aljo", "John@aljo", "arcticsalem", "Caliber Mengsk", "Kurt Cobain", "Brad", "RpgMaker", "MightyLink"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_139968_amp_", captured: "20041228072738", sha256: "2bf6d1db962027b8a7efa01f0dba0cd5d95486d37ca290eab6be8d78892b3953", wayback_url: "https://web.archive.org/web/20041228072738/http://www.toolkitzone.com/forums/viewtopic.php?p=139968&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12547_amp_", captured: "20050107060536", sha256: "3d11d498a3a4dcdb5f2f4cdd6d8bb94a34267bdcf3be7b4abc3f21ff2397ba1e", wayback_url: "https://web.archive.org/web/20050107060536/http://www.toolkitzone.com/forums/viewtopic.php?t=12547&amp="}
 links: []
 ---
 

@@ -13,20 +13,20 @@ repliers: []
 authors: []
 comments_present: 0
 duplicate_of: "toolkitzone.com/toolkitzone.com/blog.php?id=157"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/blog.php__id_349", captured: "20040919005725", sha256: "675c0cbe6770eba6bedcc042b4db595db08b282cc41fa616385d64a2da434bf7", wayback_url: "https://web.archive.org/web/20040919005725/http://www.toolkitzone.com/blog.php?id=349"}
 ---
 
 # number of recent entries
 
-5 10 20 30 40 50
+51020304050
 **results per page**
-5 10 20 30 40 50
+51020304050
 **characters shown**
-entire entry 100 200 300 400 500
+entire entry100200300400500
 blogs > recent entries
-(10) **recent entries**
+**recent entries** (10)
 18 September, 2004
 "I was working on my TK2 and I couldn't get the battle system to work. I finally got it to work. Yay! Also, ToolKit, (Addressing to the creator of this program) I have to thank you. If you think about it, this is the start to a wonderful game designing career. Just look at GameBoy Advanced games. Everything on here is based on the stuff on there. It's awesome. I actually understand what Final Fantasy goes through now. Thanks.... I am soo happy! wOOt!"...
 18 September, 2004

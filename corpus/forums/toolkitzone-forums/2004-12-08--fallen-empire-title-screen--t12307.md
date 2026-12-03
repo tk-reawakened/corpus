@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12307"
 written: "2004-12-08T04:25:00"
 last_post: "2004-12-08T23:59:00"
 date_confidence: "exact"
-captured: ["20050116235220"]
+captured: ["20050116235220", "20050125194824"]
 author: "Ranien"
 repliers: ["Dark_sage", "Serge", "Caliber Mengsk", "Koh Wei Zane"]
 authors: ["Ranien", "Dark_sage", "Serge", "Caliber Mengsk", "Koh Wei Zane"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_136682_amp_", captured: "20050116235220", sha256: "dfb20c4f5d93075333842f38c8a77cdcb215224278ad444ab213ba7a1082793b", wayback_url: "https://web.archive.org/web/20050116235220/http://www.toolkitzone.com/forums/viewtopic.php?p=136682&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12307_amp_", captured: "20050125194824", sha256: "285fb7ee6fdd4534dd597f35f4e68cf8e14bc9ad7c0c21380b06fa639c163cab", wayback_url: "https://web.archive.org/web/20050125194824/http://www.toolkitzone.com/forums/viewtopic.php?t=12307&amp="}
 links:
   - {url: "http://www.toolkitzone.com/mygames/images/722/1720.PNG", status: "never-captured", local: null}
 ---

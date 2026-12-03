@@ -14,7 +14,7 @@ authors: []
 comments_present: 0
 path: "Library > Toolkit Zone > News"
 f_about: "The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects."
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/library.php__mode_browse_sec_6_page_6", captured: "20060401063104", sha256: "840b04cac5fce1b709675c7d2ecff542c10a456b11a9e6acd884b970d5171a89", wayback_url: "https://web.archive.org/web/20060401063104/http://toolkitzone.com:80/library.php?mode=browse&sec=6&page=6&PHPSESSID=bdcceeefceef8ff863ad82d0d089ece4"}
 ---
@@ -22,11 +22,11 @@ source_captures:
 # News
 
 **Library > Toolkit Zone > News**
-(43) **Documents**
+**Documents** (43)
 results per page
-5 10 20 30 40 50
+51020304050
 sort by
-author date added title type
+authordate addedtitletype
 Library > Toolkit Zone > News
 November 8 2004, 10:35 am
 Frontpage ideas and initiatives back to the fore.
@@ -45,8 +45,8 @@ Delay to site activities due to lack of net access.
 The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects.
 **Single Keyword**
 **Search In**
-keywords author
+keywordsauthor
 **Results per Page**
-5 10 20 30 40 50
+51020304050
 **Sort By**
-author date added title type
+authordate addedtitletype

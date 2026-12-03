@@ -12,13 +12,26 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-f_name: "Zack L. A.K.A: Z Job: Designer, programing, graphics, movies Name: Debbie J. A.K.A: n/a Job: Software Manger Name: ??? A.K.A: triLex Job: Programming Name:??? A.K.A: moonwolf12 Job:Music Name:??? A.K.A: QuickCat Job: Storylines"
-converter_version: "1"
+f_name: "Zack L."
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/zstudios.mysticsoftware.net/team.htm", captured: "20050113131031", sha256: "c6d196a0123079524a1b6fc590e7d28da5250668d639189c9a631208b7f78e08", wayback_url: "https://web.archive.org/web/20050113131031/http://zstudios.mysticsoftware.net/team.htm"}
 ---
 
 # Team
 
-Name: Zack L. A.K.A: Z Job: Designer, programing, graphics, movies Name: Debbie J. A.K.A: n/a Job: Software Manger Name: ??? A.K.A: triLex Job: Programming Name:??? A.K.A: moonwolf12 Job:Music Name:??? A.K.A: QuickCat Job: Storylines
-Team
+Name: Zack L.
+A.K.A: Z
+Job: Designer, programing, graphics, movies
+Name: Debbie J.
+A.K.A: n/a
+Job: Software Manger
+Name: ???
+A.K.A: triLex
+Job: Programming
+Name:???
+A.K.A: moonwolf12
+Job:Music
+Name:???
+A.K.A: QuickCat
+Job: Storylines

@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/goo_blender_sketch"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Goo Blender (sketch)"
 original_url: "http://forums.mysticsoftware.net/art/goo_blender_sketch"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/goo_blender_sketch", captured: "20211205174206", sha256: "9b35e13c5c529d9078ad37924558d36cfcb1a1e62afc4e2ce7e11d8deada013e", wayback_url: "https://web.archive.org/web/20211205174206/http://forums.mysticsoftware.net/art/goo_blender_sketch"}
 ---
 
-# - Menu ☰
+# Goo Blender (sketch)
 
-Goo Blender (sketch)
 [![](/i/standard/goo_blender_sketch.png)](/art/goo_blender_sketch?size=big)
-| [Big Version](/art/goo_blender_sketch?size=big) [Download Hi-Res](/i/full/goo_blender_sketch.png)
-Goo Blender (sketch)
+[Big Version](/art/goo_blender_sketch?size=big) | [Download Hi-Res](/i/full/goo_blender_sketch.png)
 Drawn **August 4th, 2014**
 ... Perfectly compatible!
 [url=https://art.by.virmir.com/art/goo_blender_sketch][img]https://art.by.virmir.com/i/thumb/goo_blender_sketch.png[/img][/url]

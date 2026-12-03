@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/ls.mysticsoftware.net/archives/anime/kanon/index", captured: "20061127210309", sha256: "8588d0e967d68c0d42f19e355dd3240f851290889bffd3597fae0087512185f1", wayback_url: "https://web.archive.org/web/20061127210309/http://ls.mysticsoftware.net/archives/anime/kanon/"}
 ---

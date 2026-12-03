@@ -16,8 +16,7 @@ f_description: "Description coming soon, coding custom menu and battle systems f
 f_led_by: "Masx"
 f_rating: "16 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_2466", captured: "20060304211535", sha256: "f75743f8839025c12b75109d7c8f625656c1bf25cc8af5462983dd49cfa8a94f", wayback_url: "https://web.archive.org/web/20060304211535/http://www.toolkitzone.com/games.php?image=2466"}
 ---
@@ -40,7 +39,8 @@ great. how did you do it?
 July 21 2005, 1:31 am
 man ide love for u to tell me how to get taht battle system lol
 July 28 2005, 8:03 pm
-lol OMFG that roxxors! LOL anyway, thats cool. stop naming people cloud, just let it go man.
+lol OMFG that roxxors! LOL
+anyway, thats cool. stop naming people cloud, just let it go man.
 August 9 2005, 7:16 pm
 Looks cool but Cloud?! Cmon, make up a bit better name really. The BS itself is cool still.
 September 14 2005, 3:34 pm
@@ -52,7 +52,8 @@ he ripped the hero sprite to you fucking theif GO TO HELL AND BURN
 November 24 2005, 9:18 pm
 *sigh* and the profile pick ala RPGMaker, so what you guys? God, this community was built upon ripped graphics. The battle sys is an interesting and not commonly used third person view. That gives it pluses. Try to make some custom graphics and you'll have yourself a solid system.
 December 16 2005, 4:39 pm
-Ok, I've noticed a lot of immature comments on this pic regarding the MasX's choice for names and graphics. Let me just say something...do you know how hard and time consuming it is to make your own graphics? Maybe he didn't want to spend all that time making graphics and names to test his battle system. Did you ever think that maybe he wanted to get his battle system working first before he made graphics for it? And please, people, watch your language. I've been in this community for about 3 years now, and I must say that if an administrator came across certain comments, at least one of you may be warned or banned. Keep that in mind. Yes, Lil Kev, I'm talking to you.
+Ok, I've noticed a lot of immature comments on this pic regarding the MasX's choice for names and graphics. Let me just say something...do you know how hard and time consuming it is to make your own graphics? Maybe he didn't want to spend all that time making graphics and names to test his battle system. Did you ever think that maybe he wanted to get his battle system working first before he made graphics for it?
+And please, people, watch your language. I've been in this community for about 3 years now, and I must say that if an administrator came across certain comments, at least one of you may be warned or banned. Keep that in mind. Yes, Lil Kev, I'm talking to you.
 March 3 2006, 4:05 pm
 Damn! thats the best battle system ive seen made so far....
 March 3 2006, 4:07 pm

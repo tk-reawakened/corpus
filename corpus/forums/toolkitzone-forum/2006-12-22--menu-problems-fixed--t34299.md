@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 2
 posts_per_page: 10
 complete: false
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps:
   - {page: 2, start: 11, end: 20, url: "http://toolkitzone.com/forum/viewtopic.php?t=34299&start=10", reason: "never-captured"}
 source_captures:
@@ -125,7 +125,7 @@ Text(2,10.9,"DEF: <Dp!> ")
 Text(2,11.9,"ATK: <Ap!> ")
 }
 Do this for all the players.
-As for your code I didnt notice anything wrong with it...
+As for your code I didn’t notice anything wrong with it...
 
 ### rpg gamer 17 · 2006-12-22 04:44 · #K367383
 
@@ -179,9 +179,9 @@ I've added up to 4 characters to the party (so that there were 5 people in the p
 
 ### k-hos · 2006-12-22 06:01 · #K367392
 
-I tested your code and I couldnt get it to work ether. I dont get what your trying to do that you couldnt do with
+I tested your code and I couldn’t get it to work ether. I don’t get what your trying to do that you couldn’t do with
 #If(playerHandle[0]$~= "")(you do know that you change the 0 to a 1 for player 2 right?)
-because it will display whatever you want it to, like the name:text (1,1,<playerHandle[0]$>)
+because it will display whatever you want it to, like the name:text (1,1,”<playerHandle[0]$>“)
 Pleas tell what your trying to accomplish
 
 ### Desh · 2006-12-22 14:22 · #K367421

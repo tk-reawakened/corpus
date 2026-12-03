@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/full_incense", captured: "20210615043950", sha256: "42be688cd944c8ea4e496f6275dbbca668d9364fcdc76ed23c2fb97519c1f06d", wayback_url: "https://web.archive.org/web/20210615043950/http://forums.mysticsoftware.net/art/full_incense"}
 ---
@@ -21,7 +21,7 @@ source_captures:
 
 Full Incense
 [![](/i/standard/full_incense.png)](/art/full_incense?size=big)
-| [Big Version](/art/full_incense?size=big) [Download Hi-Res](/i/full/full_incense.png)
+[Big Version](/art/full_incense?size=big) | [Download Hi-Res](/i/full/full_incense.png)
 Full Incense
 Drawn **April 19th, 2021**
 *This exotic-smelling incense makes the holder bloated and slow moving.*

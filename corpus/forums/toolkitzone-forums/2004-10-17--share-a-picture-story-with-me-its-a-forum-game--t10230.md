@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=10230"
 written: "2004-10-17T03:36:00"
 last_post: "2004-10-20T05:05:00"
 date_confidence: "exact"
-captured: ["20050109004556"]
+captured: ["20050109004556", "20050121023500"]
 author: "Hunter4hire"
 repliers: ["R043482", "eternal gladiator", "Gnarf"]
 authors: ["Hunter4hire", "R043482", "eternal gladiator", "Gnarf"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 30
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_113504_amp_", captured: "20050109004556", sha256: "69c0ccad7d40e3075888b4f62cb0e9baeaec18e4b9d394e6a4f1a772b9814ff3", wayback_url: "https://web.archive.org/web/20050109004556/http://www.toolkitzone.com/forums/viewtopic.php?p=113504&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_10230_amp_", captured: "20050121023500", sha256: "66452489963a1bbbc9130d2d97c379a4a8a62b5537461f52cb8bc6ac99096197", wayback_url: "https://web.archive.org/web/20050121023500/http://www.toolkitzone.com/forums/viewtopic.php?t=10230&amp="}
 links:
   - {url: "http://www.alen-clothes.co.uk/fancy/princess%20g.jpg", status: "external", local: null}
   - {url: "http://www.animatedgif.net/miscellaneous/3cool-dude_e0.gif", status: "external", local: null}

@@ -16,8 +16,7 @@ f_description: "The town is deserted and what has happend to everyone."
 f_led_by: "IQsoftware"
 f_rating: "3 votes cast"
 f_status: "Abandoned"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__file_39", captured: "20060128075506", sha256: "162dd77e46d1182dbb45f1e1af94bebee2483277d6369a3576d21742d02e5c6f", wayback_url: "https://web.archive.org/web/20060128075506/http://www.toolkitzone.com/games.php?file=39&PHPSESSID=9166213b6c12f17f075199cffb96ac6b"}
 ---
@@ -31,7 +30,7 @@ The town is deserted and what has happend to everyone.
 July 25 2004, 9:59 am
 DEMO
 1 vote cast
-(11) **Download Tracker**
+**Download Tracker** (11)
 v = has voted on file | f = given project feedback | c = commented on file
 July 25 2004, 12:59 pm
 Please comment.

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=22249"
 written: "2005-08-08T23:59:00"
 last_post: "2005-09-03T23:27:00"
 date_confidence: "exact"
-captured: ["20051031005146", "20060113042445", "20060113042516", "20060113043238", "20060113043259", "20060113043323"]
+captured: ["20051018090432", "20051031005146", "20051031014011", "20051112085949", "20060113042445", "20060113042516", "20060113043238", "20060113043259", "20060113043323", "20060113092245"]
 author: "Dude Man"
 repliers: ["Coyote", "I_Cant_Believe_Its_Me", "venstor", "phishit", "Noob From The Grave", "Z", "joenorton", "Ryukenshen"]
 authors: ["Dude Man", "Coyote", "I_Cant_Believe_Its_Me", "venstor", "phishit", "Noob From The Grave", "Z", "joenorton", "Ryukenshen"]
@@ -20,8 +20,8 @@ pages_present: [1, 2]
 pages_total: 2
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_243082_amp_3Bsid_a94853783bb6b3062613cd38a6c35c41", captured: "20060113042445", sha256: "fdf67385c92b517ef5b9ebc2588fa2dcb7c2b246a27400e6fd9fbfc7d95d435e", wayback_url: "https://web.archive.org/web/20060113042445/http://www.toolkitzone.com/forums/viewtopic.php?p=243082&amp%3Bsid=a94853783bb6b3062613cd38a6c35c41"}
@@ -30,6 +30,10 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_251892_amp_3Bsid_a94853783bb6b3062613cd38a6c35c41", captured: "20060113043259", sha256: "a079bf3e32d5b782858897d0c23d92f3009657098a3772c1413b484f5a7cee8c", wayback_url: "https://web.archive.org/web/20060113043259/http://www.toolkitzone.com/forums/viewtopic.php?p=251892&amp%3Bsid=a94853783bb6b3062613cd38a6c35c41"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_252026_amp_3Bsid_a94853783bb6b3062613cd38a6c35c41", captured: "20060113043323", sha256: "59c32c37cdb28ade9c5731fcdd9d695789213e26ce938372a01057b35e07f1fb", wayback_url: "https://web.archive.org/web/20060113043323/http://www.toolkitzone.com/forums/viewtopic.php?p=252026&amp%3Bsid=a94853783bb6b3062613cd38a6c35c41"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_253569_amp_3Bsid_0303a14d5c3df7baace12a78a8459c7f", captured: "20051031005146", sha256: "c01a5b3fd4bab2d7c56dc3264f75a2bd67e7b903221199b5b6f7c53ed8b5277f", wayback_url: "https://web.archive.org/web/20051031005146/http://www.toolkitzone.com/forums/viewtopic.php?p=253569&amp%3Bsid=0303a14d5c3df7baace12a78a8459c7f"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_22249_amp_3Bsid_0303a14d5c3df7baace12a78a8459c7f", captured: "20051112085949", sha256: "747b28f175013401508343397461974c76befdd2883d1700ee5db8b4225ef2c3", wayback_url: "https://web.archive.org/web/20051112085949/http://www.toolkitzone.com/forums/viewtopic.php?t=22249&amp%3Bsid=0303a14d5c3df7baace12a78a8459c7f"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_22249_amp_3Bstart_0_amp_3Bsid_0303a14d5c3df7baace12a78a8459c7f", captured: "20051031014011", sha256: "c6de505dc8913b04b81347a7f3424fefe6778886f6be5e43fb81cb0dce106b62", wayback_url: "https://web.archive.org/web/20051031014011/http://www.toolkitzone.com/forums/viewtopic.php?t=22249&amp%3Bstart=0&amp%3Bsid=0303a14d5c3df7baace12a78a8459c7f"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_22249_amp_3Bstart_15_amp_3Bsid_0303a14d5c3df7baace12a78a8459c7f", captured: "20051018090432", sha256: "a165a89ac8f5ec33c11b6c41280b3018ffaed948a19f8c6f5647be97fa104cb3", wayback_url: "https://web.archive.org/web/20051018090432/http://www.toolkitzone.com/forums/viewtopic.php?t=22249&amp%3Bstart=15&amp%3Bsid=0303a14d5c3df7baace12a78a8459c7f"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_22249_amp_3Bview_previous_amp_3Bsid_a94853783bb6b3062613cd38a6c35c41", captured: "20060113092245", sha256: "9ac708e9132d798c038c28878a60ef68586ec6ba69c06e941eb5ed02b7bf5c71", wayback_url: "https://web.archive.org/web/20060113092245/http://www.toolkitzone.com/forums/viewtopic.php?t=22249&amp%3Bview=previous&amp%3Bsid=a94853783bb6b3062613cd38a6c35c41"}
 links:
   - {url: "http://www.toolkitzone.com/games.php?image=4229", status: "never-captured", local: null}
   - {url: "http://www.toolkitzone.com/games.php?image=4230", status: "never-captured", local: null}

@@ -3,7 +3,7 @@ kind: forum-thread
 id: "toolkitzone-forums/10001"
 site: "toolkitzone.com"
 board: "toolkitzone.com forums (phpBB2)"
-forum: "Cubic"
+forum: "OT Republic embassy"
 skin: "phpbb2"
 thread_id: "10001"
 title: "heres what you do"
@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=10001"
 written: "2004-10-11T02:48:00"
 last_post: "2004-10-12T03:11:00"
 date_confidence: "exact"
-captured: ["20041226085352"]
+captured: ["20041226085352", "20041228174915"]
 author: "YSayianZ IIXII"
 repliers: ["joao_foscarini", "R043482"]
 authors: ["YSayianZ IIXII", "joao_foscarini", "R043482"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_109137_amp_", captured: "20041226085352", sha256: "6994d2db4a06f1850505a92e12f5223fecaef5c1cdc24bcd9ad54606ed03192a", wayback_url: "https://web.archive.org/web/20041226085352/http://www.toolkitzone.com/forums/viewtopic.php?p=109137&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_10001_amp_", captured: "20041228174915", sha256: "d66f2244f0b89c24f194f89f29ef4a706c26d6442ea4822c5fb4d03ec80e25af", wayback_url: "https://web.archive.org/web/20041228174915/http://www.toolkitzone.com/forums/viewtopic.php?t=10001&amp="}
 links:
   - {url: "http://www.planetsmilies.com/smilies/character/4/character30.gif", status: "external", local: null}
   - {url: "http://www.toolkitzone.com/stuff/files/4181/character30.gif", status: "never-captured", local: null}

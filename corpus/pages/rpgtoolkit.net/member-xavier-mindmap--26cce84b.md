@@ -16,7 +16,7 @@ f_date: "forgotten"
 f_location: "(redacted: location)"
 f_section: "avoid"
 f_website: "tried"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/member/xavier/mindmap/index", captured: "20150429133153", sha256: "6b71f2095680da7bd6a37ec00547dff774ab5e899b24b2cbe4dfaefa8f063ac9", wayback_url: "https://web.archive.org/web/20150429133153/http://rpgtoolkit.net/member/xavier/mindmap/"}
 ---
@@ -24,23 +24,21 @@ source_captures:
 # Mars / Brad
 
 [![Xavier](thumb/80/community/images/avatars/upload/202350491243172dcbd2811.png)](member/xavier/)
-Webmaster, Engineer Guild 2004 Xavier
+Xavier
+Webmaster, Engineer Guild
 media
 lines
 discuss
 itself
 three
-php
 pass
 loop
 stop
 soon
 handler
 close
-one
 decent
 added
-ill
 threads
 everyone
 future
@@ -54,7 +52,6 @@ completely
 parameter
 domain
 solution
-app
 sunday
 listen
 initial
@@ -66,7 +63,6 @@ even
 government
 plan
 making
-2010
 spawn
 quite
 create
@@ -75,8 +71,6 @@ entertainment
 much
 branch
 upon
-tab
-ins
 looking
 they
 question
@@ -84,7 +78,6 @@ days
 marz
 scottish
 scream
-com
 plugins
 ivan
 children
@@ -137,7 +130,6 @@ distance
 block
 coming
 function
-did
 details
 give
 feel
@@ -145,10 +137,8 @@ away
 tadao
 useful
 load
-bug
 avoid
 history
-two
 reply
 team
 release
@@ -159,13 +149,10 @@ source
 dirt
 towards
 small
-ago
 help
-say
 station
 quote
 zelda
-dev
 care
 answer
 similar
@@ -185,7 +172,6 @@ support
 hand
 tried
 amount
-url
 ready
 saying
 quot
@@ -195,32 +181,25 @@ enough
 admin
 signs
 extend
-net
 month
 chance
 whats
 background
 playsoon
 took
-far
 mobs
 include
-ban
 effort
 within
 worth
 specific
 finishing
 weve
-how
 games
-hes
 easy
 cool
-let
 related
 self
-buy
 able
 forgotten
 index
@@ -245,7 +224,6 @@ directly
 created
 anybody
 teams
-own
 goes
 hope
 year

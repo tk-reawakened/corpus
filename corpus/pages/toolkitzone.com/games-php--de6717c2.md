@@ -16,8 +16,7 @@ f_description: "A game where you walk around as a monkey through mazes. A mix of
 f_led_by: "the_person_to_your_left"
 f_rating: "0 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_6625", captured: "20060621140030", sha256: "1d60b8eaf772eced64fadd58cd77bbec3a63bab6589d342dc45713da4f56ee2e", wayback_url: "https://web.archive.org/web/20060621140030/http://toolkitzone.com/games.php?image=6625"}
 ---

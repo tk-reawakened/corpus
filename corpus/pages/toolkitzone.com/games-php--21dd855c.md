@@ -17,8 +17,7 @@ f_led_by: "jpsmtm"
 f_other_members: "shadowoflinux"
 f_rating: "4 votes cast"
 f_status: "Demo"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__gpage_795", captured: "20060314184415", sha256: "a15bff425c53b7f9f6ce6e75abee63f6bfe87ceabbd50cd3ce249494a978cb89", wayback_url: "https://web.archive.org/web/20060314184415/http://toolkitzone.com:80/games.php?gpage=795&PHPSESSID=bdcceeefceef8ff863ad82d0d089ece4"}
 ---
@@ -29,10 +28,33 @@ February 15, 2006, 11:58 am
 Demo
 An adventure game based on myst, using puzzles and problems instead of battles. Following the disappearence of an old archeologist, you and your companion have been sent to find him, and uncover the lost relic that he was searching for.
 **Sythia: Curse Of The Inca**
-by jpsmtm **A Copy of Hagans Notes**
+**A Copy of Hagans Notes** by jpsmtm
 February 12 2006, 2:30 pm
 **The Legend of the Relic of Sythia**
-/\ / \ / \ --------- / \ -------------- / \ -------------------------------- | | / \ | | | | / \ | | \ \ / / \ \ / / \ \ / / \ \ / / \ \ / / \ \ / / \ \ / / / \ / \ | \/ | | | | \ | / \ | / \ | / \ | / \ |/ \/
+/\
+/ \
+/ \
+--------- / \ --------------
+/ \
+--------------------------------
+| | / \ | |
+| | / \ | |
+\ \ / /
+\ \ / /
+\ \ / /
+\ \ / /
+\ \ / /
+\ \ / /
+\ \ / /
+/ \ / \
+| \/ |
+| | |
+\ | /
+\ | /
+\ | /
+\ | /
+\ |/
+\/
 The legend tells of a relic of ancient magic, One that if touched by a person whose heart is pure, will grant that person limitless wealth and power. Held on an island that has never been found, it awaits the day that the chosen one will come and free it from its prison. If one not worthy should try to free it, they will die, caught forever in the moment of despair, produced by the fact that the relic will never be theirs.
 Inhabited be relatives on the Inca tribe, the island of Sythia has been shrouded in mist for centurys, keeping it caught in eternal darkness. It will never be day on the island, until the curse is broken and the relic is freed.
 **The Island of Sythia**

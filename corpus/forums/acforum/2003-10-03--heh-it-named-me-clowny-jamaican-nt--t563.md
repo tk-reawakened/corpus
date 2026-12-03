@@ -20,8 +20,8 @@ pages_present: []
 pages_total: null
 posts_per_page: null
 complete: false
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps:
   - {page: null, start: null, end: null, url: "http://rpgtoolkit.com/cgi-bin/acforum.cgi?forum=1000&mode=1&msg=562", reason: "never-captured", note: "earlier post in this thread (msg 562)"}
 source_captures:
@@ -47,7 +47,7 @@ links:
 
 DwD: devil dancing on the ceiling, kissing the flame for Judas is like us and never unable to love or hate.....
 DwD: He stretches his arm towards her and she looks in his eyes, they are somehow dark you can not really see them......
-DwD: When she awakes she finds herself in a room she doesnt know. What now? she hears herself say in astonishment; Where am I? The door goes open and a beautifull woman enters the room. She looks at her and says; ah you are finaly awake. welcome to reality.
+DwD: When she awakes she finds herself in a room she doesn’t know. “What now?” she hears herself say in astonishment; “Where am I?” The door goes open and a beautifull woman enters the room. She looks at her and says; “ah you are finaly awake. welcome to reality.”
 DwD: love is the key to happiness let al hate behind and start to love................
 
 ![](http://www3.baylor.edu/~Tracy_Nguyen/quizzes/archer1.jpg)

@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.com/Contact.html", captured: "20010303002251", sha256: "7582ab4ad10412e4e33795a12ca1fb8da9545a6cab7b2c608cd1e08cefd883de", wayback_url: "https://web.archive.org/web/20010303002251/http://www.mysticsoftware.com/Contact.html"}
 ---
@@ -27,7 +27,8 @@ source_captures:
 ![](images/BttnCoLocation.gif)
 **8:00 a.m. - 6:00 p.m. PST**
 ** Monday through Friday
-Appointments are available prior to and after regular business hours. Call for your appointment today.
+Appointments are availableprior to and after regular business hours.
+Call for your appointment today.
 **Telephone: 1-949-595-7980**
 **Fax: 1-949-595-7982**
 ![](images/BttnWebDevelopment.gif)
@@ -44,7 +45,8 @@ Appointments are available prior to and after regular business hours. Call for y
 **![](images/DiamondSm.gif) [Fill-Out Contact Form](mailform.html)**
 *Appointments may be made for prior to and after regular business hours. Please Phone to Schedule an Appointment.*
 >
-> ***Mystic Software*** 22471 Aspan, (redacted: address) Lake Forest, CA. 92630
+> ***Mystic Software***22471 Aspan, (redacted: address)
+> Lake Forest, CA. 92630
 >
 > ![](images/Map.gif)
 >
@@ -52,3 +54,4 @@ Appointments are available prior to and after regular business hours. Call for y
 >
 >
 > (redacted: email)
+> (redacted: phone number)

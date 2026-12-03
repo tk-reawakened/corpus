@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/zeok.mysticsoftware.net/progress.htm", captured: "20021012184016", sha256: "7ab1f9743fc4e7c0ed873c49daf4d5e8b61c732316a34d84aa2cb8e6c0d74932", wayback_url: "https://web.archive.org/web/20021012184016/http://zeok.mysticsoftware.net/progress.htm"}
 ---

@@ -14,11 +14,9 @@ authors: ["catwhowalksbyhimself"]
 comments_present: 0
 f_description: "A superhero rpg in which a group of teenagers are kidnapped and supjected to experiments which give them various superpowers. Escaping, they join a secret government strike force to stop their former captors."
 f_led_by: "catwhowalksbyhimself"
-f_other_members: ", , , Mikeman RPGLand2000 mad_matty VIperX21"
 f_rating: "2 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_1531", captured: "20060306211629", sha256: "9dbd4c68e3ef496df4d47735beebb96819a14c7f9f4f0e3f0359c73fe3c57d97", wayback_url: "https://web.archive.org/web/20060306211629/http://www.toolkitzone.com/games.php?image=1531"}
 ---

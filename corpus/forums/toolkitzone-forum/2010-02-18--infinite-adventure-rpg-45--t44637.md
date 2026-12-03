@@ -20,8 +20,8 @@ pages_present: []
 pages_total: null
 posts_per_page: null
 complete: null
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forum/viewtopic.php__p_491800", captured: "20100313191509", sha256: "5aff300f484060ec6fcad82b0a2cded24c4d0b9abbbecec16545edd93e0d9c7b", wayback_url: "https://web.archive.org/web/20100313191509/http://www.toolkitzone.com/forum/viewtopic.php?p=491800"}
@@ -66,7 +66,7 @@ Vague story. Just fight slimes until you level up enough to kill "Death."
 **Fun**
 Decent
 ![TBD](http://www.toolkitzone.com/templates/default/images/icons/games/rating_purple_small.gif) ![TBD](http://www.toolkitzone.com/templates/default/images/icons/games/rating_purple_small.gif) ![TBD](http://www.toolkitzone.com/templates/default/images/icons/games/rating_purple_small.gif) ![TBD](http://www.toolkitzone.com/templates/default/images/icons/games/rating_purple_small.gif) ![TBD](http://www.toolkitzone.com/templates/default/images/icons/games/rating_purple_small.gif) ![TBD](http://www.toolkitzone.com/templates/default/images/icons/games/rating_purple_small.gif)
-Entertaining. But I kept running out of mana. And didn't have enough coins or gems to buy more. TBD
+Entertaining. But I kept running out of mana. And didn't have enough coins or gems to buy more. :|
 
 **Stability**
 Excellent
@@ -157,6 +157,7 @@ Here is an example code. The statements and the class here is not exactly what I
 **Code:**
 
 ```
+
 myArray [0] = myExampleClass ("ItemFile.itm");
 
 myArray [1] = myExampleClass ("ItemFile2.itm");

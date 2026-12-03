@@ -16,8 +16,7 @@ f_description: "Eternal Sphere project."
 f_led_by: "EB"
 f_rating: "35 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_2676_bm_true", captured: "20060307004741", sha256: "85f37a14e8dd7b055a536a77f317f22b3bb116b819fa3395f23ca038c7bf7b88", wayback_url: "https://web.archive.org/web/20060307004741/http://www.toolkitzone.com/games.php?image=2676&bm=true"}
 ---
@@ -34,7 +33,8 @@ Name entry screnshot.
 April 24 2005, 4:15 pm
 how did you do that
 April 25 2005, 7:50 am
-How did you do that? Seriously tell us the code
+How did you do that?
+Seriously tell us the code
 May 2 2005, 6:45 am
 Very cool, but what kind of name is Baron von Wilson? ;P
 May 12 2005, 1:57 pm
@@ -46,7 +46,8 @@ yea do u mind postin da code. i was tryin to do da same thing but i suck nd i ca
 July 26 2005, 5:42 am
 that name system made my jaws drop. how did u do it! Its great
 August 7 2005, 11:55 am
-No cursor maps for EB I guess, he's still stuck in awesomely advanced TK2 RPGCode (Good Thing) It really isn't that hard to do like he said. Just have to use alot of If statements. Well the way I coded a beta once was like that.. Still awesomely nice job!
+No cursor maps for EB I guess, he's still stuck in awesomely advanced TK2 RPGCode (Good Thing) It really isn't that hard to do like he said. Just have to use alot of If statements. Well the way I coded a beta once was like that..
+Still awesomely nice job!
 September 11 2005, 4:53 pm
 Jeez. It's not that complicated. You're all acting like this is the coolest thing since sliced bread.
 November 13 2005, 9:15 pm

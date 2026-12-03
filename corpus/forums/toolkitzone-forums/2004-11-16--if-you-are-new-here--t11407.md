@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11407"
 written: "2004-11-16T14:00:00"
 last_post: "2004-12-07T13:45:00"
 date_confidence: "exact"
-captured: ["20050116084600"]
+captured: ["20050116084600", "20050122223004"]
 author: "Sevat Syvalluis"
 repliers: ["Ross L.", "khin", "machsprinter", "sephiroth_girl"]
 authors: ["Sevat Syvalluis", "Ross L.", "khin", "machsprinter", "sephiroth_girl"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_136003_amp_", captured: "20050116084600", sha256: "0999bdf8aa88ab87d54bdd67696c2e1e1ee62c0dbfb80db008c54ffc0013f5b7", wayback_url: "https://web.archive.org/web/20050116084600/http://www.toolkitzone.com/forums/viewtopic.php?p=136003&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11407_amp_", captured: "20050122223004", sha256: "0f987848860c1dbd6b3eb8b9e0b9c7b6556959c8c8fde8aac3aa2b535dad1ccf", wayback_url: "https://web.archive.org/web/20050122223004/http://www.toolkitzone.com/forums/viewtopic.php?t=11407&amp="}
 links: []
 ---
 

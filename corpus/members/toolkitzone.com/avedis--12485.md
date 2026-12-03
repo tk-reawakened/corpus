@@ -21,7 +21,7 @@ f_occupation: "Student"
 f_rank: "Member"
 f_rankings: "No rankings."
 f_username: "Avedis"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/community.php__user_12485", captured: "20100102021253", sha256: "8405cfedb4e8343630a97f943011b776cae2e0203287f9b2bda8e980c1c201b9", wayback_url: "https://web.archive.org/web/20100102021253/http://toolkitzone.com/community.php?user=12485"}
 ---
@@ -32,8 +32,8 @@ source_captures:
 Posted on Monday 3.58am, July 10th, 2006
 Posted on Monday 3.57am, July 10th, 2006
 Posted on Saturday 3.18pm, July 8th, 2006
-If you'd like, tell me what style you want and I'll try drawing you a profile pic. [more![More](templates/default/images/icons/more.gif)](games.php?image=5995#c27931)
+If you'd like, tell me what style you want and I'll try drawing you a profile pic. [more ![More](templates/default/images/icons/more.gif)](games.php?image=5995#c27931)
 Posted on Saturday 4.27am, July 8th, 2006
-You're absolutely amazing. I need stuff like that... BTW, he looks like the pope! XD No, for serious, it looks great. I can't wait to play this thing. [more![More](templates/default/images/icons/more.gif)](games.php?image=5000#c27079)
+You're absolutely amazing. I need stuff like that... BTW, he looks like the pope! XD No, for serious, it looks great. I can't wait to play this thing. [more ![More](templates/default/images/icons/more.gif)](games.php?image=5000#c27079)
 Posted on Friday 8.48pm, July 7th, 2006
-I like all of the different stats you've put in. The only suggestion I can make is maybe use a hand drawn (or just non pixelated) profile pic, but that's me, cause I'm really into making it look as cool as it plays. Good work, though, as I said. You seem to always think things through and put in ... [more![More](templates/default/images/icons/more.gif)](games.php?image=5995#c27930)
+I like all of the different stats you've put in. The only suggestion I can make is maybe use a hand drawn (or just non pixelated) profile pic, but that's me, cause I'm really into making it look as cool as it plays. Good work, though, as I said. You seem to always think things through and put in ... [more ![More](templates/default/images/icons/more.gif)](games.php?image=5995#c27930)

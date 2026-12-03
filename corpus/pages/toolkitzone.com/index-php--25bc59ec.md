@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 f_about: "Find out who we are and why we're here, including the history of the software and community, plus those users who have helped make the Toolkit what it is today."
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/index.php__about__mode_zone", captured: "20100101143625", sha256: "11edbb8fd75ac7decba90f432474e67cca163fbe90f5735ef8e24d4d721931b7", wayback_url: "https://web.archive.org/web/20100101143625/http://toolkitzone.com/index.php?about&mode=zone"}
 ---
@@ -31,5 +31,5 @@ In February 2004 the Toolkit Zone was announced as the new official home of the 
 Re-Code
 After nearly two years of constantly tweaking the site, the design and code was messy and brittle so the decision was taken by Xavier to completely re-code the website. The process took 13 months to complete as it was developed as a side project and never made public as to not disappoint should it not come to fruition. On November 30th 2006 the site launched sporting a radical new layout and many new features.
 Find out who we are and why we're here, including the history of the software and community, plus those users who have helped make the Toolkit what it is today.
-Introduction to TKZ. **[Welcome](index.php?about)**
-History of the software. **[RPG Toolkit](index.php?about&mode=toolkit)**
+Introduction to TKZ.
+History of the software.

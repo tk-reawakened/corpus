@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12424"
 written: "2004-12-10T23:33:00"
 last_post: "2004-12-11T13:59:00"
 date_confidence: "exact"
-captured: ["20050117155249"]
+captured: ["20050117155249", "20050125195150"]
 author: "Richard Cypher"
 repliers: ["Mystinar"]
 authors: ["Richard Cypher", "Mystinar"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_137985_amp_", captured: "20050117155249", sha256: "f4c3c1628aea45c76531b0000cb9b859bae2d0e68f158a071db150afd844ebde", wayback_url: "https://web.archive.org/web/20050117155249/http://www.toolkitzone.com/forums/viewtopic.php?p=137985&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12424_amp_", captured: "20050125195150", sha256: "db587a62c287561d040ad3d791796a21bdb0c6f1c5415e4a7faee39a19af7678", wayback_url: "https://web.archive.org/web/20050125195150/http://www.toolkitzone.com/forums/viewtopic.php?t=12424&amp="}
 links: []
 ---
 

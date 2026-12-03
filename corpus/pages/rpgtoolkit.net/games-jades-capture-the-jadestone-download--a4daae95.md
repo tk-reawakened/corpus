@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net-asof2016/games/jades-capture-the-jadestone/download/index", captured: "20140905024647", sha256: "ae0317853aa6b954786db062181362b87dad02405cfeedf2688bfc8d9ff9237c", wayback_url: "https://web.archive.org/web/20140905024647/http://rpgtoolkit.net/games/jades-capture-the-jadestone/download/"}
   - {path: "wayback/rpgtoolkit.net/games/jades-capture-the-jadestone/download/index", captured: "20140905024647", sha256: "ae0317853aa6b954786db062181362b87dad02405cfeedf2688bfc8d9ff9237c", wayback_url: "https://web.archive.org/web/20140905024647/http://rpgtoolkit.net/games/jades-capture-the-jadestone/download/"}
@@ -37,4 +37,4 @@ Recently downloaded by...
 [![William](thumb/40/community/images/avatars/upload/65_1330623596.gif)](member/william/)
 [![ulan14344](thumb/40/community/images/avatars/upload/29437_1303459091.jpg)](member/ulan14344/)
 [![Val](thumb/40/community/images/avatars/upload/30487_1379246373.png)](member/val/)
-Downloaded times **132**
+Downloaded **132** times

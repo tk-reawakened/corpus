@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=10487"
 written: "2004-10-22T02:44:00"
 last_post: "2004-10-24T20:49:00"
 date_confidence: "exact"
-captured: ["20041226085745"]
+captured: ["20041226085745", "20041228174807"]
 author: "Cyrus"
 repliers: []
 authors: ["Cyrus"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_116327_amp_", captured: "20041226085745", sha256: "5f257e4172aa326b0b0d31e9c916645ddedea7db0fc5bd63c2de3301d13825cf", wayback_url: "https://web.archive.org/web/20041226085745/http://www.toolkitzone.com/forums/viewtopic.php?p=116327&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_10487_amp_", captured: "20041228174807", sha256: "978696c00d8e25fb1ce38e8232cd1bb2f3edf86bac8321c517203af5b1858497", wayback_url: "https://web.archive.org/web/20041228174807/http://www.toolkitzone.com/forums/viewtopic.php?t=10487&amp="}
 links:
   - {url: "http://www.tarnishedheart.com", status: "external", local: null}
 ---

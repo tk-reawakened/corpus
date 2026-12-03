@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 f_about: "The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects."
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/library.php__user_412", captured: "20051218094723", sha256: "a2da007e4473abdb939a125563a885ddd5c630e2c1558c75481ba5d45967c47d", wayback_url: "https://web.archive.org/web/20051218094723/http://www.toolkitzone.com/library.php?user=412"}
 ---
@@ -32,8 +32,8 @@ In his first article for the library, oblivious_casualty begins to detail the im
 The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects.
 **Single Keyword**
 **Search In**
-keywords author
+keywordsauthor
 **Results per Page**
-5 10 20 30 40 50
+51020304050
 **Sort By**
-author date added title type
+authordate addedtitletype

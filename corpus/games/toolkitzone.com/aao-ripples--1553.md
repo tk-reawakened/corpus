@@ -16,8 +16,7 @@ f_description: "A newly formed alliance between the Eurasia and East Arctic regi
 f_led_by: "Insanity"
 f_rating: "0 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__game_1553", captured: "20051226155538", sha256: "5cf040dce8ca6bdedf4d6d99ca7d99f82a62dd59f903c08e61d9cdd3e7749368", wayback_url: "https://web.archive.org/web/20051226155538/http://www.toolkitzone.com:80/games.php?game=1553&PHPSESSID=34f8b286f3ca5c5e85e935df23305f80"}
 ---

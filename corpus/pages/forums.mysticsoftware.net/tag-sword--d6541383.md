@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/tag/sword"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Tag: sword"
 original_url: "http://forums.mysticsoftware.net/tag/sword"
 written: null
 date_confidence: "unknown"
@@ -12,15 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/tag/sword", captured: "20211024082505", sha256: "8454387eb2006473afc45de37eef833d9bc9d47b755d8a0211fc66955230b5aa", wayback_url: "https://web.archive.org/web/20211024082505/http://forums.mysticsoftware.net/tag/sword"}
 ---
 
-# - Menu ☰
+# Tag: sword
 
-Tag: sword
-Page: 1 2 3 4 5
 [![](/i/thumb/super_pretty_magical_recruitment.png)](/art/super_pretty_magical_recruitment)
 [![](/i/thumb/nopon_curse_or_something.png)](/art/nopon_curse_or_something)
 [![](/i/thumb/cant_eat_just_one.png)](/art/cant_eat_just_one)
@@ -48,4 +46,3 @@ Page: 1 2 3 4 5
 [![](/i/thumb/having_the_power.png)](/art/having_the_power)
 [![](/i/thumb/after_10,000_years,_im_free.png)](/art/after_10%2C000_years%2C_im_free)
 [![](/i/thumb/theoretical_crimson_flag_book_cover.png)](/art/theoretical_crimson_flag_book_cover)
-Page: 1 2 3 4 5

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=23886"
 written: "2005-09-28T13:25:00"
 last_post: "2005-10-04T19:23:00"
 date_confidence: "exact"
-captured: ["20060114221319"]
+captured: ["20051107110019", "20060114221319"]
 author: "Caliber Mengsk"
 repliers: ["Tao-Kun", "Moo Of Doom", "OBCT", "pie man", "TK Game Boy"]
 authors: ["Caliber Mengsk", "Tao-Kun", "Moo Of Doom", "OBCT", "pie man", "TK Game Boy"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_262382_amp_3Bsid_318e5628a327bc98c54adec11a0a9a3e", captured: "20060114221319", sha256: "78f95b72fe7b1b54c73fad0638f337bcc0b73a4e362e64d77ad1f820cfdc564a", wayback_url: "https://web.archive.org/web/20060114221319/http://www.toolkitzone.com/forums/viewtopic.php?p=262382&amp%3Bsid=318e5628a327bc98c54adec11a0a9a3e"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_23886_amp_3Bsid_1c851afe37ccbb9fb1374d4ef5cd908a", captured: "20051107110019", sha256: "a7aeff9aa69306c8c977c05ab657402056c419bac7d3f20b26db8e96e63cd89b", wayback_url: "https://web.archive.org/web/20051107110019/http://www.toolkitzone.com/forums/viewtopic.php?t=23886&amp%3Bsid=1c851afe37ccbb9fb1374d4ef5cd908a"}
 links:
   - {url: "http://www.toolkitzone.com/games.php?image=4597", status: "captured", local: "wayback/toolkitzone.com/games.php__image_4597"}
   - {url: "http://www.toolkitzone.com/games.php?image=4598", status: "captured", local: "wayback/toolkitzone.com/games.php__image_4598"}

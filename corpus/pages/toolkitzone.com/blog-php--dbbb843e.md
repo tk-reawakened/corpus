@@ -2,7 +2,7 @@
 kind: page
 id: "toolkitzone.com/toolkitzone.com/blog.php?mode=view&user=29&view=user"
 site: "toolkitzone.com"
-title: "User Entries (3)"
+title: "09 May, 2004"
 original_url: "http://toolkitzone.com/blog.php?mode=view&view=user&user=29"
 written: "2004-01-28"
 date_confidence: "day"
@@ -16,15 +16,15 @@ f_interests: "Many"
 f_joined: "January 28, 2004"
 f_location: "(redacted: location)"
 f_username: "Alex0Xander"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/blog.php__mode_view_view_user_user_29", captured: "20051031041229", sha256: "2d1b8959bf4053fda9fd8b5df61bfddca30a36d5688f52d965343e8f51754b2c", wayback_url: "https://web.archive.org/web/20051031041229/http://toolkitzone.com/blog.php?mode=view&view=user&user=29"}
 ---
 
-# User Entries (3)
+# 09 May, 2004
 
-09 May, 2004
-Went to saturday academy today. 4 hours in the same math class every saturday can start to take an affect on you. afterwards got a haircut, and suddenly realized, i have to go to another barbershop. I always thought my barbershop was like the movie "barbershop", but now i realize its fool of annoying elderly men with nothing interesting to talk about. 2 guys were arguing about wether the fact under the caps of snapple bottles are trivia questions or not...sad. Went to church tonight, service was great. saw mercedes again, im beginning to think she likes me. well see what develops. laterz guys.
+Went to saturday academy today. 4 hours in the same math class every saturday can start to take an affect on you. afterwards got a haircut, and suddenly realized, i have to go to another barbershop. I always thought my barbershop was like the movie "barbershop", but now i realize its fool of annoying elderly men with nothing interesting to talk about. 2 guys were arguing about wether the fact under the caps of snapple bottles are trivia questions or not...sad.
+Went to church tonight, service was great. saw mercedes again, im beginning to think she likes me. well see what develops. laterz guys.
 07 May, 2004
 Im in statistics class =P. Checking my mail, doing a test, cheati- err being a good boy. Is'nt it cool when you can play yahoo pool in class? Gob Bless America. All I do in school is work on characters for my game, and im still graduating this June! God Bless Amercia. 12 yrs of doing nothing, and me no me aint noone dummy. Gawd Blees Amereeka!
 06 May, 2004

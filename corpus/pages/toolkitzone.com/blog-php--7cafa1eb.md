@@ -2,7 +2,7 @@
 kind: page
 id: "toolkitzone.com/toolkitzone.com/blog.php?mode=view&user=297&view=user"
 site: "toolkitzone.com"
-title: "User Entries (6)"
+title: "14 September, 2005"
 original_url: "http://www.toolkitzone.com/blog.php?mode=view&view=user&user=297"
 written: "2004-02-08"
 date_confidence: "day"
@@ -16,14 +16,13 @@ f_interests: "Mating with lady panthers, skateboarding, basketball, programming,
 f_joined: "February 8, 2004"
 f_location: "(redacted: location)"
 f_username: "BlackPanther"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/blog.php__mode_view_view_user_user_297", captured: "20051113062753", sha256: "92d97fccffea2ea6e3063280339c11167c2540fdd73f7316461a4b7086e3b7d3", wayback_url: "https://web.archive.org/web/20051113062753/http://www.toolkitzone.com/blog.php?mode=view&view=user&user=297"}
 ---
 
-# User Entries (6)
+# 14 September, 2005
 
-14 September, 2005
 What does it take for people to check out my music lol? I do like to hear peoples opinions on what I do. I mean really, it's not that hard to click on a link and listen, if you're into music, but I also forgot a lot of people here are closed minded about things and won't even take the time to listen or comment. The music forums should've been left alone, it's even worse now. Well enough of my bitching lol.
 12 August, 2005
 People would reply to my posts or somethin lol not the ones in the community discussion, but the ones in the media thread regarding my music. I need comments and opinions about my music, and if a lot of you think it's rap stuff it's not, it's all genres of music and anyways whats wrong with it especially if there are no vocals to listen to. Anyways please post, I wonder why people don't reply, it's there for you to reply so why not? Anyways whatever lol.
@@ -34,7 +33,8 @@ I keep forgetting how fucked up and cruel this world is. I was swimming with the
 10 June, 2005
 Second blog, cant really get into them. But anyways I just wanna really thank CBM for creating TK and the Devs for keepin TK goin and TK for keepin me from being a lazy bastard, and TKZ for the extra help with the game profiles and the community and what not. Just got done talkin to Devastation about this lol, I think he's gonna do one too. But yeah thanks a whole lot. If it wasnt for TK and TKZ, I would never have got into music like I do now but my friends help out too, and art because of people like Indy and Khin even though, It'll be a while before I get on their level and TK's RPG code which got me more into programming because it's soo fun lol. Ugh, I'm done lol and done with the laughing out loud.
 06 May, 2005
-My first blog ever. And Im gonna talk about how shiity my computer got in like 3 seconds. I dont know what happened. I was on chat with my friends and then all of a sudden, all of these fuckin pop ups show up. And so I knew it was time to wipe out everything on my computer, so that meant burning all of my data to a cd. I did that like so then I restarted my computer and started the installation of Windows XP onto my hard drive. But before installation, I was talkin to Devastation for a while, we had a nice little chat, then he sent me the crack for FL5, bless his soul. And so he left for school, and I started the installation, it was about 12:05 a.m., sleepy as hell, watchin The Late Show with Conan O'Brien, then I feel asleep finally. I wake up, get ready for school and I finish the installation from where it was this morning, then all of a sudden, I realize one thing I didnt burn to a cd. All of my latest stuff I did with RPG Toolkit Maker. I was screaming at the top of my lungs. I was so pissed, and Im still pissed because this happened today. All of my beloved work, gone, except I still have my custom mwin because I posted it on the rpg code thread. But still, so much more was lost in the process of cleanin out my computer. I've never felt so bad, except when I have a bad day of skateboarding. Well this is my first blog and last for a while, I had to let that out, besides punchin my brothe to let off some steam. This is a blog by yours truly BlackPanther.
+My first blog ever. And Im gonna talk about how shiity my computer got in like 3 seconds. I dont know what happened. I was on chat with my friends and then all of a sudden, all of these fuckin pop ups show up. And so I knew it was time to wipe out everything on my computer, so that meant burning all of my data to a cd. I did that like so then I restarted my computer and started the installation of Windows XP onto my hard drive. But before installation, I was talkin to Devastation for a while, we had a nice little chat, then he sent me the crack for FL5, bless his soul. And so he left for school, and I started the installation, it was about 12:05 a.m., sleepy as hell, watchin The Late Show with Conan O'Brien, then I feel asleep finally. I wake up, get ready for school and I finish the installation from where it was this morning, then all of a sudden, I realize one thing I didnt burn to a cd. All of my latest stuff I did with RPG Toolkit Maker. I was screaming at the top of my lungs. I was so pissed, and Im still pissed because this happened today. All of my beloved work, gone, except I still have my custom mwin because I posted it on the rpg code thread. But still, so much more was lost in the process of cleanin out my computer. I've never felt so bad, except when I have a bad day of skateboarding. Well this is my first blog and last for a while, I had to let that out, besides punchin my brothe to let off some steam.
+This is a blog by yours truly BlackPanther.
 ![](forums/images/avatars/158257115943225eb57d609.jpg)
 BlackPanther
 February 8, 2004
@@ -44,3 +44,4 @@ Sep 14, 2005
 Aug 12, 2005
 Jul 16, 2005
 Jul 1, 2005
+Jun 10, 2005

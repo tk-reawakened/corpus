@@ -16,9 +16,8 @@ f_description: "The red prof.blob has gone slightly insane and has made plans to
 f_led_by: "Blob Dude"
 f_rating: "18 votes cast"
 f_status: "Full Game"
-f_toolkit_version: "2.x"
 f_website: "Impossible Productions"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__news_1834_bm_true", captured: "20060312100311", sha256: "756bf1e35905a985b0954e7e476a9491726c44779bcc4179c62b9748854bab00", wayback_url: "https://web.archive.org/web/20060312100311/http://www.toolkitzone.com:80/games.php?news=1834&PHPSESSID=9c75f4bd4c173937e11c3657eb4d3a44&bm=true"}
 ---
@@ -29,8 +28,9 @@ February 2, 2006, 5:14 am
 Full Game
 The red prof.blob has gone slightly insane and has made plans to create a super blob. The orange prof. blob finds out about this and, as you are the closest person to him at the time, asks you to go and destroy the plans before they are put to use!
 **The Blobs: Annihilation**
-by Blob Dude **ANNIHILATIO HAS BEEN RELEASED!**
+**ANNIHILATIO HAS BEEN RELEASED!** by Blob Dude
 May 21 2005, 5:33 pm
-Go and download it now! :D
+Go and download it now!
+:D
 No comments.
 [![A Town in F\'Narg](games/phpThumb.php?src=../mygames/images/84/3030.jpg&w=175)](games.php?image=3030)

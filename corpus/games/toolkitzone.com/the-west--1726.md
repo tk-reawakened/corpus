@@ -16,8 +16,7 @@ f_description: "A American Old West based game. You can mine, drink in a saloon,
 f_led_by: "DrJ"
 f_rating: "1 vote cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__game_1726", captured: "20060302064842", sha256: "1cbbb80da61b490e115c24e93fe3d12a767650401b8ed6f72e44d54dba9445fa", wayback_url: "https://web.archive.org/web/20060302064842/http://www.toolkitzone.com:80/games.php?game=1726&PHPSESSID=34d9506eec020b99f6326bd2c7822fcb"}
 ---
@@ -27,7 +26,9 @@ source_captures:
 A American Old West based game. You can mine, drink in a saloon, become sheriff, or an outlaw, get in gun fights, and more! Everything will be custom. *insert name here* is doing graphics, Reck is doing graphics for items, and Toplizards is doing programming.
 **The West**
 January 12 2006, 3:30 pm
-inh, has made a nice new mock up. You can view it here: http://toolkitzone.com/stuff/files/8328/Town_1.PNG Also, I am thinking of using 2 different shop ideas. I would like someones opinion. Whcih shop would you like bet...
+inh, has made a nice new mock up. You can view it here:
+http://toolkitzone.com/stuff/files/8328/Town_1.PNG
+Also, I am thinking of using 2 different shop ideas. I would like someones opinion. Whcih shop would you like bet... **[ [more](games.php?news=2876)]**
 [![second sprite layout :D](games/phpThumb.php?src=../mygames/images/1726/5430.PNG&w=110)](games.php?image=5430)
 [![Sprite style](games/phpThumb.php?src=../mygames/images/1726/5385.PNG&w=110)](games.php?image=5385)
 [![Code test/opinion picture not](games/phpThumb.php?src=../mygames/images/1726/5384.PNG&w=110)](games.php?image=5384)

@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/river_ride"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "River Ride"
 original_url: "http://forums.mysticsoftware.net/art/river_ride"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/river_ride", captured: "20211205175652", sha256: "fa0d97b0e2f899de01f8addd381367f96cffb2285270e0d409b853ab758b1928", wayback_url: "https://web.archive.org/web/20211205175652/http://forums.mysticsoftware.net/art/river_ride"}
 ---
 
-# - Menu ☰
+# River Ride
 
-River Ride
 [![](/i/standard/river_ride.png)](/art/river_ride?size=big)
-| [Big Version](/art/river_ride?size=big) [Download Hi-Res](/i/full/river_ride.png)
-River Ride
+[Big Version](/art/river_ride?size=big) | [Download Hi-Res](/i/full/river_ride.png)
 Drawn **January 14th, 2013**
 Doodle for James and Selden!
 [url=https://art.by.virmir.com/art/river_ride][img]https://art.by.virmir.com/i/thumb/river_ride.png[/img][/url]

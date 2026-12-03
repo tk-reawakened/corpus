@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 duplicate_of: "gamer.mysticsoftware.net/gamer.mysticsoftware.net/ROWbeginning.shtml"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/gamer.mysticsoftware.net/ROWmembersinfo.html", captured: "20040613032415", sha256: "3926bb3e2a9005afd63aca006bd741ca2d8c7a80652e9cfef51bf5a2f4227424", wayback_url: "https://web.archive.org/web/20040613032415/http://www.gamer.mysticsoftware.net/ROWmembersinfo.html"}
   - {path: "wayback/mysticsoftware.net/www.gamer.mysticsoftware.net/ROWmembersinfo.html", captured: "20040613032415", sha256: "3926bb3e2a9005afd63aca006bd741ca2d8c7a80652e9cfef51bf5a2f4227424", wayback_url: "https://web.archive.org/web/20040613032415/http://www.gamer.mysticsoftware.net/ROWmembersinfo.html"}

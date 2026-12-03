@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=23785"
 written: "2005-09-24T19:18:00"
 last_post: "2005-09-27T17:00:00"
 date_confidence: "exact"
-captured: ["20060114220732"]
+captured: ["20051107040955", "20060114220732"]
 author: "Tao-Kun"
 repliers: ["dark", "Mr.Troublesome", "OBCT", "Hamster", "Ross L.", "Khin", "TK Game Boy"]
 authors: ["Tao-Kun", "dark", "Mr.Troublesome", "OBCT", "Hamster", "Ross L.", "Khin", "TK Game Boy"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "utf-8"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_260587_amp_3Bsid_318e5628a327bc98c54adec11a0a9a3e", captured: "20060114220732", sha256: "1de7bc90a575c94bb8c79ede7dd5ef42ff735657c372c905001e1e1bad2fca88", wayback_url: "https://web.archive.org/web/20060114220732/http://www.toolkitzone.com/forums/viewtopic.php?p=260587&amp%3Bsid=318e5628a327bc98c54adec11a0a9a3e"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_23785_amp_3Bsid_1c851afe37ccbb9fb1374d4ef5cd908a", captured: "20051107040955", sha256: "563ee50091462619e4716b30bd5470a5f3edc437e824f1b92fba01ad57ca5f93", wayback_url: "https://web.archive.org/web/20051107040955/http://www.toolkitzone.com/forums/viewtopic.php?t=23785&amp%3Bsid=1c851afe37ccbb9fb1374d4ef5cd908a"}
 links:
   - {url: "http://www.toolkitzone.com/games.php?image=4534", status: "captured", local: "wayback/toolkitzone.com/games.php__image_4534"}
   - {url: "http://www.toolkitzone.com/games.php?image=4539", status: "captured", local: "wayback/toolkitzone.com/games.php__image_4539"}

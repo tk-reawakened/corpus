@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 f_rating: "18%"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/reviews/cars_ssj.htm", captured: "20020512213502", sha256: "8606787c4f259c1c13621916f5017520d3161a68255620a9efcba201b9f8af77", wayback_url: "https://web.archive.org/web/20020512213502/http://www.mysticsoftware.net/reviews/cars_ssj.htm"}
 ---
@@ -33,6 +33,7 @@ source_captures:
 ![](../images/top-ne.gif)
 ![](../images/top-w.gif)
 Plug-ins
+- Savage
 ![](../images/top-e.gif)
 ![](../images/top-sw.gif)
 ![](../images/top-s.gif)
@@ -42,7 +43,8 @@ Plug-ins
 ![](../images/top-ne.gif)
 ![](../images/top-w.gif)
 **Mini Cars**
-Reviewer: Zepher (SSJGohan) Game Author: Dean
+Reviewer: Zepher (SSJGohan)
+Game Author: Dean
 Hmmn, I downloaded this game expecting some gameplay. Sadly enough, I didn't get any of it. Heres why:
 Graphics 1/10: Uses the default graphics with a few exceptions such as the cars and stands.
 Music 5/10: I must say, this area of the game was reasonably good. It seemed to fit well with the track.

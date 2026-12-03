@@ -2,7 +2,7 @@
 kind: page
 id: "crystalproductions.mysticsoftware.net/crystalproductions.mysticsoftware.net/games_html/d_1_games.htm"
 site: "crystalproductions.mysticsoftware.net"
-title: "Games"
+title: "Moonews"
 original_url: "http://crystalproductions.mysticsoftware.net/games_html/d_1_games.htm"
 written: null
 date_confidence: "unknown"
@@ -13,15 +13,15 @@ repliers: []
 authors: ["Moonews"]
 comments_present: 0
 f_author: "Moonews"
-f_rating: "N/A"
+f_rating: "87/100 (3 Reviews)"
 f_title: "Danger the Dingo"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/crystalproductions.mysticsoftware.net/games_html/d_1_games.htm", captured: "20040103172242", sha256: "0557c94b82f9acef659851e57041d12c87622a670d69e780bdcff163d7e81bd2", wayback_url: "https://web.archive.org/web/20040103172242/http://crystalproductions.mysticsoftware.net/games_html/d_1_games.htm"}
   - {path: "wayback/mysticsoftware.net/crystalproductions.mysticsoftware.net/games_html/d_1_games.htm-4c8a3f", captured: "20040103172242", sha256: "0557c94b82f9acef659851e57041d12c87622a670d69e780bdcff163d7e81bd2", wayback_url: "https://web.archive.org/web/20040103172242/http://crystalproductions.mysticsoftware.net/games_html/d_1_games.htm"}
 ---
 
-# Games
+# Moonews
 
 [Danger the Dingo](http://msgames.rackhost.net/games/dangerthedingo.zip)
 Moonews

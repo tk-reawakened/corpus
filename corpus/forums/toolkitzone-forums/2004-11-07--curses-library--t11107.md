@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11107"
 written: "2004-11-07T21:09:00"
 last_post: "2004-11-09T09:52:00"
 date_confidence: "exact"
-captured: ["20041226222553"]
+captured: ["20041226222553", "20041228174827"]
 author: "Ersuis"
 repliers: ["khin"]
 authors: ["Ersuis", "khin"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_123065_amp_", captured: "20041226222553", sha256: "a679486d5ce6169c026984628ec160cf25b7e37b40d97642796e8c5a5dc24ed8", wayback_url: "https://web.archive.org/web/20041226222553/http://www.toolkitzone.com/forums/viewtopic.php?p=123065&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11107_amp_", captured: "20041228174827", sha256: "b67d358a345a1d5c1fb60c52e59fbb503176635b504e74daa2c488b5997368d0", wayback_url: "https://web.archive.org/web/20041228174827/http://www.toolkitzone.com/forums/viewtopic.php?t=11107&amp="}
 links:
   - {url: "http://users.bignet.net/~snoopy37/files/CursesLib.tar.gz", status: "external", local: null}
 ---

@@ -16,9 +16,8 @@ f_description: "Jellyphant's first proper game. Based in a medieval period. A sa
 f_led_by: "Night_Elf"
 f_rating: "2 votes cast"
 f_status: "Development"
-f_toolkit_version: "2.x"
 f_website: "Jellyphant"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_2887", captured: "20051030004039", sha256: "669256009240be3a6063db570f99155727cb8e36e0037436a0e983b5088a2f68", wayback_url: "https://web.archive.org/web/20051030004039/http://www.toolkitzone.com/games.php?image=2887"}
 ---
@@ -38,5 +37,8 @@ if you ask me it looks pretty tiled, especially the table and shelves...i like t
 May 9 2005, 5:20 pm
 Still needs quite a bit of work. I would recommend using pre-rendered PhotoShop graphics for more than plain results.
 August 10 2005, 12:39 am
-That is completely... NASTY!!!! GUH!!! x(
+That is completely...
+NASTY!!!!
+GUH!!!
+x(
 [![Dead guy](games/phpThumb.php?src=../mygames/images/211/1456.jpg&w=175)](games.php?image=1456)

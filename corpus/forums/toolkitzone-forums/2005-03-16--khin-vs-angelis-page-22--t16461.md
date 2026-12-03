@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=16461"
 written: "2005-03-16T17:42:00"
 last_post: "2005-03-17T11:07:00"
 date_confidence: "exact"
-captured: ["20060112130953", "20060112131017", "20060112131044", "20060112131105", "20060112131129", "20060112131154", "20060112131219", "20060112131244", "20060112131313"]
+captured: ["20051018035824", "20060112130953", "20060112131017", "20060112131044", "20060112131105", "20060112131129", "20060112131154", "20060112131219", "20060112131244", "20060112131313", "20060112192811", "20060112192837", "20060112193318"]
 author: "Khin"
 repliers: ["Pearljammin", "Penguin", "angelis", "Ross L.", "Gurgan Dellik", "BlackPanther", "Alex0Xander", "reignofmagic", "Montai", "nico"]
 authors: ["Khin", "Pearljammin", "Penguin", "angelis", "Ross L.", "Gurgan Dellik", "BlackPanther", "Alex0Xander", "reignofmagic", "Montai", "nico"]
@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 24
 posts_per_page: 15
 complete: false
-encoding: latin-1
-converter_version: "1"
+encoding: "utf-8"
+converter_version: "2"
 gaps:
   - {page: 2, start: 16, end: 30, url: "http://toolkitzone.com/forums/viewtopic.php?t=16461&start=15", reason: "never-captured"}
   - {page: 3, start: 31, end: 45, url: "http://toolkitzone.com/forums/viewtopic.php?t=16461&start=30", reason: "never-captured"}
@@ -56,6 +56,10 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_181700_amp_3Bsid_9bd3eef2cfad776a507f57c56bccc691", captured: "20060112131219", sha256: "2e10f767771b36de7ea383b44bfd9e410a00f859425ed48835559cbd855895ad", wayback_url: "https://web.archive.org/web/20060112131219/http://www.toolkitzone.com/forums/viewtopic.php?p=181700&amp%3Bsid=9bd3eef2cfad776a507f57c56bccc691"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_181706_amp_3Bsid_9bd3eef2cfad776a507f57c56bccc691", captured: "20060112131244", sha256: "9564a1495d4bec65da8d33197315bfffe92d25d4a1fbaab4bf57dae662dfca4f", wayback_url: "https://web.archive.org/web/20060112131244/http://www.toolkitzone.com/forums/viewtopic.php?p=181706&amp%3Bsid=9bd3eef2cfad776a507f57c56bccc691"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_181710_amp_3Bsid_9bd3eef2cfad776a507f57c56bccc691", captured: "20060112131313", sha256: "5c45350631c25e6ed2877b3dc5a54c3cb4699a97c0a4a33e6b79aabac0de01b2", wayback_url: "https://web.archive.org/web/20060112131313/http://www.toolkitzone.com/forums/viewtopic.php?p=181710&amp%3Bsid=9bd3eef2cfad776a507f57c56bccc691"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_16461", captured: "20051018035824", sha256: "065ca8cd5be12653de196440792c5c6560ca760a4d8ca1c11f73d93d39069c7c", wayback_url: "https://web.archive.org/web/20051018035824/http://www.toolkitzone.com/forums/viewtopic.php?t=16461"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_16461_amp_3Bpostdays_0_amp_3Bpostorder_asc_amp_3Bstart_15_amp_3Bsid_9bd3eef2cfad776a507f57c56bccc691", captured: "20060112192811", sha256: "88e35161011329384d5ea224805d14c4baea9a8944e53f004d1734efe06842aa", wayback_url: "https://web.archive.org/web/20060112192811/http://www.toolkitzone.com/forums/viewtopic.php?t=16461&amp%3Bpostdays=0&amp%3Bpostorder=asc&amp%3Bstart=15&amp%3Bsid=9bd3eef2cfad776a507f57c56bccc691"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_16461_amp_3Bpostdays_0_amp_3Bpostorder_asc_amp_3Bstart_30_amp_3Bsid_9bd3eef2cfad776a507f57c56bccc691", captured: "20060112192837", sha256: "9ab0ca87475faa0dc7647ae2e76ef0b99e50606c98cad842d4ff7a8cfb38f0b6", wayback_url: "https://web.archive.org/web/20060112192837/http://www.toolkitzone.com/forums/viewtopic.php?t=16461&amp%3Bpostdays=0&amp%3Bpostorder=asc&amp%3Bstart=30&amp%3Bsid=9bd3eef2cfad776a507f57c56bccc691"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_16461_amp_3Bpostdays_0_amp_3Bpostorder_asc_amp_3Bstart_345_amp_3Bsid_9bd3eef2cfad776a507f57c56bccc691", captured: "20060112193318", sha256: "3e083f453677ad5830a0a54443126336783151a38172288c893cbeabdc0bf1c4", wayback_url: "https://web.archive.org/web/20060112193318/http://www.toolkitzone.com/forums/viewtopic.php?t=16461&amp%3Bpostdays=0&amp%3Bpostorder=asc&amp%3Bstart=345&amp%3Bsid=9bd3eef2cfad776a507f57c56bccc691"}
 links:
   - {url: "http://www.geocities.com/jon72126/nicovs.jpg", status: "external", local: null}
   - {url: "http://www.geocities.com/piartsco/kva_intro.jpg", status: "external", local: null}

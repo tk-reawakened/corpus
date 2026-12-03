@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=24265"
 written: "2005-10-12T15:05:00"
 last_post: "2005-10-23T17:26:00"
 date_confidence: "exact"
-captured: ["20060112040252"]
+captured: ["20060112020757", "20060112040252"]
 author: "Painocus"
 repliers: ["Xantan", "Tao-Kun", "Z", "hunterish", "Colin"]
 authors: ["Painocus", "Xantan", "Tao-Kun", "Z", "hunterish", "Colin"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "utf-8"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_265235_amp_3Bsid_676513d1a6980aeb9bf37b2b4364333e", captured: "20060112040252", sha256: "723476760bf58f027bcc81bff7fad6d121f96fedc415b02d6f8e1f18e84a6c94", wayback_url: "https://web.archive.org/web/20060112040252/http://www.toolkitzone.com/forums/viewtopic.php?p=265235&amp%3Bsid=676513d1a6980aeb9bf37b2b4364333e"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_24265_amp_3Bsid_676513d1a6980aeb9bf37b2b4364333e", captured: "20060112020757", sha256: "ac8a1338d1ed5f2e8e59aa80c33e1ee63f60c9b564a46098ed1af09a8349434a", wayback_url: "https://web.archive.org/web/20060112020757/http://www.toolkitzone.com/forums/viewtopic.php?t=24265&amp%3Bsid=676513d1a6980aeb9bf37b2b4364333e"}
 links:
   - {url: "http://tk3.toolkitzone.com/help/?page=16", status: "captured", local: "wayback/toolkitzone.com/tk3.toolkitzone.com/help__page_16"}
 ---

@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/piarts.mysticsoftware.net/HGD/GDStatus.htm", captured: "20050318000916", sha256: "e44624dda6ac271c7b1049c1f95348d6bbbfa9430584c5789bfe7be8a97740c2", wayback_url: "https://web.archive.org/web/20050318000916/http://piarts.mysticsoftware.net/HGD/GDStatus.htm"}
 ---
@@ -20,7 +20,7 @@ source_captures:
 # Game statistics
 
 Heraldry:Great Divide
-Race Clans Map
+Race Clans
 Human
 Sector
 ![](http://www.icestormcity.com/piarts/heraldry/GD/flag_sector9.gif)

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=23782"
 written: "2005-09-24T15:57:00"
 last_post: "2005-09-26T20:12:00"
 date_confidence: "exact"
-captured: ["20051112100644"]
+captured: ["20051107032551", "20051112100644"]
 author: "I_Cant_Believe_Its_Me"
 repliers: ["kcscloud", "MrB"]
 authors: ["I_Cant_Believe_Its_Me", "kcscloud", "MrB"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_260385_amp_3Bsid_1c851afe37ccbb9fb1374d4ef5cd908a", captured: "20051112100644", sha256: "a2d0f4675a492ff41547f48777a1b41c6afb6da4c69e2b0d426b629e2ff79db0", wayback_url: "https://web.archive.org/web/20051112100644/http://www.toolkitzone.com/forums/viewtopic.php?p=260385&amp%3Bsid=1c851afe37ccbb9fb1374d4ef5cd908a"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_23782_amp_3Bsid_1c851afe37ccbb9fb1374d4ef5cd908a", captured: "20051107032551", sha256: "0b1137802a65234211667b9072e3c5dc8c5a0365b9c9e1e748cbd8baecf9ba34", wayback_url: "https://web.archive.org/web/20051107032551/http://www.toolkitzone.com/forums/viewtopic.php?t=23782&amp%3Bsid=1c851afe37ccbb9fb1374d4ef5cd908a"}
 links: []
 ---
 

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=22644"
 written: "2005-08-19T00:01:00"
 last_post: "2005-08-19T22:55:00"
 date_confidence: "exact"
-captured: ["20051105132820"]
+captured: ["20051031065804", "20051105132820"]
 author: "zzz"
 repliers: ["TK Game Boy", "Z", "Wonder", "DarkClownNizzo"]
 authors: ["zzz", "TK Game Boy", "Z", "Wonder", "DarkClownNizzo"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "utf-8"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_248105_amp_3Bsid_0303a14d5c3df7baace12a78a8459c7f", captured: "20051105132820", sha256: "48549e21b225628eb165995a268a25f8999c3801ca7de3fd0dfb33626996c00b", wayback_url: "https://web.archive.org/web/20051105132820/http://www.toolkitzone.com/forums/viewtopic.php?p=248105&amp%3Bsid=0303a14d5c3df7baace12a78a8459c7f"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_22644_amp_3Bsid_0303a14d5c3df7baace12a78a8459c7f", captured: "20051031065804", sha256: "2b034b9db380a94eaf591183b81ae6f960f0db14bd8e0af4e5aa0e74d5d1f680", wayback_url: "https://web.archive.org/web/20051031065804/http://www.toolkitzone.com/forums/viewtopic.php?t=22644&amp%3Bsid=0303a14d5c3df7baace12a78a8459c7f"}
 links:
   - {url: "http://comservhost.com/lnr/spritegen2.php", status: "external", local: null}
   - {url: "http://www.lnrproductions.uni.cc", status: "external", local: null}

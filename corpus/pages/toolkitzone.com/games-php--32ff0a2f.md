@@ -16,8 +16,7 @@ f_description: "Many years ago, a probe was sent from Earth into space full of i
 f_led_by: "Blob Dude"
 f_rating: "4 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_3342", captured: "20060215114242", sha256: "42931fbe9418d73c7b470f4af90066f714f32e13ecdfb0f1ba78a976e285ffd1", wayback_url: "https://web.archive.org/web/20060215114242/http://www.toolkitzone.com/games.php?image=3342"}
 ---

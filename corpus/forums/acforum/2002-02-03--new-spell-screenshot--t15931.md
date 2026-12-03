@@ -20,8 +20,8 @@ pages_present: []
 pages_total: null
 posts_per_page: null
 complete: null
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/rpgtoolkit.com/cgi-bin/acforum.cgi__forum_1000_mode_1_msg_15931", captured: "20020209224817", sha256: "ee376f278ba7533e74f3e6fbdab29b44409434e40aa58e5608394f7fc0368c2a", wayback_url: "https://web.archive.org/web/20020209224817/http://rpgtoolkit.com/cgi-bin/acforum.cgi?forum=1000&mode=1&msg=15931"}
@@ -37,13 +37,13 @@ links:
 
 I have yet to name it yet, so its just 'flamecast'
 http://wind.prohosting.com/darq/Flamecast.gif
-**[Å±ømÌ© ¢ÕmþµÆr§ HõmÈþåGë](http://wind.prohosting.com/darq)**
+**[Å±ømÌ© ¢Õmþµ†Ær§ HõmÈþåGë](http://wind.prohosting.com/darq)**
 
 ### Darq · 2002-02-03 24:43 · #A1000-15932
 
 **Ps:tell me what you think. -nt**
 
-**[Å±ømÌ© ¢ÕmþµÆr§ HõmÈþåGë](http://wind.prohosting.com/darq)**
+**[Å±ømÌ© ¢Õmþµ†Ær§ HõmÈþåGë](http://wind.prohosting.com/darq)**
 
 ### Zepher · 2002-02-03 26:36 · #A1000-15952
 

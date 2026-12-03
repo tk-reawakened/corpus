@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12571"
 written: "2004-12-14T00:51:00"
 last_post: "2004-12-14T02:33:00"
 date_confidence: "exact"
-captured: ["20050119034142"]
+captured: ["20050119034142", "20050129185634"]
 author: "Master Tamer"
 repliers: ["Brad", "TheCPPFreak220", "Rabbi May Cry", "nova11", "Ersuis"]
 authors: ["Master Tamer", "Brad", "TheCPPFreak220", "Rabbi May Cry", "nova11", "Ersuis"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_139313_amp_", captured: "20050119034142", sha256: "065370ac05977261569048d59e5b64bb8fe63a7962652f44800c81ae3de41ae1", wayback_url: "https://web.archive.org/web/20050119034142/http://www.toolkitzone.com/forums/viewtopic.php?p=139313&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12571_amp_", captured: "20050129185634", sha256: "e4b618338af108eacf5601e57c15e32248bd582f305c1e79ac861045d3a29077", wayback_url: "https://web.archive.org/web/20050129185634/http://www.toolkitzone.com/forums/viewtopic.php?t=12571&amp="}
 links:
   - {url: "http://www.allegro.cc", status: "external", local: null}
 ---

@@ -16,9 +16,8 @@ f_description: "The first from the the four-volume HERALDRY series. The game pro
 f_led_by: "khin"
 f_rating: "41 votes cast"
 f_status: "Demo"
-f_toolkit_version: "3.x"
 f_website: "Pigments Arts Company"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_286_bm_true", captured: "20050323221729", sha256: "abac1659da46cb6ef6faf9eb6336ea289bda4ae3c57fcca0f5d85494f09429f7", wayback_url: "https://web.archive.org/web/20050323221729/http://www.toolkitzone.com/games.php?image=286&bm=true"}
 ---
@@ -42,5 +41,6 @@ how are you making so many brilliant boards! i thought i was talented in making 
 February 26 2005, 12:00 am
 oh thats what it is... you see the way the lights reflect off the floor from the realistic looking candle lights thats helping the effect..
 March 2 2005, 8:54 pm
-I'll change this board. The perspective is all wrong, the tables are very boring. Overall it's unpolished. I have a better one in mind ;) tnx everyone.
+I'll change this board. The perspective is all wrong, the tables are very boring. Overall it's unpolished. I have a better one in mind ;)
+tnx everyone.
 [![Heraldry:Freija World Map](games/phpThumb.php?src=../mygames/images/69/757.gif&w=175)](games.php?image=757)

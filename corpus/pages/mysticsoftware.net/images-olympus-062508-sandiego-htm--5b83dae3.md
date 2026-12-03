@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/images/olympus/062508/sandiego.htm", captured: "20080820005420", sha256: "69c547b41b272fae88f696ff5e66a173dee0e735c9641dd8906aa20c89f53042", wayback_url: "https://web.archive.org/web/20080820005420/http://www.mysticsoftware.net/images/olympus/062508/sandiego.htm"}
 ---

@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/reviews/darkage_hyren.htm", captured: "20020629005806", sha256: "f6a34f3927fff2ad3420d8368bcbff6a5c96421cf2826227d65d483ec5820efc", wayback_url: "https://web.archive.org/web/20020629005806/http://mysticsoftware.net/reviews/darkage_hyren.htm"}
 ---
@@ -32,6 +32,7 @@ source_captures:
 ![](../images/top-ne.gif)
 ![](../images/top-w.gif)
 Plug-ins
+- Savage
 ![](../images/top-e.gif)
 ![](../images/top-sw.gif)
 ![](../images/top-s.gif)
@@ -41,7 +42,8 @@ Plug-ins
 ![](../images/top-ne.gif)
 ![](../images/top-w.gif)
 **Dark Age**
-Reviewer: Hyren Game Author: Xorlak
+Reviewer: Hyren
+Game Author: Xorlak
 This is the best game I've ever played! I still haven't beat it though...
 **Story 8/8**
 The story rules! You're one of the canidates for the new head general of Varda. Mortis is the other. The story is slowly revealed, piece by piece, until you're in so much suspense you can't stand it!

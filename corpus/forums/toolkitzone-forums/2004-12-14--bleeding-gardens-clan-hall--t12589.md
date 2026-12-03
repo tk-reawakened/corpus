@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12589"
 written: "2004-12-14T14:26:00"
 last_post: "2005-01-08T01:21:00"
 date_confidence: "exact"
-captured: ["20050119034235"]
+captured: ["20050119034235", "20050129185706"]
 author: "eternal gladiator"
 repliers: ["blackpanther6389", "khin", "zzz"]
 authors: ["eternal gladiator", "blackpanther6389", "khin", "zzz"]
@@ -20,13 +20,14 @@ pages_present: [1]
 pages_total: 3
 posts_per_page: 15
 complete: false
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps:
   - {page: 2, start: 16, end: 30, url: "http://toolkitzone.com/forums/viewtopic.php?t=12589&start=15", reason: "never-captured"}
   - {page: 3, start: 31, end: 45, url: "http://toolkitzone.com/forums/viewtopic.php?t=12589&start=30", reason: "never-captured"}
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_139523_amp_", captured: "20050119034235", sha256: "a1d35ab950c8c62ac958546e7a9410afbe94b1303fb3defab7024e7f97664951", wayback_url: "https://web.archive.org/web/20050119034235/http://www.toolkitzone.com/forums/viewtopic.php?p=139523&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12589_amp_", captured: "20050129185706", sha256: "51b99b273f816634b267dc143051aced1e2d16dbacf8d75e2ffa385475971004", wayback_url: "https://web.archive.org/web/20050129185706/http://www.toolkitzone.com/forums/viewtopic.php?t=12589&amp="}
 links:
   - {url: "http://www.geocities.com/piartsco/portrait_erm.png", status: "external", local: null}
   - {url: "http://www.geocities.com/piartsco/portrait_taknu.png", status: "external", local: null}

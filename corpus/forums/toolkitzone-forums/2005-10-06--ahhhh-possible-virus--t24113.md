@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=24113"
 written: "2005-10-06T06:19:00"
 last_post: "2005-10-30T08:18:00"
 date_confidence: "exact"
-captured: ["20060112035837"]
+captured: ["20060112015847", "20060112035837"]
 author: "Ovakil"
 repliers: ["Colin", "Ryukenshen", "skuzzy", "dbough", "OBCT", "Tetsuo", "DarkMoon", "Tao-Kun", "Walker-san", "Alex0Xander", "P-WURM"]
 authors: ["Ovakil", "Colin", "Ryukenshen", "skuzzy", "dbough", "OBCT", "Tetsuo", "DarkMoon", "Tao-Kun", "Walker-san", "Alex0Xander", "P-WURM"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "utf-8"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_264194_amp_3Bsid_676513d1a6980aeb9bf37b2b4364333e", captured: "20060112035837", sha256: "03071fa1e588e8402f837111bb283f1143ba54933190e1caa7092b880e5dcf68", wayback_url: "https://web.archive.org/web/20060112035837/http://www.toolkitzone.com/forums/viewtopic.php?p=264194&amp%3Bsid=676513d1a6980aeb9bf37b2b4364333e"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_24113_amp_3Bsid_676513d1a6980aeb9bf37b2b4364333e", captured: "20060112015847", sha256: "3c436cdf91a727cbb7aa21ee797ad83a52ce3b5ff1847304fecef7abf8a0454f", wayback_url: "https://web.archive.org/web/20060112015847/http://www.toolkitzone.com/forums/viewtopic.php?t=24113&amp%3Bsid=676513d1a6980aeb9bf37b2b4364333e"}
 links: []
 ---
 

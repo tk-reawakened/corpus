@@ -16,8 +16,7 @@ f_description: "A young woman awakens in the untamed forest world of Kalahan, un
 f_led_by: "venstor"
 f_rating: "64 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_2095", captured: "20060312123547", sha256: "9d86dd7375cf5fadb83a8bfa0538348ea660f36010745a0df4484cff220d4241", wayback_url: "https://web.archive.org/web/20060312123547/http://www.toolkitzone.com/games.php?image=2095"}
 ---
@@ -36,7 +35,8 @@ Nice very nice board!
 February 18 2005, 10:17 pm
 those are some gr00vy chickens!
 February 19 2005, 1:38 am
-Updated with improved shed tiles. I'm still not liking the somewhat obvious tiling, but at least they're not as plain as they used to be. I forgot to mention before that all the chickens and the fires are animated tiles.
+Updated with improved shed tiles. I'm still not liking the somewhat obvious tiling, but at least they're not as plain as they used to be.
+I forgot to mention before that all the chickens and the fires are animated tiles.
 February 19 2005, 2:45 pm
 Very good! I like it a lot, very very good. Love those chickens.
 May 31 2005, 1:41 pm

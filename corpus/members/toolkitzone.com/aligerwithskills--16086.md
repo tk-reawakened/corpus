@@ -19,7 +19,7 @@ f_last_visit: "November 25th 2007"
 f_rank: "Member"
 f_rankings: "No rankings."
 f_username: "aligerwithskills"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/community.php__user_16086", captured: "20100101181732", sha256: "e938adf93d6599efb6d56b1d7aaf671ad61e614476176c463d596f381756d7a8", wayback_url: "https://web.archive.org/web/20100101181732/http://toolkitzone.com/community.php?user=16086"}
 ---
@@ -27,8 +27,5 @@ source_captures:
 # aligerwithskills
 
 ![Avatar](forum/images/avatars/174478131846212c093f6a4.png)
-**Sex:**
-Male
-**About Me:**
 I love video games, so I'm going to work hard to learn the toolkit. Any tips would be welcome.
 Posted on Tuesday 2.51am, May 22nd, 2007

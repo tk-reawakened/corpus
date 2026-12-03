@@ -16,9 +16,8 @@ f_description: "The red prof.blob has gone slightly insane and has made plans to
 f_led_by: "Blob Dude"
 f_rating: "18 votes cast"
 f_status: "Full Game"
-f_toolkit_version: "2.x"
 f_website: "Impossible Productions"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__news_2044_view_cadd", captured: "20060305151601", sha256: "07a7bf289c927bc82ace23dc7e3911b8e2f98ba4f1d88093ceec2f740e96331d", wayback_url: "https://web.archive.org/web/20060305151601/http://www.toolkitzone.com:80/games.php?news=2044&view=cadd&PHPSESSID=9c75f4bd4c173937e11c3657eb4d3a44"}
 ---
@@ -30,5 +29,6 @@ Full Game
 The red prof.blob has gone slightly insane and has made plans to create a super blob. The orange prof. blob finds out about this and, as you are the closest person to him at the time, asks you to go and destroy the plans before they are put to use!
 **The Blobs: Annihilation**
 **Add Feedback - Error(s) Encountered**
-You must login to add a comment. Please wait while you are taken back to the news...
+You must login to add a comment.
+Please wait while you are taken back to the news...
 [![War Scene](games/phpThumb.php?src=../mygames/images/84/105.jpg&w=175)](games.php?image=105)

@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/fem_donnie_color"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Fem Donnie"
 original_url: "http://forums.mysticsoftware.net/art/fem_donnie_color"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/fem_donnie_color", captured: "20220123112215", sha256: "76f257d373a890c4d14bc219da40ce72aa1af675cc7bfa03025a8f4578637bef", wayback_url: "https://web.archive.org/web/20220123112215/http://forums.mysticsoftware.net/art/fem_donnie_color"}
 ---
 
-# - Menu ☰
+# Fem Donnie
 
-Fem Donnie
 [![](/i/standard/fem_donnie_color.png)](/art/fem_donnie_color?size=big)
-| [Big Version](/art/fem_donnie_color?size=big) [Download Hi-Res](/i/full/fem_donnie_color.png)
-Fem Donnie
+[Big Version](/art/fem_donnie_color?size=big) | [Download Hi-Res](/i/full/fem_donnie_color.png)
 Drawn **July 28th, 2014**
 Happens to the best of us.
 [url=https://art.by.virmir.com/art/fem_donnie_color][img]https://art.by.virmir.com/i/thumb/fem_donnie_color.png[/img][/url]

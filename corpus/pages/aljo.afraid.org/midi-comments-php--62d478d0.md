@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/aljo.afraid.org/midi/comments.php__midi_Bananza.mid_name_Bonanza", captured: "20040723050227", sha256: "5c07a5287153d76fc5a1b41b1f9787fc8d550675d8389eb76a08ebacbaa12750", wayback_url: "https://web.archive.org/web/20040723050227/http://aljo.afraid.org:80/midi\\comments.php?midi=Bananza.mid&name=Bonanza"}
 ---

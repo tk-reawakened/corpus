@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/rpgstudio.mysticsoftware.net/characters.htm", captured: "20040902094137", sha256: "375f3e9af803894a6c1f6d1c367aa44b835833fc6d5e165c6d6d79c4ed270312", wayback_url: "https://web.archive.org/web/20040902094137/http://www.rpgstudio.mysticsoftware.net/characters.htm"}
   - {path: "wayback/mysticsoftware.net/www.rpgstudio.mysticsoftware.net/characters.htm-782008", captured: "20040902094137", sha256: "375f3e9af803894a6c1f6d1c367aa44b835833fc6d5e165c6d6d79c4ed270312", wayback_url: "https://web.archive.org/web/20040902094137/http://www.rpgstudio.mysticsoftware.net/characters.htm"}

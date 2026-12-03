@@ -15,8 +15,7 @@ comments_present: 0
 f_led_by: "gta_fido"
 f_rating: "0 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_7569", captured: "20061004232400", sha256: "a83725ccb33c45dd4c363d374da599800699cccb573786556aea161ff39e3462", wayback_url: "https://web.archive.org/web/20061004232400/http://toolkitzone.com/games.php?image=7569"}
 ---
@@ -34,9 +33,11 @@ No votes cast
 October 2 2006, 7:31 am
 Looks good.Alittle plain though detail the grass alittle.3/5
 October 2 2006, 8:57 pm
-This game makes me think of fable :P Looking forward to seeing more!
+This game makes me think of fable :P
+Looking forward to seeing more!
 October 3 2006, 10:59 am
-anyone thinking of mono max here? Looks like you used the character template as well... but you didn't give them any features. Also the default tiles are just mono-toned. Really it has alot of potential and I understand that not everyone is graphically inclined. Good work.
+anyone thinking of mono max here?
+Looks like you used the character template as well... but you didn't give them any features. Also the default tiles are just mono-toned. Really it has alot of potential and I understand that not everyone is graphically inclined. Good work.
 October 3 2006, 8:02 pm
 horray for modded default tiles! anyways pretty good, but the house looks wierd and the grass needs some shading or detail or something.
 October 3 2006, 11:58 pm

@@ -16,9 +16,8 @@ f_description: "Quintessence is an rpg set in a fantasy world, created with isom
 f_led_by: "Delano"
 f_rating: "21 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
 f_website: "Quintessential TK"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_1449_bm_true", captured: "20050323222200", sha256: "7fb9d07bb9be3a556fd9b35e97e52b5547646fb0b0ad85f1728e4237ecd26cf1", wayback_url: "https://web.archive.org/web/20050323222200/http://www.toolkitzone.com/games.php?image=1449&bm=true"}
 ---
@@ -31,10 +30,11 @@ Development
 Quintessence is an rpg set in a fantasy world, created with isometrics in TK3. You are a knight who must lead a small band of warriors to retrieve the Quintessence, an ancient object which holds ultimate control over armies and empires...
 **Quintessence**
 October 12 2004, 4:51 pm
-This shot encapsulates a couple of new elements - water and rock. I'm not entirely happy with the water, but if it looks like water, that's good enough! And the formalities: made in Paint Shop Pro 6 with original textures, except for the stonework, which is a real texture. Sprite made in Blender.
+This shot encapsulates a couple of new elements - water and rock. I'm not entirely happy with the water, but if it looks like water, that's good enough!
+And the formalities: made in Paint Shop Pro 6 with original textures, except for the stonework, which is a real texture. Sprite made in Blender.
 ![Stone bridge](/mygames/images/100/1449.jpg)
 October 12 2004, 7:56 pm
-The water is . I don't recommend touching it any more. Wow... your game is going to have perhaps the greatest graphics I've ever seen in a TK game. *insane*
+The water is *insane*. I don't recommend touching it any more. Wow... your game is going to have perhaps the greatest graphics I've ever seen in a TK game.
 October 13 2004, 10:21 am
 WOW! I Agree with the other guy! AMAZING graphics!!!!
 February 3 2005, 10:17 pm

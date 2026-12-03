@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12566"
 written: "2004-12-13T22:16:00"
 last_post: "2004-12-15T00:51:00"
 date_confidence: "exact"
-captured: ["20050119034448"]
+captured: ["20050119034448", "20050129185618"]
 author: "Brad"
 repliers: ["Cesque", "marcos", "RPGLand2000", "Danny 666", "HamsterBob"]
 authors: ["Brad", "Cesque", "marcos", "RPGLand2000", "Danny 666", "HamsterBob"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_139757_amp_", captured: "20050119034448", sha256: "cf6d030cc82955c9c4aaaf0fff5dbf2b5290e40e3b0832529715aa7c5786cded", wayback_url: "https://web.archive.org/web/20050119034448/http://www.toolkitzone.com/forums/viewtopic.php?p=139757&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12566_amp_", captured: "20050129185618", sha256: "896f33e9f1b3d5c3fe340d67d6814972d4fc1af9d97f44968f2fc84734faad5e", wayback_url: "https://web.archive.org/web/20050129185618/http://www.toolkitzone.com:80/forums/viewtopic.php?t=12566&amp"}
 links:
   - {url: "http://www.geocities.com/bradseguin/fuzzy.gif", status: "external", local: null}
 ---

@@ -15,7 +15,7 @@ comments_present: 0
 f_interests: "Obviously RPG Toolkit"
 f_name: "dreammakermaster"
 f_rank: "Overlord Administrator"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/ultimatecreations.mysticsoftware.net/index", captured: "20050306134308", sha256: "3b31c98f0d28656309b4ff51c096c96a0513ee925a0b44e294ee3c823ef77e78", wayback_url: "https://web.archive.org/web/20050306134308/http://ultimatecreations.mysticsoftware.net/"}
   - {path: "wayback/mysticsoftware.net/ultimatecreations.mysticsoftware.net/index-0584f9", captured: "20050306134308", sha256: "3b31c98f0d28656309b4ff51c096c96a0513ee925a0b44e294ee3c823ef77e78", wayback_url: "https://web.archive.org/web/20050306134308/http://ultimatecreations.mysticsoftware.net/"}
@@ -25,7 +25,7 @@ source_captures:
 
 Ultimate Creations Inc.
 Welcome to the official site of Ultimate Creations Inc! Here is the newest version of the website where
-**[Games](http://ultimatecreations.mysticsoftware.net/Games.html)** you can get the latest updates related to the games and stories created by Ultimate Creations Inc.
+**[Games](http://ultimatecreations.mysticsoftware.net/Games.html)**you can get the latest updates related to the games and stories created by Ultimate Creations Inc.
 If you have any questions or comments, feel free to post at the forums at Mystic Software.
 Have Fun!
 -----------------------------------------------------------------------------------------------------------
@@ -33,7 +33,7 @@ Have Fun!
 02/28/05
 Posted by dreammakermaster
 Sorry guys. No new bios yet, but I have uploaded a newer version of the Blade of Champion demo!
-It contains the following the old version didnt have:
+It contains the following the old version didn’t have:
 -Some left out sections added.
 -A custom menu system.
 -A custom-ish font.
@@ -69,4 +69,4 @@ Rank: Third in Command
 SODA!!!!!!!!!!1111
 --------------------------------------------------------------------------------------------------------------------
 This site is hosted by:
-Mystic Software
+MysticSoftware

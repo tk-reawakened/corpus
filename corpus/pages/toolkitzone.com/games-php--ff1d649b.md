@@ -16,8 +16,7 @@ f_description: "The 1º game of my saga!!!"
 f_led_by: "Mig"
 f_rating: "5 votes cast"
 f_status: "Full Game"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_6733", captured: "20060707191658", sha256: "be8e63f7e31195f9978acf9a2b5d33e02403c0583b052e5903b0d4cf59dd5429", wayback_url: "https://web.archive.org/web/20060707191658/http://toolkitzone.com/games.php?image=6733"}
 ---

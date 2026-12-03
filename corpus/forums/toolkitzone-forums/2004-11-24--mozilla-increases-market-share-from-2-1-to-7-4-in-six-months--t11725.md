@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11725"
 written: "2004-11-24T16:29:00"
 last_post: "2004-11-24T22:14:00"
 date_confidence: "exact"
-captured: ["20041226222512"]
+captured: ["20041226222512", "20050102201044"]
 author: "Spyder"
 repliers: ["Ivanp", "Marz", "EB"]
 authors: ["Spyder", "Ivanp", "Marz", "EB"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_129715_amp_", captured: "20041226222512", sha256: "fadb0a9bcdf29340eb54a4876f519f523b810900f827f5fab29214d3fb5db570", wayback_url: "https://web.archive.org/web/20041226222512/http://www.toolkitzone.com/forums/viewtopic.php?p=129715&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11725_amp_", captured: "20050102201044", sha256: "f0f082f4cb1f9a6ef3194386472296f0e52bde23c2e473dad247b968d81963e9", wayback_url: "https://web.archive.org/web/20050102201044/http://www.toolkitzone.com/forums/viewtopic.php?t=11725&amp="}
 links:
   - {url: "http://www.eweek.com/article2/0,1759,1731477,00.asp", status: "external", local: null}
 ---

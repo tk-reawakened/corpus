@@ -16,8 +16,7 @@ f_description: "Rocania was a peaceful continent of three nations, until Necron 
 f_led_by: "addictedtosoup27"
 f_rating: "1 vote cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_5665", captured: "20060224132917", sha256: "acfd41cdab4fb3c93ccd867103b6007c3ccfaf9ed4dbe952f3b85271d536ed58", wayback_url: "https://web.archive.org/web/20060224132917/http://www.toolkitzone.com/games.php?image=5665"}
 ---

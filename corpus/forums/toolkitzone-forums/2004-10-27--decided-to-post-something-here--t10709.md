@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=10709"
 written: "2004-10-27T14:27:00"
 last_post: "2004-11-05T13:49:00"
 date_confidence: "exact"
-captured: ["20050109194416"]
+captured: ["20050109194416", "20050121203731"]
 author: "DarkwinterDreams"
 repliers: ["Chaos", "Rueben", "Setu_Firestorm"]
 authors: ["DarkwinterDreams", "Chaos", "Rueben", "Setu_Firestorm"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_121611_amp_", captured: "20050109194416", sha256: "6b55f174592b3e56f830c66ecc8be13c5875d9a99e3a4718ca4808366a259754", wayback_url: "https://web.archive.org/web/20050109194416/http://www.toolkitzone.com/forums/viewtopic.php?p=121611&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_10709_amp_", captured: "20050121203731", sha256: "e44654da2e934364e234af18feb037232d5e1ce503e124a22098d5c47df6c5d0", wayback_url: "https://web.archive.org/web/20050121203731/http://www.toolkitzone.com/forums/viewtopic.php?t=10709&amp="}
 links:
   - {url: "http://thanian-nation.com/dwd/site/Temp/Dryland.mp3", status: "external", local: null}
 ---

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=4827"
 written: "2004-06-22T23:54:00"
 last_post: "2004-06-27T09:36:00"
 date_confidence: "exact"
-captured: ["20040919005418"]
+captured: ["20040919005418", "20040929152611"]
 author: "Grant"
 repliers: ["Deathy", "Chaos not logged", "threefjefffs mac is crap!", "DarkwinterDreams", "Skitchy", "Daedalus"]
 authors: ["Grant", "Deathy", "Chaos not logged", "threefjefffs mac is crap!", "DarkwinterDreams", "Skitchy", "Daedalus"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_50898_amp_", captured: "20040919005418", sha256: "01887f50092e3b52e5216574246cb01d7396d6b8135f0593c1f068d1b1b9da87", wayback_url: "https://web.archive.org/web/20040919005418/http://www.toolkitzone.com/forums/viewtopic.php?p=50898&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_4827_amp_", captured: "20040929152611", sha256: "767faacfd1e565d72af9f72a8f21544a465e6555802bcee9013c361c011c9e48", wayback_url: "https://web.archive.org/web/20040929152611/http://www.toolkitzone.com/forums/viewtopic.php?t=4827&amp="}
 links:
   - {url: "http://213.230.200.211/rw/PBsig.png", status: "external", local: null}
   - {url: "http://img.photobucket.com/albums/v207/funeral6/ShadowsFall1.gif", status: "external", local: null}

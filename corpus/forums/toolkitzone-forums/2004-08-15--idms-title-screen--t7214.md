@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=7214"
 written: "2004-08-15T18:10:00"
 last_post: "2004-08-15T21:16:00"
 date_confidence: "exact"
-captured: ["20040915043448"]
+captured: ["20040915043448", "20040918235950"]
 author: "vUnit321"
 repliers: ["Buzzkill2000", "zzz", "Cesque", "Colosseus", "seveneternal"]
 authors: ["vUnit321", "Buzzkill2000", "zzz", "Cesque", "Colosseus", "seveneternal"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_76103_amp_", captured: "20040915043448", sha256: "3e8ee29247af867986e7d854b816008819523c1b833a29eace666847ba085d10", wayback_url: "https://web.archive.org/web/20040915043448/http://www.toolkitzone.com/forums/viewtopic.php?p=76103&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_7214_amp_", captured: "20040918235950", sha256: "631ba90a689c3242523701b1ee649a41462cae77cc7e151170a10f89bd9bfde5", wayback_url: "https://web.archive.org/web/20040918235950/http://www.toolkitzone.com/forums/viewtopic.php?t=7214&amp="}
 links:
   - {url: "http://cesque.mysticsoftware.net", status: "captured", local: "wayback/mysticsoftware.net/cesque.mysticsoftware.net/index-8f86c8"}
   - {url: "http://img55.exs.cx/img55/5484/Swordoffate.gif", status: "external", local: null}

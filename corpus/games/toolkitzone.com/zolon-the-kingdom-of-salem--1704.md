@@ -12,12 +12,12 @@ author: "slipknot_hellraiser"
 repliers: []
 authors: ["slipknot_hellraiser"]
 comments_present: 0
+f_about: "No information added."
 f_description: "A world war has started in the world of zolon. the Dark warlords is who started it. You are sent out on a mission by your king to kill the four Dark warlords leader's and obtain their sword's which hold's their power's, all in hope to end the war"
 f_led_by: "slipknot_hellraiser"
 f_rating: "2 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__game_1704", captured: "20060327165734", sha256: "ae6f93177730bc875ba28b78b125221ddd2c852d99b1572c614a7b495d123629", wayback_url: "https://web.archive.org/web/20060327165734/http://toolkitzone.com:80/games.php?game=1704&PHPSESSID=bdcceeefceef8ff863ad82d0d089ece4"}
   - {path: "wayback/toolkitzone.com/games.php__mode_news_game_1704", captured: "20060327170146", sha256: "1f71500a1c646c44f24cef0a9f1d2c9ecf293b171b7127675f3220752ab18478", wayback_url: "https://web.archive.org/web/20060327170146/http://toolkitzone.com:80/games.php?mode=news&game=1704&PHPSESSID=bdcceeefceef8ff863ad82d0d089ece4"}
@@ -36,15 +36,40 @@ source_captures:
 
 A world war has started in the world of zolon. the Dark warlords is who started it. You are sent out on a mission by your king to kill the four Dark warlords leader's and obtain their sword's which hold's their power's, all in hope to end the war
 **Zolon The Kingdom Of Salem**
-(2) **Feedback**
-feedback per page
-5 10 20 30 40 50
+**Feedback** (2)
 **lizzyhock**
 January 4 2006, 3:38 pm
-I didn't vote on your game, cause that wouldn't be fair. the first thing that comes up is "Error Unrecognized format on Character Max" so it was unplayable, the farthest i got was to the first board, but had no player to do anything...
+I didn't vote on your game, cause that wouldn't be fair.
+the first thing that comes up is "Error Unrecognized format on Character Max"
+so it was unplayable, the farthest i got was to the first board, but had no player to do anything...
 1 Reply
 ***insert name here***
 January 1 2006, 12:04 am
 I exited out of frustration as it just froze before loadin the first board......
 1 Reply
 [![part of haze](games/phpThumb.php?src=../mygames/images/1704/5314.jpg&w=175)](games.php?image=5314)
+
+## Media
+
+Found a media item for this game? Then click [here](games.php?mode=media&view=report&game=1704) and tell us about it!
+[![21 card game / mini game](games/phpThumb.php?src=../mygames/images/1704/5315.jpg&w=175)](games.php?image=5315)
+
+## Images
+
+8 images
+[![zolon pic update](games/phpThumb.php?src=../mygames/images/1704/5313.jpg&w=110)](games.php?image=5313)
+[![max\'s house](games/phpThumb.php?src=../mygames/images/1704/5293.jpg&w=110)](games.php?image=5293)
+January 6, 2006
+January 4, 2006
+
+## Overview
+
+January 4 2006, 7:59 am
+[Zolon The Kingdom Of Salem](games.php?file=350) (Demo) by slipknot_hellraiser
+This is the first Demo for the game it has about 30 mins of play as long as you don't just rush through everything The demo has been updated there shouldnt be any more problem's with it
+please if someone would test this game for me and let m... **[ [more](games.php?file=350)]**
+
+## mode=files, view=1
+
+**Demo Folder** (1)
+please if someone would test this game for me and let m...

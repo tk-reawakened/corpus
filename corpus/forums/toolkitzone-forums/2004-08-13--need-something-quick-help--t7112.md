@@ -3,7 +3,7 @@ kind: forum-thread
 id: "toolkitzone-forums/7112"
 site: "toolkitzone.com"
 board: "toolkitzone.com forums (phpBB2)"
-forum: "toolkit 2.x"
+forum: "toolkit 2.x support"
 skin: "phpbb2"
 thread_id: "7112"
 title: "Need something quick ! Help..."
@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=7112"
 written: "2004-08-13T08:59:00"
 last_post: "2004-08-13T16:06:00"
 date_confidence: "exact"
-captured: ["20040915043543"]
+captured: ["20040915043543", "20040918235924"]
 author: "The Monk"
 repliers: ["Cesque", "The_Sleeping_Dragon", "Occasionally_Correct", "Xavier", "-*khaos*-", "Haraldur"]
 authors: ["The Monk", "Cesque", "The_Sleeping_Dragon", "Occasionally_Correct", "Xavier", "-*khaos*-", "Haraldur"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_74707_amp_", captured: "20040915043543", sha256: "5e93d1ce2afbc0f290da89dbab7d9523f35c65d0074c31576dccc57b71dda3c8", wayback_url: "https://web.archive.org/web/20040915043543/http://www.toolkitzone.com/forums/viewtopic.php?p=74707&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_7112_amp_", captured: "20040918235924", sha256: "e6309e8a34c24068f69b75545fab2a228dc2375634fdff8bbf4fab12e369e5b1", wayback_url: "https://web.archive.org/web/20040918235924/http://www.toolkitzone.com/forums/viewtopic.php?t=7112&amp="}
 links:
   - {url: "http://cesque.mysticsoftware.net", status: "captured", local: "wayback/mysticsoftware.net/cesque.mysticsoftware.net/index-8f86c8"}
   - {url: "http://gamestudio43.mysticsoftware.net/general/innerres486.gif", status: "captured", local: "wayback/mysticsoftware.net/gamestudio43.mysticsoftware.net/general/innerres486.gif"}

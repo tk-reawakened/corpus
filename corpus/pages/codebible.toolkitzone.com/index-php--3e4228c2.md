@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/codebible.toolkitzone.com/index.php__title_Main_Page_oldid_2084", captured: "20100621051424", sha256: "3a14a1ad60e4d779214fb77c525c5dc3ffb7f217cd2a4f4da2300e1598cc835f", wayback_url: "https://web.archive.org/web/20100621051424/http://codebible.toolkitzone.com/index.php?title=Main_Page&oldid=2084"}
 ---
@@ -20,12 +20,11 @@ source_captures:
 # Please note this is a work in progress.
 
 Main Page
-Revision as of 01:53, 26 December 2008; view current revision | Newer revisionâ
+Revision as of 01:53, 26 December 2008; view current revision
 Welcome to the Code Bible!
-The is a Toolkit Zone project aiming to create the definitive documentation for . Each function has its own entry with extensive information regarding its use, example code and known issues. For more information regarding the history and purpose of the Code Bible, click . [Code Bible](/index.php?title=Code_Bible) [RPG Code](/index.php?title=RPG_Code) [functions](/index.php?title=Function) [here](/index.php?title=Code_Bible)
+The [Code Bible](/index.php?title=Code_Bible) is a Toolkit Zone project aiming to create the definitive documentation for [RPG Code](/index.php?title=RPG_Code) [functions](/index.php?title=Function). Each function has its own entry with extensive information regarding its use, example code and known issues. For more information regarding the history and purpose of the Code Bible, click [here](/index.php?title=Code_Bible).
 **Please note this is a work in progress.**
 Browse Functions
-For a complete list of functions view the . **[Alphabetized Function List](/index.php?title=Category:A_to_Z)**
-| | |
-Retrieved from " " <http://codebible.toolkitzone.com/index.php?title=Main_Page>
+For a complete list of functions view the **[Alphabetized Function List](/index.php?title=Category:A_to_Z)**.
+Retrieved from " <http://codebible.toolkitzone.com/index.php?title=Main_Page>"
 - Permanent link

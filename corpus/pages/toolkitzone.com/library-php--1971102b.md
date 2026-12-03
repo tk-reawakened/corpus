@@ -14,7 +14,7 @@ authors: []
 comments_present: 0
 path: "Library > Games > Design"
 f_about: "The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects."
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/library.php__mode_browse_sec_19", captured: "20060222131512", sha256: "57ce51d7ed41efb800b290f0e1c3639abb34ee1ff80424f098d69e3e9a5f8ea5", wayback_url: "https://web.archive.org/web/20060222131512/http://www.toolkitzone.com:80/library.php?mode=browse&sec=19&PHPSESSID=ef05e627eb8c2677174592c2e7f83195"}
 ---
@@ -22,11 +22,11 @@ source_captures:
 # Design
 
 **Library > Games > Design**
-(11) **Documents**
+**Documents** (11)
 results per page
-5 10 20 30 40 50
+51020304050
 sort by
-author date added title type
+authordate addedtitletype
 Library > Games > Design
 February 6 2006, 9:36 am
 Following up his piece on troops and bosses, Yammy warns against the use of cliches when it comes to enemies.
@@ -39,15 +39,15 @@ Following up his piece on bosses, Yammy takes his unique approach of creating ch
 Library > Games > Design
 December 1 2005, 7:26 am
 Yammy's interesting take on creating the best possible bad guy for your game project.
-by I_Cant_Believe_Its_Me **[Sticking with your Project](library.php?mode=read&doc=40)**
+**[Sticking with your Project](library.php?mode=read&doc=40)** by I_Cant_Believe_Its_Me
 Library > Games > Design
 July 26 2005, 12:18 pm
 The hobby of game creation is not a simple one, it's all to easy to become frustrated or distracted. I_Cant_Believe_Its_Me looks at some of the important aspects of sticking with your project as well as asking some of the communities better known game makers how they kept focus.
 The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects.
 **Single Keyword**
 **Search In**
-keywords author
+keywordsauthor
 **Results per Page**
-5 10 20 30 40 50
+51020304050
 **Sort By**
-author date added title type
+authordate addedtitletype

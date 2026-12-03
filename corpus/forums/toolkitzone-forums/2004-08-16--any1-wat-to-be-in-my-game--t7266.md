@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=7266"
 written: "2004-08-16T13:40:00"
 last_post: "2004-08-16T15:23:00"
 date_confidence: "exact"
-captured: ["20040917184619"]
+captured: ["20040917184619", "20040918235748"]
 author: "muffinman"
 repliers: ["Hellfire_Dragoon", "Woozy", "rdemusx", "Colosseus"]
 authors: ["muffinman", "Hellfire_Dragoon", "Woozy", "rdemusx", "Colosseus"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_76540_amp_", captured: "20040917184619", sha256: "50a5dfd1cb0fb9bc5a6aa983b19d05c63ea99e4ca15e0936bbf8a5e4313f613b", wayback_url: "https://web.archive.org/web/20040917184619/http://www.toolkitzone.com/forums/viewtopic.php?p=76540&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_7266_amp_", captured: "20040918235748", sha256: "d6e7cbca92a491302c1475c77466f99a7c1114acb5f24083c953328bbf87f498", wayback_url: "https://web.archive.org/web/20040918235748/http://www.toolkitzone.com/forums/viewtopic.php?t=7266&amp="}
 links:
   - {url: "http://img.photobucket.com/albums/v293/rdemusx/MOTM/newadbar.gif", status: "external", local: null}
   - {url: "http://img.photobucket.com/albums/v293/rdemusx/newvid.gif", status: "external", local: null}

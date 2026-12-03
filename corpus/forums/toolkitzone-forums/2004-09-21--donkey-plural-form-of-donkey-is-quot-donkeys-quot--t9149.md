@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=9149"
 written: "2004-09-21T03:55:00"
 last_post: "2004-09-24T13:26:00"
 date_confidence: "exact"
-captured: ["20041228174803"]
+captured: ["20041228174803", "20050108024830"]
 author: "R043482"
 repliers: ["Dark Paladin", "Asimir", "Willy Wonka", "the_slasher07", "joao_foscarini", "Mr. Diddums"]
 authors: ["R043482", "Dark Paladin", "Asimir", "Willy Wonka", "the_slasher07", "joao_foscarini", "Mr. Diddums"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_99641_amp_", captured: "20041228174803", sha256: "eb978d3da7bde7a5db3b2fa838189d0ab9acabf0c1d816c3328c34a350c1e4bd", wayback_url: "https://web.archive.org/web/20041228174803/http://www.toolkitzone.com/forums/viewtopic.php?p=99641&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_9149_amp_", captured: "20050108024830", sha256: "72841ce390e8dba97231c7c8ef4c596eacd45cd00c3c9bc574898b45ab30f39c", wayback_url: "https://web.archive.org/web/20050108024830/http://www.toolkitzone.com/forums/viewtopic.php?t=9149&amp="}
 links: []
 ---
 

@@ -12,12 +12,11 @@ author: "Caliber Mengsk"
 repliers: []
 authors: ["Caliber Mengsk"]
 comments_present: 0
-f_description: "A secondary project for me, Caliber Mengsk. Just Monochromatic stuff gets annoying after a little while, and I need something to do."
+f_description: "A secondary project for me, Caliber Mengsk."
 f_led_by: "Caliber Mengsk"
 f_rating: "4 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_5555", captured: "20060306211443", sha256: "4e1a93fd2fd7d8ac787bfd08c55731e99d192bc1f72112ed3f4b39c62a39d0d8", wayback_url: "https://web.archive.org/web/20060306211443/http://www.toolkitzone.com/games.php?image=5555"}
 ---
@@ -26,10 +25,12 @@ source_captures:
 
 March 6, 2006, 12:13 pm
 Development
-A secondary project for me, Caliber Mengsk. Just Monochromatic stuff gets annoying after a little while, and I need something to do.
+A secondary project for me, Caliber Mengsk.
+Just Monochromatic stuff gets annoying after a little while, and I need something to do.
 **Project Techy**
 February 5 2006, 8:54 pm
-Yep yep! And the east is... well, the same mirrored.
+Yep yep!
+And the east is... well, the same mirrored.
 No votes cast
 ![West Walk Cycle](/mygames/images/995/5555.gif)
 No comments.

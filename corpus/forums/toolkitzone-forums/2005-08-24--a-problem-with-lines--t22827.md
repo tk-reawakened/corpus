@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=22827"
 written: "2005-08-24T22:52:00"
 last_post: "2005-08-25T10:03:00"
 date_confidence: "exact"
-captured: ["20051105125052"]
+captured: ["20051031070154", "20051105125052"]
 author: "Cacaflobee"
 repliers: ["Z", "venstor", "JuanK_CorP", "angelis", "P-WURM"]
 authors: ["Cacaflobee", "Z", "venstor", "JuanK_CorP", "angelis", "P-WURM"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "utf-8"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_249941_amp_3Bsid_3dfec6c696c575ddb43b3703dbb81065", captured: "20051105125052", sha256: "5f3962e219b90206f83f94cb414a7c5b2d3363fadeacc3a8965b4f78e100efa1", wayback_url: "https://web.archive.org/web/20051105125052/http://www.toolkitzone.com/forums/viewtopic.php?p=249941&amp%3Bsid=3dfec6c696c575ddb43b3703dbb81065"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_22827_amp_3Bsid_3dfec6c696c575ddb43b3703dbb81065", captured: "20051031070154", sha256: "a688c479336d19e415b45e7d7055eb630ba1dfd4bd8efc3f46cd11f8bc3e5787", wayback_url: "https://web.archive.org/web/20051031070154/http://www.toolkitzone.com/forums/viewtopic.php?t=22827&amp%3Bsid=3dfec6c696c575ddb43b3703dbb81065"}
 links:
   - {url: "http://www.polykarbon.com/tutorials/html/channels2.html", status: "external", local: null}
 ---

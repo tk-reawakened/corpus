@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=8549"
 written: "2004-09-11T20:41:00"
 last_post: "2004-09-12T14:17:00"
 date_confidence: "exact"
-captured: ["20041228174751"]
+captured: ["20041228174751", "20050107060715"]
 author: "THeanimeguy"
 repliers: ["Asimir", "IQsoftware", "Chaos", "R043482", "seveneternal", "Marc", "Angel of Death"]
 authors: ["THeanimeguy", "Asimir", "IQsoftware", "Chaos", "R043482", "seveneternal", "Marc", "Angel of Death"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_91849_amp_", captured: "20041228174751", sha256: "633867ab5a03298eb7b91d3cba6d1c7544472369cce2c85a049874c9d7ed2086", wayback_url: "https://web.archive.org/web/20041228174751/http://www.toolkitzone.com/forums/viewtopic.php?p=91849&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_8549_amp_", captured: "20050107060715", sha256: "9bc5480e8e518d576742fc42059f99b728710dc1b4f108921f9259efad931845", wayback_url: "https://web.archive.org/web/20050107060715/http://www.toolkitzone.com/forums/viewtopic.php?t=8549&amp="}
 links:
   - {url: "http://www.ape-o-naut.org/famous/famous/members/images/crap.jpg", status: "external", local: null}
 ---

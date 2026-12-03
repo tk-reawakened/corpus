@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/memberlist.php__mode_viewprofile_u_130", captured: "20071107093603", sha256: "af61972776f0dee0a44d6fc53897aae64b89218c8eecb3a0446b6bc163001545", wayback_url: "https://web.archive.org/web/20071107093603/http://forums.mysticsoftware.net/memberlist.php?mode=viewprofile&u=130"}
 ---
@@ -30,6 +30,5 @@ Viewing profile - Dude Man
 **n00b pwnz0r**
 **pwnz0ring n00bz**
 **<http://dmdgames.mysticsoftware.net//>**
-With all the and included! [The official DMD Games website](http://dmdgames.mysticsoftware.net)
 [![Image](http://img70.imageshack.us/img70/919/smallbannervy7.jpg)](http://www.toolkitzone.net/games.php?game=2526)
-gaints gaurds
+With all the gaints and gaurds included!

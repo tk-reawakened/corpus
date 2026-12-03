@@ -16,8 +16,7 @@ f_description: "Choose your class...and let the adventure begin..."
 f_led_by: "insert name here"
 f_rating: "2 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_5149", captured: "20051228141049", sha256: "494567a1e6eb49652b5fd0095e072a70e2b599cedd968632a618d4e1555e03f9", wayback_url: "https://web.archive.org/web/20051228141049/http://toolkitzone.com/games.php?image=5149"}
 ---

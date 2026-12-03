@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12365"
 written: "2004-12-09T08:05:00"
 last_post: "2004-12-10T15:22:00"
 date_confidence: "exact"
-captured: ["20041227215234"]
+captured: ["20041227215234", "20050106135308"]
 author: "Caliber Mengsk"
 repliers: ["Delano"]
 authors: ["Caliber Mengsk", "Delano"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_137569_amp_", captured: "20041227215234", sha256: "91586684680edf8dcfb958846ffc883f5a42f498fe423cd8bc0882b311404054", wayback_url: "https://web.archive.org/web/20041227215234/http://www.toolkitzone.com/forums/viewtopic.php?p=137569&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12365_amp_", captured: "20050106135308", sha256: "3702ad16eaf59e0f7eaaeaa18d78ad1c7d607314e42c4013091c21f538a16533", wayback_url: "https://web.archive.org/web/20050106135308/http://www.toolkitzone.com/forums/viewtopic.php?t=12365&amp="}
 links:
   - {url: "http://www.toolkitzone.com/fileman.php?id=3&file=922", status: "captured", local: "wayback/toolkitzone.com/fileman.php__id_3_file_922"}
 ---

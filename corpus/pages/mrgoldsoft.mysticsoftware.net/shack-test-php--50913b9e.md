@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 duplicate_of: "mrgoldsoft.mysticsoftware.net/mrgoldsoft.mysticsoftware.net/shack/test.php"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/mrgoldsoft.mysticsoftware.net/shack/test.php__type_bs_mode_3_rating_1", captured: "20030819214430", sha256: "db4323b0ebaa6c4b951cbb2f2cd6ca93f477bc3f6eefa7c38bd0df7911ad4eed", wayback_url: "https://web.archive.org/web/20030819214430/http://mrgoldsoft.mysticsoftware.net/shack/test.php?type=bs&mode=3&rating=1"}
 ---

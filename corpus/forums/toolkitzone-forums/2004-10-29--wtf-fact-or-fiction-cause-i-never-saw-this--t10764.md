@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=10764"
 written: "2004-10-29T00:37:00"
 last_post: "2004-10-29T03:58:00"
 date_confidence: "exact"
-captured: ["20050109194028"]
+captured: ["20050109194028", "20050121203806"]
 author: "ForeverNoobish"
 repliers: ["Randy", "Dark Paladin", "QuickCat", "Seafroggys"]
 authors: ["ForeverNoobish", "Randy", "Dark Paladin", "QuickCat", "Seafroggys"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_118645_amp_", captured: "20050109194028", sha256: "170c71a5815c0fa8beecd2b87ba3d957dbda5419042377c30ae2b3d1e91aa4e4", wayback_url: "https://web.archive.org/web/20050109194028/http://www.toolkitzone.com/forums/viewtopic.php?p=118645&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_10764_amp_", captured: "20050121203806", sha256: "548551e14e69b9afda107f1df8cf1327a31393f3f9ddf78c3e3e37da9e59ca0f", wayback_url: "https://web.archive.org/web/20050121203806/http://www.toolkitzone.com/forums/viewtopic.php?t=10764&amp="}
 links:
   - {url: "http://www.samesexmarriage.ca/advocacy/bush281004.htm", status: "external", local: null}
 ---

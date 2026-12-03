@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11849"
 written: "2004-11-28T00:37:00"
 last_post: "2004-11-29T14:41:00"
 date_confidence: "exact"
-captured: ["20050112162127"]
+captured: ["20050112162127", "20050124025250"]
 author: "machsprinter"
 repliers: ["Ross L.", "nova11", "Empirial Dragon", "angelis", "Sevat Syvalluis"]
 authors: ["machsprinter", "Ross L.", "nova11", "Empirial Dragon", "angelis", "Sevat Syvalluis"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_131565_amp_", captured: "20050112162127", sha256: "3334aed05d529e1854ad36cb112b3ebb78a6206f1017b65736c36ae7da401e2e", wayback_url: "https://web.archive.org/web/20050112162127/http://www.toolkitzone.com/forums/viewtopic.php?p=131565&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11849_amp_", captured: "20050124025250", sha256: "4bbe6a57e3bd3e5a6bf0e64a7bd7f59f91b3764dc25330ad895e10b31d4cef31", wayback_url: "https://web.archive.org/web/20050124025250/http://www.toolkitzone.com/forums/viewtopic.php?t=11849&amp="}
 links:
   - {url: "http://www.toolkitzone.com/stuff/files/3204/Heraldry.png", status: "never-captured", local: null}
 ---

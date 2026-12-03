@@ -16,7 +16,7 @@ f_author_source: "tsmpaul"
 f_name: "Isometrics In 3DSmax"
 f_submitted_by: "tsmpaul"
 f_website: "spiritwalker.toolkitzone.com"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/fileman.php__id_3_file_1021", captured: "20060612062722", sha256: "fe44111bde692202b13f1964d47c1afc06b0a0351c100411383fab7d8c66ecd5", wayback_url: "https://web.archive.org/web/20060612062722/http://www.toolkitzone.com/fileman.php?id=3&file=1021"}
 ---
@@ -41,4 +41,3 @@ milkshape is liek 3ds max, if u can model in milkshape u can convert the model i
 Isn't 3ds max like a $5000 program??
 15 February, 2006
 What are the settings for the grid?
-**Browse Sections**

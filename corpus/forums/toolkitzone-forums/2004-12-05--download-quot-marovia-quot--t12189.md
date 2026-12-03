@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12189"
 written: "2004-12-05T17:07:00"
 last_post: "2004-12-10T23:37:00"
 date_confidence: "exact"
-captured: ["20041227215415"]
+captured: ["20041227215415", "20050102201113"]
 author: "William"
 repliers: ["the_slasher07", "andrew133", "rpgmaster24", "Nick", "arcticsalem", "Marz"]
 authors: ["William", "the_slasher07", "andrew133", "rpgmaster24", "Nick", "arcticsalem", "Marz"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_137722_amp_", captured: "20041227215415", sha256: "9968bea26231f747ecf6256e0b0433893ee1f1b842a6b0668c30df6c115bab3e", wayback_url: "https://web.archive.org/web/20041227215415/http://www.toolkitzone.com/forums/viewtopic.php?p=137722&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12189_amp_", captured: "20050102201113", sha256: "c9bcc2edb6e4e7bbc2a58b027ad3fb4bdd5dc7421da5af20635c06d813821b83", wayback_url: "https://web.archive.org/web/20050102201113/http://www.toolkitzone.com/forums/viewtopic.php?t=12189&amp="}
 links:
   - {url: "http://www.mysticsoftware.net/games.php?mode=2&category=-1&game=138", status: "captured", local: "wayback/mysticsoftware.net/games.php__mode_2_category_-1_game_138"}
   - {url: "http://www.rpgstudio.mysticsoftware.net", status: "captured", local: "wayback/mysticsoftware.net/www.rpgstudio.mysticsoftware.net/index-04288f"}

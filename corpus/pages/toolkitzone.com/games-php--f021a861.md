@@ -13,12 +13,11 @@ repliers: []
 authors: ["Fuzzman"]
 comments_present: 0
 duplicate_of: "toolkitzone.com/toolkitzone.com/games.php?image=4360&view=cadd"
-f_description: "The water poisoned, and the little hope that had time to build waining... Those who can stop it are running out of time... First in the Fuzzball Trilogy Game Time So Far: 1 hour and 24 minutes Number of Boards: 14 Chars So Far: 3 Dungeons so Far: 1"
+f_description: "The water poisoned, and the little hope that had time to build waining..."
 f_led_by: "Fuzzman"
 f_rating: "3 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_4469_view_cadd", captured: "20060313091630", sha256: "fff704712f4414c1ae2e947e9f16269614cd7eae9cc0ae2daf756bd0467ed729", wayback_url: "https://web.archive.org/web/20060313091630/http://www.toolkitzone.com/games.php?image=4469&view=cadd"}
 ---
@@ -27,8 +26,15 @@ source_captures:
 
 March 10, 2006, 12:54 pm
 Design
-The water poisoned, and the little hope that had time to build waining... Those who can stop it are running out of time... First in the Fuzzball Trilogy Game Time So Far: 1 hour and 24 minutes Number of Boards: 14 Chars So Far: 3 Dungeons so Far: 1
+The water poisoned, and the little hope that had time to build waining...
+Those who can stop it are running out of time...
+First in the Fuzzball Trilogy
+Game Time So Far: 1 hour and 24 minutes
+Number of Boards: 14
+Chars So Far: 3
+Dungeons so Far: 1
 **Fuzzball 1 - Tales of Taint**
 **Add Feedback - Error(s) Encountered**
-You must login to add a comment. Please wait while you are taken back to the image...
+You must login to add a comment.
+Please wait while you are taken back to the image...
 [![Cave Battle](games/phpThumb.php?src=../mygames/images/1377/3789.jpg&w=175)](games.php?image=3789)

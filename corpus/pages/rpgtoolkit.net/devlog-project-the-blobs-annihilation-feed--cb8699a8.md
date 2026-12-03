@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/devlog/project/the-blobs-annihilation/feed", captured: "20150428180735", sha256: "8aa54c96b94894f761931f491998b070708e1004e34932beac9953519f34b73f", wayback_url: "https://web.archive.org/web/20150428180735/http://rpgtoolkit.net/devlog/project/the-blobs-annihilation/feed"}
 ---
@@ -21,4 +21,4 @@ source_captures:
 
 [
 ![Blob Dude](thumb/80/vault/images/2728_thumb.jpg)
-Role-Playing 2004 The Blobs: Annihilation
+The Blobs: Annihilation Role-Playing

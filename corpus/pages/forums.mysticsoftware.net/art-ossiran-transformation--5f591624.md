@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/ossiran_transformation"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Ossiran Transformation"
 original_url: "http://forums.mysticsoftware.net/art/ossiran_transformation"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/ossiran_transformation", captured: "20210922072850", sha256: "5cee71da6466535e64eb6caee030d303268508084c2b598a4a86598a8ef38870", wayback_url: "https://web.archive.org/web/20210922072850/http://forums.mysticsoftware.net/art/ossiran_transformation"}
 ---
 
-# - Menu ☰
+# Ossiran Transformation
 
-Ossiran Transformation
 [![](/i/standard/ossiran_transformation.png)](/art/ossiran_transformation?size=big)
-| [Big Version](/art/ossiran_transformation?size=big) [Download Hi-Res](/i/full/ossiran_transformation.png)
-Ossiran Transformation
+[Big Version](/art/ossiran_transformation?size=big) | [Download Hi-Res](/i/full/ossiran_transformation.png)
 Drawn **March 18th, 2013**
 Doodle for Aira Fox!
 [url=https://art.by.virmir.com/art/ossiran_transformation][img]https://art.by.virmir.com/i/thumb/ossiran_transformation.png[/img][/url]

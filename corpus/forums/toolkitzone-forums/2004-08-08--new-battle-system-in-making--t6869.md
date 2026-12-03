@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=6869"
 written: "2004-08-08T01:18:00"
 last_post: "2004-08-11T23:46:00"
 date_confidence: "exact"
-captured: ["20040823003610", "20040915043029"]
+captured: ["20040823003610", "20040831162533", "20040915043029"]
 author: "word32"
 repliers: ["Gnarf", "tacofernandez"]
 authors: ["word32", "Gnarf", "tacofernandez"]
@@ -20,12 +20,13 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_71509_amp_", captured: "20040823003610", sha256: "2fd7795deea327992d94825d8c02e62b8d9f4af8983610116e0a769e9272499c", wayback_url: "https://web.archive.org/web/20040823003610/http://www.toolkitzone.com/forums/viewtopic.php?p=71509&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_73581_amp_", captured: "20040915043029", sha256: "43a3bdf7e178676456c810e32dde024d8c14aa579e3435aa2a4579f8c03b5de7", wayback_url: "https://web.archive.org/web/20040915043029/http://www.toolkitzone.com/forums/viewtopic.php?p=73581&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_6869_amp_", captured: "20040831162533", sha256: "1d3359d3d67f80674f64aea286dd26328d15fa8ce1fa46749d74a0087e2fca20", wayback_url: "https://web.archive.org/web/20040831162533/http://www.toolkitzone.com/forums/viewtopic.php?t=6869&amp="}
 links:
   - {url: "http://free.hostdepartment.com/t/tk_cafe/", status: "external", local: null}
   - {url: "http://members.lycos.co.uk/word32/project3D.GIF", status: "external", local: null}

@@ -15,8 +15,7 @@ comments_present: 0
 f_author_source: "ripped by rpgmaster24"
 f_name: "Super Mario Sunshine"
 f_submitted_by: "rpgmaster24"
-f_version: "1.0"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/fileman.php__id_3_file_1006", captured: "20060305013758", sha256: "8aa019354608f5e5a2f30aed8256656c92e0a9db3a43cd836d3840a72f5a5a0f", wayback_url: "https://web.archive.org/web/20060305013758/http://www.toolkitzone.com:80/fileman.php?id=3&file=1006&PHPSESSID=79ba73a0799d4c1be6b0501c1d869e37"}
   - {path: "wayback/toolkitzone.com/fileman.php__id_5_file_1006", captured: "20060312082742", sha256: "7d8f2c22677605e1ed817979def8fd5513ef730885014fa3b637957cf2a71bf2", wayback_url: "https://web.archive.org/web/20060312082742/http://www.toolkitzone.com:80/fileman.php?id=5&file=1006&PHPSESSID=79ba73a0799d4c1be6b0501c1d869e37"}
@@ -29,4 +28,3 @@ Some nice Mario sunshine midis here - missing a few (Noki bay and Pianta Village
 I'll download soon but i cant wait to get it.
 07 March, 2005
 download it^
-**Browse Sections**

@@ -2,7 +2,7 @@
 kind: page
 id: "mages.mysticsoftware.net/mages.mysticsoftware.net/fourth/music.htm"
 site: "mages.mysticsoftware.net"
-title: "Music The Fourth Dimension -"
+title: "The Fourth Dimension -"
 original_url: "http://mages.mysticsoftware.net/fourth/music.htm"
 written: null
 date_confidence: "unknown"
@@ -12,18 +12,19 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/mages.mysticsoftware.net/fourth/music.htm", captured: "20020925132000", sha256: "fb5ff5de741f58b23f555c6a402854b7afc413d22db87a03ff4e0d2c69b0f119", wayback_url: "https://web.archive.org/web/20020925132000/http://mages.mysticsoftware.net/fourth/music.htm"}
 ---
 
-# Music The Fourth Dimension -
+# The Fourth Dimension -
 
-Most of the RPG Toolkit games that you would play, use ripped music from popular RPG games like the Final Fantasy Series or Chrono Trigger, etc. While this does give the game some very cool music, in my opinion, it just doesn't quite do them justice. Also because I'm a fairly accomplished musician and composer, I have decided to write all the music for . Here is where you can listen to it. *The Fourth Dimension*
+Music
+Most of the RPG Toolkit games that you would play, use ripped music from popular RPG games like the Final Fantasy Series or Chrono Trigger, etc. While this does give the game some very cool music, in my opinion, it just doesn't quite do them justice. Also because I'm a fairly accomplished musician and composer, I have decided to write all the music for *The Fourth Dimension*. Here is where you can listen to it.
 [**Battle Music**](media/4DBattle.mid)
 The old battle music for the game.
 [**Battle Music (2)**](media/4DBattle2.mid)
-The official battle music. *Fourth Dimension*
+The official *Fourth Dimension* battle music.
 [**Boss Music**](media/4DBoss.mid)
 The music for bosses in the game.
 [**In the City**](media/4DCity.mid)
@@ -64,4 +65,3 @@ The Ultimate Finish.
 Whoosh!
 [**World**](media/4DWorld.mid)
 The World Map Music.
-**For best results, it is recommended that you view this website in 800 x 600 resolution, Internet Explorer v4 or more (Netscape recommended v4+, but IE for best results).**

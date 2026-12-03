@@ -20,8 +20,8 @@ pages_present: []
 pages_total: null
 posts_per_page: null
 complete: null
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/rpgtoolkit.com/cgi-bin/acforum.cgi__forum_1002_mode_1_msg_10459", captured: "20030917071255", sha256: "7c74fd52e1c62dc610976f85f2b4b0a0d28435a2dc0f73a7a1c0fea4c4e120bc", wayback_url: "https://web.archive.org/web/20030917071255/http://rpgtoolkit.com/cgi-bin/acforum.cgi?forum=1002&mode=1&msg=10459"}
@@ -67,7 +67,7 @@ Daddy look! A real live loser!
 
 **Wow, this hasn't been suggested before! :P (nt)**
 
-**Öÿê®h** [![](http://www.cywh.com/sites/Oyerth/images/gbbann.jpg)](http://www.cywh.com/disc.php?forum=24)
+**Öÿê®†h** [![](http://www.cywh.com/sites/Oyerth/images/gbbann.jpg)](http://www.cywh.com/disc.php?forum=24)
 
 ### nick · 2003-07-28 15:18 · #A1002-10480
 

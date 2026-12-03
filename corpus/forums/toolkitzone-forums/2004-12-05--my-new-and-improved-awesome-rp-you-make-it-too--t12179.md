@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12179"
 written: "2004-12-05T11:26:00"
 last_post: "2004-12-05T11:26:00"
 date_confidence: "exact"
-captured: ["20050115140408"]
+captured: ["20050115140408", "20050125050415"]
 author: "ViperCat"
 repliers: []
 authors: ["ViperCat"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_135023_amp_", captured: "20050115140408", sha256: "9f34fabee9c558e80fa3d37292866c902b7072a4795805a262f1443891363da3", wayback_url: "https://web.archive.org/web/20050115140408/http://www.toolkitzone.com/forums/viewtopic.php?p=135023&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12179_amp_", captured: "20050125050415", sha256: "c4ada80f1fde039a575ae3276d20cfb42bdbe3bcad568743119a205b2cbabeff", wayback_url: "https://web.archive.org/web/20050125050415/http://www.toolkitzone.com/forums/viewtopic.php?t=12179&amp="}
 links:
   - {url: "http://s7.invisionfree.com/tk_rp", status: "external", local: null}
 ---

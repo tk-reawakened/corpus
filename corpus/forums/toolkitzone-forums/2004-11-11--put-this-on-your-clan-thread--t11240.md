@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11240"
 written: "2004-11-11T09:13:00"
 last_post: "2004-12-02T13:33:00"
 date_confidence: "exact"
-captured: ["20050113181842"]
+captured: ["20050113181842", "20050122095411"]
 author: "khin"
 repliers: ["Ross L.", "Sevat Syvalluis"]
 authors: ["khin", "Ross L.", "Sevat Syvalluis"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_133543_amp_", captured: "20050113181842", sha256: "a91b629888521b360574aedfdffb73a05d4cbb37ce47d56524ce84aee0296674", wayback_url: "https://web.archive.org/web/20050113181842/http://www.toolkitzone.com/forums/viewtopic.php?p=133543&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11240_amp_", captured: "20050122095411", sha256: "79a95d1a61fac29ef1e15d0af577563ea762097a8156d13192862013e5ea98ca", wayback_url: "https://web.archive.org/web/20050122095411/http://www.toolkitzone.com/forums/viewtopic.php?t=11240&amp="}
 links:
   - {url: "http://www.icestormcity.com/piarts/heraldry/GD/base_bleedinggarden.jpg", status: "external", local: null}
   - {url: "http://www.icestormcity.com/piarts/heraldry/GD/base_gru.jpg", status: "external", local: null}

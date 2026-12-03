@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12314"
 written: "2004-12-08T07:40:00"
 last_post: "2004-12-11T02:03:00"
 date_confidence: "exact"
-captured: ["20041227215226"]
+captured: ["20041227215226", "20050106135129"]
 author: "Zio"
 repliers: ["Dont_Think_So", "solaceinsilence", "Colin"]
 authors: ["Zio", "Dont_Think_So", "solaceinsilence", "Colin"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_137782_amp_", captured: "20041227215226", sha256: "5b3fe81e3a3aef9505e51984ddd2c1ef5243e78a57d8e813354d6f0856050889", wayback_url: "https://web.archive.org/web/20041227215226/http://www.toolkitzone.com/forums/viewtopic.php?p=137782&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12314_amp_", captured: "20050106135129", sha256: "b599b789ac82d89b5eebffc9a9457f2bb1db2f472c3507451dbfd6629bb2e7e8", wayback_url: "https://web.archive.org/web/20050106135129/http://www.toolkitzone.com/forums/viewtopic.php?t=12314&amp="}
 links: []
 ---
 
@@ -82,6 +83,7 @@ Ok, I tried this just to test out what you said
 **Code:**
 
 ```
+
 If(x! < 50)
 
      {

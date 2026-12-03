@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/games/the-blobs-pizza-blob/index", captured: "20110318062643", sha256: "4fc0a3f22d1f73349fe985a2c4c107eec133ce8ead50c5297307e1cb39d61d59", wayback_url: "https://web.archive.org/web/20110318062643/http://rpgtoolkit.net/games/the-blobs-pizza-blob/"}
   - {path: "wayback/rpgtoolkit.net-asof2016/games/the-blobs-pizza-blob/index", captured: "20130722215659", sha256: "6035610e777f5da3ea4c299861427e25da39453da75caee53262a048e20da154", wayback_url: "https://web.archive.org/web/20130722215659/http://rpgtoolkit.net/games/the-blobs-pizza-blob/"}
@@ -20,21 +20,21 @@ source_captures:
 
 # Fishbate the Worm / Grindalf & Lotusware
 
-there are currently online [three members](community/members/)
+there are [three members](community/members/) currently online
 [![The Blobs: Pizza Blob](vault/game/3633/header.jpg)](games/the-blobs-pizza-blob/)
 ![The Blobs: Pizza Blob](vault/game/3633/title.png)
-4 says score
+score
+4 says
 graphics
 audio
-fun
 technical
 ![The Blobs: Pizza Blob](thumb/274/150/vault/game/3633/summary.jpg)
 A remake of the TK2 version of Pizza Blob on TK3. Completely new and improved.
 [![TK Game Boy](thumb/32/community/images/avatars/upload/304_1312242304.jpg)](member/tk-game-boy/)
 Lead Developer
-Viewed times **9,555**
-Downloaded times **183**
-Reviewed by members **4**
+Viewed **9,555** times
+Downloaded **183** times
+Reviewed by **4** members
 Official
 No Review
 [![score](templates/gfx/games/scores/simple/5.8.png)](games/the-blobs-pizza-blob/says/)

@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/tag/dragon"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Tag: dragon"
 original_url: "http://forums.mysticsoftware.net/tag/dragon"
 written: null
 date_confidence: "unknown"
@@ -12,15 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/tag/dragon", captured: "20210922072750", sha256: "99e19d2706c6079b4748086d7e705ab0a0c62275f959d4fa5fbd71775acfcddf", wayback_url: "https://web.archive.org/web/20210922072750/http://forums.mysticsoftware.net/tag/dragon"}
 ---
 
-# - Menu ☰
+# Tag: dragon
 
-Tag: dragon
-Page: 1 2 3 4 5 6 7 8 9 10 11 12 13
 [![](/i/thumb/evil_plush_hug.png)](/art/evil_plush_hug)
 [![](/i/thumb/rain_burn,_page_14.png)](/art/rain_burn%2C_page_14)
 [![](/i/thumb/rain_burn,_page_13.png)](/art/rain_burn%2C_page_13)
@@ -50,4 +48,3 @@ Page: 1 2 3 4 5 6 7 8 9 10 11 12 13
 [![](/i/thumb/super_pretty_magical_recruitment.png)](/art/super_pretty_magical_recruitment)
 [![](/i/thumb/bubble_bickering.png)](/art/bubble_bickering)
 [![](/i/thumb/nopon_curse_or_something.png)](/art/nopon_curse_or_something)
-Page: 1 2 3 4 5 6 7 8 9 10 11 12 13

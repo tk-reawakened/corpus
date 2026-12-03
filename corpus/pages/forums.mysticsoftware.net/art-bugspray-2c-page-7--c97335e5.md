@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/bugspray%2C_page_7"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Bugspray, page 7"
 original_url: "http://forums.mysticsoftware.net/art/bugspray%2C_page_7"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/bugspray%2C_page_7", captured: "20220123121154", sha256: "bde12f2a9bd890e7780acc8ffe644a1cdce723cdb053db3a193148ac2224c7b0", wayback_url: "https://web.archive.org/web/20220123121154/http://forums.mysticsoftware.net/art/bugspray%2C_page_7"}
 ---
 
-# - Menu ☰
+# Bugspray, page 7
 
-Bugspray, page 7
 [![](/i/standard/bugspray,_page_7.png)](/art/bugspray%2C_page_7?size=big)
-| [Big Version](/art/bugspray%2C_page_7?size=big) [Download Hi-Res](/i/full/bugspray,_page_7.png)
-Bugspray, page 7
+[Big Version](/art/bugspray%2C_page_7?size=big) | [Download Hi-Res](/i/full/bugspray,_page_7.png)
 Drawn **August 24th, 2020**
 Those are always a pain.
 [url=https://art.by.virmir.com/art/bugspray,_page_7][img]https://art.by.virmir.com/i/thumb/bugspray,_page_7.png[/img][/url]

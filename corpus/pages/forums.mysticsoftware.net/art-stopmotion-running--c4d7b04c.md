@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/stopmotion_-_running"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Stopmotion - Running"
 original_url: "http://forums.mysticsoftware.net/art/stopmotion_-_running"
 written: null
 date_confidence: "unknown"
@@ -12,16 +12,14 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/stopmotion_-_running", captured: "20210510185047", sha256: "c38000e2573269e0e659d4bb7fbfe6b8f12752159e5e1017df8a67e16bb9d812", wayback_url: "https://web.archive.org/web/20210510185047/http://forums.mysticsoftware.net/art/stopmotion_-_running"}
 ---
 
-# - Menu ☰
+# Stopmotion - Running
 
-Stopmotion - Running
 [Download](/i/full/stopmotion_-_running.swf)
-Stopmotion - Running
 Drawn **March 22nd, 2015**
 Blast it, G2 Megatron.
 [url=https://art.by.virmir.com/art/stopmotion_-_running][img]https://art.by.virmir.com/i/thumb/stopmotion_-_running.png[/img][/url]

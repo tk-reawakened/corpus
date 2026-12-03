@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/games.mysticsoftware.net/patches/index", captured: "20021208102149", sha256: "39dcd03658d39ae8fff6a9e6586960ccc4e6624efb8b2ed6d025a734ab3df39b", wayback_url: "https://web.archive.org/web/20021208102149/http://games.mysticsoftware.net/patches/"}
 ---

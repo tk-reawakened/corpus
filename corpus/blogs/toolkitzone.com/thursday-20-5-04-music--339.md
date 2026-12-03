@@ -15,7 +15,7 @@ comments_present: 0
 f_interests: "Internet, programming, music"
 f_joined: "January 28, 2004"
 f_username: "Night_Elf"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/blog.php__mode_view_entry_339", captured: "20060212052604", sha256: "f4d4940a28c00f8b0a1fb996845397fba3af79c9bf095451fa438e6ece5cfc92", wayback_url: "https://web.archive.org/web/20060212052604/http://www.toolkitzone.com:80/blog.php?mode=view&entry=339&PHPSESSID=6984df15b4ee43166f18c0d7e3ee17fe"}
 ---
@@ -23,8 +23,8 @@ source_captures:
 # Thursday 20/5/04- Music
 
 by Night_Elf on May 20, 2004
-My new trumpet sounds BRILLIANT! Never realised how much the old one was decaying in my hands until I got the new one. Its good.
-No Comments
+My new trumpet sounds BRILLIANT!
+Never realised how much the old one was decaying in my hands until I got the new one. Its good.
 ![](forums/images/avatars/220894500419a684b902f9.jpg)
 Mar 25, 2005
 Mar 3, 2005

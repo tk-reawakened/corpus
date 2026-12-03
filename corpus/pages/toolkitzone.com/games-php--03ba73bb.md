@@ -12,13 +12,12 @@ author: "RDemusX"
 repliers: []
 authors: ["RDemusX"]
 comments_present: 0
-f_description: "An advanced civillization from the future, is searching for a planet that can sustain life, since they destroyed thier home planet Earth. The people of Earth want to know what exactly went wrong the first time. RDX"
+f_description: "An advanced civillization from the future, is searching for a planet that can sustain life, since they destroyed thier home planet Earth. The people of Earth want to know what exactly went wrong the first time."
 f_led_by: "RDemusX"
 f_other_members: "gargamel"
 f_rating: "4 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_2221", captured: "20051226154032", sha256: "3b2aa00ac98fbdc902b0af4ccffde70814dcc27961bcfa895e96f021b0b3c064", wayback_url: "https://web.archive.org/web/20051226154032/http://www.toolkitzone.com/games.php?image=2221"}
 ---
@@ -28,7 +27,8 @@ source_captures:
 GAMES
 March 2, 2005, 4:35 pm
 Development
-An advanced civillization from the future, is searching for a planet that can sustain life, since they destroyed thier home planet Earth. The people of Earth want to know what exactly went wrong the first time. RDX
+An advanced civillization from the future, is searching for a planet that can sustain life, since they destroyed thier home planet Earth. The people of Earth want to know what exactly went wrong the first time.
+RDX
 **Mansions Of The Moon**
 February 28 2005, 3:17 pm
 This is how I would like to set the main battle menu up in MOTM.

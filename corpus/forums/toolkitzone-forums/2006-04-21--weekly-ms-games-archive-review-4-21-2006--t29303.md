@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=29303"
 written: "2006-04-21T22:11:00"
 last_post: "2006-05-12T11:03:00"
 date_confidence: "exact"
-captured: ["20060612034312"]
+captured: ["20060612034132", "20060612034312"]
 author: "TK Game Boy"
 repliers: ["Hamster", "Reck", "Ryukenshen"]
 authors: ["TK Game Boy", "Hamster", "Reck", "Ryukenshen"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_320332", captured: "20060612034312", sha256: "949eaa04d17b2a45431950a11f8de2ee014286e9f58315d68942a8e84f8b138d", wayback_url: "https://web.archive.org/web/20060612034312/http://www.toolkitzone.com/forums/viewtopic.php?p=320332"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_29303", captured: "20060612034132", sha256: "a409496b856f5369c67dbbb588016fed0aef1f2d8c3c81d67d3b3bc30c39c18e", wayback_url: "https://web.archive.org/web/20060612034132/http://www.toolkitzone.com/forums/viewtopic.php?t=29303"}
 links:
   - {url: "http://i19.photobucket.com/albums/b187/TKGB/jod_1.gif", status: "external", local: null}
   - {url: "http://i19.photobucket.com/albums/b187/TKGB/jod_2.gif", status: "external", local: null}

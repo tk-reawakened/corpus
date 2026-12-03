@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12579"
 written: "2004-12-14T03:18:00"
 last_post: "2004-12-15T05:34:00"
 date_confidence: "exact"
-captured: ["20041228072801"]
+captured: ["20041228072801", "20050107060627"]
 author: "demosthenes"
 repliers: ["Ivan", "matt72186"]
 authors: ["demosthenes", "Ivan", "matt72186"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_140025_amp_", captured: "20041228072801", sha256: "c8be227a1055b698b906497a9870232ba2069177297ec8bc114c1ca3cbbd44ef", wayback_url: "https://web.archive.org/web/20041228072801/http://www.toolkitzone.com/forums/viewtopic.php?p=140025&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12579_amp_", captured: "20050107060627", sha256: "d86dfd9947aa62ec5048a815de65bb59b93b18dbeedf3f28d889e75ccb4ddf8b", wayback_url: "https://web.archive.org/web/20050107060627/http://www.toolkitzone.com/forums/viewtopic.php?t=12579&amp="}
 links:
   - {url: "http://innohosting.com", status: "external", local: null}
 ---

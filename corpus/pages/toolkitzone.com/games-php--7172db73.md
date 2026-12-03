@@ -14,11 +14,9 @@ authors: ["Jinw"]
 comments_present: 0
 f_description: "The second sequel to the game: War of Rage."
 f_led_by: "Jinw"
-f_other_members: ", , UltimaWizard Ddreamer FZ"
 f_rating: "5 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__news_2625_view_cadd", captured: "20060215083501", sha256: "31c4b746ef55a323b265f8af5f801814f67938477ef956f406d2916763dccf2e", wayback_url: "https://web.archive.org/web/20060215083501/http://www.toolkitzone.com:80/games.php?news=2625&view=cadd&PHPSESSID=34d9506eec020b99f6326bd2c7822fcb"}
 ---
@@ -30,5 +28,6 @@ Development
 The second sequel to the game: War of Rage.
 **War of Rage II**
 **Add Feedback - Error(s) Encountered**
-You must login to add a comment. Please wait while you are taken back to the news...
+You must login to add a comment.
+Please wait while you are taken back to the news...
 [![Generic House, Type 1](games/phpThumb.php?src=../mygames/images/1110/3617.png&w=175)](games.php?image=3617)

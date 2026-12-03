@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/extend/plugins/tags/colour/index", captured: "20150708035010", sha256: "089cfef6f5c4608f18ad0f3e02e05d7fd48c5d9a89321f16bb15931b84ab56d2", wayback_url: "https://web.archive.org/web/20150708035010/http://rpgtoolkit.net/extend/plugins/tags/colour/"}
 ---

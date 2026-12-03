@@ -20,8 +20,8 @@ pages_present: []
 pages_total: null
 posts_per_page: null
 complete: null
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/mysticsoftware.net/darkage.mysticsoftware.net/viewmessage.php__id_1516_comefrom_-13", captured: "20050315131927", sha256: "cb169eb8208243df25e705bec40eeec77f6c3c90e2e0881a409bad8de9931961", wayback_url: "https://web.archive.org/web/20050315131927/http://darkage.mysticsoftware.net/viewmessage.php?id=1516&comefrom=-13"}
@@ -69,7 +69,8 @@ source_captures:
   - {path: "wayback/mysticsoftware.net/darkage.mysticsoftware.net/viewmessage.php__id_1587", captured: "20050425011344", sha256: "25b7f02734a20b990ce93819b9fb56d7dd04e06049741f78311531bbd0826d7c", wayback_url: "https://web.archive.org/web/20050425011344/http://darkage.mysticsoftware.net/viewmessage.php?id=1587"}
   - {path: "wayback/mysticsoftware.net/darkage.mysticsoftware.net/viewmessage.php__id_1588", captured: "20050425011340", sha256: "6b9c3bcb9af13df45ddeee846a1dd6d2ddfd1e19604a9b1b3e532abc2a5dd619", wayback_url: "https://web.archive.org/web/20050425011340/http://darkage.mysticsoftware.net/viewmessage.php?id=1588"}
   - {path: "wayback/mysticsoftware.net/darkage.mysticsoftware.net/viewmessage.php__id_1589", captured: "20050425200718", sha256: "eecf6bfdbda108c0ee98afc06756b7a9996b6473e94008eb5e22fcc948175399", wayback_url: "https://web.archive.org/web/20050425200718/http://darkage.mysticsoftware.net/viewmessage.php?id=1589"}
-links: []
+links:
+  - {url: "http://bloodshed.net", status: "external", local: null}
 ---
 
 # Dark Age Message Board, 2005-01
@@ -78,19 +79,21 @@ links: []
 
 **Good Sacred Fire...**
 
-*(no text captured)*
+Excellent. Marvellous. Magnificent. Beneficent. Humoungous. Macaronovellicent. What I say!!! I lack words to describe.
+And I had a good laugh as well :)
 
 ### (unknown) · 2005-01-02 16:14 · #M-1525
 
 **Nice...**
 
-*(no text captured)*
+Awesome...
+Great job, I'd like to see the cutscenes like this...lol
 
 ### (unknown) · 2005-01-02 18:35 · #M-1526
 
 **Xuper Crazy**
 
-*(no text captured)*
+My man, that was great. Xuper great.
 
 ### Xorlak · 2005-01-03 18:10 · #M-1527
 
@@ -102,115 +105,135 @@ links: []
 
 **program cources**
 
-*(no text captured)*
+ok, i was just wondering if there are any cources for programers around MASS. cause im not that good at programing and looking at DA2s battle system and some other battle systems i felt that i may need to inprove mine a bit. . .
 
 ### (unknown) · 2005-01-09 15:48 · #M-1550
 
 **ok**
 
-*(no text captured)*
+ok thanx 4 the help, if i have any other comments or quetions i will ask.
 
 ### Number Eight · 2005-01-10 17:34 · #M-1551
 
 **DAX Saves**
 
-*(no text captured)*
+Will DA save files be compatible with DAX?
 
 ### Xorlak · 2005-01-10 22:09 · #M-1552
 
 **No**
 
-*(no text captured)*
+There's a lot of new variables introduced in DAX.  Good question, though.
 
 ### dreammakermaster · 2005-01-11 15:01 · #M-1553
 
 **It...**
 
-*(no text captured)*
+...would be nice if that was possible though,
+right #8?
 
 ### Number Eight · 2005-01-11 16:36 · #M-1554
 
 **Yeah**
 
-*(no text captured)*
+I was wondering whether I should start a new game in DA1 before DAX comes out.
 
 ### dreammakermaster · 2005-01-11 20:47 · #M-1555
 
 **Well...**
 
-*(no text captured)*
+I guess it should be like that.
+Besides, don't you wan't to see EVERYTHING
+that's original that will be in Dark Age EX?
 
 ### Xorlak · 2005-01-11 21:11 · #M-1556
 
 **Well...**
 
-*(no text captured)*
+I suppose, if you really wanted to, you could try it out.  Your board position and place in the story should load.  That is, of course, if you don't mind all your stats being 0 and having no items/spells (heh...).  That's because I use my own variables in the menu and battle system.  In addition, there's stats like Magic and Speed that didn't even exist in the first version.
 
 ### (unknown) · 2005-01-13 10:16 · #M-1557
 
 **still lookin**
 
-*(no text captured)*
+can some1 tell me where i can find somewhere ( like a site) where i can learn c plus plus ?
 
 ### Vladeamir · 2005-01-13 12:08 · #M-1558
 
 **Yo Xorlak...**
 
-*(no text captured)*
+My name is Vladeamir, and I love the Dragon Ball Z
+series, and I just thought I should tell you
+I liked the game your brother made.
+Bye!
+-Vladeamir
+P.S. DMM says "hi!"
 
 ### KSNiloc · 2005-01-13 19:53 · #M-1559
 
 **Well...**
 
-*(no text captured)*
+C++ is just an enhanced version of C (mainly new casts, dynamic type information, better scoping, and object oriented programming). The great thing about C, unlike C++, is that it's so simple that the whole langauge can be learnt in a sitting. You might try downloading [Dev C++](http://bloodshed.net) which includes the popular MinGW port of the GCC compiler, a development enviroment for both C and C++, as well as a complete C tutorial.
 
 ### Xorlak · 2005-01-13 22:45 · #M-1560
 
 **Okay**
 
-*(no text captured)*
+I'll let him know!
 
 ### dreammakermaster · 2005-01-14 08:29 · #M-1561
 
 **Well...**
 
-*(no text captured)*
+I don't blame him, it is a great game!
+P.S. Just so you know, Vladeamir is a friend
+of mine from my school.
+Just so you know....
 
 ### Dude Man · 2005-01-14 16:28 · #M-1562
 
 **Wow!**
 
-*(no text captured)*
+I didn't know that guy was your brother!
 
 ### dreammakermaster · 2005-01-14 16:49 · #M-1563
 
 **Dude!**
 
-*(no text captured)*
+Look in the old news archive!
+01-10-2002
+posted by Xorlak
+As some of you may know, I've been helping my brother, who goes by the name of Sigurd, with his game he just released. I recommend checking out DBZ: TCG even if you're not a fan of the Dragon Ball Z series.
+EDIT: Notice anything different?
 
 ### Number Eight · 2005-01-14 19:18 · #M-1564
 
 **I notice...**
 
-*(no text captured)*
+That your avatar now sports a flashy yellow haired man.
+Personally, I don't like the animes shown on kid's cartoon channels (Yu-Gi-Oh!, Pokemon, DBZ, etc.)
 
 ### dreammakermaster · 2005-01-14 20:50 · #M-1565
 
 **I know...**
 
-*(no text captured)*
+Dragon Ball Z: The coolest!
+Yu-Gi-Oh: Ehhh, the games are pretty good, but
+I only liked the show when I was younger.
+Pokemon: Like Yu-Gi-Oh, the video games are okay,
+but I always hated the show!
 
 ### Xorlak · 2005-01-14 21:35 · #M-1566
 
 **Gotta love the anime violence**
 
-*(no text captured)*
+Heh...
 
 ### dreammakermaster · 2005-01-14 21:39 · #M-1567
 
 **Go Xorlak!**
 
-*(no text captured)*
+Yesh, it rocks!
 
 ### (unknown) · 2005-01-16 17:32 · #M-1568
 
@@ -222,7 +245,8 @@ links: []
 
 **You need a delete feature...**
 
-*(no text captured)*
+Perhaps it can only work if your post is the last on a branch?
+If it existed, this post wouldn't. :)
 
 ### dreammakermaster · 2005-01-17 17:56 · #M-1570
 
@@ -234,19 +258,23 @@ links: []
 
 **Not really...**
 
-*(no text captured)*
+I had posted something insulting you, and I'm not sure why. :P
+So, realizing this was a stupid thing to do, I noticed there was no delete feature and just edited the post.
 
 ### KSNiloc · 2005-01-17 18:38 · #M-1572
 
 **Xorlak...**
 
-*(no text captured)*
+You said I'd notice similarities to DarkAge in FFII. I haven't had much luck thus far, however.
+First, I played though FFII (ie. the second FF game) but this was nothing at all like DarkAge. Realizing that FFVI == FFIII in the US, I played though FFV. This game I also found to be crap. Recently, I learned that FFIV was released second in the US (the order being I, IV, VI).
+Before I play another crap game, is this the one you meant?
 
 ### (unknown) · 2005-01-17 19:46 · #M-1573
 
 **Hmmm...**
 
-*(no text captured)*
+*Bans KSNiloc.
+DMM: :P Imagine if he really did that to you!
 
 ### KSNiloc · 2005-01-17 21:03 · #M-1574
 
@@ -258,73 +286,77 @@ links: []
 
 **Question!!**
 
-*(no text captured)*
+Are you going to put any women as playable characters in any of your DA games or any future games yo plan to make? There are way~ to many men! Men! Men! Men!
 
 ### KSNiloc · 2005-01-17 23:09 · #M-1576
 
 **No...**
 
-*(no text captured)*
+If there are female playable characters, it'll just become another pathetic heterosexual love story. Xorlak's games don't need that. :P
 
 ### Xorlak · 2005-01-17 23:37 · #M-1577
 
 **Hmmm...**
 
-*(no text captured)*
+Not a bad idea.  I'll get on it during my next message board drive (heh...)
 
 ### Xorlak · 2005-01-17 23:44 · #M-1578
 
 **Heh...**
 
-*(no text captured)*
+Yes, it's FF4.  Don't worry, it's  much more entertaining than 5 (although I'm apparently one of the few people who actually enjoyed 5.  Heh...)
 
 ### Xorlak · 2005-01-17 23:49 · #M-1579
 
 **Heh...**
 
-*(no text captured)*
+As much as I like a good cliche, love stories do bore me.  I do have some female characters in mind for DA3, however...
 
 ### Montai · 2005-01-18 00:21 · #M-1580
 
 **But!**
 
-*(no text captured)*
+No one said that the two had to be in love though :P They could hate each other.
 
 ### Cesque · 2005-01-18 10:02 · #M-1581
 
 **Da3!**
 
-*(no text captured)*
+Muahaha, there will be DA3.
+Guess I'll dow what propably Niloc does right now: dance joyfully the dance of "DA3 is going to be made" dance.
 
 ### Number Eight · 2005-01-18 11:12 · #M-1582
 
 **YESS!**
 
-*(no text captured)*
+*does a snoopy dance*
 
 ### dreammakermaster · 2005-01-18 19:32 · #M-1583
 
 **Noooooo!**
 
-*(no text captured)*
+Please Xorlak, no girls! NONE!!!!!!!
+I don't even care if there is no love story!
+Please, have no girls!!!
+Pretty please?
 
 ### KSNiloc · 2005-01-19 00:04 · #M-1584
 
 **More like a skip ;)**
 
-*(no text captured)*
+Presumably, it's still in the early planning stages, at best, however. This meaning, it'll be years before we see a screenshot and *aeons* before the game is released. Waiting for DAII killed me. =P
 
 ### Rueben · 2005-01-19 07:23 · #M-1585
 
 **I liked V (more)**
 
-*(no text captured)*
+... and I didn't much like IV ... strange considering I'm a story fan ... :-/
 
 ### Bad Kids · 2005-01-27 21:04 · #M-1586
 
 **What's wrong with girls...**
 
-*(no text captured)*
+Well you can see where I'm going with this. If not use your imagnation
 
 ### KSNiloc · 2005-01-27 21:33 · #M-1587
 
@@ -336,7 +368,8 @@ links: []
 
 **Blast you, TMFE!**
 
-*(no text captured)*
+He forced me to write that message!
+Wait till Anastasia sees this!
 
 ### (unknown) · 2005-01-29 09:51 · #M-1589
 

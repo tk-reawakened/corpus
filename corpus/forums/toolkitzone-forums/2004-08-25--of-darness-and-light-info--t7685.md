@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=7685"
 written: "2004-08-25T13:03:00"
 last_post: "2005-03-05T22:41:00"
 date_confidence: "exact"
-captured: ["20041224184401", "20050326002843", "20050408103534"]
+captured: ["20041224184401", "20050320051138", "20050326002843", "20050408103534"]
 author: "Dragonmaster"
 repliers: ["The Envy"]
 authors: ["Dragonmaster", "The Envy"]
@@ -20,13 +20,14 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_159288_amp_", captured: "20050326002843", sha256: "b4710af95ebb730b211585f32e6e3338dd0c5ad944bdaa6dcab59d4fcde86a7a", wayback_url: "https://web.archive.org/web/20050326002843/http://www.toolkitzone.com/forums/viewtopic.php?p=159288&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_176039_amp_", captured: "20050408103534", sha256: "8908192852fe1e0d68b25b7a7efb1a88bcdaf274b997e7ac96049fa2ecd5068c", wayback_url: "https://web.archive.org/web/20050408103534/http://www.toolkitzone.com/forums/viewtopic.php?p=176039&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_81349_amp_", captured: "20041224184401", sha256: "1e58deb85dd9f88f2e973ad10ae395138dd5b50eddf974e9e6e09e4ce9caf032", wayback_url: "https://web.archive.org/web/20041224184401/http://www.toolkitzone.com/forums/viewtopic.php?p=81349&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_7685_amp_", captured: "20050320051138", sha256: "68ee53e75afbf749dfff622249e762aaa516158fffc01c157b9c2d9ef1f778d7", wayback_url: "https://web.archive.org/web/20050320051138/http://www.toolkitzone.com:80/forums/viewtopic.php?t=7685&amp"}
 links:
   - {url: "http://www.toolkitzone.com/games.php?view=image&mode=view&game=86&image=1934", status: "never-captured", local: null}
 ---

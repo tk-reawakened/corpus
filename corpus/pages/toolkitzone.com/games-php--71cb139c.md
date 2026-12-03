@@ -16,8 +16,7 @@ f_description: "One of the first platformers made with the RPG Toolkit, your obj
 f_led_by: "John@aljo"
 f_rating: "0 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_1685", captured: "20051218074007", sha256: "e56c77b6cc5130feb8478c6a720e73fa69e0199a457765b62aaa90caaf6c26ed", wayback_url: "https://web.archive.org/web/20051218074007/http://toolkitzone.com/games.php?image=1685"}
 ---

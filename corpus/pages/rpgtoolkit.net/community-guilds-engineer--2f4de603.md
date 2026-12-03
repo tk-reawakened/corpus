@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 duplicate_of: "rpgtoolkit.net/rpgtoolkit.net/community/guilds/artist/"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/community/guilds/engineer/index", captured: "20110504062945", sha256: "3e98d708ac33c7affa4bdfbd0cc8535406e8301d96916edf3c59c5dc0f8415fc", wayback_url: "https://web.archive.org/web/20110504062945/http://rpgtoolkit.net/community/guilds/engineer/"}
 ---

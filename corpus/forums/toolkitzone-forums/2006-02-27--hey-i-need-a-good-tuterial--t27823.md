@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "utf-8"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_302790_amp_3Bsid_02410647d8764ea16352521b482ef8b0", captured: "20060321081819", sha256: "84a1b2b7f8782a032ad61581626502b2f114b11de60f14400c4806252e7a7c67", wayback_url: "https://web.archive.org/web/20060321081819/http://toolkitzone.com/forums/viewtopic.php?p=302790&amp%3Bsid=02410647d8764ea16352521b482ef8b0"}
@@ -66,6 +66,7 @@ bij de NPC's wil je ze waarschijnlijk laten praten dus heb je mwin() of een zelf
 **Code:**
 
 ```
+
 mwin("hoi ik ben een NPC") //om hem iets te laten zeggen
 
 wait() //nu wordt er gewacht todat er een toets ingedrukt is
@@ -82,6 +83,7 @@ een boot maken is niet al te moeilijk. je begint met het maken van de graphics v
 **Code:**
 
 ```
+
 boot! = 1 //slaat 1 op in variable boot!
 ```
 
@@ -90,6 +92,7 @@ dan als de speler het water in wil lopen dan stop je op de water vakken het volg
 **Code:**
 
 ```
+
 if(boot! == 1) //kijkt of je een boot hebt
 
 {
@@ -114,6 +117,7 @@ dan zet je op de vakje langs de kant (als de speler weer op het land komt) het v
 **Code:**
 
 ```
+
 newplyr("normaleplayernaam.tem")// normaleplayernaam is de naam
 
 //van het bestand van de orginele speler van hoe je hem genoemd hebt

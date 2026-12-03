@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/druidsoft.mysticsoftware.net/amy.htm", captured: "20030412012326", sha256: "6b60f12c01572e7982c83d783e7259bb3d70e58d484bd90bdfab76135bba2723", wayback_url: "https://web.archive.org/web/20030412012326/http://druidsoft.mysticsoftware.net/amy.htm"}
 ---

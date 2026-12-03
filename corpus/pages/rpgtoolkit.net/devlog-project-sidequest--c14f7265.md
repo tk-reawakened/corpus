@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/devlog/project/sidequest/index", captured: "20110928100526", sha256: "476343290c2d121f69a59baa72f6d34a465e37cd6c91a123f9fe00ac7e83d942", wayback_url: "https://web.archive.org/web/20110928100526/http://rpgtoolkit.net/devlog/project/sidequest/"}
 ---
@@ -21,7 +21,7 @@ source_captures:
 
 [
 ![slippery](thumb/80/community/images/avatars/upload/14785532874b69a31550124.jpg)
-Platformer 2011 sidequest
+sidequest Platformer
 games basically a platformer/rpg/2d fighter o.O
 [![slippery](thumb/32/community/images/avatars/upload/14785532874b69a31550124.jpg)](member/slippery/)
 Lead Developer
@@ -36,4 +36,4 @@ not enough data
 Completion
 Unranked
 no progress data
-Viewed times **56**
+Viewed **56** times

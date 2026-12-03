@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=10428"
 written: "2004-10-21T00:01:00"
 last_post: "2004-10-25T08:07:00"
 date_confidence: "exact"
-captured: ["20041226085658"]
+captured: ["20041226085658", "20041228174739"]
 author: "Compugeek"
 repliers: ["Colin", "Marc", "Colosseus"]
 authors: ["Compugeek", "Colin", "Marc", "Colosseus"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_116663_amp_", captured: "20041226085658", sha256: "52fc395c5f089e4687c086aa3f6959ff5bc27e4c470eb6685113ec317adad39e", wayback_url: "https://web.archive.org/web/20041226085658/http://www.toolkitzone.com/forums/viewtopic.php?p=116663&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_10428_amp_", captured: "20041228174739", sha256: "feadb39e83d382fa05d69cd6c50182c98be5390d598c8236bac6f20d84987d90", wayback_url: "https://web.archive.org/web/20041228174739/http://www.toolkitzone.com/forums/viewtopic.php?t=10428&amp="}
 links:
   - {url: "http://vbnet.mvps.org/index.html?code/forms/vbidexp.htm", status: "external", local: null}
 ---

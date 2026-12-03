@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12541"
 written: "2004-12-13T02:01:00"
 last_post: "2004-12-14T02:14:00"
 date_confidence: "exact"
-captured: ["20041228072621"]
+captured: ["20041228072621", "20050107060616"]
 author: "jake54"
 repliers: ["Dont_Think_So", "Akura_TheDragonBlader", "Village Idiot"]
 authors: ["jake54", "Dont_Think_So", "Akura_TheDragonBlader", "Village Idiot"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_139296_amp_", captured: "20041228072621", sha256: "296762ec1d6f32f085d08413bac6cd6ba37771fb8e6d6414d00e52ee26ec5c7b", wayback_url: "https://web.archive.org/web/20041228072621/http://www.toolkitzone.com:80/forums/viewtopic.php?p=139296&amp"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12541_amp_", captured: "20050107060616", sha256: "f8f6e9367a9c1b3cd418422cd6722ffbf15c574bfa91c013b61bd3be3571c84d", wayback_url: "https://web.archive.org/web/20050107060616/http://www.toolkitzone.com/forums/viewtopic.php?t=12541&amp="}
 links: []
 ---
 

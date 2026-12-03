@@ -17,8 +17,7 @@ f_led_by: "Devastation"
 f_other_members: "Septevar"
 f_rating: "6 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__file_318", captured: "20051212094656", sha256: "5041b32e7e38a0b9041d11dc05895965e3bdbbb8ebda738c1dff8f889d3674fd", wayback_url: "https://web.archive.org/web/20051212094656/http://www.toolkitzone.com:80/games.php?file=318&PHPSESSID=1f724a9e51cac5d156e0681f10a5493e"}
 ---
@@ -32,7 +31,7 @@ I removed the story because it seems to give bad influence, because actually it'
 October 1 2005, 6:44 am
 Belongs to a very important part of the game. This is a bit old too, but I like it quite much personally.
 No votes cast
-(1) **Download Tracker**
+**Download Tracker** (1)
 v = has voted on file | f = given project feedback | c = commented on file
 No comments.
 [![Green Grobba](games/phpThumb.php?src=../mygames/images/898/3474.jpg&w=175)](games.php?image=3474)

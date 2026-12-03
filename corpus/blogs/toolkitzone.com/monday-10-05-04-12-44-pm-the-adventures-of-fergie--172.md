@@ -15,7 +15,7 @@ comments_present: 0
 f_interests: "Internet, programming, music"
 f_joined: "January 28, 2004"
 f_username: "Night_Elf"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/blog.php__mode_view_entry_172", captured: "20060212052500", sha256: "5e0095de11a917aaa6bdf4c067349357a12e107ccba0e68dfcf63141aa46ec8c", wayback_url: "https://web.archive.org/web/20060212052500/http://www.toolkitzone.com:80/blog.php?mode=view&entry=172&PHPSESSID=6984df15b4ee43166f18c0d7e3ee17fe"}
 ---
@@ -24,7 +24,6 @@ source_captures:
 
 by Night_Elf on May 10, 2004
 Having used the "help" forum on this site, I am finally able to make the background of the battle change depending where you are on the Overworld, which is good, because the overworld has grass, desert, molton wasteland, and snowy terrain.
-No Comments
 ![](forums/images/avatars/220894500419a684b902f9.jpg)
 Mar 25, 2005
 Mar 3, 2005

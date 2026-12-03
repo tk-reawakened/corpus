@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/shark_taur_flat"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Shark Taur Flat"
 original_url: "http://forums.mysticsoftware.net/art/shark_taur_flat"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/shark_taur_flat", captured: "20210510174946", sha256: "74ab26f7f2565d3fed73688c4b4045764bb4c6ab0c6905ddf811c979e0c30e60", wayback_url: "https://web.archive.org/web/20210510174946/http://forums.mysticsoftware.net/art/shark_taur_flat"}
 ---
 
-# - Menu ☰
+# Shark Taur Flat
 
-Shark Taur Flat
 [![](/i/standard/shark_taur_flat.png)](/art/shark_taur_flat?size=big)
-| [Big Version](/art/shark_taur_flat?size=big) [Download Hi-Res](/i/full/shark_taur_flat.png)
-Shark Taur Flat
+[Big Version](/art/shark_taur_flat?size=big) | [Download Hi-Res](/i/full/shark_taur_flat.png)
 Drawn **September 25th, 2018**
 For color reference.
 [url=https://art.by.virmir.com/art/shark_taur_flat][img]https://art.by.virmir.com/i/thumb/shark_taur_flat.png[/img][/url]

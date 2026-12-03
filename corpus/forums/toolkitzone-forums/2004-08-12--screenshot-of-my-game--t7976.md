@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=7976"
 written: "2004-08-12T18:17:00"
 last_post: "2004-08-27T22:07:00"
 date_confidence: "exact"
-captured: ["20040915043325"]
+captured: ["20040915043325", "20040917185131"]
 author: "TK Game Boy"
 repliers: ["KasiTL", "Memorial", "Cesque", "Gnarf", "King Haggard", "seveneternal", "overmind", "Gibson", "Alex0Xander", "Stevo75"]
 authors: ["TK Game Boy", "KasiTL", "Memorial", "Cesque", "Gnarf", "King Haggard", "seveneternal", "overmind", "Gibson", "Alex0Xander", "Stevo75"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_75764_amp_", captured: "20040915043325", sha256: "ed67f9c95551d44fcd9ac2c7a4abe3a891442ec14c31dad6176cabdecdfaaa6e", wayback_url: "https://web.archive.org/web/20040915043325/http://www.toolkitzone.com/forums/viewtopic.php?p=75764&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_7076_amp_", captured: "20040917185131", sha256: "fdd20ea1c3649e893379ead245305a9d2bc84eada8096c8675d48d22812abfda", wayback_url: "https://web.archive.org/web/20040917185131/http://www.toolkitzone.com/forums/viewtopic.php?t=7076&amp="}
 links:
   - {url: "http://cesque.mysticsoftware.net", status: "captured", local: "wayback/mysticsoftware.net/cesque.mysticsoftware.net/index-8f86c8"}
   - {url: "http://free.hostdepartment.com/t/tk_cafe/", status: "external", local: null}

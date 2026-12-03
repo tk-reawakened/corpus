@@ -15,7 +15,7 @@ comments_present: 0
 f_author_source: "SidZero"
 f_name: "SidZero's Spiffy Lil Tileset"
 f_submitted_by: "SidZero"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/fileman.php__id_3_file_1191", captured: "20051212164757", sha256: "410836c131dc1d20f63ee29a397df8348007b50945b25b9148009ed5b9784030", wayback_url: "https://web.archive.org/web/20051212164757/http://www.toolkitzone.com:80/fileman.php?id=3&file=1191&PHPSESSID=76e8c6897647fa274a69a21d86f6e238"}
   - {path: "wayback/toolkitzone.com/fileman.php__id_5_file_1191", captured: "20051228155210", sha256: "010c46a1432aa4bf6c3a9122af8417dcf715e2b338cfe00fe6d299afe3b671da", wayback_url: "https://web.archive.org/web/20051228155210/http://toolkitzone.com:80/fileman.php?id=5&file=1191&PHPSESSID=0a881862420a90ffe9cc1dbe19b4eb95"}
@@ -29,4 +29,3 @@ source_captures:
 Small set of original tiles from SidZero, mostly garden, roof and wall tiles. Could do well if expanded. (162 tiles)
 20 October, 2005
 Whats with all the purple on the tiles?
-**Browse Sections**

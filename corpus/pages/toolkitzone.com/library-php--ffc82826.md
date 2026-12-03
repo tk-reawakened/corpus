@@ -14,7 +14,7 @@ authors: []
 comments_present: 0
 path: "Library > Art & Graphics"
 f_about: "The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects."
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/library.php__mode_browse_sec_21_page_3", captured: "20060519062602", sha256: "625679c54e2f2c6d9a87865ccd16defe8e7cf6795400d946819d05de5a1ab79b", wayback_url: "https://web.archive.org/web/20060519062602/http://www.toolkitzone.com:80/library.php?mode=browse&sec=21&page=3&PHPSESSID=41f26e06b8b6a891a15d685e59e58c0d"}
 ---
@@ -23,19 +23,19 @@ source_captures:
 
 **Library > Art & Graphics**
 **Sub-Categories**
-(11) **Documents**
+**Documents** (11)
 results per page
-5 10 20 30 40 50
+51020304050
 sort by
-author date added title type
+authordate addedtitletype
 Library > Art & Graphics
 January 22 2005, 3:46 pm
 Indy, aka David Thany, recently caught up with the Neverwinter Nights artist to chat about getting into the industry, the job itself and advice for those seeking a similar career.
 The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects.
 **Single Keyword**
 **Search In**
-keywords author
+keywordsauthor
 **Results per Page**
-5 10 20 30 40 50
+51020304050
 **Sort By**
-author date added title type
+authordate addedtitletype

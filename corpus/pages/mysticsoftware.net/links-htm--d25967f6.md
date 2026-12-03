@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/links.htm", captured: "20020803200712", sha256: "bb682068cc04685adf1ba292c14886ad2962feb27292715a828c79dd47b02a1d", wayback_url: "https://web.archive.org/web/20020803200712/http://www.mysticsoftware.net/links.htm"}
   - {path: "wayback/mysticsoftware.net/links.htm-2f7a8b", captured: "20020803200712", sha256: "bb682068cc04685adf1ba292c14886ad2962feb27292715a828c79dd47b02a1d", wayback_url: "https://web.archive.org/web/20020803200712/http://www.mysticsoftware.net/links.htm"}
@@ -35,11 +35,12 @@ source_captures:
 ![](images/Bullet7.gif) [In Development](indev.htm)
 ![](images/Bullet7.gif) [Library](library.htm)
 ![](images/Bullet7.gif) [Media](media.htm)
-![](images/Bullet7.gif)[ Forum
+![](images/Bullet7.gif) [Forum
 ![](images/Bullet7.gif) [Plug-ins](http://mrgoldsoft.mysticsoftware.net)
 ![](images/Bullet7.gif) [Tileset Archive](tilesets.htm)
 ![](images/Bullet7.gif) [Staff List](staff.htm)
-![](images/Bullet7.gif) - - - Savage -
+![](images/Bullet7.gif) Products
+- Savage
 ![](images/top-e.gif)
 ![](images/top-sw.gif)
 ![](images/top-s.gif)
@@ -49,7 +50,7 @@ source_captures:
 ![](images/top-ne.gif)
 ![](images/top-w.gif)
 ![](images/links.gif)
-Want to get more hits to your site? Put a link on Mystic Software by sending an email to . We'll accept images up to 500x100, .gif, .jpg, .png, and .swf only please.Spyder
+Want to get more hits to your site? Put a link on Mystic Software by sending an email to Spyder. We'll accept images up to 500x100, .gif, .jpg, .png, and .swf only please.
 **Hosted on Mystic Software**
 [![](/images/excess.jpg)](http://theexcess.mysticsoftware.net)
 [![godiva.mysticsoftware.net](http://www.godivaalpha.com/images/godivatitle.gif)](http://www.godivaalpha.com)

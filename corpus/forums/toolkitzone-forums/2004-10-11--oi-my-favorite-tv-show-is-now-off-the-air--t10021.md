@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=10021"
 written: "2004-10-11T19:33:00"
 last_post: "2004-10-11T20:07:00"
 date_confidence: "exact"
-captured: ["20050109004411"]
+captured: ["20050109004411", "20050121023538"]
 author: "TK Game Boy"
 repliers: ["Eternal EoN"]
 authors: ["TK Game Boy", "Eternal EoN"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_108951_amp_", captured: "20050109004411", sha256: "37fb7c6dfb0cb6f95cd54a1ad25583dd51aafe89b25f0fc017bc451272b1c9b1", wayback_url: "https://web.archive.org/web/20050109004411/http://www.toolkitzone.com/forums/viewtopic.php?p=108951&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_10021_amp_", captured: "20050121023538", sha256: "bcf7adfa8d34871c45f8d5c704f59129553731d453af21114170cc67ccc6b33f", wayback_url: "https://web.archive.org/web/20050121023538/http://www.toolkitzone.com/forums/viewtopic.php?t=10021&amp="}
 links: []
 ---
 

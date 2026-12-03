@@ -16,8 +16,7 @@ f_description: "I am making possibly a series of games called: Burning Horizon"
 f_led_by: "ageofpies"
 f_rating: "0 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_6852", captured: "20060715182341", sha256: "ddbd87e67be23710bf0ad89fb5be5deb04bd323224d9b23e53b16dff784449a5", wayback_url: "https://web.archive.org/web/20060715182341/http://toolkitzone.com/games.php?image=6852"}
 ---

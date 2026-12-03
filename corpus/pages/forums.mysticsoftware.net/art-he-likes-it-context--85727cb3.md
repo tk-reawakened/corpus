@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/he_likes_it_context"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "He Likes It Context"
 original_url: "http://forums.mysticsoftware.net/art/he_likes_it_context"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/he_likes_it_context", captured: "20210510191023", sha256: "4758af26cd59e77ec971e4c3c852a9ca4e8d5a78b671b051aa49d9a11ab4d5b4", wayback_url: "https://web.archive.org/web/20210510191023/http://forums.mysticsoftware.net/art/he_likes_it_context"}
 ---
 
-# - Menu ☰
+# He Likes It Context
 
-He Likes It Context
 [![](/i/standard/he_likes_it_context.png)](/art/he_likes_it_context?size=big)
-| [Big Version](/art/he_likes_it_context?size=big) [Download Hi-Res](/i/full/he_likes_it_context.png)
-He Likes It Context
+[Big Version](/art/he_likes_it_context?size=big) | [Download Hi-Res](/i/full/he_likes_it_context.png)
 Drawn **September 29th, 2018**
 [url=https://art.by.virmir.com/art/he_likes_it_context][img]https://art.by.virmir.com/i/thumb/he_likes_it_context.png[/img][/url]
 <a href="https://art.by.virmir.com/art/he_likes_it_context" target="_blank"><img src="https://art.by.virmir.com/i/thumb/he_likes_it_context.png" border="0" title="He Likes It Context" /></a>

@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 f_about: "The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects."
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/library.php__mode_browse_view_search", captured: "20060612020958", sha256: "73e0268029f4dee7cbd1748bbeb2a1ffbe1ffc5c3a82b87e33a2e1817092c440", wayback_url: "https://web.archive.org/web/20060612020958/http://toolkitzone.com/library.php?mode=browse&view=search"}
   - {path: "wayback/toolkitzone.com/library.php__mode_browse_view_search-45b010", captured: "20060612020958", sha256: "73e0268029f4dee7cbd1748bbeb2a1ffbe1ffc5c3a82b87e33a2e1817092c440", wayback_url: "https://web.archive.org/web/20060612020958/http://www.toolkitzone.com/library.php?mode=browse&view=search"}
@@ -36,8 +36,8 @@ After the success of Khin's pixel contest, here are some details of a new member
 The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects.
 **Single Keyword**
 **Search In**
-keywords author
+keywordsauthor
 **Results per Page**
-5 10 20 30 40 50
+51020304050
 **Sort By**
-author date added title type
+authordate addedtitletype

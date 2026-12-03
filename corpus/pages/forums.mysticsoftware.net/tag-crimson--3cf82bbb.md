@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/tag/crimson"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Tag: crimson"
 original_url: "http://forums.mysticsoftware.net/tag/crimson"
 written: null
 date_confidence: "unknown"
@@ -12,15 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/tag/crimson", captured: "20210725065621", sha256: "c7e3a7bca8b2dc87cabe762352076d851f78db167f1b7718829937305d2432e0", wayback_url: "https://web.archive.org/web/20210725065621/http://forums.mysticsoftware.net/tag/crimson"}
 ---
 
-# - Menu ☰
+# Tag: crimson
 
-Tag: crimson
-Page: 1 2
 [![](/i/thumb/buy_my_book.png)](/art/buy_my_book)
 [![](/i/thumb/proto_crimson_flag_take_2_-_flash_animatic_from_2007.png)](/art/proto_crimson_flag_take_2_-_flash_animatic_from_2007)
 [![](/i/thumb/royal_equipment.png)](/art/royal_equipment)
@@ -57,4 +55,3 @@ Page: 1 2
 [![](/i/thumb/four_of_clubs.png)](/art/four_of_clubs)
 [![](/i/thumb/crimson_flag_emiline.png)](/art/crimson_flag_emiline)
 [![](/i/thumb/two_of_clubs.png)](/art/two_of_clubs)
-Page: 1 2

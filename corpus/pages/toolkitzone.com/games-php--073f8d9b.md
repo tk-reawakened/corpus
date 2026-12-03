@@ -16,8 +16,7 @@ f_description: "An adventure throughout the land of lynisia fighting darkness an
 f_led_by: "Alexol"
 f_rating: "0 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_5661", captured: "20060223005005", sha256: "750e3e2b4a5916aed58e87f961c4588c9603ca8331cd48f09fa8f74b0186f7d3", wayback_url: "https://web.archive.org/web/20060223005005/http://www.toolkitzone.com/games.php?image=5661"}
 ---

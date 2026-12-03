@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=7748"
 written: "2004-08-26T19:12:00"
 last_post: "2004-08-27T09:18:00"
 date_confidence: "exact"
-captured: ["20050120115621"]
+captured: ["20050120115621", "20050130235732"]
 author: "Dragonmaster"
 repliers: ["nova11", "Dark Paladin", "Dragonmaster[unleashed]"]
 authors: ["Dragonmaster", "nova11", "Dark Paladin", "Dragonmaster[unleashed]"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_82684_amp_", captured: "20050120115621", sha256: "f16f8849edb4c2f61129e884abb1fa9dd00bd129942a8e370fbd6a53e783d8c0", wayback_url: "https://web.archive.org/web/20050120115621/http://www.toolkitzone.com/forums/viewtopic.php?p=82684&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_7748_amp_", captured: "20050130235732", sha256: "15101ee76be9672f4fb8f5129c5979c59e04260699693f6cd45c2c35a42a3202", wayback_url: "https://web.archive.org/web/20050130235732/http://www.toolkitzone.com/forums/viewtopic.php?t=7748&amp="}
 links:
   - {url: "http://sinnovations.toolkitzone.com/sinnovationsindex.htm", status: "never-captured", local: null}
 ---

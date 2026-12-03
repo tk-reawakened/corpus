@@ -8,32 +8,124 @@ skin: "phpbb2"
 thread_id: "11886"
 title: "NEED TITLE SCREEN"
 original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11886"
-written: "2004-11-29T21:45:00"
+written: "2004-11-29T00:31:00"
 last_post: "2004-12-02T21:16:00"
 date_confidence: "exact"
-captured: ["20050114191841"]
-author: "seveneternal"
-repliers: ["sivart", "Levi", "nova11", "nascarjake"]
-authors: ["seveneternal", "sivart", "Levi", "nova11", "nascarjake"]
-posts_present: 11
-pages_present: [2]
+captured: ["20050114191841", "20050124025422"]
+author: "nascarjake"
+repliers: ["nova11", "Rabbi May Cry", "tacofernandez", "VIperX21", "sivart", "mr picso", "seveneternal", "Levi"]
+authors: ["nascarjake", "nova11", "Rabbi May Cry", "tacofernandez", "VIperX21", "sivart", "mr picso", "seveneternal", "Levi"]
+posts_present: 26
+pages_present: [1, 2]
 pages_total: 2
 posts_per_page: 15
-complete: false
-encoding: latin-1
-converter_version: "1"
-gaps:
-  - {page: 1, start: 1, end: 15, url: "http://toolkitzone.com/forums/viewtopic.php?t=11886", reason: "never-captured"}
+complete: true
+encoding: "windows-1252"
+converter_version: "2"
+gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_133695_amp_", captured: "20050114191841", sha256: "9b2720666e2581f38523bd0bdc2062a83fc138b51798b63310e7107f45c20a6d", wayback_url: "https://web.archive.org/web/20050114191841/http://www.toolkitzone.com/forums/viewtopic.php?p=133695&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11886_amp_", captured: "20050124025422", sha256: "9992fb196f77839639267a85b98cdbcfbbbe13d6c8dec293e5476e7cd954ee43", wayback_url: "https://web.archive.org/web/20050124025422/http://www.toolkitzone.com/forums/viewtopic.php?t=11886&amp="}
 links:
   - {url: "http://img100.exs.cx/img100/5491/cd-TitleScreen0000.jpg", status: "external", local: null}
+  - {url: "http://jupiter.walagata.com/w/nascarjake/console1.bmp", status: "external", local: null}
+  - {url: "http://jupiter.walagata.com/w/nascarjake/console_mwin.bmp", status: "external", local: null}
+  - {url: "http://jupiter.walagata.com/w/nascarjake/img-intro.bmp", status: "external", local: null}
+  - {url: "http://jupiter.walagata.com/w/nascarjake/skin_exit.bmp", status: "external", local: null}
+  - {url: "http://www.geocities.com/nascarjake000/console1.bmp", status: "external", local: null}
+  - {url: "http://www.geocities.com/nascarjake000/console_mwin.bmp", status: "external", local: null}
+  - {url: "http://www.geocities.com/nascarjake000/img-intro.bmp", status: "external", local: null}
+  - {url: "http://www.geocities.com/nascarjake000/skin_exit.bmp", status: "external", local: null}
+  - {url: "http://www.geocities.com/nascarjake000/skin_paused.bmp", status: "external", local: null}
 ---
 
 # NEED TITLE SCREEN
 
-> [!missing] gap:1-15 · http://toolkitzone.com/forums/viewtopic.php?t=11886 · never-captured
-> Page 1 of 2 was not recovered.
+### nascarjake · 2004-11-29 00:31 · #B131337
+
+I need a title screen for a Angal Hacking simulator. Here is some backround:
+You and your partner have been hacking for quite some time. Both you and your partner work for a topnoch software company. When your partner feels that he has not gotten the attention that he feels should be given he wants to hack into the system and destroy all they have worked on and worked for. You know this isn't right and that you must stop him. knowing that the big job is just a day away you know that you must stop him now.
+Yea i have some work to do but thats the start. i have a sceem going, that my friend helped me with. here are the pics he did:
+<http://www.geocities.com/nascarjake000/console1.bmp>
+<http://www.geocities.com/nascarjake000/console_mwin.bmp>
+<http://www.geocities.com/nascarjake000/img-intro.bmp>
+<http://www.geocities.com/nascarjake000/skin_paused.bmp>
+<http://www.geocities.com/nascarjake000/skin_exit.bmp>
+
+### nova11 · 2004-11-29 00:57 · #B131344
+
+Upload to Photobucket, you lost your data transfer at GEO.
+
+### nascarjake · 2004-11-29 00:59 · #B131345
+
+i cant photo bucket is closed for free joins
+
+### nova11 · 2004-11-29 01:03 · #B131347
+
+Then use your Stuff Folder, smarty.
+
+### nascarjake · 2004-11-29 01:06 · #B131349
+
+nvm i found sumtin else
+hold on
+
+### nascarjake · 2004-11-29 01:07 · #B131351
+
+<http://jupiter.walagata.com/w/nascarjake/skin_exit.bmp>
+<http://jupiter.walagata.com/w/nascarjake/console1.bmp>
+<http://jupiter.walagata.com/w/nascarjake/console_mwin.bmp>
+<http://jupiter.walagata.com/w/nascarjake/img-intro.bmp>
+
+### nova11 · 2004-11-29 01:23 · #B131358
+
+Very...Nice.
+
+### Rabbi May Cry · 2004-11-29 03:47 · #B131427
+
+Ah. Not bad. If you need frames for an animation for your avatar, PM me. I've got an idea for a good one.
+
+### tacofernandez · 2004-11-29 05:01 · #B131480
+
+**nova11 wrote:**
+
+> Then use your Stuff Folder, smarty.
+>
+
+He doesn't have enough posts.
+
+### VIperX21 · 2004-11-29 05:46 · #B131500
+
+great job, looks really professional.
+
+### nascarjake · 2004-11-29 14:09 · #B131543
+
+Yes me and my friend were up all night a week ago doing that, because i knew he was moving and now i still dont have the title screen, could one of you do it?
+
+### sivart · 2004-11-29 14:26 · #B131556
+
+If you and your friend could do that , and it rocks (goodjob!!) Then Half f that wuold make a great title page! Sorry i have noartistic talent whats ever but very very nice!
+
+### nascarjake · 2004-11-29 14:35 · #B131561
+
+no he had paint shop i only have ms paint
+
+### nascarjake · 2004-11-29 21:32 · #B131705
+
+So can any one help me out, PLZ! Oh and i'd like to say thank you to all the comments good and bad (although i dont think i had any bad) Thank You.
+HELP ME PLZ.......
+jake
+
+### mr picso · 2004-11-29 21:37 · #B131710
+
+**nascarjake wrote:**
+
+> So can any one help me out, PLZ! Oh and i'd like to say thank you to all the comments good and bad (although i dont think i had any bad) Thank You.
+> HELP ME PLZ.......
+> jake
+>
+
+Couldn't you email your friend and get him to make you one?
+I would help you, but MSPaint is the best I've got as well.
 
 ### seveneternal · 2004-11-29 21:45 · #B131719
 

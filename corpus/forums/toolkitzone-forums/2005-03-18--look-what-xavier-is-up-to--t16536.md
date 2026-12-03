@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=16536"
 written: "2005-03-18T01:46:00"
 last_post: "2005-03-18T22:36:00"
 date_confidence: "exact"
-captured: ["20050320050945", "20050329203220", "20050329203615", "20050329203619", "20050330235529", "20050330235616", "20050330235812", "20050330235817", "20050330235825", "20050330235852", "20050330235905", "20050330235911", "20050330235916", "20050330235921", "20050330235929", "20050330235944"]
+captured: ["20050320050945", "20050329203220", "20050329203615", "20050329203619", "20050330235529", "20050330235616", "20050330235752", "20050330235812", "20050330235817", "20050330235825", "20050330235852", "20050330235905", "20050330235911", "20050330235916", "20050330235921", "20050330235929", "20050330235944"]
 author: "Buzzkill2000"
 repliers: ["seveneternal", "Pearljammin", "tacofernandez", "Dominea", "joao_foscarini", "Ryan", "Asimir", "Cesque", "R043482", "Plasmius", "TK Game Boy"]
 authors: ["Buzzkill2000", "seveneternal", "Pearljammin", "tacofernandez", "Dominea", "joao_foscarini", "Ryan", "Asimir", "Cesque", "R043482", "Plasmius", "TK Game Boy"]
@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_182055_amp_", captured: "20050329203615", sha256: "a6455f1d8c2bdaf90f4e268e847370db4f39d484226ead4ae78846c2b97bd627", wayback_url: "https://web.archive.org/web/20050329203615/http://www.toolkitzone.com/forums/viewtopic.php?p=182055&amp="}
@@ -40,6 +40,7 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_182261_amp_", captured: "20050330235921", sha256: "1c6be783a79b55137d36bfcb41c282bec8e95a6509046b80c616c292feb50285", wayback_url: "https://web.archive.org/web/20050330235921/http://www.toolkitzone.com/forums/viewtopic.php?p=182261&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_182297_amp_", captured: "20050330235929", sha256: "980257325abb0cd5c1a58ee6c1707e3eb37d77bea85f3b008744b23ff4485835", wayback_url: "https://web.archive.org/web/20050330235929/http://www.toolkitzone.com/forums/viewtopic.php?p=182297&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_182413_amp_", captured: "20050330235944", sha256: "e74d9297c96e7506bf88283828eee8ce4898a268273ae09c697f9a178578d9ce", wayback_url: "https://web.archive.org/web/20050330235944/http://www.toolkitzone.com/forums/viewtopic.php?p=182413&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_16536_amp_", captured: "20050330235752", sha256: "c4a1b0464834c303a4df85d170f3c635b9b2a54c406166126a9d45ed306e095e", wayback_url: "https://web.archive.org/web/20050330235752/http://www.toolkitzone.com/forums/viewtopic.php?t=16536&amp="}
 links:
   - {url: "http://www-2.cs.cmu.edu/~Xavier/xavier.html", status: "external", local: null}
 ---

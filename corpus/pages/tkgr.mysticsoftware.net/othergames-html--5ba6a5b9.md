@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/tkgr.mysticsoftware.net/othergames.html", captured: "20050204133344", sha256: "00fcb8ec6659cf4b53d9cd894d9a112743830b06bebdff82e00677ab415815a8", wayback_url: "https://web.archive.org/web/20050204133344/http://tkgr.mysticsoftware.net/othergames.html"}
 ---

@@ -12,20 +12,19 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__search__mode_say_user_24", captured: "20070302063319", sha256: "708932715c7f8e6647f6be392f83dbfd73a81ee3846b5b9caf4e45e7f2580494", wayback_url: "https://web.archive.org/web/20070302063319/http://www.toolkitzone.com:80/games.php?search&mode=say&user=24"}
 ---
 
 # Helpful
 
-**Date Added**![Sorted By](templates/default/images/icons/sorted.gif)
+**Date Added** ![Sorted By](templates/default/images/icons/sorted.gif)
 **Helpful**
 **Score**
-I have to say, Colony RPG is one of the more under-rated games here. Sure the graphics and sound are sub-par, but you can tell that a lot of effort was put into this game. One of my complaints is that you have to read this huge readme file before even playing the game. No one likes to do that. Al... [Greg on Colony RPG](games.php?say=74&highlight)
 Posted on Tuesday 5.45am, December 19th, 2006
+I have to say, Colony RPG is one of the more under-rated games here. Sure the graphics and sound are sub-par, but you can tell that a lot of effort was put into this game. One of my complaints is that you have to read this huge readme file before even playing the game. No one likes to do that. Al...
 No votes.
-70%
 Keyword(s)
 Any Games |- Profiles |- In-Depth |- News |- Images |- Files Have Your Say Media Jobs |- Adverts |- Resumes
 Match By

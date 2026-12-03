@@ -12,21 +12,21 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/extend/plugins/32-bit-image-support/like/index", captured: "20120617172112", sha256: "8f826e51d959d4e02978f102d947d86f55329b08da06ee6333e110143a4e74ad", wayback_url: "https://web.archive.org/web/20120617172112/http://rpgtoolkit.net/extend/plugins/32-bit-image-support/like/"}
 ---
 
 # May 11th, 2007
 
-there are currently online [five members](community/members/)
+there are [five members](community/members/) currently online
 [![Shao](thumb/80/community/images/avatars/upload/20594690844c1a8f5bbdb26.jpg)](member/shao/)
 Released
 **May 11th, 2007**
-Viewed times **552**
-Downloaded times **368**
-Developed by Shao
+Viewed **552** times
+Downloaded **368** times
 32-bit Image Support
+Developed by Shao
 **Improves the graphic capabilities when drawing images, including alpha channels and hundreds of file formats.**
 1. About
 2. Reference

@@ -16,8 +16,7 @@ f_description: "As the King of Kartzen hunts for the Crystals of Existence, You,
 f_led_by: "Tooks"
 f_rating: "0 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_6494", captured: "20060622000832", sha256: "2137ceb64303119d3dbff1f35023e9dfc81ff48ad6c46cc6841d2697cc9f3c9b", wayback_url: "https://web.archive.org/web/20060622000832/http://toolkitzone.com/games.php?image=6494"}
 ---
@@ -37,5 +36,6 @@ there ya go much better.
 June 8 2006, 10:20 pm
 It's good...But i dont like the floating island to be honest. I dunno how to describe it...I'm trying to figure out what i'm trying to say...
 June 11 2006, 1:44 pm
-I'm going to assume you're using Photoshop... Decrease the drop shadow distance (I'm thinking 2-3 pixels) and decrease the opacity (20-40%). At least that's my suggestion.
+I'm going to assume you're using Photoshop...
+Decrease the drop shadow distance (I'm thinking 2-3 pixels) and decrease the opacity (20-40%). At least that's my suggestion.
 [![Title Screen](games/phpThumb.php?src=../mygames/images/1474/6492.PNG&w=175)](games.php?image=6492)

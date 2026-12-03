@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/darkage.mysticsoftware.net/post.php__mode_2_message_1527_author_Xorlak", captured: "20050321020905", sha256: "dffbdeb3d9bfaa50b56c65f74a0bc22bda87e3e57a72c51674b2d566a5dc8e74", wayback_url: "https://web.archive.org/web/20050321020905/http://darkage.mysticsoftware.net/post.php?mode=2&message=1527&author=Xorlak"}
 ---

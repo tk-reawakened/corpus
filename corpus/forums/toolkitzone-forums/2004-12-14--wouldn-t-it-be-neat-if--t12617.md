@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12617"
 written: "2004-12-14T20:13:00"
 last_post: "2004-12-15T22:59:00"
 date_confidence: "exact"
-captured: ["20041228072629"]
+captured: ["20041228072629", "20050107060500"]
 author: "Caliber Mengsk"
 repliers: ["TheCPPFreak220", "Angel of Death", "Willy Wonka", "rpgmaster24", "Levi", "Occasionally_Correct", "Brad", "Allan@Aljo"]
 authors: ["Caliber Mengsk", "TheCPPFreak220", "Angel of Death", "Willy Wonka", "rpgmaster24", "Levi", "Occasionally_Correct", "Brad", "Allan@Aljo"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_139662_amp_", captured: "20041228072629", sha256: "0fa24376b0fdd25c9109d0b9bb5f91689592fdd1930375e8dbec4da1980b41df", wayback_url: "https://web.archive.org/web/20041228072629/http://www.toolkitzone.com/forums/viewtopic.php?p=139662&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12617_amp_", captured: "20050107060500", sha256: "c99959e66c8c1cddc4f085f7f36943752e59c2d549227e5ecc7e1b54f3cd5f1c", wayback_url: "https://web.archive.org/web/20050107060500/http://www.toolkitzone.com/forums/viewtopic.php?t=12617&amp="}
 links: []
 ---
 

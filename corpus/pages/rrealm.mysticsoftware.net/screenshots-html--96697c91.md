@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/rrealm.mysticsoftware.net/screenshots.html", captured: "20020702122038", sha256: "38128c6e12182ab1bedd84db66db401cc04f68994052b8964778bf51eb61b2c0", wayback_url: "https://web.archive.org/web/20020702122038/http://rrealm.mysticsoftware.net/screenshots.html"}
   - {path: "wayback/mysticsoftware.net/rrealm.mysticsoftware.net/screenshots.html-b2c85a", captured: "20020702122038", sha256: "38128c6e12182ab1bedd84db66db401cc04f68994052b8964778bf51eb61b2c0", wayback_url: "https://web.archive.org/web/20020702122038/http://rrealm.mysticsoftware.net/screenshots.html"}

@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/software/faq/tags/coding/index", captured: "20150920184017", sha256: "10027ccf5e9703c76b0c3edee04c67afed1ba0def87644d965240129e77b0964", wayback_url: "https://web.archive.org/web/20150920184017/http://rpgtoolkit.net/software/faq/tags/coding/"}
 ---

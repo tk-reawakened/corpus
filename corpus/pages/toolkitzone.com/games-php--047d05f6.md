@@ -12,9 +12,9 @@ author: "Revelations by Valgarde"
 repliers: []
 authors: ["Revelations by Valgarde"]
 comments_present: 0
-f_status: "All Design Development Demo Full Game Completed"
+f_status: "AllDesignDevelopmentDemoFull GameCompleted"
 f_username: "Revelations by Valgarde"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__user_1395", captured: "20051031043756", sha256: "03a97adc014b8e758361f023e28174a4c0d27e89268f232486ffb85d03cfce02", wayback_url: "https://web.archive.org/web/20051031043756/http://www.toolkitzone.com/games.php?user=1395"}
 ---
@@ -23,28 +23,28 @@ source_captures:
 
 **GAME**
 [![Varda Castle](games/phpThumb.php?src=../mygames/images/7/8.jpg&w=176&bw=2&bg=000000)](games.php?game=7)
-Dark Age is a Medieval type RPG filled with magic, swordplay, deception, surprises, mini games, and plenty of extra secrets to discover. Game play lasts for approximately 9 - 12 hours, depending on how explorative you are (or how much you like to gam... [Dark Age](games.php?game=7)
+Dark Age is a Medieval type RPG filled with magic, swordplay, deception, surprises, mini games, and plenty of extra secrets to discover. Game play lasts for approximately 9 - 12 hours, depending on how explorative you are (or how much you like to gam... **[ [more](games.php?game=7)]**
 **IMAGE**
 [![Lycaos](games/phpThumb.php?src=../mygames/images/1136/4512.png&w=176&bw=2&bg=000000)](games.php?image=4512)
-This has been taking me a while to get it working, but I'm just about there now. As you can see - its a graphical equipment menu...... [Equip Menu](games.php?image=4512)
 Lycaos
+This has been taking me a while to get it working, but I'm just about there now. As you can see - its a graphical equipment menu...... **[ [more](games.php?image=4512)]**
 **FILE**
 [![Another forest board ...](games/phpThumb.php?src=../mygames/images/897/2548.gif&w=176&bw=2&bg=000000)](games.php?file=183)
-Now I have updated with two boards instead of one. Just thought more right now would be a little better. RDX... [MOTM_menu_build](games.php?file=183)
 Mansions Of The Moon
+Now I have updated with two boards instead of one. Just thought more right now would be a little better. RDX... **[ [more](games.php?file=183)]**
 **SEARCH > USERNAME**
 **filters**
-All Design Development Demo Full Game Completed
-All 1.x 2.x 3.x
+AllDesignDevelopmentDemoFull GameCompleted
+All1.x2.x3.x
 last update
-All This Week Last Week This Month Last Month
+AllThis WeekLast WeekThis MonthLast Month
 min. rating
-All 4.5 4 3.5 3 2.5 2 1.5
+All4.543.532.521.5
 **extras**
 sort by
-Last Update Rating Name
+Last UpdateRatingName
 results per page
-5 10 15 20
+5101520
 October 23, 2005, 7:33 pm
 status: development - toolkit: 3.x - images: 12 - pages: 1 - news: 2 - files: 0
 -Work in progress-

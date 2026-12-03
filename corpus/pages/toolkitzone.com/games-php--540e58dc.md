@@ -12,12 +12,11 @@ author: "Avathar"
 repliers: []
 authors: ["Avathar"]
 comments_present: 0
-f_description: "apocalyptic dreams haunt Avathar, telling him a future he does not want to admit as Rykan and his friends fall deeper into the hands of this fate. An Elf Production"
+f_description: "apocalyptic dreams haunt Avathar, telling him a future he does not want to admit as Rykan and his friends fall deeper into the hands of this fate."
 f_led_by: "Avathar"
 f_rating: "17 votes cast"
 f_status: "Demo"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_2149", captured: "20051226070603", sha256: "eead0b972bda39a727ccaf781a62af2feb48050b04aa70b100025b45f3661f85", wayback_url: "https://web.archive.org/web/20051226070603/http://www.toolkitzone.com/games.php?image=2149"}
 ---
@@ -26,7 +25,8 @@ source_captures:
 
 May 18, 2005, 10:22 pm
 Demo
-apocalyptic dreams haunt Avathar, telling him a future he does not want to admit as Rykan and his friends fall deeper into the hands of this fate. An Elf Production
+apocalyptic dreams haunt Avathar, telling him a future he does not want to admit as Rykan and his friends fall deeper into the hands of this fate.
+An Elf Production
 **Winds**
 February 22 2005, 4:20 am
 Small town in the first region you start out in.
@@ -38,9 +38,11 @@ Wow, nice :) It looks really quaint and pretty, a nice looking rpg :)well done!
 March 11 2005, 4:58 pm
 That's a lot of cheese... As in, goodness.
 March 25 2005, 8:51 am
-Is that ripped just out of interest? Because its fantastic!
+Is that ripped just out of interest?
+Because its fantastic!
 March 25 2005, 11:23 pm
-you can get those tiles here http://www.mysticsoftware.net/uploads/rmxp_tst.zip
+you can get those tiles here
+http://www.mysticsoftware.net/uploads/rmxp_tst.zip
 April 20 2005, 7:05 pm
 Wow, really nice. Are the doors ripped too?
 April 21 2005, 12:44 am

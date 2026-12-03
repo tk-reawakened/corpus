@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/godiva.mysticsoftware.net/exodus/story.htm", captured: "20020510125636", sha256: "ddf6b7c4503235ddd79bcf79a800544f24f26a4db63ba03fc8d622c1dd376cef", wayback_url: "https://web.archive.org/web/20020510125636/http://godiva.mysticsoftware.net/exodus/story.htm"}
 ---

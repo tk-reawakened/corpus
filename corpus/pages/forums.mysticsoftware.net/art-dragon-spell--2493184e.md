@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/dragon_spell"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Dragon Spell"
 original_url: "http://forums.mysticsoftware.net/art/dragon_spell"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/dragon_spell", captured: "20220123121502", sha256: "8ed04aac73d59495f6c4afa648c4c608c5c43b8b9e3fe229cb54e2e32808f12b", wayback_url: "https://web.archive.org/web/20220123121502/http://forums.mysticsoftware.net/art/dragon_spell"}
 ---
 
-# - Menu ☰
+# Dragon Spell
 
-Dragon Spell
 [![](/i/standard/dragon_spell.png)](/art/dragon_spell?size=big)
-| [Big Version](/art/dragon_spell?size=big) [Download Hi-Res](/i/full/dragon_spell.png)
-Dragon Spell
+[Big Version](/art/dragon_spell?size=big) | [Download Hi-Res](/i/full/dragon_spell.png)
 Drawn **January 18th, 2020**
 Commission for Talcott!
 [url=https://art.by.virmir.com/art/dragon_spell][img]https://art.by.virmir.com/i/thumb/dragon_spell.png[/img][/url]

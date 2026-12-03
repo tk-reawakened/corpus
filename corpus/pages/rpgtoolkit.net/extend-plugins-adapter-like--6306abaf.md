@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/extend/plugins/adapter/like/index", captured: "20120520133711", sha256: "dd0487ab241f43adfe80ecd49fe6179163b53d474016f5b875153b4bfe6870fd", wayback_url: "https://web.archive.org/web/20120520133711/http://rpgtoolkit.net/extend/plugins/adapter/like/"}
 ---
@@ -22,10 +22,10 @@ source_captures:
 [![John@aljo](thumb/80/community/images/avatars/upload/854920603444e76d660439.png)](member/johnaljo/)
 Released
 **April 5th, 2006**
-Viewed times **254**
-Downloaded times **142**
-Developed by John@aljo
+Viewed **254** times
+Downloaded **142** times
 Adapter
+Developed by John@aljo
 **Lets you run external programs from within your game.**
 1. About
 2. Reference

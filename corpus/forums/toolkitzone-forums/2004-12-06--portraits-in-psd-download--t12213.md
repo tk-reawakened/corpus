@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12213"
 written: "2004-12-06T02:58:00"
 last_post: "2004-12-06T15:25:00"
 date_confidence: "exact"
-captured: ["20050115140806"]
+captured: ["20050115140806", "20050125050507"]
 author: "khin"
 repliers: ["eternal gladiator", "Ross L.", "Sevat Syvalluis"]
 authors: ["khin", "eternal gladiator", "Ross L.", "Sevat Syvalluis"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_135532_amp_", captured: "20050115140806", sha256: "c4ead1e58fae11f32f8c94d676a22df8b882e5b790b2c9c70cff4180b18ffe1a", wayback_url: "https://web.archive.org/web/20050115140806/http://www.toolkitzone.com/forums/viewtopic.php?p=135532&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12213_amp_", captured: "20050125050507", sha256: "9fd6fa2847777cd8b5ec846203fc7e182d0612e02ba84d48a79c2fbc43bab750", wayback_url: "https://web.archive.org/web/20050125050507/http://www.toolkitzone.com/forums/viewtopic.php?t=12213&amp="}
 links:
   - {url: "http://www.geocities.com/piartsco/GDSprites.zip", status: "external", local: null}
 ---

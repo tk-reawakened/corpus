@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 duplicate_of: "rpgtoolkit.net/rpgtoolkit.net/community/guilds/artist/"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net-asof2016/community/guilds/musician/index", captured: "20110504062950", sha256: "61e93876e94fd65f2c6b8a9f179ad84c044dbe864b71c72cffdf440d291061c0", wayback_url: "https://web.archive.org/web/20110504062950/http://rpgtoolkit.net/community/guilds/musician/"}
   - {path: "wayback/rpgtoolkit.net/community/guilds/musician/index", captured: "20110504062950", sha256: "61e93876e94fd65f2c6b8a9f179ad84c044dbe864b71c72cffdf440d291061c0", wayback_url: "https://web.archive.org/web/20110504062950/http://rpgtoolkit.net/community/guilds/musician/"}

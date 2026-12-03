@@ -14,7 +14,7 @@ authors: []
 comments_present: 0
 path: "Library > Humour"
 f_about: "The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects."
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/library.php__mode_browse_sec_32", captured: "20051018080125", sha256: "df316814d0793eaadd65c9998f2271fdbbc3e21ecae967f2a23ff59bceb88e36", wayback_url: "https://web.archive.org/web/20051018080125/http://toolkitzone.com:80/library.php?mode=browse&sec=32&PHPSESSID=22af9c29bceeb94dce4bcfc8b732692e"}
 ---
@@ -22,11 +22,11 @@ source_captures:
 # Humour
 
 **Library > Humour**
-(5) **Documents**
+**Documents** (5)
 results per page
-5 10 20 30 40 50
+51020304050
 sort by
-author date added title type
+authordate addedtitletype
 Library > Humour
 September 21 2005, 7:47 am
 Ever wanted to jump into a time machine and explore the Roman empire? Well, look no further than this article which will pull back the curtains of time and give you the chance to wear your own paper toga! Toga, toga, toga!
@@ -45,8 +45,8 @@ So you have this great game idea about a little girl who turns out to be a God w
 The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects.
 **Single Keyword**
 **Search In**
-keywords author
+keywordsauthor
 **Results per Page**
-5 10 20 30 40 50
+51020304050
 **Sort By**
-author date added title type
+authordate addedtitletype

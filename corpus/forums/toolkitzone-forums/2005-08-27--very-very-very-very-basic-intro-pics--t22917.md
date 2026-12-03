@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=22917"
 written: "2005-08-27T02:01:00"
 last_post: "2005-09-04T01:24:00"
 date_confidence: "exact"
-captured: ["20051107114208"]
+captured: ["20051107114208", "20051107114815", "20060109194513"]
 author: "Tooks"
 repliers: ["Cypher", "Tao-Kun", "tc", "TK Game Boy", "Noob From The Grave"]
 authors: ["Tooks", "Cypher", "Tao-Kun", "tc", "TK Game Boy", "Noob From The Grave"]
@@ -20,11 +20,13 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_253601_amp_3Bsid_7c95990c6f37ba05cb8f6df4fafb4745", captured: "20051107114208", sha256: "3b556d12ae22f0b8ea0a5400c7c42831b149685b7c93290e71223292757588e4", wayback_url: "https://web.archive.org/web/20051107114208/http://www.toolkitzone.com/forums/viewtopic.php?p=253601&amp%3Bsid=7c95990c6f37ba05cb8f6df4fafb4745"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_22917", captured: "20060109194513", sha256: "d90f18f5a231195a90018bd66abb043e2d5a7b1f5f94f9f33f2e5e43d207eae9", wayback_url: "https://web.archive.org/web/20060109194513/http://www.toolkitzone.com/forums/viewtopic.php?t=22917"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_22917_amp_3Bsid_7c95990c6f37ba05cb8f6df4fafb4745", captured: "20051107114815", sha256: "d299847605e41449e9e853b56c59bc9b3da8645c6196904066aeb1c5acf40de6", wayback_url: "https://web.archive.org/web/20051107114815/http://www.toolkitzone.com/forums/viewtopic.php?t=22917&amp%3Bsid=7c95990c6f37ba05cb8f6df4fafb4745"}
 links:
   - {url: "http://www.toolkitzone.com/games.php?image=4225", status: "captured", local: "wayback/toolkitzone.com/games.php__image_4225"}
   - {url: "http://www.toolkitzone.com/games.php?image=4226", status: "captured", local: "wayback/toolkitzone.com/games.php__image_4226"}

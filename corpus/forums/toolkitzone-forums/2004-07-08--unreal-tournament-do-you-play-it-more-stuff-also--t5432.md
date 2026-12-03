@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=5432"
 written: "2004-07-08T02:58:00"
 last_post: "2004-07-10T00:01:00"
 date_confidence: "exact"
-captured: ["20040920062953"]
+captured: ["20040920062953", "20040929152746"]
 author: "Caliber Mengsk"
 repliers: []
 authors: ["Caliber Mengsk"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_56606_amp_", captured: "20040920062953", sha256: "57db22444a5c39e1289cfc27f08d3221ba36d92ad03e7d3f65c87d29be1a0fb7", wayback_url: "https://web.archive.org/web/20040920062953/http://www.toolkitzone.com/forums/viewtopic.php?p=56606&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_5432_amp_", captured: "20040929152746", sha256: "ace63a1deb0eccaf5ca976bfdef0b6c122299dacc5c191ffdcd1c86e77f84087", wayback_url: "https://web.archive.org/web/20040929152746/http://www.toolkitzone.com/forums/viewtopic.php?t=5432&amp="}
 links:
   - {url: "http://cc-calcorp.com", status: "external", local: null}
   - {url: "http://www.cardomain.com/id/caliber_mengsk", status: "external", local: null}

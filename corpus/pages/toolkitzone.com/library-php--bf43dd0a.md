@@ -14,7 +14,7 @@ authors: []
 comments_present: 0
 path: "Library > Games > Design"
 f_about: "The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects."
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/library.php__mode_browse_sec_19_page_2", captured: "20060327070632", sha256: "8bd22c0f819e6b76fc0b7ea56103b640268ef6189ff232bd6fcc1717a43375ea", wayback_url: "https://web.archive.org/web/20060327070632/http://toolkitzone.com:80/library.php?mode=browse&sec=19&page=2&PHPSESSID=bdcceeefceef8ff863ad82d0d089ece4"}
 ---
@@ -22,11 +22,11 @@ source_captures:
 # Design
 
 **Library > Games > Design**
-(11) **Documents**
+**Documents** (11)
 results per page
-5 10 20 30 40 50
+51020304050
 sort by
-author date added title type
+authordate addedtitletype
 Library > Games > Design
 April 8 2005, 3:54 pm
 A lot of us harbour dreams of getting into the gaming industry, and many see the Toolkit itself as a stepping stone towards this. Talyn discusses just how relevant the Toolkit is to real game creation.
@@ -45,8 +45,8 @@ To have a good RPG you need interesting and worthwhile characters, and Brenton D
 The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects.
 **Single Keyword**
 **Search In**
-keywords author
+keywordsauthor
 **Results per Page**
-5 10 20 30 40 50
+51020304050
 **Sort By**
-author date added title type
+authordate addedtitletype

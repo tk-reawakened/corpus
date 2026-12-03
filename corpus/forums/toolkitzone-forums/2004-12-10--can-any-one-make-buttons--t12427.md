@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12427"
 written: "2004-12-10T23:57:00"
 last_post: "2004-12-17T02:43:00"
 date_confidence: "exact"
-captured: ["20050119034331"]
+captured: ["20050119034331", "20050125195154"]
 author: "Tetsuo"
 repliers: ["Richard Cypher", "nascarjake", "Levi"]
 authors: ["Tetsuo", "Richard Cypher", "nascarjake", "Levi"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_139643_amp_", captured: "20050119034331", sha256: "f051cd70c67e6a9b7136ab4cb357768c871714da8eec8c75e0fd2b4262eb35d7", wayback_url: "https://web.archive.org/web/20050119034331/http://www.toolkitzone.com/forums/viewtopic.php?p=139643&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12427_amp_", captured: "20050125195154", sha256: "602341c6f5c801cbe9ccb9d19ac8fb59a0f5ee8eafb9170993492b196d00b38a", wayback_url: "https://web.archive.org/web/20050125195154/http://www.toolkitzone.com/forums/viewtopic.php?t=12427&amp="}
 links:
   - {url: "http://img28.exs.cx/img28/8633/newgame13vq.jpg", status: "external", local: null}
   - {url: "http://img96.exs.cx/img96/5554/newgame22jz.jpg", status: "external", local: null}

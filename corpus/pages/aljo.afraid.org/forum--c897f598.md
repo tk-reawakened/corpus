@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/aljo.afraid.org/forum/index.html", captured: "20061219003127", sha256: "a30cc273ab6924a08f96c9a3b8a25401ffc24bfc02752fd9bf487aec05cec313", wayback_url: "https://web.archive.org/web/20061219003127/http://aljo.afraid.org:80/forum/"}
 ---
@@ -21,6 +21,7 @@ source_captures:
 
 [![](images/newbiehaven.gif)](index.php)
 The new home of the Newbie Haven
+Remember me.
 Forum Control
 Other Links
 The First News Article

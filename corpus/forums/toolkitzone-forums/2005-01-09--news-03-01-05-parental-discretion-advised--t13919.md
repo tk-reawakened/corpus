@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=13919"
 written: "2005-01-09T19:34:00"
 last_post: "2005-03-09T18:47:00"
 date_confidence: "exact"
-captured: ["20050318042729", "20050318042739", "20050318042814", "20050318042826", "20050318042858", "20050318042903", "20050318042907", "20050318042914", "20050318042919", "20050318042943", "20050318043012", "20050318043039", "20050318043043", "20050318043126", "20050318043133", "20050318103645", "20050318103720", "20050318103748", "20050318103845", "20050318103952", "20050318104000", "20050318104121", "20050318104851", "20050318105130", "20050318105147", "20050318105317", "20050318105402", "20050318105433", "20050318134046"]
+captured: ["20050318011641", "20050318042729", "20050318042739", "20050318042814", "20050318042826", "20050318042858", "20050318042903", "20050318042907", "20050318042914", "20050318042919", "20050318042943", "20050318043012", "20050318043039", "20050318043043", "20050318043126", "20050318043133", "20050318103645", "20050318103720", "20050318103748", "20050318103845", "20050318103952", "20050318104000", "20050318104121", "20050318104851", "20050318105130", "20050318105147", "20050318105317", "20050318105402", "20050318105433", "20050318134046"]
 author: "RDemusX"
 repliers: ["Marc", "gargamel", "joao_foscarini", "The Envy", "gargamell", "Feral art"]
 authors: ["RDemusX", "Marc", "gargamel", "joao_foscarini", "The Envy", "gargamell", "Feral art"]
@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 2
 posts_per_page: 15
 complete: false
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps:
   - {page: 2, start: 16, end: 30, url: "http://toolkitzone.com/forums/viewtopic.php?t=13919&start=15", reason: "never-captured"}
 source_captures:
@@ -54,6 +54,7 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_178209_amp_", captured: "20050318042907", sha256: "6498c305bc8b22a5c80f2a8b7b8f588abbfac682a4e3e6635986f11910d6e36f", wayback_url: "https://web.archive.org/web/20050318042907/http://toolkitzone.com/forums/viewtopic.php?p=178209&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_178221", captured: "20050318104851", sha256: "c329a7148388f2b24510ae7a2c7cf6345c4eef7130e2dd2aa96c2099e39f56e1", wayback_url: "https://web.archive.org/web/20050318104851/http://toolkitzone.com/forums/viewtopic.php?p=178221"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_178221_amp_", captured: "20050318043039", sha256: "f6fdd2a10145b9b0bc4c0bcf24de3b03c4cc8c1f8fb4a3e8b188150124e55d24", wayback_url: "https://web.archive.org/web/20050318043039/http://toolkitzone.com/forums/viewtopic.php?p=178221&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_13919_amp_", captured: "20050318011641", sha256: "be6524190ada600da094809028c770ab01aee25f8fdfb7bb821b6b3f2d2dacf9", wayback_url: "https://web.archive.org/web/20050318011641/http://toolkitzone.com/forums/viewtopic.php?t=13919&amp="}
 links: []
 ---
 

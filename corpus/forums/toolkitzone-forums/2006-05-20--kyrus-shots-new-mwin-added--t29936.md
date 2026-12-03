@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=29936"
 written: "2006-05-20T23:15:00"
 last_post: "2006-06-09T00:35:00"
 date_confidence: "exact"
-captured: ["20060612043710", "20060612043744", "20060612043848"]
+captured: ["20060612020641", "20060612043710", "20060612043744", "20060612043848"]
 author: "*insert name here*"
 repliers: ["Greg", "Mark", "Khin"]
 authors: ["*insert name here*", "Greg", "Mark", "Khin"]
@@ -20,13 +20,14 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_321785", captured: "20060612043744", sha256: "bd6a176315bfe10aab8e55f24cc4b3f9315d125c8464d0f951b3661f291e8a36", wayback_url: "https://web.archive.org/web/20060612043744/http://www.toolkitzone.com/forums/viewtopic.php?p=321785"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_321798", captured: "20060612043710", sha256: "5a4b4d3da6b3b2615f951841e96e86676554ec5e5ed3dac8b05fe1992be3127f", wayback_url: "https://web.archive.org/web/20060612043710/http://www.toolkitzone.com/forums/viewtopic.php?p=321798"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_325942", captured: "20060612043848", sha256: "337616f3fe98a7e16d88d6c07c8d431d89fc02f53601474acca2971510f424f6", wayback_url: "https://web.archive.org/web/20060612043848/http://www.toolkitzone.com/forums/viewtopic.php?p=325942"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_29936", captured: "20060612020641", sha256: "ea9163b02b8946b7aa50fdf4a3672880a4cd9a99f55365eb1ca20c17b64394c2", wayback_url: "https://web.archive.org/web/20060612020641/http://www.toolkitzone.com/forums/viewtopic.php?t=29936"}
 links:
   - {url: "http://toolkitzone.com/stuff/files/8328/Screen%20shot%204.PNG", status: "captured", local: "wayback/toolkitzone.com/stuff/files/8328/Screen%20shot%204.PNG"}
   - {url: "http://www.toolkitzone.com/games.php?image=6273", status: "captured", local: "wayback/toolkitzone.com/games.php__image_6273"}

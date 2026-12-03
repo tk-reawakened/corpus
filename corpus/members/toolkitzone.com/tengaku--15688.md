@@ -22,7 +22,7 @@ f_occupation: "Student"
 f_rank: "Member"
 f_rankings: "No rankings."
 f_username: "Tengaku"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/community.php__user_15688", captured: "20070308131251", sha256: "f374a2297a8f6bc5706fee29b607215b2b34b544912cdb090a755441d54eeb82", wayback_url: "https://web.archive.org/web/20070308131251/http://toolkitzone.com/community.php?user=15688"}
 ---
@@ -30,9 +30,6 @@ source_captures:
 # Tengaku
 
 ![Avatar](forum/images/avatars/214076889645d7d83fd00cf.gif)
-**Sex:**
-Male
-**E-Mail:**
 Posted on Sunday 7.57pm, February 18th, 2007
-These are great, I use this kind of style for a base and I like to work off of them. You really help me out [more![More](templates/default/images/icons/more.gif)](library.php?doc=139#c34332)
+These are great, I use this kind of style for a base and I like to work off of them. You really help me out [more ![More](templates/default/images/icons/more.gif)](library.php?doc=139#c34332)
 Posted on Saturday 10.49pm, February 17th, 2007

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12208"
 written: "2004-12-06T02:31:00"
 last_post: "2005-03-18T04:34:00"
 date_confidence: "exact"
-captured: ["20050115140750", "20050318110326", "20050318130918", "20050319035111", "20050319035422", "20050319035519", "20050320050845", "20050320051147", "20050321231208", "20050321231749", "20050322144630", "20050322144731", "20050322145453", "20050322145847", "20050322150301", "20050322150335", "20050322150414", "20050322150701", "20050323023210", "20050323023222", "20050323023346", "20050323023445", "20050323023742", "20050329203237", "20050329203242"]
+captured: ["20050115140750", "20050125050455", "20050318110326", "20050318130918", "20050319035111", "20050319035422", "20050319035519", "20050320050845", "20050320051147", "20050321231208", "20050321231749", "20050322144630", "20050322144731", "20050322145453", "20050322145847", "20050322150301", "20050322150335", "20050322150414", "20050322150701", "20050323023210", "20050323023222", "20050323023346", "20050323023445", "20050323023742", "20050329203237", "20050329203242"]
 author: "khin"
 repliers: ["machsprinter", "eternal gladiator", "Ross L.", "blackpanther6389", "Devastation", "RDemusX"]
 authors: ["khin", "machsprinter", "eternal gladiator", "Ross L.", "blackpanther6389", "Devastation", "RDemusX"]
@@ -20,8 +20,8 @@ pages_present: [1, 2]
 pages_total: 2
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_135343_amp_", captured: "20050321231749", sha256: "98ea4dd2d92fcafba5a5932827db45b6d6b4c9404f716905e5a3435b1c5332d7", wayback_url: "https://web.archive.org/web/20050321231749/http://www.toolkitzone.com/forums/viewtopic.php?p=135343&amp="}
@@ -49,6 +49,7 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_182083_amp_", captured: "20050320050845", sha256: "123bf1a5e820880951b1844804d24f7e4be6a2337857543db11b302a6a1d44a6", wayback_url: "https://web.archive.org/web/20050320050845/http://www.toolkitzone.com/forums/viewtopic.php?p=182083&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_182108", captured: "20050323023742", sha256: "a9193abc7eebad2f597eb7ca35ade9ab54362893125a7d0bd678ad48663d0102", wayback_url: "https://web.archive.org/web/20050323023742/http://www.toolkitzone.com/forums/viewtopic.php?p=182108"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_182108_amp_", captured: "20050318130918", sha256: "fc46c370dab4ce8506297902975f6c9e80e7dc490cadb52605c243dde68b99a8", wayback_url: "https://web.archive.org/web/20050318130918/http://www.toolkitzone.com/forums/viewtopic.php?p=182108&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12208_amp_", captured: "20050125050455", sha256: "42711d1b7fc6b10e0c1be31e73029c81f43d407b7cf63d3cdd740a57bee38b53", wayback_url: "https://web.archive.org/web/20050125050455/http://www.toolkitzone.com/forums/viewtopic.php?t=12208&amp="}
 links:
   - {url: "http://piarts.mysticsoftware.net/HGDBattle/HGDBattle.htm", status: "never-captured", local: null}
   - {url: "http://piarts.mysticsoftware.net/HGDBattle/classes/HGDBattle.htm", status: "never-captured", local: null}

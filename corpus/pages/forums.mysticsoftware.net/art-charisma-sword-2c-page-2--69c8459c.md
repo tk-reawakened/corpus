@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/charisma_sword%2C_page_2"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Charisma Sword, Page 2"
 original_url: "http://forums.mysticsoftware.net/art/charisma_sword%2C_page_2"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/charisma_sword%2C_page_2", captured: "20210725051709", sha256: "c0dddeaac8e97d590c1d6681ab7e5713c22cdcb8b50c874dff623a072a33ae0b", wayback_url: "https://web.archive.org/web/20210725051709/http://forums.mysticsoftware.net/art/charisma_sword%2C_page_2"}
 ---
 
-# - Menu ☰
+# Charisma Sword, Page 2
 
-Charisma Sword, Page 2
 [![](/i/standard/charisma_sword,_page_2.png)](/art/charisma_sword%2C_page_2?size=big)
-| [Big Version](/art/charisma_sword%2C_page_2?size=big) [Download Hi-Res](/i/full/charisma_sword,_page_2.png)
-Charisma Sword, Page 2
+[Big Version](/art/charisma_sword%2C_page_2?size=big) | [Download Hi-Res](/i/full/charisma_sword,_page_2.png)
 Drawn **June 22nd, 2020**
 Improvisation not working is a pain.
 [url=https://art.by.virmir.com/art/charisma_sword,_page_2][img]https://art.by.virmir.com/i/thumb/charisma_sword,_page_2.png[/img][/url]

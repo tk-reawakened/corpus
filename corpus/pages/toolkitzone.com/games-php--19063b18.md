@@ -16,8 +16,7 @@ f_description: "A young woman awakens in the untamed forest world of Kalahan, un
 f_led_by: "venstor"
 f_rating: "62 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__news_3191", captured: "20060508180200", sha256: "357283d9d1544e6e0b0dd57d58cec1afc3a1d352130030f9aab93f4a032434b5", wayback_url: "https://web.archive.org/web/20060508180200/http://www.toolkitzone.com:80/games.php?news=3191&PHPSESSID=2935edb81846252363206946b037afda"}
 ---
@@ -28,11 +27,14 @@ April 27, 2006, 7:46 am
 Development
 A young woman awakens in the untamed forest world of Kalahan, unsure of her origin or purpose. Along with a band of fast friends, she'll embark on a mission of self-discovery, and indeed, discover the very nature of the cosmos.
 **Illicit Soul**
-by venstor **Miss me?**
+**Miss me?** by venstor
 April 24 2006, 12:24 am
-I suck. I started working on another project and stuck Illicit Soul completely on the backburner. Resuming work now, anyway... I'm working on refining my character style. I've been told too many times that they're "creepy" looking, so I'm trying to do something more conventional that'll hopefully be more appealing. I'll probably not make a demo for the Summer Expo as I'd planned, but meh.
+I suck. I started working on another project and stuck Illicit Soul completely on the backburner. Resuming work now, anyway...
+I'm working on refining my character style. I've been told too many times that they're "creepy" looking, so I'm trying to do something more conventional that'll hopefully be more appealing. I'll probably not make a demo for the Summer Expo as I'd planned, but meh.
 April 24 2006, 4:38 am
-What!!!? Oh man, you let them get through you? Personally I didn't think you're characters are creepy. They're just not anime, but so what? I thought they looked cool! Anyway, good luck with your next project. I'll look forward to it. :D
+What!!!? Oh man, you let them get through you?
+Personally I didn't think you're characters are creepy. They're just not anime, but so what? I thought they looked cool!
+Anyway, good luck with your next project. I'll look forward to it. :D
 April 24 2006, 6:31 am
 I thought your characters were fantastic and had a great style, shame you decided to change. Still, nice to hear some news, Illicit Soul has been firmly placed in my bookmarks since day one :).
 April 24 2006, 2:03 pm

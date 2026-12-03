@@ -12,13 +12,13 @@ author: "the_person_to_your_left"
 repliers: []
 authors: ["the_person_to_your_left"]
 comments_present: 0
+f_about: "No information added."
 f_description: "A man cast into an exile. A curse to live with. Revenge is sweet."
 f_led_by: "the_person_to_your_left"
 f_rating: "0 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
 f_website: "Blah Gaming"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__mode_about_game_2075", captured: "20060612023157", sha256: "a8c1641b38d4e20ee411acca8dc03f19bf943c87e8a1f5b219ce00ac40ac6341", wayback_url: "https://web.archive.org/web/20060612023157/http://www.toolkitzone.com/games.php?mode=about&game=2075"}
   - {path: "wayback/toolkitzone.com/games.php__mode_news_game_2075", captured: "20060612023212", sha256: "002c5e297b6ea2f769949672fda721396708ae0e407a9a96f7aee1a947808780", wayback_url: "https://web.archive.org/web/20060612023212/http://www.toolkitzone.com/games.php?mode=news&game=2075"}
@@ -36,9 +36,18 @@ source_captures:
 
 A man cast into an exile. A curse to live with. Revenge is sweet.
 **Exile**
-(1) **News Items**
-results per page
-5 10 20 30 40 50
-by the_person_to_your_left [Design News](games.php?news=3413)
+**News Items** (1)
+[Design News](games.php?news=3413) by the_person_to_your_left
 June 11 2006, 9:28 pm
 Hi, for thoses of you who don't know me, i have been using the toolkit since before v 3. came out. I can program my own battle system and menu system, but I never finish those big ole' programs. I gave a reputation that I only know of. no-one in the ...
+
+## Feedback
+
+**Provide Feedback - Error(s) Encountered**
+You must login to provide feedback.
+Please wait while you are taken back to the feedback page...
+
+## Overview
+
+Hi, for thoses of you who don't know me, i have been using the toolkit since before v 3. came out. I can program my own battle system and menu system, but I never finish those big ole' programs. I gave a reputation that I only know of. no-one in the ... **[ [more](games.php?news=3413)]**
+June 11, 2006

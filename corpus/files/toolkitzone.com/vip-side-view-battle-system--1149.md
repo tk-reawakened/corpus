@@ -15,8 +15,7 @@ comments_present: 0
 f_author_source: "Chris Reeves"
 f_name: "VIP Side View Battle System"
 f_submitted_by: "Chris Reeves"
-f_version: "1.0"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/fileman.php__id_3_file_1149", captured: "20051225215805", sha256: "cfd6321468b7edfd1cb03408ae6c65f7a48b36c99ddbdb255061ddeec1da5a77", wayback_url: "https://web.archive.org/web/20051225215805/http://www.toolkitzone.com:80/fileman.php?id=3&file=1149&PHPSESSID=6e51cec9e76933f2dca155c6d7a4df7a"}
   - {path: "wayback/toolkitzone.com/fileman.php__id_5_file_1149", captured: "20060301225937", sha256: "85220de3900ba829125480c4b393525833017179034375a3e7f1ad6de8c72bba", wayback_url: "https://web.archive.org/web/20060301225937/http://www.toolkitzone.com:80/fileman.php?id=5&file=1149&PHPSESSID=0d5549041761350f92186918a8442abd"}
@@ -27,7 +26,7 @@ source_captures:
 
 ![](games/phpThumb.php?src=../fileman/images/465.PNG&iar=on&w=200&bw=2&bg=000000)
 **VIP Side View Battle System**
-Side view version of Chris Reeves's TK3 , which not only introduces a new display format but also fixes various bugs resident in the default system. More promised in future releases including an editor for the system. [battle system](http://www.toolkitzone.com/fileman.php?id=3&file=1148)
+Side view version of Chris Reeves's TK3 [battle system](http://www.toolkitzone.com/fileman.php?id=3&file=1148), which not only introduces a new display format but also fixes various bugs resident in the default system. More promised in future releases including an editor for the system.
 16 June, 2005
 Can I use this on TK2?
 16 June, 2005
@@ -52,4 +51,3 @@ How do you install this?
 OMFG!! This is awesome!!! it definatley deserves a 10/5!!
 10 January, 2006
 amazing
-**Browse Sections**

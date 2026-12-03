@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 duplicate_of: "rpgtoolkit.net/rpgtoolkit.net/devlog/share/"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/games/say/index", captured: "20120918150133", sha256: "0570b35b0c173ec76e2c7eb5eeb2933df530123f8a28bab8c73a65345d87fdff", wayback_url: "https://web.archive.org/web/20120918150133/http://rpgtoolkit.net/games/say/"}
 ---

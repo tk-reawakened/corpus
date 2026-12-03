@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/tag/pony"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Tag: pony"
 original_url: "http://forums.mysticsoftware.net/tag/pony"
 written: null
 date_confidence: "unknown"
@@ -12,15 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/tag/pony", captured: "20210615030558", sha256: "c6d8df34bb0b75f2242a36dd8c16f4bbc730200dc59d4ae64db9e20f3d3f64d7", wayback_url: "https://web.archive.org/web/20210615030558/http://forums.mysticsoftware.net/tag/pony"}
 ---
 
-# - Menu ☰
+# Tag: pony
 
-Tag: pony
-Page: 1 2 3 4
 [![](/i/thumb/wake_up,_part_4.png)](/art/wake_up%2C_part_4)
 [![](/i/thumb/wake_up,_part_3.png)](/art/wake_up%2C_part_3)
 [![](/i/thumb/wake_up,_part_2.png)](/art/wake_up%2C_part_2)
@@ -56,4 +54,3 @@ Page: 1 2 3 4
 [![](/i/thumb/fashion_advice.png)](/art/fashion_advice)
 [![](/i/thumb/suplex.png)](/art/suplex)
 [![](/i/thumb/fashion_advice_sketch.png)](/art/fashion_advice_sketch)
-Page: 1 2 3 4

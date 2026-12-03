@@ -9,10 +9,10 @@ date_confidence: "unknown"
 updated: null
 captured: ["20050318130927", "20070323044539", "20070323044539"]
 author: null
-repliers: []
-authors: []
-comments_present: 0
-converter_version: "1"
+repliers: ["Night_Elf", "jatenate", "Avathar", "Heaven Mystic", "Symphonia", "Duck", "Lrin Lenton", "Icbim", "YSayianZ IIXII", "PickleboyII", "kavy", "Falcon", "Fuzzman", "jkfd", "Keyosei", "valermos5", "Valerockz"]
+authors: ["Night_Elf", "jatenate", "Avathar", "Heaven Mystic", "Symphonia", "Duck", "Lrin Lenton", "Icbim", "YSayianZ IIXII", "PickleboyII", "kavy", "Falcon", "Fuzzman", "jkfd", "Keyosei", "valermos5", "Valerockz"]
+comments_present: 17
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_1538", captured: "20050318130927", sha256: "5098729b14f6a63356a243599402b120f616f4b7a90977b9ed1ec019fb1e82ea", wayback_url: "https://web.archive.org/web/20050318130927/http://www.toolkitzone.com/games.php?image=1538"}
   - {path: "wayback/toolkitzone.com/games.php__image_1538-4b051e", captured: "20070323044539", sha256: "5098729b14f6a63356a243599402b120f616f4b7a90977b9ed1ec019fb1e82ea", wayback_url: "https://web.archive.org/web/20070323044539/http://toolkitzone.com/games.php?image=1538"}
@@ -22,46 +22,88 @@ source_captures:
 # 24 votes cast.
 
 Browse
-Posted on by (18 ) Aryx Avenue
-**Tuesday 2.38am, November 2nd 2004** **[Khin](community.php?user=157)**
+Aryx Avenue
+Posted on **Tuesday 2.38am, November 2nd 2004** by **[Khin](community.php?user=157)**
+(18 comments)
 A small yet busy avenue leading to Aryx Academy. Took me 8 hours to finish...with a **mouse**
 ![TBD](templates/default/images/icons/rating_blue_4.5.gif)
 *24 votes cast.*
 ![Click for more details.](vault/games/images/1538.jpg)
-[![TBD](thumb.php?src=forum/images/avatars/1144556233459eca9fa8a45.gif&w=60&h=60&iar=false&bw=1)](forum/profile.php?mode=viewprofile&u=69)
-Dude, is that a pic from one of ur boards or just a pic? Cause its BRILLIANT!
-Great job khin!
-[![TBD](thumb.php?src=forum/images/avatars/779355433424fba104e781.jpg&w=60&h=60&iar=false&bw=1)](forum/profile.php?mode=viewprofile&u=4606)
-I hate you. Not a firey passion kind of hate, just a I-wish-I-had-your-game kinda hate. Keep up the excelent work!
-I KNEW i shouldnt have looked. *starts crying again* Damn it. how are the rest of us supposed to compete with THAT!!!!! Someone is alittle too divine for his damn self now isnt he? Is that supposed to be an anime/caroon or a game!?!?!
-I KNEW i shouldnt have looked. *starts crying again* Damn it. how are the rest of us supposed to compete with THAT!!!!! Someone is alittle too divine for his damn self now isnt he? Is that supposed to be an anime/caroon or a game!?!?!
-[![TBD](thumb.php?src=forum/images/avatars/18528851284442a6f587290.png&w=60&h=60&iar=false&bw=1)](forum/profile.php?mode=viewprofile&u=1989)
-Okay Okay!!! We are tierd of ur crying!
-[![TBD](thumb.php?src=forum/images/avatars/870024045451d5586001.png&w=60&h=60&iar=false&bw=1)](forum/profile.php?mode=viewprofile&u=1188)
-*cries*
-[![TBD](thumb.php?src=forum/images/avatars/1723549222421830dfe7f0c.jpg&w=60&h=60&iar=false&bw=1)](forum/profile.php?mode=viewprofile&u=5276)
-*cries*
-[![TBD](thumb.php?src=forum/images/avatars/109420997145fd2bec16a93.png&w=60&h=60&iar=false&bw=1)](forum/profile.php?mode=viewprofile&u=3770)
-omg where all screwed not unless we go 3d...................................................................*cries as well*
-[![TBD](thumb.php?src=forum/images/avatars/104704502041534bc9caa3f.gif&w=60&h=60&iar=false&bw=1)](forum/profile.php?mode=viewprofile&u=4181)
-hmmmm.... very impressive indeed
-[![TBD](thumb.php?src=forum/images/avatars/6265001084283761faaf21.jpg&w=60&h=60&iar=false&bw=1)](forum/profile.php?mode=viewprofile&u=5303)
-This is good. Don't let stuff like this make you stop making your game. There is always someone better than you.
-[![TBD](thumb.php?src=forum/images/avatars/1945424367429f22ad02913.gif&w=60&h=60&iar=false&bw=1)](forum/profile.php?mode=viewprofile&u=6484)
-laughs?
-[![TBD](thumb.php?src=forum/images/avatars/80227701145db8a75e0003.png&w=60&h=60&iar=false&bw=1)](forum/profile.php?mode=viewprofile&u=6056)
-The sprites could use abit more detail Also the windows on the houses are abit awkward.
-[![TBD](thumb.php?src=forum/images/avatars/85294514744b9b98e66cf9.png&w=60&h=60&iar=false&bw=1)](forum/profile.php?mode=viewprofile&u=7267)
-If I'm not mistaken, they lack detail because this is a small screenshot.
-[![TBD](thumb.php?src=forum/images/avatars/2743431824393be4ec16cd.gif&w=60&h=60&iar=false&bw=1)](forum/profile.php?mode=viewprofile&u=21)
-As you can see in the description, he tells you it took him 8 hours to make this board. He has talent, but much more importantly, he has determination. I can't even stick to a single game for 2-3 hours.
-[![TBD](thumb.php?src=forum/images/avatars/9332993304398b0188a983.jpg&w=60&h=60&iar=false&bw=1)](forum/profile.php?mode=viewprofile&u=9300)
-soooo beutifull *eyes start bleeding*
-[![TBD](thumb.php?src=forum/images/avatars/94634517445d8978575d7d.gif&w=60&h=60&iar=false&bw=1)](forum/profile.php?mode=viewprofile&u=10533)
-OMG! it'll take me 50 day to get a game that good!!!!!!!!!!!!!!!!!!!!!!!!!
-[![TBD](thumb.php?src=forum/images/avatars/748204157448a60b1992f6.jpg&w=60&h=60&iar=false&bw=1)](forum/profile.php?mode=viewprofile&u=11487)
-::Sniff:: I'm screwed. ::Cries her head off::
 Keyword(s)
 All Games |- Profiles |- In-Depth |- News |- Images |- Files Have Your Say Media Jobs |- Adverts |- Resumes
 Game Menu
-Who's Online: , , , , , , , [7LegionArmy](community.php?user=7614) [bracken](community.php?user=2146) [G_Dragon](community.php?user=2147) [joenorton](community.php?user=1452) [k-hos](community.php?user=13905) [Moonews](community.php?user=19) [Occasionally_Correct](community.php?user=94) [RainboKat](community.php?user=9667)
+All about the game.
+More detailed info.
+Who's Online: [7LegionArmy](community.php?user=7614), [bracken](community.php?user=2146), [G_Dragon](community.php?user=2147), [joenorton](community.php?user=1452), [k-hos](community.php?user=13905), [Moonews](community.php?user=19), [Occasionally_Correct](community.php?user=94), [RainboKat](community.php?user=9667)
+
+### Night_Elf · 2004-11-02 19:57 · #c1
+
+Dude, is that a pic from one of ur boards or just a pic? Cause its BRILLIANT!
+
+### jatenate · 2004-11-14 16:46 · #c2
+
+Great job khin!
+
+### Avathar · 2004-11-27 12:03 · #c3
+
+I hate you. Not a firey passion kind of hate, just a I-wish-I-had-your-game kinda hate. Keep up the excelent work!
+
+### Heaven Mystic · 2005-01-19 05:20 · #c4
+
+I KNEW i shouldnt have looked. *starts crying again*
+Damn it. how are the rest of us supposed to compete with THAT!!!!!
+Someone is alittle too divine for his damn self now isnt he? Is that supposed to be an anime/caroon or a game!?!?!
+
+### Symphonia · 2005-01-19 15:46 · #c5
+
+Okay Okay!!!
+We are tierd of ur crying!
+
+### Duck · 2005-01-19 21:47 · #c6
+
+*cries*
+
+### Lrin Lenton · 2005-02-20 04:17 · #c7
+
+*cries*
+
+### Icbim · 2005-02-23 23:07 · #c8
+
+omg where all screwed not unless we go 3d...................................................................*cries as well*
+
+### YSayianZ IIXII · 2005-02-26 05:01 · #c9
+
+hmmmm.... very impressive indeed
+
+### PickleboyII · 2005-02-28 15:56 · #c10
+
+This is good. Don't let stuff like this make you stop making your game. There is always someone better than you.
+
+### kavy · 2005-06-15 16:49 · #c11
+
+laughs?
+
+### Falcon · 2005-08-13 15:36 · #c12
+
+The sprites could use abit more detail
+Also the windows on the houses are abit awkward.
+
+### Fuzzman · 2005-08-14 04:21 · #c13
+
+If I'm not mistaken, they lack detail because this is a small screenshot.
+
+### jkfd · 2005-11-20 05:35 · #c14
+
+As you can see in the description, he tells you it took him 8 hours to make this board. He has talent, but much more importantly, he has determination. I can't even stick to a single game for 2-3 hours.
+
+### Keyosei · 2005-12-09 02:10 · #c15
+
+soooo beutifull *eyes start bleeding*
+
+### valermos5 · 2006-03-06 23:46 · #c16
+
+OMG! it'll take me 50 day to get a game that good!!!!!!!!!!!!!!!!!!!!!!!!!
+
+### Valerockz · 2006-06-11 06:54 · #c17
+
+::Sniff:: I'm screwed. ::Cries her head off::

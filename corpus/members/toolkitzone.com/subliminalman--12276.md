@@ -22,7 +22,7 @@ f_occupation: "Student and Indie Game Dev"
 f_rank: "Member"
 f_rankings: "No rankings."
 f_username: "subliminalman"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/community.php__user_12276", captured: "20070107111909", sha256: "b4057f03b04a09aad9830ab75a0ac8f05dc169254dbed116468924af76ab84aa", wayback_url: "https://web.archive.org/web/20070107111909/http://toolkitzone.com/community.php?user=12276"}
 ---
@@ -30,12 +30,11 @@ source_captures:
 # subliminalman
 
 ![Avatar](forum/images/avatars/3504258124507682405d00.jpg)
-**Sex:**
-Male
-**About Me:**
-I really would like to be a programmer for a major game company, but if I cant do that, then just make a company and do it myself . Currently Im the lead designer for Problem of Life and Death and one of the head programmers for my friends game currently untitled. Subliminal Gaming Members Ryan, Jakob, Yendy, BrianTBD
-Recent Blog Entries
+I really would like to be a programmer for a major game company, but if I cant do that, then just make a company and do it myself :D.
+Currently Im the lead designer for Problem of Life and Death and one of the head programmers for my friends game currently untitled.
+Subliminal Gaming Members
+Ryan, Jakob, Yendy, Brian
 Added on Saturday 2.16am, September 23rd, 2006
-Since the beginning of this project I have been wanting to add an online aspect of the game to have people play Go against each other so you can develope strategy and so I could play against other people that dont play on Yahoo. Me and my friend, Jacob, who does know online connectivity is helping m... [more![More](templates/default/images/icons/more.gif)](community.php?blog=4812)
+Since the beginning of this project I have been wanting to add an online aspect of the game to have people play Go against each other so you can develope strategy and so I could play against other people that dont play on Yahoo. Me and my friend, Jacob, who does know online connectivity is helping m... [more ![More](templates/default/images/icons/more.gif)](community.php?blog=4812)
 Added on Saturday 7.03pm, September 2nd, 2006
-Hey this is my first blog entry on the toolkit site and this one is all about the games I'm creating. The first one is my main project of corse which is Code Name Subliminal, which is being worked on by me and the CNS team (I guess thats a good name for the team), Im doing the programming and story ... [more![More](templates/default/images/icons/more.gif)](community.php?blog=4754)
+Hey this is my first blog entry on the toolkit site and this one is all about the games I'm creating. The first one is my main project of corse which is Code Name Subliminal, which is being worked on by me and the CNS team (I guess thats a good name for the team), Im doing the programming and story ... [more ![More](templates/default/images/icons/more.gif)](community.php?blog=4754)

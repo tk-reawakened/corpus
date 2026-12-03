@@ -16,7 +16,7 @@ f_interests: "lots of stuff"
 f_joined: "February 9, 2004"
 f_location: "(redacted: location)"
 f_username: "TK Game Boy"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/blog.php__mode_view_entry_4284", captured: "20060506150533", sha256: "c7c88e16372e758f1eb8b3b9995829ff62ee1e8bc8002f45f17a226947ef4201", wayback_url: "https://web.archive.org/web/20060506150533/http://www.toolkitzone.com:80/blog.php?mode=view&entry=4284&PHPSESSID=3a8228a49817b9a1c23ba87f60366d8d"}
 ---
@@ -24,14 +24,18 @@ source_captures:
 # May Day Boycott
 
 by TK Game Boy on May 1, 2006
-OI! Today I was thinking of turning in some applications to downtown places but I didnt and with good cause. There is a üb3r massive rally. If you dont know whats going on in the states, theres this bill that is trying to pass to disallow illegal immigrants to stay on the states. OI! The rally is HUGE! There are like 10's of thousands. Some places closed down around here and most of them didn't go to work, including my dad. OI! Though it may be bad cuz some ppl may get fired from their jobs, then again, may lead some openings for me. :) TKGB ****************************************
+OI! Today I was thinking of turning in some applications to downtown places but I didnt and with good cause. There is a üb3r massive rally. If you dont know whats going on in the states, theres this bill that is trying to pass to disallow illegal immigrants to stay on the states. OI! The rally is HUGE! There are like 10's of thousands. Some places closed down around here and most of them didn't go to work, including my dad.
+OI! Though it may be bad cuz some ppl may get fired from their jobs, then again, may lead some openings for me. :)
+TKGB
+****************************************
 [![](http://img164.imageshack.us/img164/7520/tkrantasimir621bm.th.gif)](http://img164.imageshack.us/my.php?image=tkrantasimir621bm.gif)
 May 1 2006, 6:44 pm
 The koolaide man sucketh. Asimir R0X0RS!
 May 1 2006, 6:56 pm
 Did you get this idea from a Dane Cook standup joke?
 May 1 2006, 6:57 pm
-good rant. There were some rallys in my state too...but nowhere around here closed.
+good rant.
+There were some rallys in my state too...but nowhere around here closed.
 May 1 2006, 7:02 pm
 @Bagel: No. I got it from reading the Kool-Aid Man wiki article.
 May 1 2006, 7:11 pm

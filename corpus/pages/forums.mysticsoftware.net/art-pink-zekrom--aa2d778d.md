@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/pink_zekrom"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Pink Zekrom"
 original_url: "http://forums.mysticsoftware.net/art/pink_zekrom"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/pink_zekrom", captured: "20210510185910", sha256: "218800975b0d6250acc202cf730b93101bf95947dddba8b4dc08e9594a1ddad9", wayback_url: "https://web.archive.org/web/20210510185910/http://forums.mysticsoftware.net/art/pink_zekrom"}
 ---
 
-# - Menu ☰
+# Pink Zekrom
 
-Pink Zekrom
 [![](/i/standard/pink_zekrom.png)](/art/pink_zekrom?size=big)
-| [Big Version](/art/pink_zekrom?size=big) [Download Hi-Res](/i/full/pink_zekrom.png)
-Pink Zekrom
+[Big Version](/art/pink_zekrom?size=big) | [Download Hi-Res](/i/full/pink_zekrom.png)
 Drawn **November 23rd, 2019**
 Ooops.
 [url=https://art.by.virmir.com/art/pink_zekrom][img]https://art.by.virmir.com/i/thumb/pink_zekrom.png[/img][/url]

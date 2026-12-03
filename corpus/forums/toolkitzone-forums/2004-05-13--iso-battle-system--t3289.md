@@ -3,7 +3,7 @@ kind: forum-thread
 id: "toolkitzone-forums/3289"
 site: "toolkitzone.com"
 board: "toolkitzone.com forums (phpBB2)"
-forum: "general chat"
+forum: "advanced"
 skin: "phpbb2"
 thread_id: "3289"
 title: "Iso-Battle System"
@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=3289"
 written: "2004-05-13T23:14:00"
 last_post: "2004-12-26T23:45:00"
 date_confidence: "exact"
-captured: ["20040722022510", "20040722023503", "20050110143117"]
+captured: ["20040722022510", "20040722023503", "20050110143117", "20050129185538"]
 author: "The_Anonym0us"
 repliers: ["Montai", "William", "Hawk", "Dan", "KSNiloc", "Hunter4hire", "Asimir", "oblivious_casualty", "Caliber Mengsk", "Marc", "p90m16mp5a4", "Darkhope", "Nick", "Dont_Think_So"]
 authors: ["The_Anonym0us", "Montai", "William", "Hawk", "Dan", "KSNiloc", "Hunter4hire", "Asimir", "oblivious_casualty", "Caliber Mengsk", "Marc", "p90m16mp5a4", "Darkhope", "Nick", "Dont_Think_So"]
@@ -20,13 +20,14 @@ pages_present: [1, 2, 3]
 pages_total: 3
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_124945_amp_", captured: "20050110143117", sha256: "3a75200a02ed97a5be2b46a2ec94a6b2c39c3e82144a3e1b3551e5f388ccc380", wayback_url: "https://web.archive.org/web/20050110143117/http://www.toolkitzone.com/forums/viewtopic.php?p=124945&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_37762_amp_", captured: "20040722023503", sha256: "df20ce290cce957d960a7fb5aba08bd94257ca759ba44af5ec3c53d74c1dc522", wayback_url: "https://web.archive.org/web/20040722023503/http://toolkitzone.com/forums/viewtopic.php?p=37762&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_41112_amp_", captured: "20040722022510", sha256: "b302484c4f2b5e44cf04759008e9791a05e92305b4165c791f3b16e9568b5d19", wayback_url: "https://web.archive.org/web/20040722022510/http://toolkitzone.com/forums/viewtopic.php?p=41112&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_3289_amp_", captured: "20050129185538", sha256: "26e85b6a76926c60fa4b5211fe47c00a74125b1e72db03a18c69d5a6d5c0d11c", wayback_url: "https://web.archive.org/web/20050129185538/http://www.toolkitzone.com/forums/viewtopic.php?t=3289&amp="}
 links:
   - {url: "http://img12.imageshack.us/img12/6572/banner1-1.gif", status: "external", local: null}
   - {url: "http://img37.exs.cx/img37/7001/rpgtoolkit3.png", status: "external", local: null}

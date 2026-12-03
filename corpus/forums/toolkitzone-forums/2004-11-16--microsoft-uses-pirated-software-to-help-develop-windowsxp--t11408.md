@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11408"
 written: "2004-11-16T14:05:00"
 last_post: "2004-11-17T03:56:00"
 date_confidence: "exact"
-captured: ["20041226222910"]
+captured: ["20041226222910", "20050102201132"]
 author: "Spyder"
 repliers: ["meowy", "sivart", "Marz", "Compugeek", "Ersuis"]
 authors: ["Spyder", "meowy", "sivart", "Marz", "Compugeek", "Ersuis"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_126164_amp_", captured: "20041226222910", sha256: "7f74d5e4af8ac82b52118560fb7391d2e2f50258e5d2553a7a85a48cc62588fb", wayback_url: "https://web.archive.org/web/20041226222910/http://www.toolkitzone.com/forums/viewtopic.php?p=126164&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11408_amp_", captured: "20050102201132", sha256: "2f1f5b2afb09d1cbc61c1631572a955de03725c28374961d79ee116f3fa124f7", wayback_url: "https://web.archive.org/web/20050102201132/http://www.toolkitzone.com/forums/viewtopic.php?t=11408&amp="}
 links:
   - {url: "http://www.tomshardware.com/hardnews/20041115_135458.html", status: "external", local: null}
 ---

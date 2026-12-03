@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=10433"
 written: "2004-10-21T01:37:00"
 last_post: "2004-10-25T01:19:00"
 date_confidence: "exact"
-captured: ["20041226085519"]
+captured: ["20041226085519", "20041228174743"]
 author: "zyrshnikashnu"
 repliers: ["Ersuis", "Zap!", "Woozy", "Colin", "Levi"]
 authors: ["zyrshnikashnu", "Ersuis", "Zap!", "Woozy", "Colin", "Levi"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_116512_amp_", captured: "20041226085519", sha256: "f1a1546337a24d4a17e55c0aa063b14c8829ef96cf6f0c39c3112ef20c79fddd", wayback_url: "https://web.archive.org/web/20041226085519/http://www.toolkitzone.com/forums/viewtopic.php?p=116512&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_10433_amp_", captured: "20041228174743", sha256: "d75e4ee57c39db84fd8d0d6308306c9b2ef7edfa8efd68dba5e97d664dafc4be", wayback_url: "https://web.archive.org/web/20041228174743/http://www.toolkitzone.com/forums/viewtopic.php?t=10433&amp="}
 links:
   - {url: "http://www.cywh.com/ot", status: "external", local: null}
 ---

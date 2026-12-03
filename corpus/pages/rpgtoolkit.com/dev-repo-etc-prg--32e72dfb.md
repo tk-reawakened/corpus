@@ -2,7 +2,7 @@
 kind: page
 id: "rpgtoolkit.com/rpgtoolkit.com/dev_repo/etc.prg"
 site: "rpgtoolkit.com"
-title: "Etc program"
+title: "<pre>"
 original_url: "http://rpgtoolkit.com/dev_repo/etc.prg"
 written: null
 date_confidence: "unknown"
@@ -12,14 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.com/dev_repo/etc.prg", captured: "20000902200033", sha256: "d1fbd022d882ee319304740edddc83e5c68d8673487137812a9785f38c412a0d", wayback_url: "https://web.archive.org/web/20000902200033/http://rpgtoolkit.com/dev_repo/etc.prg"}
 ---
 
-# Etc program
+# <pre>
 
 ```
+*<pre>
 *Etc program
 *Version 2.1 Ext
 *RPGCode extension
@@ -54,7 +55,7 @@ source_captures:
 {
 #GetLevel(lv_Handle$,lvHandle!)
 #GiveHP(lv_Handle$,lv_Base!)
-#For(c!=0;c! < =lvHandle!;c!=c!+lv_Increment1EachXLV!)
+#For(c!=0;c!<=lvHandle!;c!=c!+lv_Increment1EachXLV!)
 {
 #GiveHP(lv_Handle$,1)
 }
@@ -79,7 +80,7 @@ source_captures:
 {
 #GetDP(hdp_Handle$,DP!)
 #GiveHP(hdp_Handle$,hdp_base!)
-#For(b!=0;b! < =DP!;b!=b!+hdp_Heal1EachXDP!)
+#For(b!=0;b!<=DP!;b!=b!+hdp_Heal1EachXDP!)
 {
 #GiveHP(hdp_Handle$,1)
 }
@@ -127,15 +128,15 @@ source_captures:
 #Method GetDP(dp_Handle$,dp_dest!)
 {
 #RPGCode("dp_dest!="+dp_Handle$+"[defence]!")
-#ReturnMethod(dp_dest!)
+	#ReturnMethod(dp_dest!)
 #Kill(dp_Handle$)
 #Kill(dp_dest!)
 }
 *This gets the FP of anyone
 #Method GetFP(fp_Handle$,fp_dest!)
 {
-#RPGCode("fp_dest!= [fight]!")
-#ReturnMethod(fp_dest!)
+#RPGCode("fp_dest!=<fp_Handle$>[fight]!")
+	#ReturnMethod(fp_dest!)
 #Kill(fp_Handle$)
 #Kill(fp_dest!)
 }
@@ -163,7 +164,7 @@ source_captures:
 #Method Calc%(number_to_evaluate!,Quantity%placed!,destinyvar!)
 {
 #destinyvar!=number_to_evaluate!/100*Quantity%placed!
-#ReturnMethod(destinyvar!)
+	#ReturnMethod(destinyvar!)
 #Kill(number_to_evaluate!)
 #Kill(destinyvar!)
 #Kill(Quantity%placed!)
@@ -227,15 +228,21 @@ source_captures:
 *User's guide
 *Contents
 *1.Healing Methods
-*1-0 HealingMaxHPVarity *1-1 HealingMaxSMPVarity *1-2 HealingLVVarity
-*1-3 HealingDPVarity *2.Damage Methods
+*1-0 HealingMaxHPVarity <REC>
+*1-1 HealingMaxSMPVarity <REC>
+*1-2 HealingLVVarity
+*1-3 HealingDPVarity <REC>
+*2.Damage Methods
 *2-0 DamageOne
 *2-1 DrainOne
 *3.Aditional character Methods
 *3-0 GetDP [wonderful!]
-*3-1 GiveMaxHP *3-2 GiveMaxSMP *3-3 GetFP [wonderful!]
+*3-1 GiveMaxHP <NEW>
+*3-2 GiveMaxSMP <NEW>
+*3-3 GetFP <MOSTLY NEW> [wonderful!]
 *4.Variable manipulation
-*4-0 Calc% *5.Contact info
+*4-0 Calc% <MOSTLY NEW>
+*5.Contact info
 *1-0 HealingMaxHPVarity
 *Syntax:
 *HealingMaxHPVarity(Handle$,Base!,Increment1EachXMaxHP!)
@@ -243,33 +250,33 @@ source_captures:
 *in Handle$'s MaxHP, heals an extra 1.
 *Example:
 *#HealingMaxHPVarity("Frap",5,5)
-*If Frap's Max HP Were Then Heals
-*50 15
-*100 30
-*2000 405
+*If Frap's Max HP Were		Then Heals
+*50				15
+*100				30
+*2000				405
 *Other example:
 *#HealingMaxHPVarity("Frap",10,10)
-*If Frap's Max HP Were Then Heals
-*80 18
-*84 18
-*125 22
-*5400 550
+*If Frap's Max HP Were		Then Heals
+*80				18
+*84				18
+*125				22
+*5400				550
 *Recommended:
-*LV learned Base! recommended Exponent recommended
-*12 5 16-15
-*32 20 15-13
-*61 58 13-12
-*100 80 12-10
+*LV learned	Base! recommended	Exponent recommended
+*12		5			16-15
+*32		20			15-13
+*61		58			13-12
+*100		80			12-10
 *______________________________________________________
 *1-1 HealingMaxSMPVarity
 *Syntax:
 *#HealingMaxSMPVarity(Handle$,Base!,Increment1EachXMaxSMP!)
 *Same as above, but with the max SMP.
 *Recommended:
-*LV learned Base! recommended Exponent recommended
-*15 6-9 8-10
-*42 25 6-9
-*100 75 5-7
+*LV learned	Base! recommended	Exponent recommended
+*15		6-9			8-10
+*42		25			6-9
+*100		75			5-7
 *______________________________________________________
 *1-2 HealingLVVarity
 *Syntax:
@@ -277,24 +284,25 @@ source_captures:
 *Same as above, but with LV.
 *NOTE: It will not work with enemies!!
 *Examples:
-*1: #HealingLVVarity("Frap",5,2) 2: #HealingLVVarity("Target",0,8)
-*If Frap's LV were Then heals If target's LV were Then heals
-*10 10 5 1
-*105 57 44 5
-*200 105 240 30
+*1: #HealingLVVarity("Frap",5,2)	2: #HealingLVVarity("Target",0,8)
+*If Frap's LV were  Then heals		If target's LV were  Then heals
+*10			10		5			1
+*105			57		44			5
+*200			105		240			30
 *NO RECOMMENDATIONS
 *______________________________________________________
-*1-3 HealingDPVarity *Syntax:
+*1-3 HealingDPVarity <NEW COMMAND>
+*Syntax:
 *#HealingDPVarity(Handle$,base!,Heal1EachXDP!)
 *Same as above, but with DP.
 *NOTE: Elabored using #GetDP . Flip to the #GetDP
 *section and if it says something that it will
 *not work, then don't use it in this command!!!!!
 *Recommended:
-*LV learned Base! recommended Exponent recommended
-*14 6-9 5-6
-*47 31-37 4-5
-*100 70-85 4-6, but also 3
+*LV learned	Base! recommended	Exponent recommended
+*14		6-9			5-6
+*47		31-37			4-5
+*100		70-85			4-6, but also 3
 *______________________________________________________
 *2-0 DamageOne
 *Syntax:
@@ -320,18 +328,21 @@ source_captures:
 *NOTE: It may work with enemies, but you need to make variables like "MyEnemy[defence]"
 *Hint: Create a program with all enemies'variables and when you want to use this command simply put a #Include command.
 *_________________________________________________________________________________________
-*3-1 GiveMaxHP *Syntax:
+*3-1 GiveMaxHP			<MOSTLY NEW>
+*Syntax:
 *#GiveMaxHP(Handle$,maxhp_to_add!)
 *This command gives maxhp_to_add of MaxHP to Handle$.
 *Example:
 *#MaxHP("Target",50) *Target's max HP is 50.
 *#GiveMaxHP("Target",8) *Now is 58.
 *_________________________________________________________________________________________
-*3-2 GiveMaxSMP *Syntax:
+*3-2 GiveMaxSMP			<MOSTLY NEW>
+*Syntax:
 *#GiveMaxSMP(Handle$,maxsmp_to_add!)
 *Like above, but with the max SMP.
 *_________________________________________________________________________________________
-*3-3 GetFP *Syntax:
+*3-3 GetFP			<MOSTLY NEW>
+*Syntax:
 *#GetFP(Handle$,dest!)
 *Gets the FP of Handle$ and places it on dest!.
 *This command works almost exactly that #GetDP, but you need to have a variable "Handle$[fight]!".
@@ -359,5 +370,5 @@ source_captures:
 *Matias Programming S.A.
 *Matias
 *'''''''''''''''''''''''''''End of guide''''''''''''''''''''''''
-*
+*</pre>
 ```

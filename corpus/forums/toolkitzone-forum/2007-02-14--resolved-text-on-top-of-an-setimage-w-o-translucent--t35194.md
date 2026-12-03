@@ -20,8 +20,8 @@ pages_present: []
 pages_total: null
 posts_per_page: null
 complete: null
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forum/viewtopic.php__p_379828", captured: "20070302170749", sha256: "26adace13aa1e6b183fd52f3bb0efc0b4dc593a37afb11737c338f711303a2e7", wayback_url: "https://web.archive.org/web/20070302170749/http://www.toolkitzone.com/forum/viewtopic.php?p=379828"}

@@ -14,12 +14,10 @@ authors: ["Z"]
 comments_present: 0
 f_description: "There was a place where imorality took over, and it was unable to be overthrown. This is Khano's story..."
 f_led_by: "Z"
-f_other_members: ", , Arch Angel joenorton Flamencos"
 f_rating: "25 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
 f_website: "Site (un-finished)"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_7594", captured: "20061006224536", sha256: "9dc4eeb4ff6d967d648aeae2537c0d3fab9c964bdd91a7c29712809a84f20993", wayback_url: "https://web.archive.org/web/20061006224536/http://toolkitzone.com/games.php?image=7594"}
 ---

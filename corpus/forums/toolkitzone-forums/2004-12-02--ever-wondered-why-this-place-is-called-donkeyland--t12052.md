@@ -3,7 +3,7 @@ kind: forum-thread
 id: "toolkitzone-forums/12052"
 site: "toolkitzone.com"
 board: "toolkitzone.com forums (phpBB2)"
-forum: "Cubic"
+forum: "OT Republic embassy"
 skin: "phpbb2"
 thread_id: "12052"
 title: "Ever wondered why this place is called, DonkeyLand?..."
@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12052"
 written: "2004-12-02T18:35:00"
 last_post: "2004-12-08T19:39:00"
 date_confidence: "exact"
-captured: ["20041215093157", "20041227095748", "20050114191637", "20050114191713", "20050114191725", "20050114191733", "20050114191758", "20050114191809", "20050114191821", "20050115140603", "20050115140626", "20050115140630", "20050115140711", "20050116084351", "20050116084536"]
+captured: ["20041215093157", "20041227095748", "20050102201008", "20050114191637", "20050114191713", "20050114191725", "20050114191733", "20050114191758", "20050114191809", "20050114191821", "20050115140603", "20050115140626", "20050115140630", "20050115140711", "20050116084351", "20050116084536"]
 author: "R043482"
 repliers: ["Asimir", "Dont_Think_So", "Buzzkill2000", "zyrshnikashnu", "Slasher", "Dark Paladin", "ForeverNoobish", "Angel of Death"]
 authors: ["R043482", "Asimir", "Dont_Think_So", "Buzzkill2000", "zyrshnikashnu", "Slasher", "Dark Paladin", "ForeverNoobish", "Angel of Death"]
@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_133612_amp_", captured: "20050114191713", sha256: "d50c5a5f9a53eccfd4c8b668ff13f73bb6f1325e992f9c196c8847303258c0ec", wayback_url: "https://web.archive.org/web/20050114191713/http://www.toolkitzone.com/forums/viewtopic.php?p=133612&amp="}
@@ -39,6 +39,7 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_135768_amp_", captured: "20041215093157", sha256: "660517490a10be2935cbd873643517e5072fbb74c14aff72f9a8b7705f8493ba", wayback_url: "https://web.archive.org/web/20041215093157/http://www.toolkitzone.com/forums/viewtopic.php?p=135768&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_135947_amp_", captured: "20050116084536", sha256: "bfdc94da2871a700cbf98c63c01da71e59e0dc252f8e2e9127638a222bc51428", wayback_url: "https://web.archive.org/web/20050116084536/http://www.toolkitzone.com/forums/viewtopic.php?p=135947&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_136544_amp_", captured: "20041227095748", sha256: "ee06719c70181be7c8fefb7735646f58318cd6ee8d154675cd717997a07a43aa", wayback_url: "https://web.archive.org/web/20041227095748/http://www.toolkitzone.com/forums/viewtopic.php?p=136544&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12052_amp_", captured: "20050102201008", sha256: "2ad96898426402691079ab2b25bc61ea5b3330fdbacef4b41ae9315ac28e9227", wayback_url: "https://web.archive.org/web/20050102201008/http://www.toolkitzone.com/forums/viewtopic.php?t=12052&amp="}
 links: []
 ---
 

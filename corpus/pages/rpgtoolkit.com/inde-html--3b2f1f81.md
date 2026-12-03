@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.com/inde.html", captured: "20050907154744", sha256: "45dd9c5a3b0921cfabc6af9294eb061c0775f3d6f57c3c8e6d1f7082558ae739", wayback_url: "https://web.archive.org/web/20050907154744/http://rpgtoolkit.com/inde.html"}
 ---
@@ -21,23 +21,23 @@ source_captures:
 
 **GAME**
 [![Intro Scene Screenshot](games/phpThumb.php?src=../mygames/images/698/3041.jpg&w=176&bw=2&bg=000000)](games.php?game=698)
-The United States of America, using the threat of terrorism as a propaganda, began a subtle conquest for global domination. Through gradual changing of the constitution, they were able to give themselves unlimited power. Memories of a free America di... [Natural Conflict](games.php?game=698)
+The United States of America, using the threat of terrorism as a propaganda, began a subtle conquest for global domination. Through gradual changing of the constitution, they were able to give themselves unlimited power. Memories of a free America di... **[ [more](games.php?game=698)]**
 **IMAGE**
 [![Quintessence](games/phpThumb.php?src=../mygames/images/100/1449.jpg&w=176&bw=2&bg=000000)](games.php?image=1449)
-This shot encapsulates a couple of new elements - water and rock. I'm not entirely happy with the water, but if it looks like water, that's good enough! And the formalities: made in Paint Shop Pro 6 with original textures, except for the stonework... [Stone bridge](games.php?image=1449)
 Quintessence
+This shot encapsulates a couple of new elements - water and rock. I'm not entirely happy with the water, but if it looks like water, that's good enough! And the formalities: made in Paint Shop Pro 6 with original textures, except for the stonework... **[ [more](games.php?image=1449)]**
 **FILE**
 [![Red Dragon](games/phpThumb.php?src=../mygames/images/1015/2528.jpg&w=176&bw=2&bg=000000)](games.php?file=189)
-The full featured remake of the original Dark Age. Features a brand new battle and menu system, extra sidequests, many graphical improvements, and high quality MP3s by Rueben.... [Dark Age EX](games.php?file=189)
 Dark Age EX
+The full featured remake of the original Dark Age. Features a brand new battle and menu system, extra sidequests, many graphical improvements, and high quality MP3s by Rueben.... **[ [more](games.php?file=189)]**
 Aug 24 2005
-by Xavier Relaunch of the popular webspace/e-mail/forum package for donators, plus news of a competition offering a free domain to mark the launch. **[Uber Membership Relaunch](library.php?mode=read&doc=49)**
 toolkit zone > news
+Relaunch of the popular webspace/e-mail/forum package for donators, plus news of a competition offering a free domain to mark the launch. **[ [more](library.php?mode=read&doc=49)]**
 Jun 6 2005
-by Delano Details of a reorganisation of the team into an official body with defined structure and principles, and information on the next stage of the Toolkits development. **[Team Reorganisation](library.php?mode=read&doc=239)**
 toolkit 3.x > news
+Details of a reorganisation of the team into an official body with defined structure and principles, and information on the next stage of the Toolkits development. **[ [more](library.php?mode=read&doc=239)]**
 **Latest Documents**
-First version of Marz's Editor FAQ, featuring many of the common questions concerning the editor and creating your game in general. Questions include; "How do I make my character fight more than 1 enemy?" and "When my character moves on the board, its surrounded in white. Whats wrong?".
+First version of Marz's Editor FAQ, featuring many of the common questions concerning the editor and creating your game in general. Questions include; "How do I make my character fight more than 1 enemy?" and "When my character moves on the board, it’s surrounded in white. What’s wrong?".
 The second edition of the now popular pixelling contest from way back in July. Within you can find all the entries plus the eventual winner and runners-up after voting on the forums.
 A month on from launching our inaugural short story contest, the final results are finally in. Our judge (redacted: name) deliberated over the shortlist and after reviewing each entry gave us his winner and runner-ups and boy was it close!
 **Latest Resources**
@@ -48,8 +48,8 @@ This program enables the user to add a cheat system to their project. The progra
 submitted by Shao
 A truly massive collection of sprites, containing characters, enemies, ships, and other items. Overall it contains more than 12,000 tiles in three tilesets! The only downside to this collection is that it could take a while to sort through everything
 **Zone Gaming**
-![](library/images/covers/97.png) New monthly newsletter that takes a look back at the previous months releases, ranks the top five images and also announces which profile is bookmarked the most by community members. **[ ] [more](library.php?mode=read&doc=97)**
-New to the Toolkit and want to get stuck in straight away? All you have to do is the latest version and then use our extensive site to help you along. So what you waiting for? Get started! [download](index.php?id=42) [online help](http://tk3.toolkitzone.com/help)
+![](library/images/covers/97.png) New monthly newsletter that takes a look back at the previous months releases, ranks the top five images and also announces which profile is bookmarked the most by community members. **[ [more](library.php?mode=read&doc=97)]**
+New to the Toolkit and want to get stuck in straight away? All you have to do is [download](index.php?id=42) the latest version and then use our extensive [online help](http://tk3.toolkitzone.com/help) site to help you along. So what you waiting for? Get started!
 **What would you like to see more of at TKZ?**
 Code Tutorials
 62 votes
@@ -67,5 +67,5 @@ Frontpage Articles
 14 votes
 Sound Resources
 8 votes
-There have been community polls with a total of votes being cast. **20** **2,459**
-This is a version of the RPG Code Syntax Highlighter which is made to be used as a mod for invision forums. If you want something like Toolkitzone or Mystic Software's [rpgcode] BBCode, this is perfect for you.... **[ ] [more](fileman.php?id=3&file=840)**
+There have been **20** community polls with a total of **2,459** votes being cast.
+This is a version of the RPG Code Syntax Highlighter which is made to be used as a mod for invision forums. If you want something like Toolkitzone or Mystic Software's [rpgcode] BBCode, this is perfect for you.... **[ [more](fileman.php?id=3&file=840)]**

@@ -12,9 +12,9 @@ author: "Heraldry: Freija by Khin"
 repliers: []
 authors: ["Heraldry: Freija by Khin"]
 comments_present: 0
-f_status: "All Design Development Demo Full Game Completed"
+f_status: "AllDesignDevelopmentDemoFull GameCompleted"
 f_username: "Heraldry: Freija by Khin"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__user_157", captured: "20051018032040", sha256: "9a0c8f1cc2c223e99af046fbb020157b26e0f19fd7b15dfeff29359d5322322c", wayback_url: "https://web.archive.org/web/20051018032040/http://toolkitzone.com/games.php?user=157"}
 ---
@@ -23,28 +23,28 @@ source_captures:
 
 **GAME**
 [![Skyra Park Summer Festival](games/phpThumb.php?src=../mygames/images/69/2614.jpg&w=176&bw=2&bg=000000)](games.php?game=69)
-The first from the the four-volume HERALDRY series. The game promises to raise the standards of RPG TOOLKIT games--graphically, and gameplay-wise. You play the role of Freija Moonault, a highschool kickout and daughter of the great Moonault carthogra... [Heraldry: Freija](games.php?game=69)
+The first from the the four-volume HERALDRY series. The game promises to raise the standards of RPG TOOLKIT games--graphically, and gameplay-wise. You play the role of Freija Moonault, a highschool kickout and daughter of the great Moonault carthogra... **[ [more](games.php?game=69)]**
 **IMAGE**
 [![Lycaos](games/phpThumb.php?src=../mygames/images/1136/4512.png&w=176&bw=2&bg=000000)](games.php?image=4512)
-This has been taking me a while to get it working, but I'm just about there now. As you can see - its a graphical equipment menu...... [Equip Menu](games.php?image=4512)
 Lycaos
+This has been taking me a while to get it working, but I'm just about there now. As you can see - its a graphical equipment menu...... **[ [more](games.php?image=4512)]**
 **FILE**
 [![Battle System 1](games/phpThumb.php?src=../mygames/images/10/10.jpg&w=176&bw=2&bg=000000)](games.php?file=127)
-Dark Age 2 is a medieval fantasy role playing game filled with wizards, dragons, kings, castles, ogres, and the like. Unlike its predecessor, Dark Age 2 does not contain elements ripped from professional games, but rather is a completely original wor... [Dark Age 2](games.php?file=127)
 Dark Age 2
+Dark Age 2 is a medieval fantasy role playing game filled with wizards, dragons, kings, castles, ogres, and the like. Unlike its predecessor, Dark Age 2 does not contain elements ripped from professional games, but rather is a completely original wor... **[ [more](games.php?file=127)]**
 **SEARCH > USERNAME**
 **filters**
-All Design Development Demo Full Game Completed
-All 1.x 2.x 3.x
+AllDesignDevelopmentDemoFull GameCompleted
+All1.x2.x3.x
 last update
-All This Week Last Week This Month Last Month
+AllThis WeekLast WeekThis MonthLast Month
 min. rating
-All 4.5 4 3.5 3 2.5 2 1.5
+All4.543.532.521.5
 **extras**
 sort by
-Last Update Rating Name
+Last UpdateRatingName
 results per page
-5 10 15 20
+5101520
 September 18, 2005, 10:32 pm
 status: demo - toolkit: 3.x - images: 47 - pages: 2 - news: 13 - files: 4
 The first from the the four-volume HERALDRY series. The game promises to raise the standards of RPG TOOLKIT games--graphically, and gameplay-wise. You play the role of Freija Moonault, a highschool kickout and daughter of the great Moonault carthographers. As Freija, your goal is to rediscover the world and disprove of the historical lies that your government has fed to the people.

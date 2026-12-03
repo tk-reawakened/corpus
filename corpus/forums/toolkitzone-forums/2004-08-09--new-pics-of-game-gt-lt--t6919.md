@@ -8,25 +8,25 @@ skin: "phpbb2"
 thread_id: "6919"
 title: "New Pics of game &gt;.&lt;"
 original_url: "http://toolkitzone.com/forums/viewtopic.php?t=6919"
-written: "2004-08-09T06:32:00"
+written: "2004-08-09T05:46:00"
 last_post: "2004-08-16T14:12:00"
 date_confidence: "exact"
-captured: ["20040824064938", "20040917185046"]
-author: "Gnarf"
-repliers: ["Tao-Kun", "Nih", "seveneternal", "Browser", "Insanity", "Serge", "KasiTL", "fireemblempridex", "s8nsbro115", "-*khaos*-", "khin", "rdemusx", "Cesque"]
-authors: ["Gnarf", "Tao-Kun", "Nih", "seveneternal", "Browser", "Insanity", "Serge", "KasiTL", "fireemblempridex", "s8nsbro115", "-*khaos*-", "khin", "rdemusx", "Cesque"]
-posts_present: 25
-pages_present: [2, 3]
+captured: ["20040824064938", "20040831163253", "20040917185046"]
+author: "Tao-Kun"
+repliers: ["Nih", "Gnarf", "seveneternal", "Browser", "Insanity", "Serge", "KasiTL", "fireemblempridex", "s8nsbro115", "-*khaos*-", "khin", "rdemusx", "Cesque"]
+authors: ["Tao-Kun", "Nih", "Gnarf", "seveneternal", "Browser", "Insanity", "Serge", "KasiTL", "fireemblempridex", "s8nsbro115", "-*khaos*-", "khin", "rdemusx", "Cesque"]
+posts_present: 40
+pages_present: [1, 2, 3]
 pages_total: 3
 posts_per_page: 15
-complete: false
-encoding: latin-1
-converter_version: "1"
-gaps:
-  - {page: 1, start: 1, end: 15, url: "http://toolkitzone.com/forums/viewtopic.php?t=6919", reason: "never-captured"}
+complete: true
+encoding: "windows-1252"
+converter_version: "2"
+gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_72909_amp_", captured: "20040824064938", sha256: "1683752a184d01a13b9e77d7ae20b2e4d826e636469d5c19160042f1d5dc4ef9", wayback_url: "https://web.archive.org/web/20040824064938/http://www.toolkitzone.com/forums/viewtopic.php?p=72909&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_76508_amp_", captured: "20040917185046", sha256: "08960acc5f747c2cd6602dd4baaf0550ba51d4453a34158b3ae079326fccd587", wayback_url: "https://web.archive.org/web/20040917185046/http://www.toolkitzone.com/forums/viewtopic.php?p=76508&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_6919_amp_", captured: "20040831163253", sha256: "dab0a33183b761882721c877a01bd982241907915524bb47da126f1450456d64", wayback_url: "https://web.archive.org/web/20040831163253/http://www.toolkitzone.com/forums/viewtopic.php?t=6919&amp="}
 links:
   - {url: "http://cesque.mysticsoftware.net", status: "captured", local: "wayback/mysticsoftware.net/cesque.mysticsoftware.net/index-8f86c8"}
   - {url: "http://free.hostdepartment.com/t/tk_cafe/", status: "external", local: null}
@@ -36,6 +36,7 @@ links:
   - {url: "http://img.photobucket.com/albums/v491/Diddums/banner.png", status: "external", local: null}
   - {url: "http://img17.exs.cx/img17/3476/Drink7E.jpg", status: "external", local: null}
   - {url: "http://img56.exs.cx/img56/933/banner.gif", status: "external", local: null}
+  - {url: "http://img69.exs.cx/img69/7996/MaleDorms-Nightcopy.jpg", status: "external", local: null}
   - {url: "http://mansionsofthemoon.myfreebb.com/index.php", status: "external", local: null}
   - {url: "http://mansionsofthemoon.tripod.com", status: "external", local: null}
   - {url: "http://piarts.netfirms.com", status: "external", local: null}
@@ -67,8 +68,198 @@ links:
 
 # New Pics of game &gt;.&lt;
 
-> [!missing] gap:1-15 · http://toolkitzone.com/forums/viewtopic.php?t=6919 · never-captured
-> Page 1 of 3 was not recovered.
+### Tao-Kun · 2004-08-09 05:46 · #B72011
+
+Reedited:
+Ok, This is a snapshot of My dating Simulator game >.< I decided to use Picture backgrounds Instead of Tiles Inorder To save Space And as well, To be able to Create if faster. Everthing Is Custom, Except The Trees, The two Buildings, And the Flowers, Oh, and the Characters too. The Pic was made using Photoshop. For the Advance User of this program. Just to let you know, I am a Noob at Photoshop, So Dont Flame me about it >.<
+![](http://img69.exs.cx/img69/7996/MaleDorms-Nightcopy.jpg)
+_________________
+[
+Click Here to Check out my Site. But then again, you always have the Choice Not too do so, But Either way, I can care less. But still, Go there!
+![](http://img56.exs.cx/img56/933/banner.gif)
+
+### Tao-Kun · 2004-08-09 05:48 · #B72012
+
+By the way. Almost Everything on here Is self made, Except the Trees and the Brick Buildings >.<
+_________________
+[
+Click Here to Check out my Site. But then again, you always have the Choice Not too do so, But Either way, I can care less. But still, Go there!
+![](http://img56.exs.cx/img56/933/banner.gif)
+
+### Nih · 2004-08-09 05:49 · #B72014
+
+Sexy. What's the game going to be like?
+_________________
+Death solves all problems - no man, no problem.
+-Josef Stalin
+
+### Tao-Kun · 2004-08-09 05:52 · #B72015
+
+**Nih wrote:**
+
+> Sexy. What's the game going to be like?
+>
+
+A Dating Simulator >.<
+_________________
+[
+Click Here to Check out my Site. But then again, you always have the Choice Not too do so, But Either way, I can care less. But still, Go there!
+![](http://img56.exs.cx/img56/933/banner.gif)
+
+### Tao-Kun · 2004-08-09 05:58 · #B72017
+
+Oh Yeah, None Of those are tiles >.< I threw Everything together with Photosho :p
+_________________
+[
+Click Here to Check out my Site. But then again, you always have the Choice Not too do so, But Either way, I can care less. But still, Go there!
+![](http://img56.exs.cx/img56/933/banner.gif)
+
+### Gnarf · 2004-08-09 06:10 · #B72022
+
+I see some Graal tiles, correct?
+Looking good btw...dating sims like the ones on NG? or a PG 13 game?
+Not that I play the NG ones...
+_________________
+Gnarf
+ED o4
+[![](http://www.posergallery.com/wip/20040811-154415.jpg)](http://www.geocities.com/midget4d2/home.html)
+[ToaC](http://www.toolkitzone.com/games.php?game=394)
+[![](http://www.posergallery.com/wip/20040821-22823.gif)](http://free.hostdepartment.com/t/tk_cafe/)
+![](http://www.posergallery.com/wip/20040823-6916.gif)
+Moral Of The Day:
+Gnarf tastes good, have a piece, everyone wants some...nice and juicy...
+
+### seveneternal · 2004-08-09 06:17 · #B72026
+
+You sound like this is really good or something...
+Its not bad. Pretty good in some ways, but working on it solo doesn't make much diffrence as far as this screen goes.
+It's strong points are its lighting effects. However, texture and color could use some work
+_________________
+p h 3 4 r.
+
+### Tao-Kun · 2004-08-09 06:19 · #B72028
+
+**Gnarf wrote:**
+
+> I see some Graal tiles, correct?
+> Looking good btw...dating sims like the ones on NG? or a PG 13 game?
+> Not that I play the NG ones...
+>
+
+Yes, Which is the Buildings, the Trees and the flowers >.<
+Ack.. and yes, It will be Pg-13 >.,
+_________________
+[
+Click Here to Check out my Site. But then again, you always have the Choice Not too do so, But Either way, I can care less. But still, Go there!
+![](http://img56.exs.cx/img56/933/banner.gif)
+
+### Tao-Kun · 2004-08-09 06:21 · #B72029
+
+**seveneternal wrote:**
+
+> You sound like this is really good or something...
+> Its not bad. Pretty good in some ways, but working on it solo doesn't make much diffrence as far as this screen goes.
+> It's strong points are its lighting effects. However, texture and color could use some work
+>
+
+Apparnetly better then some of the Other Stuff I see here. For Custom Tiles anyway
+_________________
+[
+Click Here to Check out my Site. But then again, you always have the Choice Not too do so, But Either way, I can care less. But still, Go there!
+![](http://img56.exs.cx/img56/933/banner.gif)
+
+### Nih · 2004-08-09 06:22 · #B72031
+
+**seveneternal wrote:**
+
+> You sound like this is really good or something...
+> Its not bad. Pretty good in some ways, but working on it solo doesn't make much diffrence as far as this screen goes.
+> It's strong points are its lighting effects. However, texture and color could use some work
+>
+
+The lighting effects aren't even real. He said he did it in Photoshop. It's a fake. The game's not going to look half as good as that.
+_________________
+Death solves all problems - no man, no problem.
+-Josef Stalin
+
+### Gnarf · 2004-08-09 06:23 · #B72032
+
+Yea, it will, I see a good game coming out of this...
+_________________
+Gnarf
+ED o4
+[![](http://www.posergallery.com/wip/20040811-154415.jpg)](http://www.geocities.com/midget4d2/home.html)
+[ToaC](http://www.toolkitzone.com/games.php?game=394)
+[![](http://www.posergallery.com/wip/20040821-22823.gif)](http://free.hostdepartment.com/t/tk_cafe/)
+![](http://www.posergallery.com/wip/20040823-6916.gif)
+Moral Of The Day:
+Gnarf tastes good, have a piece, everyone wants some...nice and juicy...
+
+### seveneternal · 2004-08-09 06:24 · #B72033
+
+**Nih wrote:**
+
+>
+> **seveneternal wrote:**
+>
+> > You sound like this is really good or something...
+> > Its not bad. Pretty good in some ways, but working on it solo doesn't make much diffrence as far as this screen goes.
+> > It's strong points are its lighting effects. However, texture and color could use some work
+> >
+>
+> The lighting effects aren't even real. He said he did it in Photoshop. It's a fake. The game's not going to look half as good as that.
+>
+
+I see now... then what is the point of posting? And why didn't you mention that in your first post?
+_________________
+p h 3 4 r.
+
+### Tao-Kun · 2004-08-09 06:25 · #B72036
+
+**Nih wrote:**
+
+>
+> **seveneternal wrote:**
+>
+> > You sound like this is really good or something...
+> > Its not bad. Pretty good in some ways, but working on it solo doesn't make much diffrence as far as this screen goes.
+> > It's strong points are its lighting effects. However, texture and color could use some work
+> >
+>
+> The lighting effects aren't even real. He said he did it in Photoshop. It's a fake. The game's not going to look half as good as that.
+>
+
+Although the Lighting Effects are not real in Toolkit, I dont See how they will Not look good In the game. I would like to see yo try and make lighting effcts like that with toolkit. and if you mange to do so, let me know
+_________________
+[
+Click Here to Check out my Site. But then again, you always have the Choice Not too do so, But Either way, I can care less. But still, Go there!
+![](http://img56.exs.cx/img56/933/banner.gif)
+
+### Gnarf · 2004-08-09 06:26 · #B72038
+
+Those lighting effects can easily be made into tiles...just layer the tile with them.
+_________________
+Gnarf
+ED o4
+[![](http://www.posergallery.com/wip/20040811-154415.jpg)](http://www.geocities.com/midget4d2/home.html)
+[ToaC](http://www.toolkitzone.com/games.php?game=394)
+[![](http://www.posergallery.com/wip/20040821-22823.gif)](http://free.hostdepartment.com/t/tk_cafe/)
+![](http://www.posergallery.com/wip/20040823-6916.gif)
+Moral Of The Day:
+Gnarf tastes good, have a piece, everyone wants some...nice and juicy...
+
+### Tao-Kun · 2004-08-09 06:30 · #B72045
+
+**Gnarf wrote:**
+
+> Those lighting effects can easily be made into tiles...just layer the tile with them.
+>
+
+But tell me something, Do they really Look bad in the Pic? Because I see notthing wrong with it >.< Although I would probley make the Light Glare more Yellowish
+_________________
+[
+Click Here to Check out my Site. But then again, you always have the Choice Not too do so, But Either way, I can care less. But still, Go there!
+![](http://img56.exs.cx/img56/933/banner.gif)
 
 ### Gnarf · 2004-08-09 06:32 · #B72048
 

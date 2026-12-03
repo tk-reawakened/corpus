@@ -16,9 +16,8 @@ f_description: "Quintessence is an rpg set in a fantasy world, created with isom
 f_led_by: "Delano"
 f_rating: "21 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
 f_website: "Quintessential TK"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__post_15", captured: "20050324220601", sha256: "ece336f2b9200efdb64de4404361b7504ac22be6dbea504d0969c84e464c9081", wayback_url: "https://web.archive.org/web/20050324220601/http://www.toolkitzone.com:80/games.php?post=15&PHPSESSID=3605250452432953efa1ff97935bec2f"}
 ---

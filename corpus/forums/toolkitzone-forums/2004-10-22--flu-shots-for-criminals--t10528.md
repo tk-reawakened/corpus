@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=10528"
 written: "2004-10-22T22:31:00"
 last_post: "2004-10-28T22:57:00"
 date_confidence: "exact"
-captured: ["20050109194119"]
+captured: ["20050109194119", "20050121203602"]
 author: "Asuraseiyaryu"
 repliers: ["Dark Paladin", "Dont_Think_So", "Ersuis", "QuickCat", "Willy Wonka", "Angel of Death", "R043482", "Colin"]
 authors: ["Asuraseiyaryu", "Dark Paladin", "Dont_Think_So", "Ersuis", "QuickCat", "Willy Wonka", "Angel of Death", "R043482", "Colin"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_118470_amp_", captured: "20050109194119", sha256: "ee4890dcc6b4d852dfec6c051a94dd02277600077e44e6417c5a6b1169e953a2", wayback_url: "https://web.archive.org/web/20050109194119/http://www.toolkitzone.com/forums/viewtopic.php?p=118470&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_10528_amp_", captured: "20050121203602", sha256: "aa07fbe3adf6db364cfe18bc0c3c6e829ccabf15ade15c797ee6f573383fd9e7", wayback_url: "https://web.archive.org/web/20050121203602/http://www.toolkitzone.com/forums/viewtopic.php?t=10528&amp="}
 links: []
 ---
 

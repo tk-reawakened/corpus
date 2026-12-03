@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/magical_efio"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Magical Efio"
 original_url: "http://forums.mysticsoftware.net/art/magical_efio"
 written: null
 date_confidence: "unknown"
@@ -12,19 +12,18 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/magical_efio", captured: "20220123125812", sha256: "503e6e60ec3993ec2945be22ff7c3646a42083dcee88ca9d0aad4a1cebc734c1", wayback_url: "https://web.archive.org/web/20220123125812/http://forums.mysticsoftware.net/art/magical_efio"}
 ---
 
-# - Menu ☰
+# Magical Efio
 
-Magical Efio
 [![](/i/standard/magical_efio.png)](/art/magical_efio?size=big)
-| [Big Version](/art/magical_efio?size=big) [Download Hi-Res](/i/full/magical_efio.png)
-Magical Efio
+[Big Version](/art/magical_efio?size=big) | [Download Hi-Res](/i/full/magical_efio.png)
 Drawn **March 4th, 2016**
-Commission for LoneWolfPro9! At least they are not that pointy.
+Commission for LoneWolfPro9!
+At least they are not that pointy.
 [url=https://art.by.virmir.com/art/magical_efio][img]https://art.by.virmir.com/i/thumb/magical_efio.png[/img][/url]
 <a href="https://art.by.virmir.com/art/magical_efio" target="_blank"><img src="https://art.by.virmir.com/i/thumb/magical_efio.png" border="0" title="Magical Efio" /></a>
 [virart]magical_efio.png[/virart]

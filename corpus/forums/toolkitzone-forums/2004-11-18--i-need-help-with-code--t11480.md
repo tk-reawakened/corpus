@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11480"
 written: "2004-11-18T03:08:00"
 last_post: "2004-11-30T04:45:00"
 date_confidence: "exact"
-captured: ["20050113181416"]
+captured: ["20050113181416", "20050122223100"]
 author: "forsaken"
 repliers: ["casper323", "matt72186", "reignofmagic", "catwhowalksbyhimself", "Alex0Xander", "p90m16mp5a4"]
 authors: ["forsaken", "casper323", "matt72186", "reignofmagic", "catwhowalksbyhimself", "Alex0Xander", "p90m16mp5a4"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_131962_amp_", captured: "20050113181416", sha256: "544122cb8938ad855a378b1c9b90dc82be6b6c8a3e725654e3c3f177e29236ed", wayback_url: "https://web.archive.org/web/20050113181416/http://www.toolkitzone.com/forums/viewtopic.php?p=131962&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11480_amp_", captured: "20050122223100", sha256: "3c8dad49761eb615e1560a71ad1b519fdf2d604f364c01b2a8465cce0981a9e2", wayback_url: "https://web.archive.org/web/20050122223100/http://www.toolkitzone.com/forums/viewtopic.php?t=11480&amp="}
 links:
   - {url: "http://www.mysticsoftware.net/wiki/", status: "never-captured", local: null}
 ---
@@ -1240,6 +1241,7 @@ Then set the characters' names as variables. Character[1]$ = "Drako" and so fort
 **Code:**
 
 ```
+
 Name$ = character[menu!]$
 
 pixeltext(1,1,castlit(HP[name$]!)

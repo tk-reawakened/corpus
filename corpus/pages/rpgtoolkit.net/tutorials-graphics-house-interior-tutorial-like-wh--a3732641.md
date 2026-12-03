@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/tutorials/graphics/house-interior-tutorial/like/who/index", captured: "20130222054355", sha256: "468949a8e0a6b9b2f7224890ca6355ae7197c05a9f11840390e6a43409182f50", wayback_url: "https://web.archive.org/web/20130222054355/http://rpgtoolkit.net/tutorials/graphics/house-interior-tutorial/like/who/"}
 ---
@@ -24,9 +24,9 @@ there are no other members currently online
 [![7LegionArmy](thumb/80/community/images/avatars/upload/93368767548cd40ed86916.png)](member/7legionarmy/)
 Published
 **December 28th, 2007**
-Read times **957**
-Written by 7LegionArmy
+Read **957** times
 House Interior Tutorial
+Written by 7LegionArmy
 **A step-by-step tutorial for creating a house interior in 7LegionArmy's flagship style.**
 First this is not an isometric tutorial. Now that, that is clarified, lets get to the tutorial.
 ![](vault/images/34_1.PNG)

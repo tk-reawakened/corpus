@@ -12,20 +12,20 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/blog.php__id_304", captured: "20041107232926", sha256: "f5ec0e77215adfa9c191e57a7f211d3929dd6fafac6a66be560b3f8dfa2c96c9", wayback_url: "https://web.archive.org/web/20041107232926/http://www.toolkitzone.com/blog.php?id=304"}
 ---
 
 # number of recent entries
 
-5 10 20 30 40 50
+51020304050
 **results per page**
-5 10 20 30 40 50
+51020304050
 **characters shown**
-entire entry 100 200 300 400 500
+entire entry100200300400500
 blogs > recent entries
-(10) **recent entries**
+**recent entries** (10)
 07 November, 2004
 "Okay.... mabe, I'm a little to young to say I wanna commit myself to one girl----but I must. Okay, Okay....It's Hilary Duff. So what? I know everything about her. EVERYTHING. I really love her. Only I can tap that ass. NOT THAT PUNK BITCH, ALSO KNOW AS AARON CARTER!!"...
 07 November, 2004

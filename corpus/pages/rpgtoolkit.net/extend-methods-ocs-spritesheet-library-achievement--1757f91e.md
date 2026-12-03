@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net-asof2016/extend/methods/ocs-spritesheet-library/achievements/index", captured: "20110219053333", sha256: "c8dc433efe343aed8f211ced77fe9968fa6baf9a720c062e4477a45ba3b88f0e", wayback_url: "https://web.archive.org/web/20110219053333/http://rpgtoolkit.net/extend/methods/ocs-spritesheet-library/achievements/"}
   - {path: "wayback/rpgtoolkit.net/extend/methods/ocs-spritesheet-library/achievements/index", captured: "20110219053333", sha256: "c8dc433efe343aed8f211ced77fe9968fa6baf9a720c062e4477a45ba3b88f0e", wayback_url: "https://web.archive.org/web/20110219053333/http://rpgtoolkit.net/extend/methods/ocs-spritesheet-library/achievements/"}
@@ -23,10 +23,10 @@ source_captures:
 [![Occasionally_Correct](thumb/80/community/images/avatars/upload/20303561264ab1310bc4b88.png)](member/occasionally-correct/)
 Released
 **November 14th, 2010**
-Viewed times **162**
-Downloaded times **22**
-Developed by Occasionally_Correct
+Viewed **162** times
+Downloaded **22** times
 OC's Spritesheet Library
+Developed by Occasionally_Correct
 **Allows you to create animations out of a single image.**
 1. About
 2. Reference

@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/other_glowing_ring"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Other Glowing Ring"
 original_url: "http://forums.mysticsoftware.net/art/other_glowing_ring"
 written: null
 date_confidence: "unknown"
@@ -12,19 +12,17 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/other_glowing_ring", captured: "20220123111907", sha256: "118a7de43668acbb05acec17362c285c8a7a265affdf9d11d362a5e08c5f849d", wayback_url: "https://web.archive.org/web/20220123111907/http://forums.mysticsoftware.net/art/other_glowing_ring"}
 ---
 
-# - Menu ☰
+# Other Glowing Ring
 
-Other Glowing Ring
 [![](/i/standard/other_glowing_ring.png)](/art/other_glowing_ring?size=big)
-| [Big Version](/art/other_glowing_ring?size=big) [Download Hi-Res](/i/full/other_glowing_ring.png)
-Other Glowing Ring
+[Big Version](/art/other_glowing_ring?size=big) | [Download Hi-Res](/i/full/other_glowing_ring.png)
 Drawn **June 22nd, 2014**
-Doodle for Tomek1000.![](http://art.by.virmir.com/images/gray_wink.gif)
+Doodle for Tomek1000. ![](http://art.by.virmir.com/images/gray_wink.gif)
 [url=https://art.by.virmir.com/art/other_glowing_ring][img]https://art.by.virmir.com/i/thumb/other_glowing_ring.png[/img][/url]
 <a href="https://art.by.virmir.com/art/other_glowing_ring" target="_blank"><img src="https://art.by.virmir.com/i/thumb/other_glowing_ring.png" border="0" title="Other Glowing Ring" /></a>
 [virart]other_glowing_ring.png[/virart]

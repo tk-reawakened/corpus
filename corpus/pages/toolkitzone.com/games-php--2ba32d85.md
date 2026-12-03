@@ -15,8 +15,7 @@ comments_present: 0
 f_led_by: "Chaos"
 f_rating: "11 votes cast"
 f_status: "Demo"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_2481_bm_true", captured: "20060306150332", sha256: "c474bba8a6ceb992a699401b87a0da4ea517ba845e26dde79f35760671a7a5fd", wayback_url: "https://web.archive.org/web/20060306150332/http://www.toolkitzone.com/games.php?image=2481&bm=true"}
 ---
@@ -35,7 +34,9 @@ wow.
 May 24 2005, 7:39 pm
 omg that looks better than anything I have ever seen. I give it 5 out of 5. Is it googled?
 August 29 2005, 1:28 am
-Kiren... Can't you see that it's made by Indy? There reads 'Indy' at the Other Members. And yes, that is something I would have wished never to see, because that is too great for my eyes =P
+Kiren...
+Can't you see that it's made by Indy?
+There reads 'Indy' at the Other Members. And yes, that is something I would have wished never to see, because that is too great for my eyes =P
 December 5 2005, 1:33 pm
 Really nice with the red shades and color keep it up.
 February 1 2006, 10:40 am

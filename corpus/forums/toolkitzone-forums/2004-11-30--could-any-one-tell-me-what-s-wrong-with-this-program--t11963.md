@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11963"
 written: "2004-11-30T22:43:00"
 last_post: "2004-12-21T20:47:00"
 date_confidence: "exact"
-captured: ["20050114191645"]
+captured: ["20050114191645", "20050124025625"]
 author: "n/a"
 repliers: ["Unelemented", "psx dude", "Dont_Think_So"]
 authors: ["n/a", "Unelemented", "psx dude", "Dont_Think_So"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_134311_amp_", captured: "20050114191645", sha256: "19ea0462db29dc407e2f712e7cc75b5749839faabdc2f49b86a5a753cd723d35", wayback_url: "https://web.archive.org/web/20050114191645/http://www.toolkitzone.com/forums/viewtopic.php?p=134311&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11963_amp_", captured: "20050124025625", sha256: "df36f726d1d7f170bf0ac0beaa6914cf2f9af5d1c0e45d7f7bb87bf1e74d1524", wayback_url: "https://web.archive.org/web/20050124025625/http://www.toolkitzone.com/forums/viewtopic.php?t=11963&amp="}
 links: []
 ---
 
@@ -92,6 +93,7 @@ your #if statements should be
 **Code:**
 
 ```
+
 {
 
 #If(a!=="1") *no veriable #if doesnt work :shock:

@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/nopon_curse_or_something"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Nopon Curse or Something"
 original_url: "http://forums.mysticsoftware.net/art/nopon_curse_or_something"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/nopon_curse_or_something", captured: "20211205175205", sha256: "67ce6a6d901757873f57a7f81b853f382390f6fa3861cc940eb3dc3e4cb42bd5", wayback_url: "https://web.archive.org/web/20211205175205/http://forums.mysticsoftware.net/art/nopon_curse_or_something"}
 ---
 
-# - Menu ☰
+# Nopon Curse or Something
 
-Nopon Curse or Something
 [![](/i/standard/nopon_curse_or_something.png)](/art/nopon_curse_or_something?size=big)
-| [Big Version](/art/nopon_curse_or_something?size=big) [Download Hi-Res](/i/full/nopon_curse_or_something.png)
-Nopon Curse or Something
+[Big Version](/art/nopon_curse_or_something?size=big) | [Download Hi-Res](/i/full/nopon_curse_or_something.png)
 Drawn **September 26th, 2020**
 Commission for DragonizedHope!
 [url=https://art.by.virmir.com/art/nopon_curse_or_something][img]https://art.by.virmir.com/i/thumb/nopon_curse_or_something.png[/img][/url]

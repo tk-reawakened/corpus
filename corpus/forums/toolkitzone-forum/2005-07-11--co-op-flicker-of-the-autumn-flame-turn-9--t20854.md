@@ -20,8 +20,8 @@ pages_present: [20, 21, 40]
 pages_total: 58
 posts_per_page: 190
 complete: false
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps:
   - {page: 1, start: 1, end: 190, url: "http://toolkitzone.com/forum/viewtopic.php?t=20854", reason: "never-captured"}
   - {page: 2, start: 191, end: 380, url: "http://toolkitzone.com/forum/viewtopic.php?t=20854&start=190", reason: "never-captured"}
@@ -105,6 +105,7 @@ Ok, here is my problem. I am working on my forums again (now have smilies) and r
 **Code:**
 
 ```
+
 $start = 0;
 
 $postcounter = 0;
@@ -134,6 +135,7 @@ I also tried it with just the one statement of
 **Code:**
 
 ```
+
 if($postcounter >= $start)
 
 {
@@ -162,6 +164,7 @@ Also, instead of using a while loop, you could use a for loop. Looks a bit neate
 **Code:**
 
 ```
+
 $start = 0;
 
 for($postcounter = 0; $row = mysql_fetch_array($rs); $postcounter++)

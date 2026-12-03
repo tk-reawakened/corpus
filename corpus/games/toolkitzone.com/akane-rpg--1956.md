@@ -16,8 +16,7 @@ f_description: "This Game involves the Ranma 1/2 series,"
 f_led_by: "greybara"
 f_rating: "0 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__game_1956", captured: "20060618122233", sha256: "954447d99f9044942caf82700df485fc048434b2ac26388413bed6bd138a9e3a", wayback_url: "https://web.archive.org/web/20060618122233/http://toolkitzone.com:80/games.php?game=1956&PHPSESSID=a10606d7dc7e9afc11806bc923a45f4e"}
 ---

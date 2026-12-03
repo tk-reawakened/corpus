@@ -2,7 +2,7 @@
 kind: page
 id: "rpgtoolkit.net/rpgtoolkit.net/games/sprite-wars/"
 site: "rpgtoolkit.net"
-title: "10 says score"
+title: "score"
 original_url: "http://rpgtoolkit.net/games/sprite-wars/"
 written: null
 date_confidence: "unknown"
@@ -12,27 +12,27 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/games/sprite-wars/index", captured: "20110318062803", sha256: "1c6bcb16a6249c0493d9abb4cc4c1968109fba3854cc89681d248373f27c111b", wayback_url: "https://web.archive.org/web/20110318062803/http://rpgtoolkit.net/games/sprite-wars/"}
 ---
 
-# 10 says score
+# score
 
 [![Sprite Wars](vault/game/3836/header.jpg)](games/sprite-wars/)
 ![Sprite Wars](vault/game/3836/title.png)
-10 says score
+score
+10 says
 graphics
 audio
-fun
 technical
 ![Sprite Wars](thumb/274/150/vault/game/3836/summary.jpg)
 a fighting game for the CBS competition
 [![Grindalf](thumb/32/community/images/avatars/upload/12284569474c555ef3c884d.gif)](member/grindalf/)
 Lead Developer
-Viewed times **11,383**
-Downloaded times **69**
-Reviewed by members **10**
+Viewed **11,383** times
+Downloaded **69** times
+Reviewed by **10** members
 Official
 No Review
 [![score](templates/gfx/games/scores/simple/7.4.png)](games/sprite-wars/says/)

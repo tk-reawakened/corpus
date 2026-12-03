@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11649"
 written: "2004-11-22T14:15:00"
 last_post: "2004-12-10T13:37:00"
 date_confidence: "exact"
-captured: ["20050117155128", "20050321231011", "20050321231020", "20050321231045", "20050321231048", "20050321231123", "20050321231128", "20050321231144", "20050321231227", "20050321231302", "20050321231631", "20050321231719", "20050321231817", "20050321231824", "20050321231845", "20050321231905", "20050321231949", "20050321231953", "20050321232017", "20050322144837", "20050322145033", "20050322145233", "20050322145333", "20050322145952", "20050322150049", "20050322150137", "20050322150241", "20050322150329", "20050322150410", "20050322150459", "20050322150640"]
+captured: ["20050117155128", "20050123145112", "20050321231011", "20050321231020", "20050321231045", "20050321231048", "20050321231123", "20050321231128", "20050321231144", "20050321231227", "20050321231302", "20050321231631", "20050321231719", "20050321231817", "20050321231824", "20050321231845", "20050321231905", "20050321231949", "20050321231953", "20050321232017", "20050322144837", "20050322145033", "20050322145233", "20050322145333", "20050322145952", "20050322150049", "20050322150137", "20050322150241", "20050322150329", "20050322150410", "20050322150459", "20050322150640"]
 author: "Sevat Syvalluis"
 repliers: ["khin", "Ross L.", "sephiroth_girl", "eternal gladiator", "blackpanther6389", "machsprinter"]
 authors: ["Sevat Syvalluis", "khin", "Ross L.", "sephiroth_girl", "eternal gladiator", "blackpanther6389", "machsprinter"]
@@ -20,8 +20,8 @@ pages_present: [1, 5]
 pages_total: 5
 posts_per_page: 15
 complete: false
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps:
   - {page: 2, start: 16, end: 30, url: "http://toolkitzone.com/forums/viewtopic.php?t=11649&start=15", reason: "never-captured"}
   - {page: 3, start: 31, end: 45, url: "http://toolkitzone.com/forums/viewtopic.php?t=11649&start=30", reason: "never-captured"}
@@ -58,6 +58,7 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_137541_amp_", captured: "20050322150640", sha256: "7e446b7b1893c5a010c5e5a773371062669659a6d4dea16e7833ae1a04af5e15", wayback_url: "https://web.archive.org/web/20050322150640/http://www.toolkitzone.com/forums/viewtopic.php?p=137541&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_137542", captured: "20050322145033", sha256: "ec3c1a778c1298114ce8bc905118231360fea5fc8949de187a82ccbe49e58f8b", wayback_url: "https://web.archive.org/web/20050322145033/http://www.toolkitzone.com/forums/viewtopic.php?p=137542"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_137542_amp_", captured: "20050117155128", sha256: "26fb69641caa50dbba5539355388665cc88ab3d3365cdf10f1eea6c410dca3f9", wayback_url: "https://web.archive.org/web/20050117155128/http://www.toolkitzone.com/forums/viewtopic.php?p=137542&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11649_amp_", captured: "20050123145112", sha256: "5c05d25791da597fdc2d0e7fc8a202f838af8937bca704024f32453b86609ca3", wayback_url: "https://web.archive.org/web/20050123145112/http://www.toolkitzone.com/forums/viewtopic.php?t=11649&amp="}
 links:
   - {url: "http://www.geocities.com/piartsco/portrait_boaz.png", status: "external", local: null}
   - {url: "http://www.geocities.com/piartsco/portrait_marnius.png", status: "external", local: null}

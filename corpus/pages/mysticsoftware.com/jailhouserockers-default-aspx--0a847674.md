@@ -13,11 +13,11 @@ repliers: []
 authors: []
 comments_present: 0
 duplicate_of: "mysticsoftware.com/mysticsoftware.com/jailhouserockers/Default.aspx?amp=&tabid=71"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.com/jailhouserockers/Default.aspx__tabid_71", captured: "20040831100541", sha256: "464250fae7be2ed8f32a41d3dca67ad8781669fc700599561c28685ccbfc6687", wayback_url: "https://web.archive.org/web/20040831100541/http://www.mysticsoftware.com/jailhouserockers/Default.aspx?tabid=71"}
 ---
 
 # Bios
 
-[Contact Us![*](/jailhouserockers/images/breadcrumb.gif)](/jailhouserockers/Default.aspx?tabid=71)
+[![*](/jailhouserockers/images/breadcrumb.gif)Contact Us](/jailhouserockers/Default.aspx?tabid=71)

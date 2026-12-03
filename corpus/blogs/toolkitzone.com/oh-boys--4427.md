@@ -16,7 +16,7 @@ f_interests: "lots of stuff"
 f_joined: "February 9, 2004"
 f_location: "(redacted: location)"
 f_username: "TK Game Boy"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/blog.php__mode_view_entry_4427", captured: "20060603070109", sha256: "02195729b59f33a87e2ad569fc04a585d992354622117705593d6fa5ab508535", wayback_url: "https://web.archive.org/web/20060603070109/http://www.toolkitzone.com:80/blog.php?mode=view&entry=4427&PHPSESSID=44065819127dcce97254f229e41a897b"}
 ---
@@ -24,7 +24,10 @@ source_captures:
 # Oh boys
 
 by TK Game Boy on May 23, 2006
-ACK! I was not ready for this. I applied on last thursday for a dishwashing job and today I called them expecting someone to pic up but I got a recording. I found out the place hasn't openened yet and the reocording told me to leave a message and I said that I filled out an application on thursday and was wondering if the manager got a chance to look at it. Doesn't seem harmful but I feel as if I did something wrong. ACK!!!!!! TKGB ********************************************
+ACK! I was not ready for this.
+I applied on last thursday for a dishwashing job and today I called them expecting someone to pic up but I got a recording. I found out the place hasn't openened yet and the reocording told me to leave a message and I said that I filled out an application on thursday and was wondering if the manager got a chance to look at it. Doesn't seem harmful but I feel as if I did something wrong. ACK!!!!!!
+TKGB
+********************************************
 [![Image Hosted by ImageShack.us](http://img119.imageshack.us/img119/1665/tkrantspyder0066mk.gif)](http://imageshack.us)
 May 23 2006, 6:22 pm
 lol good rant

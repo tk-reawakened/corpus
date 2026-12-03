@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/tag/pontos"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Tag: pontos"
 original_url: "http://forums.mysticsoftware.net/tag/pontos"
 written: null
 date_confidence: "unknown"
@@ -12,15 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/tag/pontos", captured: "20211205175134", sha256: "13b54ec5842012f5b78f8ce23075e1f8a8677d9ccab94ee22f89dd19ea7f2827", wayback_url: "https://web.archive.org/web/20211205175134/http://forums.mysticsoftware.net/tag/pontos"}
 ---
 
-# - Menu ☰
+# Tag: pontos
 
-Tag: pontos
-Page: 1 2
 [![](/i/thumb/super_pretty_magical_recruitment.png)](/art/super_pretty_magical_recruitment)
 [![](/i/thumb/ethanielle_harpy.png)](/art/ethanielle_harpy)
 [![](/i/thumb/super-vir-tails_sketch.png)](/art/super-vir-tails_sketch)
@@ -52,4 +50,3 @@ Page: 1 2
 [![](/i/thumb/ace_of_hearts.png)](/art/ace_of_hearts)
 [![](/i/thumb/three_of_hearts.png)](/art/three_of_hearts)
 [![](/i/thumb/epic_battle,_11-2.png)](/art/epic_battle%2C_11-2)
-Page: 1 2

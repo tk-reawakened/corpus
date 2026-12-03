@@ -2,7 +2,7 @@
 kind: page
 id: "rpgtoolkit.net/rpgtoolkit.net/member/shao/mindmap/"
 site: "rpgtoolkit.net"
-title: "there are currently online three members"
+title: "there are three members currently online"
 original_url: "http://rpgtoolkit.net/member/shao/mindmap/"
 written: null
 date_confidence: "unknown"
@@ -14,27 +14,23 @@ authors: []
 comments_present: 0
 f_name: "load"
 f_version: "help"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/member/shao/mindmap/index", captured: "20120617003822", sha256: "8214951ee8b39deb6764e87b103b3e4b019bc1abbd69ce3486ce0c14db071f78", wayback_url: "https://web.archive.org/web/20120617003822/http://rpgtoolkit.net/member/shao/mindmap/"}
 ---
 
-# there are currently online three members
+# there are three members currently online
 
 [![Shao](thumb/80/community/images/avatars/upload/20594690844c1a8f5bbdb26.jpg)](member/shao/)
-2004 Shao
-set
+Shao
 alone
-any
 reader
 onion
 mirror
 simple
-old
 example
 scratch
 releases
-did
 need
 writer
 program
@@ -51,13 +47,10 @@ d6lxg222
 bunch
 other
 didnt
-tk2
 here
 subclasses
 ever
 include
-bit
-saw
 randomly
 sprite
 these
@@ -68,11 +61,9 @@ software
 still
 bucks
 ci1t8awgdtrqc0f
-url
 save
 aurum
 back
-fed
 existing
 tried
 active
@@ -82,7 +73,6 @@ site
 boards
 remember
 quot
-zip
 couple
 really
 much
@@ -98,16 +88,13 @@ rpgtoolkit
 cell
 figure
 stir
-one
 prior
 support
 block
 colin
-try
 should
 basic
 included
-etc
 seemingly
 mostly
 firefox
@@ -117,7 +104,6 @@ appropriate
 header
 board
 akuradavis
-fbi
 tiles
 first
 code
@@ -138,44 +124,32 @@ crack
 available
 cyranoid
 iterating
-www
 good
 read
-log
 glad
 finished
-20b
 found
 completely
 years
 took
 definitions
-how
 memory
-2004
 class
 functionality
 like
-add
-tk3
-tst
 check
 algorithm
-sdk
 lurk
 load
 writing
 write
 source
 possibly
-com
 wrote
 april
 misc
-cpp
 hero
 tileset
-but
 happy
 application
 occasionally
@@ -184,7 +158,6 @@ file
 returns
 disablebattles
 converted
-5x5
 post
 left
 shaodrop
@@ -192,12 +165,10 @@ others
 sorry
 resources
 decent
-lut
 revisit
 computers
 which
 disconnect
-ago
 20mr80s7
 interest
 hoarding
@@ -217,7 +188,6 @@ another
 maze
 since
 mediafire
-861
 3ujl7x70
 vector
 help
@@ -226,11 +196,9 @@ generated
 shao
 creating
 work
-new
 release
 needs
 setbkgcolor
-mrx
 mentioned
 accessors
 interested
@@ -240,7 +208,6 @@ each
 tkplugversion
 seconds
 myself
-out
 sprites
 properties
 rpgcode

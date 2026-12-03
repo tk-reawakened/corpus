@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 f_downloads: "Rules / Sign up"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/aljo.afraid.org/index.php__page_meridweb/home.php_links_meridweb/navigation.php", captured: "20040416193730", sha256: "bff807bec5d6fc3bcbf0fcdcfa4a959a41ce7627fb2e8c15145fa074aa0b32bd", wayback_url: "https://web.archive.org/web/20040416193730/http://aljo.afraid.org:80/index.php?page=meridweb/home.php&links=meridweb/navigation.php"}
 ---

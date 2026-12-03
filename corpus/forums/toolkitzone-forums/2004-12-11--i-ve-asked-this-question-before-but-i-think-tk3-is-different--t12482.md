@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12482"
 written: "2004-12-11T23:02:00"
 last_post: "2004-12-11T23:32:00"
 date_confidence: "exact"
-captured: ["20041227215144"]
+captured: ["20041227215144", "20050106135143"]
 author: "Chamgorie Chanbear"
 repliers: ["p90m16mp5a4"]
 authors: ["Chamgorie Chanbear", "p90m16mp5a4"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_138193_amp_", captured: "20041227215144", sha256: "d4de64132508b264930f49cb79aca9ba0294b4a0b01387179bdbb30acaa47f00", wayback_url: "https://web.archive.org/web/20041227215144/http://www.toolkitzone.com/forums/viewtopic.php?p=138193&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12482_amp_", captured: "20050106135143", sha256: "cc431216f661f5abc6cffe999639f563a2065b4260646b426cf28f66adc604b5", wayback_url: "https://web.archive.org/web/20050106135143/http://www.toolkitzone.com/forums/viewtopic.php?t=12482&amp="}
 links: []
 ---
 
@@ -41,6 +42,7 @@ Hey easiest way is to open up your animation editor, click on your directional f
 **Code:**
 
 ```
+
 #stance(4, "cham chan")
 ```
 

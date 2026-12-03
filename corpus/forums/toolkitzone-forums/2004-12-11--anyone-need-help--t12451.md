@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12451"
 written: "2004-12-11T14:03:00"
 last_post: "2005-01-04T05:41:00"
 date_confidence: "exact"
-captured: ["20050117155253"]
+captured: ["20050117155253", "20050128064841"]
 author: "word32"
 repliers: ["jackdam", "Darkhope", "Disrupter", "Bad Kids", "Zio", "matt72186", "Nanukimo", "darkdragonkillr", "garnetrising"]
 authors: ["word32", "jackdam", "Darkhope", "Disrupter", "Bad Kids", "Zio", "matt72186", "Nanukimo", "darkdragonkillr", "garnetrising"]
@@ -20,12 +20,13 @@ pages_present: [1]
 pages_total: 2
 posts_per_page: 15
 complete: false
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps:
   - {page: 2, start: 16, end: 30, url: "http://toolkitzone.com/forums/viewtopic.php?t=12451&start=15", reason: "never-captured"}
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_137989_amp_", captured: "20050117155253", sha256: "6031fdfb6fd47aa96dd83fee5e5ec2ae9289ddfcaa481ea6c6edd3bd3f2e33cd", wayback_url: "https://web.archive.org/web/20050117155253/http://www.toolkitzone.com/forums/viewtopic.php?p=137989&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12451_amp_", captured: "20050128064841", sha256: "3e17562d88bed51546c41a3bdcd459c252fe6823f309c83676048ae956769acf", wayback_url: "https://web.archive.org/web/20050128064841/http://www.toolkitzone.com/forums/viewtopic.php?t=12451&amp="}
 links: []
 ---
 

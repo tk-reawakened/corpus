@@ -2,7 +2,7 @@
 kind: page
 id: "toolkitzone.com/toolkitzone.com/toolkit.php?manual=&page=29"
 site: "toolkitzone.com"
-title: "Documentation"
+title: "7.1. History"
 original_url: "http://www.toolkitzone.com/toolkit.php?manual=&page=29"
 written: null
 date_confidence: "unknown"
@@ -13,122 +13,125 @@ repliers: []
 authors: []
 comments_present: 0
 f_about: "The official Toolkit manual offers a wide range of help and information about the software. Written by Colin, Delano and Occasionally_Correct."
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/toolkit.php__manual__page_29", captured: "20070515202432", sha256: "e1d44b20b733d1288efe0e06b8cf59d2b7627c9a90366cc13018a880dba59726", wayback_url: "https://web.archive.org/web/20070515202432/http://www.toolkitzone.com:80/toolkit.php?manual&page=29"}
 ---
 
-# Documentation
+# 7.1. History
 
-7.1. History
-Versions [ ] [ ] [ ] [ ] [ ] [ ]
 This page chronicles the releases of the RPGToolkit, Version 3. The history text file is a comprehensive list of all the features added, and all the bugs fixed in each release; the main version of this is found in the Toolkit3 folder in each release.
-- - April, 20053.0.6
-- - December, 20043.0.5
-- - September, 20043.0.4
-- - May, 20043.0.3
-- - April, 20043.0.2
-- - August, 20033.0.1
-- - May, 20033.0.0
+Versions
+- 3.0.6 - April, 2005
+- 3.0.5 - December, 2004
+- 3.0.4 - September, 2004
+- 3.0.3 - May, 2004
+- 3.0.2 - April, 2004
+- 3.0.1 - August, 2003
+- 3.0.0 - May, 2003
 ```
-================================================================================================== RPGToolkit Development System 3.0.6
+==================================================================================================
+RPGToolkit Development System 3.0.6
 Grand Bug Fix List
 April 5, 2005
+Copyright 2005, Jonathan Hughes (Delano), Colin James Fitzpatrick, Christopher B. Matthews, et al.
 ==================================================================================================
 Toolkit Game Engine, trans3
 ===========================
 Corrected
-* Various bugs with produced EXEs
-* Stretching of images is poor
-* Diagonal solidity in tile movement
-* Minor default battle system bugs
-* callshop() is broken
-* Internal copy should physically copy objects, not handles
-* board backgrounds smaller than screen are not centred
-* Other party characters cause jumpy player movement sometimes
-* Parsing problems between array brackets
-* Mwin() should have a variable translucency setting -- setMwinTranslucency(percent!) added
-* North-South and East-West tiletypes ineffective
-* Calling an outside method from within a class that accesses variables named as class members indirectly causes crashing
-* Linking to boards with solid edges sometimes render the player immobile when moving to new board
-* Player and item animation sounds don't work
-* DrawCanvasTransparent() partially broken
-* Kill() with multiple variables doesn't kill first one
-* Negative numbers don't work properly in all situations
-* Assignment operators other than "=" don't work in the middle of equations
-* Members "double" in inheritance sometimes (?)
-* Slow rpgcode graphic commands
-* Threads almost completely broken
-* Get() buggy
-* RestoreScreenArray(), SaveScreen() broken
-* TileType() broken
-* PushItem(), ItemStep() always moves the zeroth item
-* elseif and else broken
-* Day/Night system partially dysfunctional -- removed
-* Disable Progress Saving board option ineffective -- Default menu updated
-* Players & items freeze when colliding diagonally with other items (tile movement only)
-* Board player position should default > 1,1,1
-* mp3s aren't handled correctly
-* Music playback jumpy (?)
-* fps-in-title-bar problems
-* idle animation delays
-* Critical hits
-* Ambience problem with character sprites
-* PlayerSpeed, PlayerStance cannot receive the player handle, or "target"/"source". ItemSpeed, ItemStance can now receive "target"/"source"
-* Subscript operator used on objects
-* "garbage collection" problem
-* PlayAvi, PlayAviSmall sizing and ending issues
-* Transparency problems with animations
+    * Various bugs with produced EXEs
+    * Stretching of images is poor
+    * Diagonal solidity in tile movement
+    * Minor default battle system bugs
+    * callshop() is broken
+    * Internal copy should physically copy objects, not handles
+    * board backgrounds smaller than screen are not centred
+    * Other party characters cause jumpy player movement sometimes
+    * Parsing problems between array brackets
+    * Mwin() should have a variable translucency setting -- setMwinTranslucency(percent!) added
+    * North-South and East-West tiletypes ineffective
+    * Calling an outside method from within a class that accesses variables named as class members indirectly causes crashing
+    * Linking to boards with solid edges sometimes render the player immobile when moving to new board
+    * Player and item animation sounds don't work
+    * DrawCanvasTransparent() partially broken
+    * Kill() with multiple variables doesn't kill first one
+    * Negative numbers don't work properly in all situations
+    * Assignment operators other than "=" don't work in the middle of equations
+    * Members "double" in inheritance sometimes (?)
+    * Slow rpgcode graphic commands
+    * Threads almost completely broken
+    * Get() buggy
+    * RestoreScreenArray(), SaveScreen() broken
+    * TileType() broken
+    * PushItem(), ItemStep() always moves the zeroth item
+    * elseif and else broken
+    * Day/Night system partially dysfunctional -- removed
+    * Disable Progress Saving board option ineffective -- Default menu updated
+    * Players & items freeze when colliding diagonally with other items (tile movement only)
+    * Board player position should default > 1,1,1
+    * mp3s aren't handled correctly
+    * Music playback jumpy (?)
+    * fps-in-title-bar problems
+    * idle animation delays
+    * Critical hits
+    * Ambience problem with character sprites
+    * PlayerSpeed, PlayerStance cannot receive the player handle, or "target"/"source". ItemSpeed, ItemStance can now receive "target"/"source"
+    * Subscript operator used on objects
+    * "garbage collection" problem
+    * PlayAvi, PlayAviSmall sizing and ending issues
+    * Transparency problems with animations
 Live
-* callPlayerSwap() needs to be written (suggestions?)
-* Plugins sometimes don't work
-* *The* windows 9x bug
+    * callPlayerSwap() needs to be written (suggestions?)
+    * Plugins sometimes don't work
+    * *The* windows 9x bug
 Toolkit Editor, toolkit3
 ========================
 Corrected
-* Editors should be able to window
-* Isometric boards size incorrectly in editor at certain resolutions
-* Editing tools for isometric tiles enabled: rotate / flip, scroll (diagonally), layer tile.
-* Flood fill in board/tile editor broken for some Win9x users
-* Board Editor "Delete layer" option ineffective
-* Tile bitmap editor
-* the two small buttons in the board editor under the currently selected tile don't work
-* switching between board editors while an animated tile is open gives problems
-* When choosing tiles using "L", the tile is sometimes placed under the point clicked in the tileset window
-* Animated tile editor does not save correctly
-* Comments "flow" onto the next line in the RPGCode editor
-* RPGCode editor colouring defects after switching to and from another document
-* Environment doesn't change completely after creating a new project
-* Editors should show an error when trying to save Read-Only files
-* Tileset browser on right sometimes displays sets starting at the wrong row
-* Placing a partly transparent tile on a board doesn't erase the replaced tile from the screen
-* "select colour" dialog in tile editor doesn't work with multiple tiles open
-* Editors sometimes window themselves
-* Creating an animation with tiles, deleting, altering the tiles, remaking, the tiles aren't updated
-* Animation editor adds extra frames
-* Board editor cannot flood large boards (> 100 x 100)
-* Problems pasting into/copying out of rpgcode editor
-* Cannot open isometric tiles using "L"
-* Layering tiles sometimes converts tile to isometric
-* Switching between tile editors, tile data sometimes converts to isometric
-* Tile grabber sometimes misses isometric tiles
-* Editor will not load after "Tip of the Day" (several reports)
-* Isometric scrolling of tiles
-* White trails on isometric tile blurs
-* Background image unavailable
-* No way to view rgb colours in tile and animation editors
-* Lacking a "real" blur in the tile editor
+    * Editors should be able to window
+    * Isometric boards size incorrectly in editor at certain resolutions
+    * Editing tools for isometric tiles enabled: rotate / flip, scroll (diagonally), layer tile.
+    * Flood fill in board/tile editor broken for some Win9x users
+    * Board Editor "Delete layer" option ineffective
+    * Tile bitmap editor
+    * the two small buttons in the board editor under the currently selected tile don't work
+    * switching between board editors while an animated tile is open gives problems
+    * When choosing tiles using "L", the tile is sometimes placed under the point clicked in the tileset window
+    * Animated tile editor does not save correctly
+    * Comments "flow" onto the next line in the RPGCode editor
+    * RPGCode editor colouring defects after switching to and from another document
+    * Environment doesn't change completely after creating a new project
+    * Editors should show an error when trying to save Read-Only files
+    * Tileset browser on right sometimes displays sets starting at the wrong row
+    * Placing a partly transparent tile on a board doesn't erase the replaced tile from the screen
+    * "select colour" dialog in tile editor doesn't work with multiple tiles open
+    * Editors sometimes window themselves
+    * Creating an animation with tiles, deleting, altering the tiles, remaking, the tiles aren't updated
+    * Animation editor adds extra frames
+    * Board editor cannot flood large boards (> 100 x 100)
+    * Problems pasting into/copying out of rpgcode editor
+    * Cannot open isometric tiles using "L"
+    * Layering tiles sometimes converts tile to isometric
+    * Switching between tile editors, tile data sometimes converts to isometric
+    * Tile grabber sometimes misses isometric tiles
+    * Editor will not load after "Tip of the Day" (several reports)
+    * Isometric scrolling of tiles
+    * White trails on isometric tile blurs
+    * Background image unavailable
+    * No way to view rgb colours in tile and animation editors
+    * Lacking a "real" blur in the tile editor
 Miscellaneous Items
 ===================
 Corrected
-* Update quick reference -- OC
-* Crashes for some people during install
-* Help files rewritten
+    * Update quick reference -- OC
+    * Crashes for some people during install
+    * Help files rewritten
 ```
 ```
 RPG Toolkit Development System 3.0.5
 Instructions and What's New
 December 24, 2004
+Copyright 2004 by
+Christopher Matthews and Contributors (Vampz, KSNiloc, John@aljo, Delano, Euix, Geoff, Woozy, Occasionally_Correct, faero, Shao (With their respective copyrights, released as open source))
 An online copy of the 3.0.5 features can be found at: http://www.toolkitzone.com/library.php?mode=read&doc=100
 Toolkit Game Engine - trans3.exe
 --------------------------------
@@ -166,9 +169,9 @@ e.g.
 rpgcode:
 MultiRun()
 {
-Push("n,n,ne,e,e,se,sw,w")
-PushItem(0, "w,w,w,sw,nw,n")
-PushItem(1, "s")
+     Push("n,n,ne,e,e,se,sw,w")
+     PushItem(0, "w,w,w,sw,nw,n")
+     PushItem(1, "s")
 }
 All movement begins at the same time, and the program waits until the last item/player finishes moving to run the next line of the program after #MultiRun.
 + #Push/#PushItem in a thread no longer prevents other items/programs/players moving.
@@ -176,7 +179,7 @@ For instance, you can program an npc to continuously walk a set path without int
 rpgcode:
 Until(forever!)
 {
-PushItem(0, "n,ne,e,se,s,sw,w,nw")
+     PushItem(0, "n,ne,e,se,s,sw,w,nw")
 }
 Such a program ran as a thread or as the "program to run whilst item is on board" will push item 0 round in circles, as if it were a wandering item.
 -Link: http://www.toolkitzone.com/forums/viewtopic.php?t=11345
@@ -189,8 +192,8 @@ PlayerSpeed(player!, speed!) / ItemSpeed(item!, speed!)
 + Isometric pixel movement now works.
 + #Push/#PushItem can move in pixel or tile increments through #PixelMovement (also main file option):
 PixelMovement(usePixelMovement$ [, usePixelPush$])
-- usePixelMovement$ must be either "on" or "off" (as before).
-- usePixelPush$ must be either "on" or "off" (defaults to "off" and is ineffective in tile movement).
+    - usePixelMovement$ must be either "on" or "off" (as before).
+    - usePixelPush$ must be either "on" or "off" (defaults to "off" and is ineffective in tile movement).
 + Custom resolutions
 In the main file, you can specify the dimensions you want the game to run at.
 Note that some graphics cards may not be able to handle all resolutions!
@@ -199,32 +202,32 @@ Every game can have a custom cursor, changeable at runtime.
 The cursor can be any image type, including tiles.
 The cursor can be altered through RPGCode using the new command:
 MouseCursor(file$, x!, y!, r!, g!, b!)
--Changes the mouse cursor to an image or tile.
--file$: image to draw, "" will remove the cursor, "TK DEFAULT" will restore the default.
-- x!, y!: location of the hotspot on the tile.
-- r!, g!, b!: define the transparent colour on the image.
+    -Changes the mouse cursor to an image or tile.
+    -file$: image to draw, "" will remove the cursor, "TK DEFAULT" will restore the default.
+    - x!, y!: location of the hotspot on the tile.
+    - r!, g!, b!: define the transparent colour on the image.
 + Object orientated programming (OOP) in RPGCode. [by Colin]
 The entire OOP system has been rewritten with full object-orientated functionality.
 For a full overview, see "RPGCode OOP Overview" in the tkz library: http://www.toolkitzone.com/library.php?mode=read&doc=64
 + New RPGCode commands / operators
 GetTextWidth(text$) / GetTextHeight(text$)
-- Return the pixel width or height, respectively, of the indicated string as rendered with the current font style. [by Shao]
+    - Return the pixel width or height, respectively, of the indicated string as rendered with the current font style. [by Shao]
 DrawCanvasTransparent(cnv!, x!, y!, r!, g!, b!, [, width!, height! [, destCnv!]])
-- Draws a canvas using transparency.
-- cnv!: canvas to draw.
-- x!, y!: location to draw to.
-- r!, g!, b!: define the transparent colour on the canvas.
-- width!, height!: stretch the canvas to a certain size when drawing.
-- destCnv!: canvas to draw to, if omitted, canvas is drawn to the screen.
+    - Draws a canvas using transparency.
+    - cnv!: canvas to draw.
+    - x!, y!: location to draw to.
+    - r!, g!, b!: define the transparent colour on the canvas.
+    - width!, height!: stretch the canvas to a certain size when drawing.
+    - destCnv!: canvas to draw to, if omitted, canvas is drawn to the screen.
 PlayerSpeed(num!, speed!) / ItemSpeed(num!, speed!)
-- Changes the speed of an item or player num!.
-- speed!: Walk speed, set in seconds (recommended 0.05 to 0.20).
+    - Changes the speed of an item or player num!.
+    - speed!: Walk speed, set in seconds (recommended 0.05 to 0.20).
 PlayerStance(num!, stance$) / #ItemStance(num!, stance$)
-- Changes the stance of an item or player (note: does not render, you must call forceRedraw()).
+    - Changes the stance of an item or player (note: does not render, you must call forceRedraw()).
 iif(condition, true, false) [by faero]
-- Evaluates a condition and returns either the true or the false part (which must be the same type).
+    - Evaluates a condition and returns either the true or the false part (which must be the same type).
 setVolume(percent!)
-- Can now set the volume of music!
+    - Can now set the volume of music!
 +Operators
 Some new operators have been added, check this post for a list of all current RPGCode operators:
 http://www.toolkitzone.com/forums/viewtopic.php?p=137167#137167
@@ -270,6 +273,8 @@ All editors now carry the XP style, there is a new tab bar, and the old skins ha
 RPG Toolkit Development System 3.0.4
 Instructions and What's New
 Sept 7, 2004
+Copyright 2004 by
+Christopher Matthews and Contributors (Vampz, KSNiloc, John@aljo, Delano, Euix, Geoff, Woozy, occasionally_Correct (With their respective copyrights, released as open source))
 Toolkit Editor - toolkit3.exe
 -----------------------------
 + Toolkit main window (KSNiloc)
@@ -376,89 +381,89 @@ RPGCode (KSNiloc)
 New/Altered commands:
 Code:
 + With()
-+ Manipulates a particular object or file
-With(System)
-{
-.Pause()
-}
+   + Manipulates a particular object or file
+   With(System)
+   {
+      .Pause()
+   }
 + Select case
-+ Switch(var!$ or command)
-{
-Case("Boo!",x$,Wait())
-{
-*It's "Boo!", the value of x$ or what the user pressed for Wait()
-}
-Case(Else)
-{
-*It wasn't one of the other choices
-}
-}
+   + Switch(var!$ or command)
+      {
+          Case("Boo!",x$,Wait())
+          {
+              *It's "Boo!", the value of x$ or what the user pressed for Wait()
+          }
+          Case(Else)
+          {
+              *It wasn't one of the other choices
+          }
+      }
 + Multiple commands on a line, separated by the hash "#":
-MWin("Test") # Wait()
+     MWin("Test") # Wait()
 + Split one command among multiple lines using the underscore "_" :
-*Check if it is an arrow key...
-if( _
-key$~="LEFT" _
-and key$~="RIGHT" _
-and key$~="UP" _
-and key$~="DOWN" _
-) _
-{done!=1}
+  *Check if it is an arrow key...
+  if( _
+        key$~="LEFT" _
+        and key$~="RIGHT" _
+        and key$~="UP" _
+        and key$~="DOWN" _
+                           ) _
+                               {done!=1}
 + Stop() command which stops a program in its tracks (end() doesn't quite work like that)
 + SpliceVariables(text$)
-Show ( SpliceVariables("Bob! = ") )
-Wait()
-An utterly pointless example. SpliceVariables()
-replaces what's in with their values.
+   Show ( SpliceVariables("Bob! = ") )
+   Wait()
+   An utterly pointless example. SpliceVariables()
+   replaces what's in  with their values.
 + Split(text$,delimiter$,array$)
-The best string manipulator... ever. It doesn't
-get any better than this. Splits the string in
-text$ at delimiter$ and places it into array$.
-Split("Hi there, OC!"," ","Test[]$")
-The result:
-Test[0]$ = "Hi"
-Test[1]$ = "there,"
-Test[2]$ = "OC!"
-Array$ does _need_ to be in quotes. You can have
-it pumped into the second, third, or any
-dimension of an array too (but don't mention
-this as these cool things are standard amoung
-all commands now). Example:
-Split("I told you!"," ","Test[a!][]$")
-This first finds the value of a! and then pumps
-the results into the second dimension of that
-array.
+   The best string manipulator... ever. It doesn't
+   get any better than this. Splits the string in
+   text$ at delimiter$ and places it into array$.
+   Split("Hi there, OC!"," ","Test[]$")
+   The result:
+   Test[0]$ = "Hi"
+   Test[1]$ = "there,"
+   Test[2]$ = "OC!"
+   Array$ does _need_ to be in quotes. You can have
+   it pumped into the second, third, or any
+   dimension of an array too (but don't mention
+   this as these cool things are standard amoung
+   all commands now). Example:
+   Split("I told you!"," ","Test[a!][]$")
+   This first finds the value of a! and then pumps
+   the results into the second dimension of that
+   array.
 + Asc(char$) / Chr(char!)
-Converts characters to and from ASCII. Custom
-system people simply couldn't live without.
-Chr(8) would detect backspace, Chr(9) tab...
-need I go on?
+   Converts characters to and from ASCII. Custom
+   system people simply couldn't live without.
+   Chr(8) would detect backspace, Chr(9) tab...
+   need I go on?
 + Trim(str$)
-Removes spaces and tabs from the edges of a
-string.
-Show( Trim(" I put spaces here!111!!!") )
-Would show "I put spaces here!111!!!"
+   Removes spaces and tabs from the edges of a
+   string.
+   Show( Trim("    I put spaces here!111!!!") )
+   Would show "I put spaces here!111!!!"
 + Right(str$,amount!) and Left(str$,amount!)
-Takes characters from the right and left of a
-string respectfully.
-Show( Left("I love you!",4) + "athe" + _
-Right("I love you!",5) )
-Would show "I loathe you!"
+   Takes characters from the right and left of a
+   string respectfully.
+   Show( Left("I love you!",4) + "athe" + _
+           Right("I love you!",5) )
+   Would show "I loathe you!"
 + CursorMapHand(file$, [stretchYN!])
-Changes the hand used on the menu, cursor maps,
-etc to the specified file$ and optionally
-stretches it to 32x32 pixels. You can use the
-word "Default" instead of a file to return the
-cursor to its original graphic.
+   Changes the hand used on the menu, cursor maps,
+   etc to the specified file$ and optionally
+   stretches it to 32x32 pixels. You can use the
+   word "Default" instead of a file to return the
+   cursor to its original graphic.
 + MsgBox(text$,[title$],[type!],[textColor!],[bgColor!],[bgPic$])
-Pops up a message box (but not a windows one...)
-and returns the button that was pressed. I don't
-feel like listing all the return value and types
-so have fun, OC! =P
+   Pops up a message box (but not a windows one...)
+   and returns the button that was pressed. I don't
+   feel like listing all the return value and types
+   so have fun, OC! =P
 + SetConstants()
-Updates the RPGCode constants.
+   Updates the RPGCode constants.
 + RestoreScreenArray(pos! [,other parameters!])
-Restores a screen from the array.
+   Restores a screen from the array.
 ---Log(number!)
 + number! (in) - number to find log of
 + return! (out) - evaluation
@@ -490,59 +495,59 @@ End an animation created with Animation() or SizedAnimation()
 + MultiRun() {}
 Has all commands run run-after-another in a thread (rather than possibly losing control)
 + PixelMovement(ON/OFF)
-+Change pixel movement in-game
+   +Change pixel movement in-game
 + ShopColors (pos!, r!, g!, b!)
-+ Internal shop colours.
+   + Internal shop colours.
 + RenderNow(ON/OFF)
-+ See threading below.
+   + See threading below.
 ---Error Handling
 + Debugger(text$)
-Pops up the RPGCode debugger provided it is
-enabled. Will trigger an error if error handling
-is in place.
+   Pops up the RPGCode debugger provided it is
+   enabled. Will trigger an error if error handling
+   is in place.
 On Error...
-Changes what happens on an error.
-On Error Resume Next
-+ Nothing happens, program continues from
-the next line as if there was no error.
-On Error Goto :label
-+ The only (and only) time when I will
-actually endorse labels. Branches to
-a label when an error occurs. ONLY
-BRANCH TO PLACES WITHIN THE SAME
-METHOD!!! Can be used for all sorts
-of fun things such as detecting
-whether a file exists.
-When you branch on an error, DO NOT
-continue program flow. Use...
-Resume Next
-to continue from the next line after
-setting a variable like error! to 1
-so you can react appropriately.
+   Changes what happens on an error.
+   On Error Resume Next
+      + Nothing happens, program continues from
+        the next line as if there was no error.
+   On Error Goto :label
+      + The only (and only) time when I will
+        actually endorse labels. Branches to
+        a label when an error occurs. ONLY
+        BRANCH TO PLACES WITHIN THE SAME
+        METHOD!!! Can be used for all sorts
+        of fun things such as detecting
+        whether a file exists.
+        When you branch on an error, DO NOT
+        continue program flow. Use...
+        Resume Next
+        to continue from the next line after
+         setting a variable like error! to 1
+        so you can react appropriately.
 ---Changes to existing commands
 Canvases
-+ They work :)
-+ All drawing/image commands now take an extra,
-optional parameter (the ID of the canvas)
+   + They work :)
+   + All drawing/image commands now take an extra,
+     optional parameter (the ID of the canvas)
 Get()
-a$ = Get()
-a$ = Get(milliSeconds!)
-Get(a$)
-Get(a$,milliSeconds!)
-...are all valid. milliSeconds! is the length
-to doEvents in order to get input for.
+   a$ = Get()
+   a$ = Get(milliSeconds!)
+   Get(a$)
+   Get(a$,milliSeconds!)
+   ...are all valid. milliSeconds! is the length
+   to doEvents in order to get input for.
 SaveScreen( [pos!] )
-Now can save into an array. In other words,
-unlimited savescreen buffers.
+   Now can save into an array. In other words,
+   unlimited savescreen buffers.
 Animation(file$,x!,y![,loop!])
-Changes ONLY apply to threads:
-+ Loop means the animation will loop until the thread
-is ended or EndAnimation() is used
-+ It return RETURN an AnimationID (numerical) which
-you can use in EndAnimation() and potentially more
-things later on
+   Changes ONLY apply to threads:
+   + Loop means the animation will loop until the thread
+     is ended or EndAnimation() is used
+   + It return RETURN an AnimationID (numerical) which
+     you can use in EndAnimation() and potentially more
+     things later on
 SizedAnimation(file$,x!,y!,width!,height![,loop!])
-+ Same changes as Animation()
+   + Same changes as Animation()
 + One canvas is already created called cnvRenderNow! If you use RenderNow(on), it will constantly render to the screen (for HP bars and the like)
 End RPGCode
 ++ Miscellaneous fixes
@@ -560,6 +565,8 @@ End trans3.exe
 RPG Toolkit Development System 3.0.3
 Instructions and What's New
 May 23, 2004
+Copyright 2003, 2004 by Christopher Matthews
+With contributions by: Vampz, KSNiloc, John@aljo, Delano, Euix, Geoff, Woozy, occasionally_Correct (With their respective copyrights, released as open source)
 GENERAL OVERVIEW
 (see http://www.toolkitzone.com/forums/viewtopic.php?t=3627 for full list and credits to open source developers.)
 Toolkit 3 Fixes
@@ -584,10 +591,10 @@ Toolkit 3 Improvements
 - Refined bottom bar, added feature that layers now show layer name if one is present.
 - Added ability to right-click a tile and then set tile type and erase it.
 - Added new optional Toolbar which has two main features;
-1. Allows you to view and sort programs, items and warps. You can then click
-one of them to edit the object itself, change the settings or remove.
-2. You can set various display options such as always redraw all layers and
-have certain objects such as programs and items always be displayed.
+	1. Allows you to view and sort programs, items and warps. You can then click
+	one of them to edit the object itself, change the settings or remove.
+	2. You can set various display options such as always redraw all layers and
+	have certain objects such as programs and items always be displayed.
 (Tile Editor)
 - Added new tool allowing you to specify the transparent colour, and when selected all
 pixels change to transparent.
@@ -623,6 +630,8 @@ New RPGCode commands:
 RPG Toolkit Development System 3.0.2
 Instructions and What's New
 April 28, 2004
+Copyright 2003, 2004 by Christopher Matthews
+With contributions by: Vampz, KSNiloc, John@aljo, Delano (With their respective copyrights, released as open source)
 GENERAL OVERVIEW
 (see http://www.toolkitzone.com/forums/viewtopic.php?t=2598 for full list and credits to open source developers.)
 Toolkit 3 Fixes
@@ -665,8 +674,9 @@ New RPGCode commands:
 RPG Toolkit Development System 3.0 beta
 Instructions and What's New
 August 23, 2003
+Copyright 2003 by Christopher Matthews
 I've been in the process of moving to a new city and having fun in the summer for
-the past 3 months, but I've done a bit of work on the Toolkti as well. TK3 still
+the past 3 months, but I've done a bit of work on the Toolkti as well.  TK3 still
 needs a lot of work, but hopefully you'll find this beta version a bit more
 stable and a lot more usable.
 Interface improvements
@@ -674,19 +684,19 @@ Interface improvements
 -In the editor, you will find that open files are now listed along the bottom of the screen.
 -To the left side of the screen, you can 'flyout' windows such as the project file list
 -I've added a couple of much demanded features:
--First, you'll find a flyout to the right of the screen that will give you the
-editor buttons you are familiar with from version 2.
--Second, you will also find a flyout for selectign tiles from the current tileset.
-This makes things a lot easier when creating boards.
+	-First, you'll find a flyout to the right of the screen that will give you the
+	 editor buttons you are familiar with from version 2.
+	-Second, you will also find a flyout for selectign tiles from the current tileset.
+	 This makes things a lot easier when creating boards.
 -You will find a configuration button in the main button bar.
-This lets you set a background picture in the editor.
+ This lets you set a background picture in the editor.
 -In the main file editor, you can now disable the joystick. This is useful if your joystick
-is making your character run all over the place and you don't want that.
+ is making your character run all over the place and you don't want that.
 Graphics system improvements
 ----------------------------
 -In the main file editor, you will find that you can set the game to run in full screen, and
-you can also specify the color depth to run in (16 bit is fastest).
--If the system cannot initialize a specific color depth, it will try alternatives.
+ you can also specify the color depth to run in (16 bit is fastest).
+ 	-If the system cannot initialize a specific color depth, it will try alternatives.
 -#CallShop works, but only in windowed mode.
 Various bugfixes have been introduced, but the system is likely still crawlign with problems.
 So help me find them :)
@@ -695,27 +705,28 @@ So help me find them :)
 RPG Toolkit Development System 3.0 alpha
 Instructions and What's New
 May 22, 2003
+Copyright 2003 by Christopher Matthews
 Well, it's been 9 months in the making, and here's the first public release of TK3.
-It's an alpha release, so it's not perfect (yet). The speed and stability
-will changes as we move towards a 3.0 release. See the following for more info...
+It's an alpha release, so it's not perfect (yet).  The speed and stability
+will changes as we move towards a 3.0 release.  See the following for more info...
 Upgrading your version 2 game
 -----------------------------
 -I *highly* suggest that you keep a backup copy of the version 2 game, since TK3 will
-change a lot of files on you.
+ change a lot of files on you.
 -Let's say your game is called MyGame:
--Copy the contents of the Toolkit2GameMyGame folder to Toolkit3GameMyGame
--Copy Toolkit2MainMyGame.gam to Toolkit3Main
--Copy the files in Toolkit2Plugin to Toolkit3GameMyGamePlugin
--*DO NOT* copy multiplug. Yo shouldn't use multiplug with version 3.
--Copy the files in Toolkit3GameBasicPlugin to Toolkit3GameMyGamePlugin
--You may have to manually set the plugins you wish to use by editing your main file.
+	-Copy the contents of the Toolkit2GameMyGame folder to Toolkit3GameMyGame
+	-Copy Toolkit2MainMyGame.gam to Toolkit3Main
+	-Copy the files in Toolkit2Plugin to Toolkit3GameMyGamePlugin
+		-*DO NOT* copy multiplug.  Yo shouldn't use multiplug with version 3.
+	-Copy the files in Toolkit3GameBasicPlugin to Toolkit3GameMyGamePlugin
+	-You may have to manually set the plugins you wish to use by editing your main file.
 -That should do it.
--When files are openend, they will be converted for you. Some changes from v2 to v3:
--When a character, item or enemy is loaded, their graphics are converted to Tile Bitmap
-files (*.tbm) saved in the Bitmap folder, ansd the animations are converted to
-Animation (*.anm) files, saved in the Misc folder.
--It wouldn't hurt to open your players/items/enemies and save them in the editor to
-force this process to occur. Otherwise it is done automatically when you run trans3
+-When files are openend, they will be converted for you.  Some changes from v2 to v3:
+	-When a character, item or enemy is loaded, their graphics are converted to Tile Bitmap
+	 files (*.tbm) saved in the Bitmap folder, ansd the animations are converted to
+	 Animation (*.anm) files, saved in the Misc folder.
+	-It wouldn't hurt to open your players/items/enemies and save them in the editor to
+	 force this process to occur.  Otherwise it is done automatically when you run trans3
 What's done
 -----------
 -Completely re-done graphics system using DirectX.
@@ -731,239 +742,239 @@ What needs to be done
 -Help files need to be written.
 -Finalized plugin SDK should be released.
 -System needs to be made localizable (currently only works in English).
--Isometric boards need to be improved *a lot*. It's very primitive at the
-moment.
+-Isometric boards need to be improved *a lot*.  It's very primitive at the
+ moment.
 -#Prompt, #CallShop, #CallPlayerSwap commands need to be updated.
--Update the audio system. Currently I'm considering Audiere and FMOD.
+-Update the audio system.  Currently I'm considering Audiere and FMOD.
 -Increase number of items per board.
 -Update UI for the editor.
 -New demo game.
 -Need lots of new default media -- can anyone help?
 -Update the RPGCode editor with components from VorteX (currently
-it uses no VorteX code).
+ it uses no VorteX code).
 -Pixel-based movement.
 New RPGCode stuff
 -----------------
--We now have true multitasking! You'll see that your RPGCode programs truly
-do run concurrently (players/npcs walk at the same time, etc).
--RPGCode3 has some new tricks. The biggest is the ability to return values from
-methods. For example, you can now do:
-#a$ = Wait()
-instead of:
-#Wait(a$)
+-We now have true multitasking!  You'll see that your RPGCode programs truly
+ do run concurrently (players/npcs walk at the same time, etc).
+-RPGCode3 has some new tricks.  The biggest is the ability to return values from
+ methods.  For example, you can now do:
+ #a$ = Wait()
+ instead of:
+ #Wait(a$)
 -Commands that return values can still take a variable in their arguments, but it is now
-optional. The preferred way is to return the value into the variable on the left hand side of
-an '=' sign.
+ optional.  The preferred way is to return the value into the variable on the left hand side of
+ an '=' sign.
 -New RPGCode commands:
 MISC COMMANDS:
 -------------
 #AutoCommand
--Removes the requirement to use the '#' symbol in front of every command.
--Put this at the top of every program :)
--Example:
-#AutoCommand
-Mwin("Hello!")
-a$ = wait()
+	-Removes the requirement to use the '#' symbol in front of every command.
+	-Put this at the top of every program :)
+	-Example:
+		#AutoCommand
+		Mwin("Hello!")
+		a$ = wait()
 #GameSpeed(speed!)
--Replaces #CharacterSpeed
--Defines the overall game speed.
--if speed! == 3, then the game will run its fastest
--if speed! == 0, the game will run its slowest.
+	-Replaces #CharacterSpeed
+	-Defines the overall game speed.
+	-if speed! == 3, then the game will run its fastest
+	-if speed! == 0, the game will run its slowest.
 SCOPE COMMANDS:
 ---------------
--RPGCode3 defines *scope* for variables. Scope is just a way of managing where variables can
-be read from.
--In Toolkit2, all variables were *Global*. This means that if you set a variable in one
-program, it could be read in a different program anytime in the game.
+-RPGCode3 defines *scope* for variables.  Scope is just a way of managing where variables can
+ be read from.
+-In Toolkit2, all variables were *Global*.  This means that if you set a variable in one
+ program, it could be read in a different program anytime in the game.
 -TK3 still defauls all variables to global scope, but it now has the ability to set
-varaibles to *Local* scope.
+ varaibles to *Local* scope.
 -Local variables are variables that exist only while the program that created them
-is running. When that program ends, those variables are destroyed and cannot
-be read by a different program.
+ is running.  When that program ends, those variables are destroyed and cannot
+ be read by a different program.
 -What's more, methods can have their own local variables that cannot be ready by
-parts of the same program that lie outside the method.
+ parts of the same program that lie outside the method.
 #value$ = Local( varName$ [, value$] )
 #value! = Local( varName! [, value!] )
--Create a local variable, or explicitly get it's value.
--Example:
-#AutoCommand
-*Create a local variable
-local( myLocalVar! )
-*show the value of that variable (will be 0)
-mwin( "")
-*explicitly show the avlue of that variable:
-mwin( "")
-wait()
-end
+	-Create a local variable, or explicitly get it's value.
+	-Example:
+		#AutoCommand
+		*Create a local variable
+		local( myLocalVar! )
+		*show the value of that variable (will be 0)
+		mwin( "")
+		*explicitly show the avlue of that variable:
+		mwin( "")
+		wait()
+		end
 #value$ = Global( varName$ [, value$] )
 #value! = Global( varName! [, value!] )
--Create a global variable, or explicitly get it's value.
--Example:
-#AutoCommand
-*Create a gloabl variable
-global( myGlobalVar! )
-*show the value of that variable (will be 0)
-mwin( "")
-*explicitly show the avlue of that variable:
-mwin( "")
-wait()
-end
+	-Create a global variable, or explicitly get it's value.
+	-Example:
+		#AutoCommand
+		*Create a gloabl variable
+		global( myGlobalVar! )
+		*show the value of that variable (will be 0)
+		mwin( "")
+		*explicitly show the avlue of that variable:
+		mwin( "")
+		wait()
+		end
 -It is good practice to explicitly declare all of your variables as local or global
-before using them. For example:
-#AutoCommand
-local(name$)
-name$ = prompt("What is your name?")
-mwin("Hello, ")
-wait()
-end
--Creates a local variable called name$. When this program ends, name$ is destroyed.
+ before using them.  For example:
+ #AutoCommand
+ local(name$)
+ name$ = prompt("What is your name?")
+ mwin("Hello, ")
+ wait()
+ end
+ -Creates a local variable called name$.  When this program ends, name$ is destroyed.
 CURSOR MAP COMANDS:
 -------------------
--Cursor maps are a fancy way to create a menu. They allow you to specifiy 'hotspots'
-on the screen that the user can move a pointer between with the keyboard or mouse.
+-Cursor maps are a fancy way to create a menu.  They allow you to specifiy 'hotspots'
+ on the screen that the user can move a pointer between with the keyboard or mouse.
 #id! = CreateCursorMap( [id!] )
--Create a cursor map.
--Return: id of cursor map created.
+	-Create a cursor map.
+	-Return: id of cursor map created.
 #KillCursorMap( id! )
--Destroy a previously created cursor map.
+	-Destroy a previously created cursor map.
 #CursorMapAdd( x!, y!, id! )
--Add a hotspot to the cursor map.
--x! and y! are the screen coordinates where the hotspot exists.
--id! is the id of the cursor map to add it to.
+	-Add a hotspot to the cursor map.
+	-x! and y! are the screen coordinates where the hotspot exists.
+	-id! is the id of the cursor map to add it to.
 #selected! = CursorMapRun( id! [, selected!] )
--Run a cursor map. Allows the user to choose between the hotspots
-on the screen.
--Returns the index of the selected hotspot (in the order they were created)
-starting at 0. Returns -1 if the user pressed ESC.
+	-Run a cursor map.  Allows the user to choose between the hotspots
+	 on the screen.
+	-Returns the index of the selected hotspot (in the order they were created)
+	 starting at 0.  Returns -1 if the user pressed ESC.
 Cursor Map Example:
 done! = 0
 while ( done! == 0 )
 {
-text( 17, 10.5, "New Game" )
-text( 17, 12, "Load Game" )
-text( 17, 13.5, "Quit" )
-cMap! = CreateCursorMap()
-CursorMapAdd( 295, 180, cMap! )
-CursorMapAdd( 295, 210, cMap! )
-CursorMapAdd( 295, 230, cMap! )
-res! = CursorMapRun( cMap! )
-KillCursorMap( cMap! )
-if ( res! == 0 )
-{
-* new game
-history()
-done! = 1
-end
-}
-if ( res! == 1 )
-{
-* load game
-dirsav(dest$)
-if(dest$~="CANCEL")
-{
-load(dest$)
-done!=1
-end
-}
-}
-if ( res! == 2 )
-{
-* new game
-dos
-done! = 1
-end
-}
+	text( 17, 10.5, "New Game" )
+	text( 17, 12, "Load Game" )
+	text( 17, 13.5, "Quit" )
+	cMap! = CreateCursorMap()
+	CursorMapAdd( 295, 180, cMap! )
+	CursorMapAdd( 295, 210, cMap! )
+	CursorMapAdd( 295, 230, cMap! )
+	res! = CursorMapRun( cMap! )
+	KillCursorMap( cMap! )
+	if ( res! == 0 )
+	{
+		* new game
+		history()
+		done! = 1
+		end
+	}
+	if ( res! == 1 )
+	{
+		* load game
+	        dirsav(dest$)
+	        if(dest$~="CANCEL")
+	        {
+	            load(dest$)
+	            done!=1
+	            end
+	        }
+	}
+	if ( res! == 2 )
+	{
+		* new game
+		dos
+		done! = 1
+		end
+	}
 }
 end
 CANVAS COMMANDS:
 ----------------
--Canvases are offscreen drawing areas. You can later draw these onto the screen.
+-Canvases are offscreen drawing areas.  You can later draw these onto the screen.
 #id! = CreateCanvas( sizex!, sizey! [, id!] )
--Create a new canvas of size sizex! X sizey! ( in pixels)
--Returns the id of the canvas you can later refer to.
+	-Create a new canvas of size sizex! X sizey! ( in pixels)
+	-Returns the id of the canvas you can later refer to.
 #KillCanvas( id! )
--Destroy an offscreen canvas.
--Remember to kill all canvases you create when you are done with them.
-Offscreen canvases take up enough memory that you can really start slowing
-things down if you're not dilligent.
+	-Destroy an offscreen canvas.
+	-Remember to kill all canvases you create when you are done with them.
+	 Offscreen canvases take up enough memory that you can really start slowing
+	 things down if you're not dilligent.
 #DrawCanvas( id!, x!, y! [, sizex!, sizey! [, destId!] ] )
--Draw a canvas, either to the screen or another canvas
--id! is the canvas to draw
--x! and y! are the location to draw to.
--if specified, sizex! and sizey! are the size in pixels to scale it to.
--if specified, destId! is the id of the destination canvas to draw to.
-If not specified, this is the screen.
+	-Draw a canvas, either to the screen or another canvas
+	-id! is the canvas to draw
+	-x! and y! are the location to draw to.
+	-if specified, sizex! and sizey! are the size in pixels to scale it to.
+	-if specified, destId! is the id of the destination canvas to draw to.
+	 If not specified, this is the screen.
 -Many drawing commands allow you to use canvases.
 -For instance:
-*draw title.jpg to the screen...
-#Bitmap( "title.jpg" )
-#id! = CreateCanvas( 50, 50 )
-*Draw title.jpg to canvas id!
-#Bitmap( "title.jpg", id! )
-#DrawCanvas( id!, 10, 10 )
-#KillCanvas( id! )
+	*draw title.jpg to the screen...
+	#Bitmap( "title.jpg" )
+	#id! = CreateCanvas( 50, 50 )
+	*Draw title.jpg to canvas id!
+	#Bitmap( "title.jpg", id! )
+	#DrawCanvas( id!, 10, 10 )
+	#KillCanvas( id! )
 THREAD COMMANDS:
 ----------------
--These commands manage threads. Threads are just multitasking RPGCode programs...
+-These commands manage threads.  Threads are just multitasking RPGCode programs...
 id! = #Thread( program$, persist![, id!] )
--Create a multitasking thread.
--program$ is the name of the program to run.
--if persist! == 1, then the thread continues to run after the player has
-left this board.
--if persist! == 0, then the thread will stop when the player leaves this board.
--id! is an optional variable that will hold the return value. The preferred way is to
-leave this out and assign the return value to the variable onthe left hand side of the
-'=' sign.
--Returns: An id you can use to refer to this thread in the future.
--Example:
-#id! = CreateThread( "mythread.prg", 0 )
--Creates a thread from the program mythread.prg, which will run only as long as
-the user is on this board. We will later refer to this thread with the
-value stored in id!
+	-Create a multitasking thread.
+		-program$ is the name of the program to run.
+		-if persist! == 1, then the thread continues to run after the player has
+		 left this board.
+		-if persist! == 0, then the thread will stop when the player leaves this board.
+		-id! is an optional variable that will hold the return value.  The preferred way is to
+		 leave this out and assign the return value to the variable onthe left hand side of the
+		 '=' sign.
+	-Returns: An id you can use to refer to this thread in the future.
+	-Example:
+		#id! = CreateThread( "mythread.prg", 0 )
+		-Creates a thread from the program mythread.prg, which will run only as long as
+		 the user is on this board.  We will later refer to this thread with the
+		 value stored in id!
 #KillThread( id! )
--Stop execution of a thread
--id! is the id of the thread to stop.
--Example:
-KillThread( id! )
--Stops the thread created in the last example.
+	-Stop execution of a thread
+	-id! is the id of the thread to stop.
+	-Example:
+		KillThread( id! )
+		-Stops the thread created in the last example.
 id! = #GetThreadId( [id!] )
--Get the thread id of the currently running program.
--id! is an optional value. The preferred way is to get the return value on the left
-hand side of the '=' sign.
--Returns: The thread id, or -1 if the program running is not a multitasking thread.
--Example:
-in mythread.prg:
-#id! = GetThreadId()
-#KillThread( id! ) *equivalent to #end
--When the mythread.prg starts to run, it can call this to get its own thread id.
+	-Get the thread id of the currently running program.
+	-id! is an optional value.  The preferred way is to get the return value on the left
+	 hand side of the '=' sign.
+	-Returns: The thread id, or -1 if the program running is not a multitasking thread.
+	-Example:
+		in mythread.prg:
+		#id! = GetThreadId()
+		#KillThread( id! )	*equivalent to #end
+		-When the mythread.prg starts to run, it can call this to get its own thread id.
 #ThreadSleep( id!, duration! )
--Put a thread to sleep for a certain amount of time.
--id! is the id of the thread to put to sleep
--duration! is the time in seconds for the thread to sleep
--When a thread is asleep, it does not execute and requires no CPU time.
--Example:
-#ThreadSleep( GetThreadId(), 10 )
-#MWin( "10 seconds later!" )
--Puts the current thread to sleep for 10 seconds.
--When 10 seconds is up, execution continues as normal.
+	-Put a thread to sleep for a certain amount of time.
+	-id! is the id of the thread to put to sleep
+	-duration! is the time in seconds for the thread to sleep
+	-When a thread is asleep, it does not execute and requires no CPU time.
+	-Example:
+		#ThreadSleep( GetThreadId(), 10 )
+		#MWin( "10 seconds later!" )
+		-Puts the current thread to sleep for 10 seconds.
+		-When 10 seconds is up, execution continues as normal.
 #ThreadWake( id! )
--Force a sleeping thread to wake up
--id! is the id of the thread to wake up.
--If a thread has been put to sleep, this command will start it executing again
+	-Force a sleeping thread to wake up
+	-id! is the id of the thread to wake up.
+	-If a thread has been put to sleep, this command will start it executing again
 #remain! = ThreadSleepRemaining( id! [, remain!] )
--Find how much time is left in a sleeping thread.
+	-Find how much time is left in a sleeping thread.
 #ret$ = TellThread( id!, command$ [, ret$] )
 #ret! = TellThread( id!, command$ [, ret!] )
--Call a command inside a thread from outside the thread.
--Allows one thread to communicate with another.
--id! is the id of the thread to communicate with
--command$ is an RPGCode command to run inside that thread
--The return value from that command is returned to us.
--Example:
-Say we have a running thread, and it's id is stored in the
-variable id!
-That thread has a method called #talk that retirns a number.
-We can call that #talk method from a different program:
-#ret! = TellThread( id!, "#Talk()" )
+	-Call a command inside a thread from outside the thread.
+	-Allows one thread to communicate with another.
+	-id! is the id of the thread to communicate with
+	-command$ is an RPGCode command to run inside that thread
+	-The return value from that command is returned to us.
+	-Example:
+		Say we have a running thread, and it's id is stored in the
+		variable id!
+		That thread has a method called #talk that retirns a number.
+		We can call that #talk method from a different program:
+		#ret! = TellThread( id!, "#Talk()" )
 ```
-Who's Online: , , , , , , , , , [Juice](community.php?user=7931) [Kizuku Kanshi](community.php?user=15727) [Night_Elf](community.php?user=69) [Ryukenshen](community.php?user=5726) [sephirot7](community.php?user=16790) [Spyder](community.php?user=148) [SuperIsoRPG](community.php?user=9987) [The_Sleeping_Dragon](community.php?user=48) [tkuser21](community.php?user=15472) [Z](community.php?user=3094)
+Who's Online: [Juice](community.php?user=7931), [Kizuku Kanshi](community.php?user=15727), [Night_Elf](community.php?user=69), [Ryukenshen](community.php?user=5726), [sephirot7](community.php?user=16790), [Spyder](community.php?user=148), [SuperIsoRPG](community.php?user=9987), [The_Sleeping_Dragon](community.php?user=48), [tkuser21](community.php?user=15472), [Z](community.php?user=3094)

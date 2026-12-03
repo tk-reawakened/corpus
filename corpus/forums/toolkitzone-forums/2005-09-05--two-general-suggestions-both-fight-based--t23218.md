@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=23218"
 written: "2005-09-05T02:59:00"
 last_post: "2005-09-10T17:30:00"
 date_confidence: "exact"
-captured: ["20051031005737"]
+captured: ["20051031005737", "20051107035718"]
 author: "Acra"
 repliers: ["Talyn", "p90m16mp5a4", "Colin"]
 authors: ["Acra", "Talyn", "p90m16mp5a4", "Colin"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_256028_amp_3Bsid_3fbefe8bbeb7e326407723096016219a", captured: "20051031005737", sha256: "470cc0a4a0f417f965dd44a694a8ebba9cd7211c84d2296efa02446bbd67f961", wayback_url: "https://web.archive.org/web/20051031005737/http://www.toolkitzone.com/forums/viewtopic.php?p=256028&amp%3Bsid=3fbefe8bbeb7e326407723096016219a"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_23218_amp_3Bsid_3fbefe8bbeb7e326407723096016219a", captured: "20051107035718", sha256: "58b58708ef1c518d20b91d9919e0e83592a4821348db8ef9e814abda4eaa767a", wayback_url: "https://web.archive.org/web/20051107035718/http://www.toolkitzone.com/forums/viewtopic.php?t=23218&amp%3Bsid=3fbefe8bbeb7e326407723096016219a"}
 links: []
 ---
 

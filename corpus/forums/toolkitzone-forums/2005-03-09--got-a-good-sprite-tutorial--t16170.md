@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=16170"
 written: "2005-03-09T03:52:00"
 last_post: "2005-03-09T04:03:00"
 date_confidence: "exact"
-captured: ["20050317182802"]
+captured: ["20050317182802", "20050317183727"]
 author: "Kale_Kali"
 repliers: ["Minion"]
 authors: ["Kale_Kali", "Minion"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_178060_amp_", captured: "20050317182802", sha256: "ceff450e24e84e05928eb81705d3e17208fe5bf2febae2482707117c996139d1", wayback_url: "https://web.archive.org/web/20050317182802/http://www.toolkitzone.com/forums/viewtopic.php?p=178060&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_16170_amp_", captured: "20050317183727", sha256: "72f7dc6dacc794b86dcf58fb79712449d8ca855ed509eb725afc588b4b856302", wayback_url: "https://web.archive.org/web/20050317183727/http://www.toolkitzone.com/forums/viewtopic.php?t=16170&amp="}
 links:
   - {url: "http://www.image-hoster.com/", status: "external", local: null}
   - {url: "http://www.image-hoster.com/uploads/6d982e5bbd.jpg", status: "external", local: null}

@@ -14,7 +14,7 @@ authors: []
 comments_present: 0
 path: "Library > Toolkit Zone > News"
 f_about: "The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects."
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/library.php__mode_browse_sec_6_page_4", captured: "20060401063051", sha256: "44f15d4c522555733760ec383e9f10e49636e70ba2f5890915f6405e06ababd7", wayback_url: "https://web.archive.org/web/20060401063051/http://toolkitzone.com:80/library.php?mode=browse&sec=6&page=4&PHPSESSID=bdcceeefceef8ff863ad82d0d089ece4"}
 ---
@@ -22,11 +22,11 @@ source_captures:
 # News
 
 **Library > Toolkit Zone > News**
-(43) **Documents**
+**Documents** (43)
 results per page
-5 10 20 30 40 50
+51020304050
 sort by
-author date added title type
+authordate addedtitletype
 Library > Toolkit Zone > News
 January 18 2005, 7:31 am
 Server move is completed in under a day, read for news on uber member details and ftp access for game profiles.
@@ -45,8 +45,8 @@ Now the task of the new library and frontpage is pretty much complete, details o
 The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects.
 **Single Keyword**
 **Search In**
-keywords author
+keywordsauthor
 **Results per Page**
-5 10 20 30 40 50
+51020304050
 **Sort By**
-author date added title type
+authordate addedtitletype

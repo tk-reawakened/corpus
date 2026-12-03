@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=29390"
 written: "2006-04-26T01:58:00"
 last_post: "2006-04-29T01:19:00"
 date_confidence: "exact"
-captured: ["20060612034436"]
+captured: ["20060612033610", "20060612034436", "20060612064728"]
 author: "Kabuki"
 repliers: ["TK Game Boy", "SuperIsoRPG", "Fabian", "Lisha", "iFrog", "DrakeLord"]
 authors: ["Kabuki", "TK Game Boy", "SuperIsoRPG", "Fabian", "Lisha", "iFrog", "DrakeLord"]
@@ -20,11 +20,13 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_317092", captured: "20060612034436", sha256: "74f5fab2118c380a5c6da3284ad5302912788f614e5b74c3ca1c155210c74dd6", wayback_url: "https://web.archive.org/web/20060612034436/http://www.toolkitzone.com/forums/viewtopic.php?p=317092"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_29193_view_next", captured: "20060612064728", sha256: "96a0a8b86e28a55d98ddfbee1f56821b15fecd0bf11389b162d3daa6fca1977e", wayback_url: "https://web.archive.org/web/20060612064728/http://www.toolkitzone.com/forums/viewtopic.php?t=29193&view=next"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_29390", captured: "20060612033610", sha256: "1f0763306b9e24fa4442dac423a9ac40598ef583075bea72183d3ec7abb3a8b6", wayback_url: "https://web.archive.org/web/20060612033610/http://www.toolkitzone.com/forums/viewtopic.php?t=29390"}
 links:
   - {url: "http://toolkitzone.com/games.php?game=1764", status: "captured", local: "wayback/toolkitzone.com/games.php__game_1764"}
   - {url: "http://www.freewebs.com/superisorpg", status: "external", local: null}

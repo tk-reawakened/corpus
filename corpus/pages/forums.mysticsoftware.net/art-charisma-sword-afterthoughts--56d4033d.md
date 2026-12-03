@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/charisma_sword_afterthoughts"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Charisma Sword Afterthoughts"
 original_url: "http://forums.mysticsoftware.net/art/charisma_sword_afterthoughts"
 written: null
 date_confidence: "unknown"
@@ -12,19 +12,18 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/charisma_sword_afterthoughts", captured: "20211024103220", sha256: "61cdb4cbffff8db7616c0575f8c55d581c9d4fbcf7ee6ad7d30499d70d5abeed", wayback_url: "https://web.archive.org/web/20211024103220/http://forums.mysticsoftware.net/art/charisma_sword_afterthoughts"}
 ---
 
-# - Menu ☰
+# Charisma Sword Afterthoughts
 
-Charisma Sword Afterthoughts
 [![](/i/standard/charisma_sword_afterthoughts.png)](/art/charisma_sword_afterthoughts?size=big)
-| [Big Version](/art/charisma_sword_afterthoughts?size=big) [Download Hi-Res](/i/full/charisma_sword_afterthoughts.png)
-Charisma Sword Afterthoughts
+[Big Version](/art/charisma_sword_afterthoughts?size=big) | [Download Hi-Res](/i/full/charisma_sword_afterthoughts.png)
 Drawn **July 12th, 2020**
-CHA++ Back Pain++
+CHA++
+Back Pain++
 [url=https://art.by.virmir.com/art/charisma_sword_afterthoughts][img]https://art.by.virmir.com/i/thumb/charisma_sword_afterthoughts.png[/img][/url]
 <a href="https://art.by.virmir.com/art/charisma_sword_afterthoughts" target="_blank"><img src="https://art.by.virmir.com/i/thumb/charisma_sword_afterthoughts.png" border="0" title="Charisma Sword Afterthoughts" /></a>
 [virart]charisma_sword_afterthoughts.png[/virart]

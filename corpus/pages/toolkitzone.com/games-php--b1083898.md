@@ -17,8 +17,7 @@ f_description: "eternal sphere project"
 f_led_by: "EB"
 f_rating: "26 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_2677", captured: "20051228064755", sha256: "402e6a17020a8bede3a07e4a4fabafeb225e29d84a93ebd053bb0e1f131101be", wayback_url: "https://web.archive.org/web/20051228064755/http://www.toolkitzone.com/games.php?image=2677"}
 ---

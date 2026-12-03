@@ -16,8 +16,7 @@ f_description: "The Horse Smell got its name because I'm sure every horseperson 
 f_led_by: "Lisha"
 f_rating: "12 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_6047", captured: "20060612053324", sha256: "5ac63d5b5e17838f937b19472e5dd5de741c46d68df03738c37fc4df3191fbe9", wayback_url: "https://web.archive.org/web/20060612053324/http://www.toolkitzone.com/games.php?image=6047"}
 ---

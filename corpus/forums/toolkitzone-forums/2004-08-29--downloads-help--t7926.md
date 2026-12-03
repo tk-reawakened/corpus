@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=7926"
 written: "2004-08-29T19:53:00"
 last_post: "2004-11-29T21:59:00"
 date_confidence: "exact"
-captured: ["20050112162159"]
+captured: ["20050112162159", "20050130235845"]
 author: "meowy"
 repliers: ["Akura_TheDragonBlader", "IQsoftware", "I R A Ch00b", "nova11", "Richard Cypher", "nascarjake", "Levi"]
 authors: ["meowy", "Akura_TheDragonBlader", "IQsoftware", "I R A Ch00b", "nova11", "Richard Cypher", "nascarjake", "Levi"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_131728_amp_", captured: "20050112162159", sha256: "62aa17ca19db7fe384e70f6ac44d651127ddb6ac9306117df52c04d4bc5e6f36", wayback_url: "https://web.archive.org/web/20050112162159/http://www.toolkitzone.com/forums/viewtopic.php?p=131728&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_7926_amp_", captured: "20050130235845", sha256: "40e99086cf6905ddf59da1afc6c9b24ea33c9401500fdc6baf85cef050ed192a", wayback_url: "https://web.archive.org/web/20050130235845/http://www.toolkitzone.com/forums/viewtopic.php?t=7926&amp="}
 links:
   - {url: "http://www.perlandgaming.net", status: "external", local: null}
 ---

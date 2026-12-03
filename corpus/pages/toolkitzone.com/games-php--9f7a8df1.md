@@ -17,8 +17,7 @@ f_led_by: "P-WURM"
 f_other_members: "AAV"
 f_rating: "7 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_4257", captured: "20051103223109", sha256: "4b2066b16adfd692cc400abf674119671bd16f4372c665b420ac71133a0b255a", wayback_url: "https://web.archive.org/web/20051103223109/http://www.toolkitzone.com/games.php?image=4257"}
 ---

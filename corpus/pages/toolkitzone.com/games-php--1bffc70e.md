@@ -16,8 +16,7 @@ f_description: "A spin off of Final Fantasy 7. Play as Cloud and team up with ot
 f_led_by: "Tooks"
 f_rating: "2 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_6476_view_cadd", captured: "20060619195058", sha256: "e7fef653ad61ac4dfce51dc9d711c89f09d1c66693fc7a5f309d03c7c3d1af93", wayback_url: "https://web.archive.org/web/20060619195058/http://toolkitzone.com/games.php?image=6476&view=cadd"}
 ---
@@ -29,5 +28,6 @@ Design
 A spin off of Final Fantasy 7. Play as Cloud and team up with other members of SOLDIER and even the Turks in this random spin-off game!
 **FF7 - Soldier**
 **Add Feedback - Error(s) Encountered**
-You must login to add a comment. Please wait while you are taken back to the image...
+You must login to add a comment.
+Please wait while you are taken back to the image...
 [![Kiera Explains It All...](games/phpThumb.php?src=../mygames/images/2051/6479.JPG&w=175)](games.php?image=6479)

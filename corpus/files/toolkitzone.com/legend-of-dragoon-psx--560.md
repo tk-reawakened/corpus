@@ -17,7 +17,7 @@ f_description: "written by Doc_Wellsy"
 f_name: "Legend Of Dragoon (PSX)"
 f_size: "49.4 kb"
 f_submitted_by: "Linkin"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/fileman.php__id_3_file_560", captured: "20041108111049", sha256: "a2897c7990adbe4bb5a8d176f10824502b058de85f2bef598642f2112765b630", wayback_url: "https://web.archive.org/web/20041108111049/http://www.toolkitzone.com/fileman.php?id=3&file=560"}
   - {path: "wayback/toolkitzone.com/fileman.php__id_5_file_560", captured: "20041114190003", sha256: "02d580282629120733bb5ab135d55c238f990279af17347e11f9b3052ef309f5", wayback_url: "https://web.archive.org/web/20041114190003/http://www.toolkitzone.com/fileman.php?id=5&file=560"}

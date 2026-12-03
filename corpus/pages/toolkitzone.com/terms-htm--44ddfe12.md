@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/terms.htm", captured: "20140316092010", sha256: "ce993aabf87360e137bad43baaf7f902c6e549cd7aabf225bb8c802128f0f92c", wayback_url: "https://web.archive.org/web/20140316092010/http://www.toolkitzone.com/terms.htm"}
 ---
@@ -29,4 +29,4 @@ Welcome to the Tool Kit Zone website. If you continue to browse and use this web
 - All trademarks reproduced in this website which are not the property of, or licensed to, the operator are acknowledged on the website.
 - Unauthorised use of this website may give rise to a claim for damages and/or be a criminal offence.
 - From time to time this website may also include links to other websites. These links are provided for your convenience to provide further information. They do not signify that we endorse the website(s). We have no responsibility for the content of the linked website(s).
-If you have any questions regarding these terms and conditions please complete our . [contact form](/contact.htm)
+If you have any questions regarding these terms and conditions please complete our [contact form](/contact.htm).

@@ -16,9 +16,8 @@ f_description: "Dark Age 2 is a medieval fantasy role playing game filled with w
 f_led_by: "Xorlak"
 f_rating: "10 votes cast"
 f_status: "Completed"
-f_toolkit_version: "2.x"
 f_website: "Dark Age Games"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_10", captured: "20050323222013", sha256: "e7e0ec4fba1fe88377c6dde75643d17b08d51680f9b694b2e80fb84b6639d3ef", wayback_url: "https://web.archive.org/web/20050323222013/http://www.toolkitzone.com/games.php?image=10"}
 ---

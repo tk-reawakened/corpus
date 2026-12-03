@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/godiva.mysticsoftware.net/cataclysm/story.htm", captured: "20020601093007", sha256: "fb7aa76034644d277632ad44233c3f9bcb25c3e1ba1373b00ba7d90b6c99790f", wayback_url: "https://web.archive.org/web/20020601093007/http://godiva.mysticsoftware.net/cataclysm/story.htm"}
 ---

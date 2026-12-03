@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=23235"
 written: "2005-09-05T17:06:00"
 last_post: "2005-09-19T21:57:00"
 date_confidence: "exact"
-captured: ["20051101023031", "20051231090700", "20051231090729"]
+captured: ["20051030231859", "20051101023031", "20051231090700", "20051231090729"]
 author: "JuanK_CorP"
 repliers: ["darth duck", "Moo Of Doom", "Noob From The Grave", "new game maker", "Hamster", "OBCT", "I_Cant_Believe_Its_Me", "Z", "Mr.Troublesome"]
 authors: ["JuanK_CorP", "darth duck", "Moo Of Doom", "Noob From The Grave", "new game maker", "Hamster", "OBCT", "I_Cant_Believe_Its_Me", "Z", "Mr.Troublesome"]
@@ -20,13 +20,14 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "utf-8"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_254676_amp_3Bsid_de6708894d0b4854319f3c619f33979d", captured: "20051231090700", sha256: "c2690f7090a8fd43c516c11e9ac93ac2a683c06a4580061e6ee651bd45e645b7", wayback_url: "https://web.archive.org/web/20051231090700/http://www.toolkitzone.com/forums/viewtopic.php?p=254676&amp%3Bsid=de6708894d0b4854319f3c619f33979d"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_254728_amp_3Bsid_de6708894d0b4854319f3c619f33979d", captured: "20051231090729", sha256: "672357c1a0ffea40fef4747f099c0624126b7ec6943870f93662185fe656e263", wayback_url: "https://web.archive.org/web/20051231090729/http://www.toolkitzone.com/forums/viewtopic.php?p=254728&amp%3Bsid=de6708894d0b4854319f3c619f33979d"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_254789_amp_3Bsid_0303a14d5c3df7baace12a78a8459c7f", captured: "20051101023031", sha256: "0c8efdc8ec22371876bf6a4b31732f87ecd0e9dc4851d65f3a180bded4d82acb", wayback_url: "https://web.archive.org/web/20051101023031/http://www.toolkitzone.com/forums/viewtopic.php?p=254789&amp%3Bsid=0303a14d5c3df7baace12a78a8459c7f"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_23235_amp_3Bsid_0303a14d5c3df7baace12a78a8459c7f", captured: "20051030231859", sha256: "c905deb9f2a9e70a021a002f0f587567286e2e33083d534165d290da7de8d98c", wayback_url: "https://web.archive.org/web/20051030231859/http://www.toolkitzone.com/forums/viewtopic.php?t=23235&amp%3Bsid=0303a14d5c3df7baace12a78a8459c7f"}
 links:
   - {url: "http://www.toolkitzone.com/mygames/images/422/4322.gif", status: "never-captured", local: null}
   - {url: "http://www.toolkitzone.com/mygames/images/422/4332.gif", status: "captured", local: "wayback/toolkitzone.com/mygames/images/422/4332.gif"}

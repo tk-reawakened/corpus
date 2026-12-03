@@ -17,8 +17,7 @@ f_led_by: "Mick"
 f_other_members: "EnvoyRising"
 f_rating: "0 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__game_2037", captured: "20060612033138", sha256: "05b48850d7f0063840ed3d132648d2133f452be87fdbebfbf21de427c37f08e1", wayback_url: "https://web.archive.org/web/20060612033138/http://toolkitzone.com/games.php?game=2037"}
   - {path: "wayback/toolkitzone.com/games.php__game_2037-0aa110", captured: "20060612033138", sha256: "05b48850d7f0063840ed3d132648d2133f452be87fdbebfbf21de427c37f08e1", wayback_url: "https://web.archive.org/web/20060612033138/http://www.toolkitzone.com/games.php?game=2037"}

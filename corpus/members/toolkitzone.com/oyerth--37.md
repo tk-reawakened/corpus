@@ -21,7 +21,7 @@ f_name: "(redacted: name)"
 f_occupation: "Student"
 f_rank: "Moderators"
 f_username: "Oyerth"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/community.php__user_37", captured: "20070107111615", sha256: "e71802864e4b7c42affb20f9bd3c8b517f31873181a9421c481a76508aa0f7ba", wayback_url: "https://web.archive.org/web/20070107111615/http://toolkitzone.com/community.php?user=37"}
 ---
@@ -29,16 +29,9 @@ source_captures:
 # Oyerth
 
 ![Avatar](forum/images/avatars/533433567458083ecbd9d4.gif)
-**Sex:**
-Male
-**Awards:**
 Total of 15 places and 38 users.
-**MSN:**
-(redacted: email)
 ![Box](templates/default/images/icons/more.gif) **Awards (6)**
-My Awards
 [![Thumb](../thumb.php?src=vault/contests/23.png&iar=1&aoe=1&bw=1&h=80)](../community.php?award=16)
-Winner
 [![Thumb](../thumb.php?src=vault/contests/22.png&iar=1&aoe=1&bw=1&h=80)](../community.php?award=27)
 Runner-Up
 [![Thumb](../thumb.php?src=vault/contests/17.png&iar=1&aoe=1&bw=1&h=80)](../community.php?award=22)

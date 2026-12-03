@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net-asof2016/devlog/project/realm-of-yellow-cartoons-1/index", captured: "20120814112130", sha256: "f96108d6dcb607187210ab187ce98312c67c10ebf0c65e6e77baee6c72889142", wayback_url: "https://web.archive.org/web/20120814112130/http://rpgtoolkit.net/devlog/project/realm-of-yellow-cartoons-1/"}
   - {path: "wayback/rpgtoolkit.net/devlog/project/realm-of-yellow-cartoons-1/index", captured: "20120814112130", sha256: "f96108d6dcb607187210ab187ce98312c67c10ebf0c65e6e77baee6c72889142", wayback_url: "https://web.archive.org/web/20120814112130/http://rpgtoolkit.net/devlog/project/realm-of-yellow-cartoons-1/"}
@@ -21,7 +21,7 @@ source_captures:
 # Sky Adventure / Lotusware
 
 [
-Role-Playing 2012 Realm Of Yellow Cartoons
+Realm Of Yellow Cartoons Role-Playing
 Lead Developer
 Activity
 Unranked
@@ -32,4 +32,4 @@ not enough data
 Completion
 Unranked
 no progress data
-Viewed times **31**
+Viewed **31** times

@@ -16,9 +16,8 @@ f_description: "The first from the the four-volume HERALDRY series. The game pro
 f_led_by: "khin"
 f_rating: "41 votes cast"
 f_status: "Demo"
-f_toolkit_version: "3.x"
 f_website: "Pigments Arts Company"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_2065_bm_true", captured: "20050318130108", sha256: "4badbab03ae04ae7996bd3bd2a05bcaceb144ff99c9446b7556e216c98a87915", wayback_url: "https://web.archive.org/web/20050318130108/http://www.toolkitzone.com/games.php?image=2065&bm=true"}
 ---
@@ -46,7 +45,11 @@ What you don't relize is that everyboard is important. My suggestion is to take 
 March 8 2005, 6:26 am
 I think the shadows in the game are great, even the archway one (but that's just my opinion!), even if they are static.
 March 10 2005, 8:15 pm
-Khin, if you have/are a good enough programmer, you could have a jukebox plugin made, where on boards your players can choose between three or four songs for each place...It would e very nice for players that don't like one song. I'm going to see if my programmer is up to the challenge of doing it for my game, I think it is a brilliant idea. I'd also expect you, of all people, to use a custom cursor.
+Khin, if you have/are a good enough programmer, you could have a jukebox plugin made, where on boards your players can choose between three or four songs for each place...It would e very nice for players that don't like one song.
+I'm going to see if my programmer is up to the challenge of doing it for my game, I think it is a brilliant idea.
+I'd also expect you, of all people, to use a custom cursor.
 March 17 2005, 6:47 pm
-Shadows that don't move are fine. It doesn't matter =P Looks excellent, and the clock idea is very cool =)
+Shadows that don't move are fine.
+It doesn't matter =P
+Looks excellent, and the clock idea is very cool =)
 [![Heraldry Tarot Cards: Wands](games/phpThumb.php?src=../mygames/images/69/2258.jpg&w=175)](games.php?image=2258)

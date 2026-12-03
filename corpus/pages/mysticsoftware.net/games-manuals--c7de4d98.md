@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 duplicate_of: "mysticsoftware.net/mysticsoftware.net/games/manuals/"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/games/manuals__C_S_3BO_3DA", captured: "20220522143915", sha256: "669705be34a5498b121855f5622b5547dabc7c8bb2f41e8ec84c2c4073cb48e1", wayback_url: "https://web.archive.org/web/20220522143915/http://mysticsoftware.net/games/manuals/?C=S%3BO%3DA"}
 ---

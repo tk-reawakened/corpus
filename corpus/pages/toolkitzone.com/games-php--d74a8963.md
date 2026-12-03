@@ -16,8 +16,7 @@ f_description: "As the King of Kartzen hunts for the Crystals of Existence, You,
 f_led_by: "Tooks"
 f_rating: "0 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_6490_view_cadd_bm_true", captured: "20060623034841", sha256: "3f82c7c87a65c3630e12c73d49412b20e949f0af6fa5555a92a6f2c1c096fbcc", wayback_url: "https://web.archive.org/web/20060623034841/http://www.toolkitzone.com/games.php?image=6490&view=cadd&bm=true"}
 ---
@@ -29,5 +28,6 @@ Design
 As the King of Kartzen hunts for the Crystals of Existence, You, Orion, must decide whether to fight along side the king and enter the lands of unknown Arisamir or betray your country, your army choose your own destiny. War Rages between the East and West as the hunt for the Crystals begins, What will become of the lands of Arisamir?
 **Legends of the Endless Sky**
 **Add Feedback - Error(s) Encountered**
-You must login to add a comment. Please wait while you are taken back to the image...
+You must login to add a comment.
+Please wait while you are taken back to the image...
 [![Alt-title](games/phpThumb.php?src=../mygames/images/1474/6494.PNG&w=175)](games.php?image=6494)

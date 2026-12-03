@@ -3,7 +3,7 @@ kind: forum-thread
 id: "toolkitzone-forums/8486"
 site: "toolkitzone.com"
 board: "toolkitzone.com forums (phpBB2)"
-forum: "Cubic"
+forum: "OT Republic embassy"
 skin: "phpbb2"
 thread_id: "8486"
 title: "You can all kiss my ass..."
@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=8486"
 written: "2004-09-10T00:49:00"
 last_post: "2004-09-26T05:01:00"
 date_confidence: "exact"
-captured: ["20041226085717"]
+captured: ["20041226085717", "20050107060418"]
 author: "Nih"
 repliers: ["mr picso", "ForeverNoobish", "Willy Wonka", "Alex0Xander", "YSayianZ IIXII", "joao_foscarini", "R043482"]
 authors: ["Nih", "mr picso", "ForeverNoobish", "Willy Wonka", "Alex0Xander", "YSayianZ IIXII", "joao_foscarini", "R043482"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_100780_amp_", captured: "20041226085717", sha256: "6b739a98ebc1e0ab60048bb0912a0ebb688e7b9c743748c2f785a3561a1b9a8b", wayback_url: "https://web.archive.org/web/20041226085717/http://www.toolkitzone.com/forums/viewtopic.php?p=100780&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_8486_amp_", captured: "20050107060418", sha256: "9c9b653cea2d1770c00fb1156822225219402e4cb6af1a01129311beffa8994b", wayback_url: "https://web.archive.org/web/20050107060418/http://www.toolkitzone.com/forums/viewtopic.php?t=8486&amp="}
 links:
   - {url: "http://nih.geahost.com/donkey.jpg", status: "external", local: null}
   - {url: "http://www.littlefriendsranch.com/Daisy3new.jpg", status: "external", local: null}

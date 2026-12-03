@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/ink"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Big Version | Download Hi-Res"
 original_url: "http://forums.mysticsoftware.net/art/ink"
 written: null
 date_confidence: "unknown"
@@ -12,19 +12,17 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/ink", captured: "20210725061753", sha256: "084c4b8a08ffab83557407da65230fa38eea08792fb6127e5a3588a3b3879c2f", wayback_url: "https://web.archive.org/web/20210725061753/http://forums.mysticsoftware.net/art/ink"}
 ---
 
-# - Menu ☰
+# Big Version | Download Hi-Res
 
-Ink
 [![](/i/standard/ink.png)](/art/ink?size=big)
-| [Big Version](/art/ink?size=big) [Download Hi-Res](/i/full/ink.png)
-Ink
+[Big Version](/art/ink?size=big) | [Download Hi-Res](/i/full/ink.png)
 Drawn **March 17th, 2013**
-Doodle for Dragyn.![](http://art.by.virmir.com/images/gray_happy.gif)
+Doodle for Dragyn. ![](http://art.by.virmir.com/images/gray_happy.gif)
 [url=https://art.by.virmir.com/art/ink][img]https://art.by.virmir.com/i/thumb/ink.png[/img][/url]
 <a href="https://art.by.virmir.com/art/ink" target="_blank"><img src="https://art.by.virmir.com/i/thumb/ink.png" border="0" title="Ink" /></a>
 [virart]ink.png[/virart]

@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/tag/toast"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Tag: toast"
 original_url: "http://forums.mysticsoftware.net/tag/toast"
 written: null
 date_confidence: "unknown"
@@ -12,15 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/tag/toast", captured: "20220518135427", sha256: "78d684efb7f537b8b81da29d06b6009dc2799378909449a27d771d9986ab172e", wayback_url: "https://web.archive.org/web/20220518135427/http://forums.mysticsoftware.net/tag/toast"}
 ---
 
-# - Menu ☰
+# Tag: toast
 
-Tag: toast
-Page: 1 2 3
 [![](/i/thumb/flight_redirection.png)](/art/flight_redirection)
 [![](/i/thumb/princess_cadance_balloon.png)](/art/princess_cadance_balloon)
 [![](/i/thumb/replacement_vixen.png)](/art/replacement_vixen)
@@ -52,4 +50,3 @@ Page: 1 2 3
 [![](/i/thumb/transformative_bubble_pipe_overkill.png)](/art/transformative_bubble_pipe_overkill)
 [![](/i/thumb/facing_eternity.png)](/art/facing_eternity)
 [![](/i/thumb/magical_toast.png)](/art/magical_toast)
-Page: 1 2 3

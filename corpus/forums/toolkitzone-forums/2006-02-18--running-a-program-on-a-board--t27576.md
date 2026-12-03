@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=27576"
 written: "2006-02-18T18:15:00"
 last_post: "2006-02-18T20:11:00"
 date_confidence: "exact"
-captured: ["20060305160109"]
+captured: ["20060305155338", "20060305160109"]
 author: "Lisha"
 repliers: ["Delano"]
 authors: ["Lisha", "Delano"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "utf-8"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_299580_amp_3Bsid_41a8f0424612fd95602078968b75364d", captured: "20060305160109", sha256: "2bc1baf104129433bf5bf27e813d1fa381a6f2705a2e50f903e65fea2fc778e1", wayback_url: "https://web.archive.org/web/20060305160109/http://toolkitzone.com/forums/viewtopic.php?p=299580&amp%3Bsid=41a8f0424612fd95602078968b75364d"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_27576_amp_3Bsid_41a8f0424612fd95602078968b75364d", captured: "20060305155338", sha256: "5cd875efb79f2a18ca17829d279c437dc0474533d0ceebf587ffb8ac4aec8136", wayback_url: "https://web.archive.org/web/20060305155338/http://toolkitzone.com/forums/viewtopic.php?t=27576&amp%3Bsid=41a8f0424612fd95602078968b75364d"}
 links: []
 ---
 

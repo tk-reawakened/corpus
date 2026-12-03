@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=7274"
 written: "2004-08-16T16:54:00"
 last_post: "2004-08-20T04:10:00"
 date_confidence: "exact"
-captured: ["20040917185210", "20040925162357"]
+captured: ["20040917185210", "20040918235913", "20040925162357"]
 author: "guest 2"
 repliers: ["RPGuru", "Cerebrus", "rdemusx", "KSNiloc", "Asimir"]
 authors: ["guest 2", "RPGuru", "Cerebrus", "rdemusx", "KSNiloc", "Asimir"]
@@ -20,12 +20,13 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_76553_amp_", captured: "20040917185210", sha256: "c9a3a9b4dba332878edbb52361f001dd3a471d36344b43673b58ca6347b57984", wayback_url: "https://web.archive.org/web/20040917185210/http://www.toolkitzone.com/forums/viewtopic.php?p=76553&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_76965_amp_", captured: "20040925162357", sha256: "98815bf7a340919e05bcc0326abcf68be9e2ac087b7775cd4338a8ab28668232", wayback_url: "https://web.archive.org/web/20040925162357/http://www.toolkitzone.com/forums/viewtopic.php?p=76965&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_7274_amp_", captured: "20040918235913", sha256: "41a2b6f6e39870a36ccaef3ea0cf2a0199255a22a0219865a0001d0bf0e26501", wayback_url: "https://web.archive.org/web/20040918235913/http://www.toolkitzone.com/forums/viewtopic.php?t=7274&amp="}
 links:
   - {url: "http://img.photobucket.com/albums/v293/rdemusx/MOTM/newadbar.gif", status: "external", local: null}
   - {url: "http://img.photobucket.com/albums/v293/rdemusx/newvid.gif", status: "external", local: null}
@@ -121,6 +122,7 @@ RDX
 **Code:**
 
 ```
+
 ***********************
 
 *Here ya go (hopefully ... )*

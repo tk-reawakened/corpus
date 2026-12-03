@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/extend/utilities/wordname-generator/like/who/index", captured: "20150708035203", sha256: "6f7efcddda4f0b595b1cf2caaf2cdf1ce8eec0b67b21394c1786c14e2f62a58d", wayback_url: "https://web.archive.org/web/20150708035203/http://rpgtoolkit.net/extend/utilities/wordname-generator/like/who/"}
 ---
@@ -23,9 +23,9 @@ Unknown Game
 [![quadfrog](thumb/80/community/images/avatars/upload/181083367849e2666d1c2ef.jpg)](member/quadfrog/)
 Released
 **January 12th, 2010**
-Viewed times **564**
-Downloaded times **270**
-Developed by quadfrog
+Viewed **564** times
+Downloaded **270** times
 Word/Name Generator
+Developed by quadfrog
 **Randomly generates a word, useful for creating place names.**
 It somewhat follows a logical pattern in that most words it creates are pronounceable.

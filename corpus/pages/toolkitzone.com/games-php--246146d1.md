@@ -12,9 +12,9 @@ author: "Dark Age 2 by Xorlak"
 repliers: []
 authors: ["Dark Age 2 by Xorlak"]
 comments_present: 0
-f_status: "All Design Development Demo Full Game Completed"
+f_status: "AllDesignDevelopmentDemoFull GameCompleted"
 f_username: "Dark Age 2 by Xorlak"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__user_312", captured: "20060614184909", sha256: "7422cea9cd623ef3093b2edaf89d87e4a7116853a1b44a8848b1c0a3e7a15780", wayback_url: "https://web.archive.org/web/20060614184909/http://toolkitzone.com/games.php?user=312"}
 ---
@@ -23,28 +23,28 @@ source_captures:
 
 **GAME**
 [![Tiles - Graveyard](games/phpThumb.php?src=../mygames/images/706/1700.png&w=176&bw=2&bg=000000)](games.php?game=706)
-A light-hearted adventure to, that's right, save the world!... [Mortalis](games.php?game=706)
+A light-hearted adventure to, that's right, save the world!... **[ [more](games.php?game=706)]**
 **IMAGE**
 [![Andromeda Sky - Gateway](games/phpThumb.php?src=../mygames/images/1145/3219.png&w=176&bw=2&bg=000000)](games.php?image=3219)
-A preliminary design for Skie's bedroom. Other little things will be added such as posters, clock, a mat on the floor, a stairway leading downstairs etc. I created this in about three hours using PSP and an engineering program I use for college. ... [Skie's Bedroom](games.php?image=3219)
 Andromeda Sky - Gateway
+A preliminary design for Skie's bedroom. Other little things will be added such as posters, clock, a mat on the floor, a stairway leading downstairs etc. I created this in about three hours using PSP and an engineering program I use for college. ... **[ [more](games.php?image=3219)]**
 **FILE**
 [![Canvas Transparent Support](games/phpThumb.php?src=../mygames/images/897/2175.gif&w=176&bw=2&bg=000000)](games.php?file=183)
-Now I have updated with two boards instead of one. Just thought more right now would be a little better. RDX... [MOTM_menu_build](games.php?file=183)
 Mansions Of The Moon
+Now I have updated with two boards instead of one. Just thought more right now would be a little better. RDX... **[ [more](games.php?file=183)]**
 **SEARCH > USERNAME**
 **filters**
-All Design Development Demo Full Game Completed
-All 1.x 2.x 3.x
+AllDesignDevelopmentDemoFull GameCompleted
+All1.x2.x3.x
 last update
-All This Week Last Week This Month Last Month
+AllThis WeekLast WeekThis MonthLast Month
 min. rating
-All 4.5 4 3.5 3 2.5 2 1.5
+All4.543.532.521.5
 **extras**
 sort by
-Last Update Rating Name
+Last UpdateRatingName
 results per page
-5 10 15 20
+5101520
 June 1, 2006, 12:21 am
 status: completed - toolkit: 2.x - images: 4 - pages: 1 - news: 1 - files: 1
 Dark Age 2 is a medieval fantasy role playing game filled with wizards, dragons, kings, castles, ogres, and the like. Unlike its predecessor, Dark Age 2 does not contain elements ripped from professional games, but rather is a completely original work including graphics, music, and programming. All of the game's internal systems are custom, including the battle system, menu, and shops.

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=22889"
 written: "2005-08-26T16:12:00"
 last_post: "2005-08-27T22:28:00"
 date_confidence: "exact"
-captured: ["20051108151220"]
+captured: ["20051107113439", "20051108151220"]
 author: "Tao-Kun"
 repliers: ["Marz", "Caliber Mengsk", "Tooks", "Ross L.", "Moonews", "phishit"]
 authors: ["Tao-Kun", "Marz", "Caliber Mengsk", "Tooks", "Ross L.", "Moonews", "phishit"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_251076_amp_3Bsid_7c95990c6f37ba05cb8f6df4fafb4745", captured: "20051108151220", sha256: "af73eb3e65af09e428174074b4ad932255f724eb204a31e3f4f181518cdd0765", wayback_url: "https://web.archive.org/web/20051108151220/http://www.toolkitzone.com/forums/viewtopic.php?p=251076&amp%3Bsid=7c95990c6f37ba05cb8f6df4fafb4745"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_22889_amp_3Bsid_7c95990c6f37ba05cb8f6df4fafb4745", captured: "20051107113439", sha256: "45cc8616d2b3c27b75546eddcd8520daf207e5bdc4a5f93e3b7ddce0c7c04d63", wayback_url: "https://web.archive.org/web/20051107113439/http://www.toolkitzone.com/forums/viewtopic.php?t=22889&amp%3Bsid=7c95990c6f37ba05cb8f6df4fafb4745"}
 links:
   - {url: "http://img127.imageshack.us/img127/2668/naohousecopy6eh.gif", status: "external", local: null}
 ---

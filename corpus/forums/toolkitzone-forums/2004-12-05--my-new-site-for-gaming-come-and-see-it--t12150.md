@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12150"
 written: "2004-12-05T03:19:00"
 last_post: "2004-12-10T01:04:00"
 date_confidence: "exact"
-captured: ["20050117154922"]
+captured: ["20050117154922", "20050125050353"]
 author: "reymysterio"
 repliers: ["zzz", "eternal gladiator", "Rabbi May Cry", "machsprinter", "sivart"]
 authors: ["reymysterio", "zzz", "eternal gladiator", "Rabbi May Cry", "machsprinter", "sivart"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_137213_amp_", captured: "20050117154922", sha256: "9df6b3d6ec86f83ebf9b1e542866639dd2f08a6c2696b2efd2e8fd88ff566596", wayback_url: "https://web.archive.org/web/20050117154922/http://www.toolkitzone.com/forums/viewtopic.php?p=137213&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12150_amp_", captured: "20050125050353", sha256: "f32fea98f7412e1532e01989e4b29b9df229fc866e24dfcfb00bab43968f7db7", wayback_url: "https://web.archive.org/web/20050125050353/http://www.toolkitzone.com:80/forums/viewtopic.php?t=12150&amp"}
 links:
   - {url: "http://www.freewebs.com/luda619", status: "external", local: null}
 ---

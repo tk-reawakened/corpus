@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=8741"
 written: "2004-09-14T19:52:00"
 last_post: "2004-09-15T18:08:00"
 date_confidence: "exact"
-captured: ["20041228174839"]
+captured: ["20041228174839", "20050108024847"]
 author: "TK Game Boy"
 repliers: ["THeanimeguy", "Angel of Death", "Asimir", "joao_foscarini", "Nih", "mr picso", "the_slasher07", "Dark Paladin"]
 authors: ["TK Game Boy", "THeanimeguy", "Angel of Death", "Asimir", "joao_foscarini", "Nih", "mr picso", "the_slasher07", "Dark Paladin"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_94402_amp_", captured: "20041228174839", sha256: "ef9ca4370328d54abbb62186df8491fdd0f4a5d74812e43dd63372f4074bffc2", wayback_url: "https://web.archive.org/web/20041228174839/http://www.toolkitzone.com/forums/viewtopic.php?p=94402&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_8741_amp_", captured: "20050108024847", sha256: "31010a4cd6307d161a22648ca136d08de33642554de7e46f8d48bd5709567149", wayback_url: "https://web.archive.org/web/20050108024847/http://www.toolkitzone.com/forums/viewtopic.php?t=8741&amp="}
 links:
   - {url: "http://pages.prodigy.net/joedeangelis/images/donkey%20(3", status: "external", local: null}
 ---

@@ -14,13 +14,13 @@ authors: []
 comments_present: 0
 f_about: "classes"
 f_date: "character"
-f_format: "new"
+f_format: "quite"
 f_language: "read"
 f_name: "default"
 f_type: "open"
 f_version: "plugin"
 f_website: "here"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/member/geoff/mindmap/index", captured: "20150429114306", sha256: "fb4c690145e4e864a35876cb3453731d863f2b8c6073522e6e43799e0c8acd41", wayback_url: "https://web.archive.org/web/20150429114306/http://rpgtoolkit.net/member/geoff/mindmap/"}
 ---
@@ -28,7 +28,8 @@ source_captures:
 # Heraldry: Freija / Khin
 
 [![Geoff](thumb/80/community/images/avatars/upload/1583_1311464985.JPG)](member/geoff/)
-Immortal, Engineer Guild 2004 Geoff
+Geoff
+Immortal, Engineer Guild
 feature
 textures
 through
@@ -42,38 +43,29 @@ certainly
 valmar
 firefox
 look
-ill
 vote
 better
 nether
 required
 simple
 trying
-gif
 basic
 geoffs
 down
-hos
 gift
 november
-jar
 command
 item
 stuff
 plugin
 nice
-tk3
-add
 place
 read
 runs
 chance
 really
 again
-two
-out
 editor
-rpg
 custom
 experience
 single
@@ -83,14 +75,12 @@ idea
 unless
 means
 development
-gui
 over
 intended
 even
 away
 systems
 last
-2010
 future
 seafroggys
 something
@@ -107,9 +97,7 @@ machine
 classes
 world
 board
-exe
 implement
-buy
 remember
 written
 images
@@ -117,8 +105,6 @@ character
 load
 heard
 anything
-new
-web
 quite
 they
 list
@@ -128,14 +114,11 @@ make
 likely
 back
 least
-com
 balance
 easier
 engine
 three
-bit
 software
-who
 party
 team
 wouldnt
@@ -150,7 +133,6 @@ also
 rpgcode
 should
 similar
-yay
 past
 slow
 default
@@ -160,7 +142,6 @@ updated
 plugins
 anyone
 line
-png
 shouldnt
 programs
 give
@@ -168,26 +149,20 @@ click
 download
 very
 quot
-url
 days
 game
 features
 basically
 detail
-old
 understand
 finally
 after
 release
 having
 anyway
-mac
 based
-got
 warp
 since
-bnp
-far
 real
 class
 would
@@ -196,7 +171,6 @@ find
 disable
 cause
 start
-own
 virtual
 edition
 mobs
@@ -210,13 +184,10 @@ looking
 bukkit
 google
 open
-bug
 knows
 data
 core
-ive
 program
-off
 believe
 moment
 works
@@ -230,7 +201,6 @@ later
 file
 sort
 michaelpennington
-yeh
 other
 manually
 done
@@ -239,14 +209,12 @@ kind
 files
 actually
 geoff
-svn
 banned
 html
 edit
 pretty
 acra
 games
-did
 info
 quote
 choice

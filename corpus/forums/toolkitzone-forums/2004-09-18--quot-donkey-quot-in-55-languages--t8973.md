@@ -3,7 +3,7 @@ kind: forum-thread
 id: "toolkitzone-forums/8973"
 site: "toolkitzone.com"
 board: "toolkitzone.com forums (phpBB2)"
-forum: "Cubic"
+forum: "OT Republic embassy"
 skin: "phpbb2"
 thread_id: "8973"
 title: "&quot;Donkey&quot; in 55 languages"
@@ -11,20 +11,22 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=8973"
 written: "2004-09-18T09:04:00"
 last_post: "2004-09-27T20:48:00"
 date_confidence: "exact"
-captured: ["20041226085814"]
+captured: ["20041226085814", "20050108024859"]
 author: "Willy Wonka"
 repliers: ["Deathy", "R043482", "matt72186", "mr picso", "Dark Paladin", "Gnarf", "seveneternal", "Buzzkill2000", "IQsoftware", "Dont_Think_So"]
 authors: ["Willy Wonka", "Deathy", "R043482", "matt72186", "mr picso", "Dark Paladin", "Gnarf", "seveneternal", "Buzzkill2000", "IQsoftware", "Dont_Think_So"]
 posts_present: 15
 pages_present: [1]
-pages_total: 1
+pages_total: 2
 posts_per_page: 15
-complete: true
-encoding: latin-1
-converter_version: "1"
-gaps: []
+complete: false
+encoding: "windows-1252"
+converter_version: "2"
+gaps:
+  - {page: 2, start: 16, end: 30, url: "http://toolkitzone.com/forums/viewtopic.php?t=8973&start=15", reason: "never-captured"}
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_101632_amp_", captured: "20041226085814", sha256: "494fba9fed0900a08c0b0207ec14a3d1daaca5254baa5507a79b3783ccd792fb", wayback_url: "https://web.archive.org/web/20041226085814/http://www.toolkitzone.com/forums/viewtopic.php?p=101632&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_8973_amp_", captured: "20050108024859", sha256: "966a71e950aa7ad3c0c3dacf201e8442e3ec106eca892aebc68104b60981d891", wayback_url: "https://web.archive.org/web/20050108024859/http://www.toolkitzone.com/forums/viewtopic.php?t=8973&amp="}
 links: []
 ---
 
@@ -275,3 +277,6 @@ Translations
 * Upper Sorbian: elefant, (słon)
 * Welsh: eliffant
 Now THAT is a very useful site Smile
+
+> [!missing] gap:16-30 · http://toolkitzone.com/forums/viewtopic.php?t=8973&start=15 · never-captured
+> Page 2 of 2 was not recovered.

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=3433"
 written: "2004-05-17T21:09:00"
 last_post: "2004-09-02T07:21:00"
 date_confidence: "exact"
-captured: ["20050120115937"]
+captured: ["20050120115937", "20050130093338"]
 author: "TK Game Boy"
 repliers: ["Asimir", "TKGB", "neiltaco", "khainethebloodyhanded", "Hunter4hire"]
 authors: ["TK Game Boy", "Asimir", "TKGB", "neiltaco", "khainethebloodyhanded", "Hunter4hire"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 30
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_86575_amp_", captured: "20050120115937", sha256: "28580a7eb5b949feed853ed4711ba9d2eaf4779b894805295ad5e013633b374d", wayback_url: "https://web.archive.org/web/20050120115937/http://www.toolkitzone.com:80/forums/viewtopic.php?p=86575&amp"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_3433_amp_", captured: "20050130093338", sha256: "73f33e04d6b0fb510b19132f5a1f9266d81ae9e94153e62652fe06a0e2a0e49c", wayback_url: "https://web.archive.org/web/20050130093338/http://www.toolkitzone.com/forums/viewtopic.php?t=3433&amp="}
 links:
   - {url: "http://ag.arizona.edu/~rjsmith/wolf.jpg", status: "external", local: null}
   - {url: "http://members.aol.com/pjay99/tank-baffle.jpg", status: "external", local: null}

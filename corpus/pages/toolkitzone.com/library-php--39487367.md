@@ -14,7 +14,7 @@ authors: []
 comments_present: 0
 path: "Library > Fiction"
 f_about: "The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects."
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/library.php__mode_browse_sec_42_page_1", captured: "20060328051941", sha256: "3e76f2229d82c2269d597307d1b6c1bc01964d09a0f896357eebea2b8a726e45", wayback_url: "https://web.archive.org/web/20060328051941/http://toolkitzone.com:80/library.php?mode=browse&sec=42&page=1&PHPSESSID=bdcceeefceef8ff863ad82d0d089ece4"}
 ---
@@ -23,11 +23,11 @@ source_captures:
 
 **Library > Fiction**
 **Sub-Categories**
-(23) **Documents**
+**Documents** (23)
 results per page
-5 10 20 30 40 50
+51020304050
 sort by
-author date added title type
+authordate addedtitletype
 Library > Fiction
 March 10 2006, 7:40 am
 Introduction and opening chapter from rockoneforyou's creation, The Forgotten Cause. Set in the future, the political landscape of the world is in turmoil as domestic upheaval and civil war is causing the downfaill of governments across the globe.
@@ -46,8 +46,8 @@ After three days of voting we have shortened our list of twenty authors to just 
 The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects.
 **Single Keyword**
 **Search In**
-keywords author
+keywordsauthor
 **Results per Page**
-5 10 20 30 40 50
+51020304050
 **Sort By**
-author date added title type
+authordate addedtitletype

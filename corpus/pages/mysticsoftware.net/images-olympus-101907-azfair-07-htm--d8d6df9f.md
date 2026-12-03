@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/images/olympus/101907/azfair_07.htm", captured: "20090107094100", sha256: "45badab8c20d8b57740360c4e56c90f93934bd231c08cefd5c49847073f6bda7", wayback_url: "https://web.archive.org/web/20090107094100/http://www.mysticsoftware.net/images/olympus/101907/azfair_07.htm"}
 ---

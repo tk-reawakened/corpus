@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/seahomoned"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Seahomoned"
 original_url: "http://forums.mysticsoftware.net/art/seahomoned"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/seahomoned", captured: "20210922091059", sha256: "1f6a6f9525b8ef1aedbea268b4dab6fa64ae4050d5dbb105c89dd8de7fe7a4f3", wayback_url: "https://web.archive.org/web/20210922091059/http://forums.mysticsoftware.net/art/seahomoned"}
 ---
 
-# - Menu ☰
+# Seahomoned
 
-Seahomoned
 [![](/i/standard/seahomoned.png)](/art/seahomoned?size=big)
-| [Big Version](/art/seahomoned?size=big) [Download Hi-Res](/i/full/seahomoned.png)
-Seahomoned
+[Big Version](/art/seahomoned?size=big) | [Download Hi-Res](/i/full/seahomoned.png)
 Drawn **February 27th, 2021**
 Gumdrop digivolves into.
 [url=https://art.by.virmir.com/art/seahomoned][img]https://art.by.virmir.com/i/thumb/seahomoned.png[/img][/url]

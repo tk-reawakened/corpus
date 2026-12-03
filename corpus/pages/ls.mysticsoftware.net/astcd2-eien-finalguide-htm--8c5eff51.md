@@ -2,7 +2,7 @@
 kind: page
 id: "ls.mysticsoftware.net/ls.mysticsoftware.net/astcd2/eien/finalguide.htm"
 site: "ls.mysticsoftware.net"
-title: "4.1 Mizuka"
+title: "4.1Mizuka"
 original_url: "http://ls.mysticsoftware.net/astcd2/eien/finalguide.htm"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,17 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/ls.mysticsoftware.net/astcd2/eien/finalguide.htm", captured: "20071019053011", sha256: "f68eda7f60770a30cbd526ba56052becc65c79b114649a7e28a37ee53935e811", wayback_url: "https://web.archive.org/web/20071019053011/http://ls.mysticsoftware.net/astcd2/eien/finalguide.htm"}
 ---
 
-# 4.1 Mizuka
+# 4.1Mizuka
 
 4. Walkthrough
 The following are the choices required to complete each scenario.
 I realise these probably don't match the choices shown in the game (I translated them out of a walkthrough), but they ought to be easy enough to work out from context.
-**4.1 Mizuka**
+**4.1Mizuka**
 (30/11): Refuse to eat lunch with her
 (14,17/12): Have fun on the way home (If this doesn't come up on the 17th, you've messed up)
 (19/12): Participate in Sumii's game
@@ -35,7 +35,7 @@ I realise these probably don't match the choices shown in the game (I translated
 (24/12): Just my imagination
 (9/1): Fall asleep on purpose again
 (9/1): Tease her
-**4.2 Nanase**
+**4.2Nanase**
 (3/12): Get the English question right
 (3/12): Let Kouhei answer 6 and 9, and Nanase the other questions
 (4/12): Talk to her about food
@@ -51,7 +51,7 @@ I realise these probably don't match the choices shown in the game (I translated
 (1/3): Go through with it
 (9-11/3): Get up quickly, breakfast, lightly grab, toilet, big, change. Note that you can't win this on the first day.
 (?/3): 'Remain together as we are now' is the good ending, but you'll need to follow the other option to see the remaining CG.
-**4.3 Mayu**
+**4.3Mayu**
 (3/12): Help Nanase up
 (7/12): Pass through the hills
 (7/12): Help Mayu
@@ -67,7 +67,7 @@ I realise these probably don't match the choices shown in the game (I translated
 (24/12): 'She's my girlfriend'
 (?/?): Keep her company
 (?/?): Try it
-**4.4 Mio**
+**4.4Mio**
 (3/12): Run without helping Nanase
 (19/12): Show up to club activities
 (21/12): Go to club activities
@@ -79,7 +79,7 @@ I realise these probably don't match the choices shown in the game (I translated
 (24/2): About what happens now
 (7/3): The cafeteria
 (7/3): To the drama club room
-**4.5 Misaki**
+**4.5Misaki**
 (4/12): Accept her challenge
 (16/12): Go to the library
 (16/12): Ask for her address too
@@ -92,7 +92,7 @@ I realise these probably don't match the choices shown in the game (I translated
 Go to the classroom, up the stairs, up the stairs, up the stairs
 (17/2): Call out to her
 (3/3): Go with her
-**4.6 Akane**
+**4.6Akane**
 (2/12): Hurry home without inviting anyone
 (3/12): Go to the courtyard
 (4/12): Go with her
@@ -112,7 +112,7 @@ Go to the classroom, up the stairs, up the stairs, up the stairs
 (1/3): Agree to buy the waffles
 (20/3): Continue to wait
 (20/3): Look for Akane
-**4.7 Hikami Shun**
+**4.7Hikami Shun**
 (He won't show up until you've seen at least one true ending)
 (30/11): Turn up to club activities
 (1/12): Turn up to club activities (without following Nanase around)

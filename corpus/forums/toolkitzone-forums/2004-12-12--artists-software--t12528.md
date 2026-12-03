@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12528"
 written: "2004-12-12T21:51:00"
 last_post: "2004-12-14T01:54:00"
 date_confidence: "exact"
-captured: ["20050119034047"]
+captured: ["20050119034047", "20050128065141"]
 author: "mr picso"
 repliers: ["zzz", "JuanK_CorP", "tacofernandez", "G_Dragon", "Slasher", "Perdition"]
 authors: ["mr picso", "zzz", "JuanK_CorP", "tacofernandez", "G_Dragon", "Slasher", "Perdition"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_139274_amp_", captured: "20050119034047", sha256: "00bbbd2f9cd17a5e15c83a68532405c24776297a95e51d065c889434a50cd591", wayback_url: "https://web.archive.org/web/20050119034047/http://www.toolkitzone.com/forums/viewtopic.php?p=139274&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12528_amp_", captured: "20050128065141", sha256: "769e298370dfcfb9e970739d0f2fd911ddcb4120c51da2aac16e2e2725b44ecd", wayback_url: "https://web.archive.org/web/20050128065141/http://www.toolkitzone.com/forums/viewtopic.php?t=12528&amp="}
 links:
   - {url: "http://gimp-win.sourceforge.net/", status: "external", local: null}
 ---

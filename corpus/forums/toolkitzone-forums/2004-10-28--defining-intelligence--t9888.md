@@ -20,8 +20,8 @@ pages_present: [2]
 pages_total: 2
 posts_per_page: 15
 complete: false
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps:
   - {page: 1, start: 1, end: 15, url: "http://toolkitzone.com/forums/viewtopic.php?t=9888", reason: "never-captured"}
 source_captures:
@@ -64,7 +64,7 @@ I just refer to the dictionary...
 > Information; news. See Synonyms at news.
 > Secret information, especially about an actual or potential enemy.
 > An agency, staff, or office employed in gathering such information.
-> Espionage agents, organizations, and activities considered as a group: Intelligence is nothing if not an institutionalized black market in perishable commodities (John le Carré).
+> Espionage agents, organizations, and activities considered as a group: “Intelligence is nothing if not an institutionalized black market in perishable commodities” (John le Carré).
 >
 
 Who can refute that? Razz
@@ -87,7 +87,7 @@ Who can refute that? Razz
 > > Information; news. See Synonyms at news.
 > > Secret information, especially about an actual or potential enemy.
 > > An agency, staff, or office employed in gathering such information.
-> > Espionage agents, organizations, and activities considered as a group: Intelligence is nothing if not an institutionalized black market in perishable commodities (John le Carré).
+> > Espionage agents, organizations, and activities considered as a group: “Intelligence is nothing if not an institutionalized black market in perishable commodities” (John le Carré).
 > >
 >
 > Who can refute that? Razz

@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/cryosoft.mysticsoftware.net/index", captured: "20071110002326", sha256: "0ad5429fbd255a91ca6fac022266b32adaf5f07b23ddf033ef9139453b194203", wayback_url: "https://web.archive.org/web/20071110002326/http://cryosoft.mysticsoftware.net/"}
   - {path: "wayback/mysticsoftware.net/cryosoft.mysticsoftware.net/index-f847fe", captured: "20071110002326", sha256: "0ad5429fbd255a91ca6fac022266b32adaf5f07b23ddf033ef9139453b194203", wayback_url: "https://web.archive.org/web/20071110002326/http://cryosoft.mysticsoftware.net/"}
@@ -21,6 +21,18 @@ source_captures:
 # Index of /
 
 ```
-25-Oct-2007 08:05 - 07-Sep-2007 12:32 - 01-Oct-2006 17:47 - 09-Oct-2007 05:52 2k 26-Aug-2007 23:52 1022k 26-Aug-2007 23:53 538k 26-Aug-2007 23:41 638k 26-Aug-2007 23:41 475k 26-Aug-2007 23:40 512k 26-Aug-2007 23:40 524k 26-Aug-2007 23:41 522k 26-Aug-2007 23:41 514k![](/icons/blank.gif) Name Last modified Size Description
-![[DIR]](/icons/back.gif) Parent Directory![[DIR]](/icons/folder.gif) Guild_Website/![[DIR]](/icons/folder.gif) TenjikuRounin/![[TXT]](/icons/text.gif) Vocab (redacted: address).rtf![[IMG]](/icons/image2.gif) gw030.jpg![[IMG]](/icons/image2.gif) gw035.jpg![[IMG]](/icons/image2.gif) gw046.jpg![[IMG]](/icons/image2.gif) gw047.jpg![[IMG]](/icons/image2.gif) gw048.jpg![[IMG]](/icons/image2.gif) gw049.jpg![[IMG]](/icons/image2.gif) gw050.jpg![[IMG]](/icons/image2.gif) gw051.jpg
+![](/icons/blank.gif) Name                    Last modified       Size  Description
+---
+![[DIR]](/icons/back.gif) Parent Directory        25-Oct-2007 08:05      -
+![[DIR]](/icons/folder.gif) Guild_Website/          07-Sep-2007 12:32      -
+![[DIR]](/icons/folder.gif) TenjikuRounin/          01-Oct-2006 17:47      -
+![[TXT]](/icons/text.gif) Vocab (redacted: address).rtf       09-Oct-2007 05:52     2k
+![[IMG]](/icons/image2.gif) gw030.jpg               26-Aug-2007 23:52  1022k
+![[IMG]](/icons/image2.gif) gw035.jpg               26-Aug-2007 23:53   538k
+![[IMG]](/icons/image2.gif) gw046.jpg               26-Aug-2007 23:41   638k
+![[IMG]](/icons/image2.gif) gw047.jpg               26-Aug-2007 23:41   475k
+![[IMG]](/icons/image2.gif) gw048.jpg               26-Aug-2007 23:40   512k
+![[IMG]](/icons/image2.gif) gw049.jpg               26-Aug-2007 23:40   524k
+![[IMG]](/icons/image2.gif) gw050.jpg               26-Aug-2007 23:41   522k
+![[IMG]](/icons/image2.gif) gw051.jpg               26-Aug-2007 23:41   514k
 ```

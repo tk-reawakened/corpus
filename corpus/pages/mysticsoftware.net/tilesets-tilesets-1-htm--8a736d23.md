@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 f_title: "Artist/Ripper:"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/tilesets/tilesets_1.htm", captured: "20030425115518", sha256: "a20e7e18486d98f1c256eb2a81ea579e1eb359ccdf4d893546933e52a5b4c24b", wayback_url: "https://web.archive.org/web/20030425115518/http://www.mysticsoftware.net/tilesets/tilesets_1.htm"}
 ---
@@ -94,7 +94,6 @@ James
 22/45
 [Yes](james_starwars-set.gif)
 [Terrain Sets](jtg_terrain-set.zip)
-JTG
 89/?
 [Yes](jtg_terrain-set.jpg)
 [Lego Set](lego_tst_zootso.zip)
@@ -117,4 +116,5 @@ Resource Section
 New Files
 Updated Files
 ![](../images/statistics.png)
+in 800x600x32 or higher resolution.
 Mystic Software (HTML) v2.0

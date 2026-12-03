@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 path: "> > (ALL CAPS)"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/tkgr.mysticsoftware.net/awards/2002/gallery.htm", captured: "20031217133103", sha256: "667f96844b06236d3951b8f0119c268e20443bd4b741e7c0a86a074c46a5f297", wayback_url: "https://web.archive.org/web/20031217133103/http://tkgr.mysticsoftware.net/awards/2002/gallery.htm"}
 ---

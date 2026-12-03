@@ -16,8 +16,7 @@ f_description: "The Origin will be a epic rpg with heaps of side quest and a sto
 f_led_by: "suohryu"
 f_rating: "0 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_6604", captured: "20060621135953", sha256: "524abf99b5fc690a47cddfd215d5850c9fbf38abefc353c3aa186a3b805a9272", wayback_url: "https://web.archive.org/web/20060621135953/http://toolkitzone.com/games.php?image=6604"}
 ---
@@ -32,5 +31,6 @@ June 14 2006, 10:12 pm
 This is the first design for my title screen i usually change my mind in the end but right now i am liking this one let me know what you people in cyber space think
 ![Tittle Screen](/mygames/images/2081/6604.jpg)
 June 14 2006, 10:14 pm
-I like, I like. Looking forward to seeing more- 5/5
+I like, I like.
+Looking forward to seeing more- 5/5
 [![Tittle Screen](games/phpThumb.php?src=../mygames/images/2081/6604.jpg&w=175)](games.php?image=6604)

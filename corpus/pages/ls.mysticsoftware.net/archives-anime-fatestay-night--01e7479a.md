@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/ls.mysticsoftware.net/archives/anime/fatestay_night/index", captured: "20060807183554", sha256: "da18209cf1069f836106b786d9d2a6a1c899edb8ce180a407646c2a002da399d", wayback_url: "https://web.archive.org/web/20060807183554/http://ls.mysticsoftware.net/archives/anime/fatestay_night/"}
 ---

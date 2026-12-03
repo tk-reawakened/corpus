@@ -14,12 +14,10 @@ authors: ["Khin"]
 comments_present: 0
 f_description: "The first from the the four-volume HERALDRY series. The game promises to raise the standards of RPG TOOLKIT games--graphically, and gameplay-wise. You play the role of Freija Moonault, a highschool kickout and daughter of the great Moonault carthographers. As Freija, your goal is to rediscover the world and disprove of the historical lies that your government has fed to the people."
 f_led_by: "Khin"
-f_other_members: ", , ashe Frei angelis"
 f_rating: "159 votes cast"
 f_status: "Demo"
-f_toolkit_version: "3.x"
 f_website: "Pigments Arts Company"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_4244", captured: "20060216054201", sha256: "58f7e1e3143b3885663157d409ce8fc5ea3f420d856b5f1c20f1eb7d8cc18423", wayback_url: "https://web.archive.org/web/20060216054201/http://www.toolkitzone.com/games.php?image=4244"}
 ---
@@ -30,7 +28,6 @@ February 14, 2006, 11:22 am
 Demo
 The first from the the four-volume HERALDRY series. The game promises to raise the standards of RPG TOOLKIT games--graphically, and gameplay-wise. You play the role of Freija Moonault, a highschool kickout and daughter of the great Moonault carthographers. As Freija, your goal is to rediscover the world and disprove of the historical lies that your government has fed to the people.
 **Heraldry: Freija**
-> Dialog Box Implementation [Game Feature Gallery](games.php?mode=images&view=2&game=69)
 August 28 2005, 5:45 am
 Instead of dicking out what style of dialogue box we'll implement, we'll let you, the gamers customize it. Here's one of the many skins to choose from.
 ![Dialog Box Implementation](/mygames/images/69/4244.jpg)

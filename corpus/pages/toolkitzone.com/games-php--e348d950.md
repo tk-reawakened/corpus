@@ -16,8 +16,7 @@ f_description: "Evil Vegetarian Zombies are trying to take over the world..."
 f_led_by: "Hamster"
 f_rating: "11 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_3303", captured: "20051212203257", sha256: "b9fa661bf48820d3c4ca7f7f8132a6d89c80974f2183b652830f5e6c184ae9ba", wayback_url: "https://web.archive.org/web/20051212203257/http://www.toolkitzone.com/games.php?image=3303"}
 ---
@@ -40,11 +39,14 @@ Very nice. It looks like the image compression kinda screwed up the quality of t
 June 17 2005, 11:49 am
 That looks really good! Well Done
 June 18 2005, 3:43 pm
-Wow
 June 23 2005, 6:56 pm
-Awseome! I gave it a 5. Some things could be changed, but it is still outstanding. I think the perspective is just a little off. Still a 5 though!
+Awseome!
+I gave it a 5.
+Some things could be changed, but it is still outstanding.
+I think the perspective is just a little off. Still a 5 though!
 August 4 2005, 7:13 pm
-Pretty. ^_^ 5/5. However, The trees could use a little work, and the part where the road and the railroad cross doesn't look quite right... It's hard to distinguish. Other than that, great. :D
+Pretty. ^_^ 5/5.
+However, The trees could use a little work, and the part where the road and the railroad cross doesn't look quite right... It's hard to distinguish. Other than that, great. :D
 December 7 2005, 10:45 am
 5/5 cool
 December 7 2005, 10:45 am

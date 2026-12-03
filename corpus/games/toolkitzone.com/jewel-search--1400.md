@@ -12,13 +12,13 @@ author: "corim123"
 repliers: []
 authors: ["corim123"]
 comments_present: 0
+f_about: "No information added."
 f_description: "The sacred Jewel was the source of wealth and food for Kiya , now it has been torn into 7 shards and stolen!Will you help recover the pieces?"
 f_led_by: "corim123"
 f_other_members: "drcrazy4"
 f_rating: "12 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__game_1400", captured: "20051212200208", sha256: "4c61d2f6cafc25a8ff16f5a1f76a542f3712a98aa8e4cb88384084f608e6fb50", wayback_url: "https://web.archive.org/web/20051212200208/http://www.toolkitzone.com:80/games.php?game=1400&PHPSESSID=f94a958cb47362e9983916984c751696"}
   - {path: "wayback/toolkitzone.com/games.php__mode_news_game_1400", captured: "20051212224602", sha256: "dd8fa10c6cea7366a0f0b421f05b65469fa9b569502c7434788cf06fa059491c", wayback_url: "https://web.archive.org/web/20051212224602/http://www.toolkitzone.com:80/games.php?mode=news&game=1400&PHPSESSID=f94a958cb47362e9983916984c751696"}
@@ -37,9 +37,7 @@ source_captures:
 
 The sacred Jewel was the source of wealth and food for Kiya , now it has been torn into 7 shards and stolen!Will you help recover the pieces?
 **Jewel Search**
-(4) **News Items**
-results per page
-5 10 20 30 40 50
+**News Items** (4)
 October 20 2005, 8:14 am
 I am no longer going to post my game on this site, but only on my website, I will allow 10 total people to be beta testers, 5 from the web 5 from here please e-mail me (redacted: email)...
 September 1 2005, 8:20 am
@@ -48,3 +46,18 @@ August 28 2005, 4:48 pm
 I am recruiting drcrazy4 to help with graphics ect, I will put up his version soon along with my version for him to refurbrish....
 August 3 2005, 2:11 pm
 Today, its out with the old and in with the new, I have added some improvements and I think made it more fun!I still haven't changed the default charcters, but its on my to do list, along with the next Jewel shard, please keep your ears open, as ther...
+
+## Media
+
+Found a media item for this game? Then click [here](games.php?mode=media&view=report&game=1400) and tell us about it!
+
+## Feedback
+
+**Feedback** (1)
+**drcrazy4**
+August 15 2005, 11:19 am
+soz bout the comment this game is okay.keep on working on it!...
+
+## Overview
+
+I am no longer going to post my game on this site, but only on my website, I will allow 10 total people to be beta testers, 5 from the web 5 from here please e-mail me (redacted: email)... **[ [more](games.php?news=2645)]**

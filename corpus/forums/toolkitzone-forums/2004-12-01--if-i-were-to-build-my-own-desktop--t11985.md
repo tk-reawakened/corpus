@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11985"
 written: "2004-12-01T04:38:00"
 last_post: "2004-12-02T17:13:00"
 date_confidence: "exact"
-captured: ["20041226222521"]
+captured: ["20041226222521", "20050102200916"]
 author: "Ivan"
 repliers: ["Spyder", "Michael J. Hill", "Randy"]
 authors: ["Ivan", "Spyder", "Michael J. Hill", "Randy"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_133579_amp_", captured: "20041226222521", sha256: "c9334b6a3623cb1d41a6c08a5ced9ec73d3ffa206c0941df1f7c0b303ab9a4f8", wayback_url: "https://web.archive.org/web/20041226222521/http://www.toolkitzone.com/forums/viewtopic.php?p=133579&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11985_amp_", captured: "20050102200916", sha256: "e3de30a519e69481bbdeca23019f801b6dd0a04a222353fcaa363e3723e3f79a", wayback_url: "https://web.archive.org/web/20050102200916/http://www.toolkitzone.com/forums/viewtopic.php?t=11985&amp="}
 links:
   - {url: "http://www.ewiz.com/detail.php?p=AT-X800VVS&c=pw", status: "external", local: null}
   - {url: "http://www.newegg.com/app/ViewProductDesc.asp?description=13-127-181&depa=1", status: "external", local: null}

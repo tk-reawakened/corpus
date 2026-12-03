@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 f_downloads: "Basically, these are the tilesets I don't want anymore. Anyone's free to take them."
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/rrealm.mysticsoftware.net/downloads.html", captured: "20020702120515", sha256: "3990803254e73d6516b13f17c3ede7a9aa6f3ca3d221515dc1639f322b84a016", wayback_url: "https://web.archive.org/web/20020702120515/http://rrealm.mysticsoftware.net/downloads.html"}
   - {path: "wayback/mysticsoftware.net/rrealm.mysticsoftware.net/downloads.html-b9f346", captured: "20020702120515", sha256: "3990803254e73d6516b13f17c3ede7a9aa6f3ca3d221515dc1639f322b84a016", wayback_url: "https://web.archive.org/web/20020702120515/http://rrealm.mysticsoftware.net/downloads.html"}
@@ -22,8 +22,8 @@ source_captures:
 # (c) 2002 Reverie Realm.
 
 Basically, these are the tilesets I don't want anymore. Anyone's free to take them.
-: Contains the house structure of Verge +other [RRealmCustom00](downloads/RRealmCustom00.zip)
-: Plants, shrubs--transparent [RRealmCustom01](downloads/RRealmCustom01.zip)
-: Modification of the above + others [RRealmCustom02](downloads/RRealmCustom02.zip)
+[RRealmCustom00](downloads/RRealmCustom00.zip) : Contains the house structure of Verge +other
+[RRealmCustom01](downloads/RRealmCustom01.zip): Plants, shrubs--transparent
+[RRealmCustom02](downloads/RRealmCustom02.zip) : Modification of the above + others
 **********
 **(c) 2002 Reverie Realm.**

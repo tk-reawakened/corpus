@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=24318"
 written: "2005-10-14T23:52:00"
 last_post: "2005-10-23T14:55:00"
 date_confidence: "exact"
-captured: ["20060114205520"]
+captured: ["20060114205520", "20060114214921"]
 author: "doomedbluedragon"
 repliers: ["Tao-Kun", "csir", "Ryukenshen", "phishit"]
 authors: ["doomedbluedragon", "Tao-Kun", "csir", "Ryukenshen", "phishit"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "utf-8"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_264638_amp_3Bsid_8db438acaec4d8f7978cf7240c271565", captured: "20060114205520", sha256: "d361c43acee5db8c9721ebe07a084f843f1a07741c305db20fb9a2d9b41de6d0", wayback_url: "https://web.archive.org/web/20060114205520/http://www.toolkitzone.com/forums/viewtopic.php?p=264638&amp%3Bsid=8db438acaec4d8f7978cf7240c271565"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_24318_amp_3Bsid_8db438acaec4d8f7978cf7240c271565", captured: "20060114214921", sha256: "78e6c9489ef78f1b27e357c47a5d4882cc59ebbf943b72a3520e0111db2b76fe", wayback_url: "https://web.archive.org/web/20060114214921/http://www.toolkitzone.com/forums/viewtopic.php?t=24318&amp%3Bsid=8db438acaec4d8f7978cf7240c271565"}
 links:
   - {url: "http://img428.imageshack.us/img428/567/basic4kp.png", status: "external", local: null}
   - {url: "http://img428.imageshack.us/img428/6871/bsscreen4yk.png", status: "external", local: null}

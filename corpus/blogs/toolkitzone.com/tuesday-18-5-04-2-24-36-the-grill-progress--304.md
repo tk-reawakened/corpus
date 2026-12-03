@@ -15,7 +15,7 @@ comments_present: 0
 f_interests: "Internet, programming, music"
 f_joined: "January 28, 2004"
 f_username: "Night_Elf"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/blog.php__mode_view_entry_304", captured: "20060212052527", sha256: "d06722add5b136bb6e0fd81755c0d3ae1bb4ac387b51ab8fb26cb679c95efe55", wayback_url: "https://web.archive.org/web/20060212052527/http://www.toolkitzone.com:80/blog.php?mode=view&entry=304&PHPSESSID=6984df15b4ee43166f18c0d7e3ee17fe"}
 ---
@@ -23,8 +23,9 @@ source_captures:
 # Tuesday 18/5/04 2:24.36 - The Grill - Progress
 
 by Night_Elf on May 18, 2004
-Sadly, I have had to abort Project: The Grill. My game, The Grill, which was a murder/mystery game where you played a detective with a point and click interface (not made with TK) had to be aborted. We are sad.
-No Comments
+Sadly, I have had to abort Project: The Grill.
+My game, The Grill, which was a murder/mystery game where you played a detective with a point and click interface (not made with TK) had to be aborted.
+We are sad.
 ![](forums/images/avatars/220894500419a684b902f9.jpg)
 Mar 25, 2005
 Mar 3, 2005

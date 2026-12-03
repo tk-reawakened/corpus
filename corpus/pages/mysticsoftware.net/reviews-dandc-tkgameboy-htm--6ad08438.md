@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/reviews/dandc_tkgameboy.htm", captured: "20021231001112", sha256: "94ca73f8f60f584cd3f64eeca04106be99af5e86bf912f70462a51edc1dfed1e", wayback_url: "https://web.archive.org/web/20021231001112/http://mysticsoftware.net/reviews/dandc_tkgameboy.htm"}
 ---
@@ -32,6 +32,7 @@ source_captures:
 ![](../images/top-ne.gif)
 ![](../images/top-w.gif)
 Plug-ins
+- Savage
 ![](../images/top-e.gif)
 ![](../images/top-sw.gif)
 ![](../images/top-s.gif)
@@ -41,9 +42,11 @@ Plug-ins
 ![](../images/top-ne.gif)
 ![](../images/top-w.gif)
 **Deceit and Conquest**
-Reviewer: TK Game Boy Game Author: Cyrus
+Reviewer: TK Game Boy
+Game Author: Cyrus
 The best the I’ve seen in the toolkit. This games shows what the toolkit can accomplish. A excellent game.
-** Graphics-
+**
+Graphics-
 The graphics are perfect. Some of the scene shots are greatly shown. The characters have been drawn with many postures and scenes making more enjoyable to watch.
 **Media-**
 The music in this game rocks (especially when you enter a battle). The creator used MP3’s instead of MIDI files. You have to hear it to believe it.
@@ -59,7 +62,7 @@ I enjoy the battle system a lot. Its easy to use when you know what to do. There
 I have found no bugs in this game. There is the occasional green background from the enemies attacking where its suppose to be transparent but it doesn’t matter to most people.
 **CONCLUSION-**
 The game is great. The story is good and the graphics are at its best. If you have the time to download it, download it.
-** Rating: 9/10
+**Rating: 9/10
 This Review is written by TK Game Boy, dated June 5, 2002
 ![](../images/top-e.gif)
 ![](../images/top-sw.gif)

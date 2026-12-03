@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/rpgstudio.mysticsoftware.net/othergraphic.htm", captured: "20040902100057", sha256: "bd9599f44766dded8af4c8ab6b6a47264871f90037d39e5159f0f4d374f55325", wayback_url: "https://web.archive.org/web/20040902100057/http://www.rpgstudio.mysticsoftware.net/othergraphic.htm"}
 ---

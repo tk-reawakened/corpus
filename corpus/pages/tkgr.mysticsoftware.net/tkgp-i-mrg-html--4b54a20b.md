@@ -2,7 +2,7 @@
 kind: page
 id: "tkgr.mysticsoftware.net/tkgr.mysticsoftware.net/tkgp/i/mrg.html"
 site: "tkgr.mysticsoftware.net"
-title: "I N T E R V I E W - by MrG Martin"
+title: "I N T E R V I E W - MrG by Martin"
 original_url: "http://tkgr.mysticsoftware.net/tkgp/i/mrg.html"
 written: null
 date_confidence: "unknown"
@@ -12,12 +12,12 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/tkgr.mysticsoftware.net/tkgp/i/mrg.html", captured: "20021011141738", sha256: "96e23a2f0fb7cd708266be57c840489ddf7fd53b9d85d02a280911bb390384c0", wayback_url: "https://web.archive.org/web/20021011141738/http://tkgr.mysticsoftware.net/tkgp/i/mrg.html"}
 ---
 
-# I N T E R V I E W - by MrG Martin
+# I N T E R V I E W - MrG by Martin
 
 > I will start by a general question. What are your current and future projects (even outside the TK) ?
 > Right now Zeo-K is taking most of my time. Thanks to Sophia's dedication, perserverance, and pointy stick, I've been able to really make some progress on a project for once in my TK life. Sophia, by the way, is doing terrain and character graphics for the game, and is doing an excellent job at that.

@@ -2,7 +2,7 @@
 kind: page
 id: "mysticsoftware.net/mysticsoftware.net/code.php?mode=1&type=methods"
 site: "mysticsoftware.net"
-title: "Mystic Software"
+title: "Methods"
 original_url: "http://www.mysticsoftware.net/code.php?mode=1&type=methods"
 written: null
 date_confidence: "unknown"
@@ -13,14 +13,13 @@ repliers: []
 authors: []
 comments_present: 0
 duplicate_of: "mysticsoftware.net/mysticsoftware.net/code.php?mode=1&preference=1&type=methods"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/code.php__mode_1_type_methods", captured: "20040628063716", sha256: "b54b8f9e5bf4361e3ffd6a6fef40148f4feafa7eef2e2acbe09e54d9eb21ce81", wayback_url: "https://web.archive.org/web/20040628063716/http://www.mysticsoftware.net/code.php?mode=1&type=methods"}
 ---
 
-# Mystic Software
+# Methods
 
-Methods
 > ![](images/smallbronze.gif) [1-9 Prompt](code.php?mode=2&type=methods&sort=0&id=28)
 > ![](images/smallbronze.gif) [Chriz Methods](code.php?mode=2&type=methods&sort=0&id=29)
 > ![](images/smallsilver.gif) [Cursor Method](code.php?mode=2&type=methods&sort=0&id=30)

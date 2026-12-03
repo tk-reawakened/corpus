@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=29889"
 written: "2006-05-17T21:33:00"
 last_post: "2006-05-19T23:18:00"
 date_confidence: "exact"
-captured: ["20060612034300"]
+captured: ["20060612033626", "20060612034300", "20060612064754"]
 author: "csir"
 repliers: ["UltimaWizard"]
 authors: ["csir", "UltimaWizard"]
@@ -20,11 +20,13 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_321635", captured: "20060612034300", sha256: "43e3ce35f9cd7ce2dca90472143ca3e9299bc71ff499ecfcf4f05cc45f6455e7", wayback_url: "https://web.archive.org/web/20060612034300/http://www.toolkitzone.com/forums/viewtopic.php?p=321635"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_29587_view_previous", captured: "20060612064754", sha256: "02235adc7194020303e698ebd7e8cc17f0a9469f28f78d978ce1e3050e3739de", wayback_url: "https://web.archive.org/web/20060612064754/http://www.toolkitzone.com/forums/viewtopic.php?t=29587&view=previous"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_29889", captured: "20060612033626", sha256: "135566a8f7709c69f911db055383569267616aaf46fe24f69868db7a920a6def", wayback_url: "https://web.archive.org/web/20060612033626/http://www.toolkitzone.com/forums/viewtopic.php?t=29889"}
 links: []
 ---
 

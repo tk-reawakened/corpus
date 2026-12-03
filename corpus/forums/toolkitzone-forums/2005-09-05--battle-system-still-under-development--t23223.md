@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=23223"
 written: "2005-09-05T07:11:00"
 last_post: "2005-09-07T13:34:00"
 date_confidence: "exact"
-captured: ["20051029105816"]
+captured: ["20051029105816", "20051029231336"]
 author: "William"
 repliers: ["new game maker", "Noob From The Grave", "p90m16mp5a4", "Tao-Kun", "????"]
 authors: ["William", "new game maker", "Noob From The Grave", "p90m16mp5a4", "Tao-Kun", "????"]
@@ -20,12 +20,13 @@ pages_present: [1]
 pages_total: 2
 posts_per_page: 15
 complete: false
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps:
   - {page: 2, start: 16, end: 30, url: "http://toolkitzone.com/forums/viewtopic.php?t=23223&start=15", reason: "never-captured"}
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_254647_amp_3Bsid_7cde889a94523dc3911efb6795047320", captured: "20051029105816", sha256: "930befd25a5c097a2ee3095479050fa9461c83b0d062871ae7f82eaae4f02898", wayback_url: "https://web.archive.org/web/20051029105816/http://www.toolkitzone.com/forums/viewtopic.php?p=254647&amp%3Bsid=7cde889a94523dc3911efb6795047320"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_23223_amp_3Bsid_7cde889a94523dc3911efb6795047320", captured: "20051029231336", sha256: "aeb1e6b79789185f235f1d76e41dda49de3e13447e05a3d4a8cdded8f3744a2d", wayback_url: "https://web.archive.org/web/20051029231336/http://www.toolkitzone.com/forums/viewtopic.php?t=23223&amp%3Bsid=7cde889a94523dc3911efb6795047320"}
 links: []
 ---
 

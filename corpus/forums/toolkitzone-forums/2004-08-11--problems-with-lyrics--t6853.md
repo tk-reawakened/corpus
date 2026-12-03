@@ -20,8 +20,8 @@ pages_present: [2]
 pages_total: 3
 posts_per_page: 15
 complete: false
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps:
   - {page: 1, start: 1, end: 15, url: "http://toolkitzone.com/forums/viewtopic.php?t=6853", reason: "never-captured"}
   - {page: 3, start: 31, end: 45, url: "http://toolkitzone.com/forums/viewtopic.php?t=6853&start=30", reason: "never-captured"}
@@ -81,7 +81,7 @@ Goodbye to our fruitless ways.
 I'm never going to leave your side,
 Last time I did, we had to say goodbye.
 _________________
-It's a chance to strike back at the critical brotherhood and give each his comeuppance for evaluative sins of the past - Judith
+“It's a chance to strike back at the critical brotherhood and give each his comeuppance for evaluative sins of the past” - Judith
 
 ### Night_Elf · 2004-08-11 18:21 · #B73368
 
@@ -97,7 +97,7 @@ _________________
 
 Do you have a song you could send or maybe you can tell me what type of lyrics you want and what style you are?
 _________________
-It's a chance to strike back at the critical brotherhood and give each his comeuppance for evaluative sins of the past - Judith
+“It's a chance to strike back at the critical brotherhood and give each his comeuppance for evaluative sins of the past” - Judith
 
 ### Night_Elf · 2004-08-11 20:39 · #B73476
 
@@ -113,7 +113,7 @@ _________________
 Okay, well I would still need to hear something, but if not good luck because I won't be able to help you otherwise.
 Telling stories is a very hard thing. Emotional music can just be clustered thought strew apart to make a meaning. Stories are best derived from personal expeiriences. Think of a time when you were overwhelmed by emotions and write the first thing you felt, followed by why you felt it. Than state what made you feel like that. You can tell a story pretty easy with reference.
 _________________
-It's a chance to strike back at the critical brotherhood and give each his comeuppance for evaluative sins of the past - Judith
+“It's a chance to strike back at the critical brotherhood and give each his comeuppance for evaluative sins of the past” - Judith
 
 ### Deathy · 2004-08-12 02:21 · #B73711
 
@@ -241,7 +241,7 @@ Vindicate you for relief
 Try to think with logic, but
 You defy my beliefs.
 _________________
-It's a chance to strike back at the critical brotherhood and give each his comeuppance for evaluative sins of the past - Judith
+“It's a chance to strike back at the critical brotherhood and give each his comeuppance for evaluative sins of the past” - Judith
 
 ### Night_Elf · 2004-08-18 18:10 · #B77807
 

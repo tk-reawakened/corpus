@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/reviews/criminaljustice_hyren.htm", captured: "20021029040704", sha256: "b6a2dc46c7246c314c920a759c9e4ae30333972b216fb28e465b89e6e6d829f6", wayback_url: "https://web.archive.org/web/20021029040704/http://www.mysticsoftware.net/reviews/criminaljustice_hyren.htm"}
 ---
@@ -32,6 +32,7 @@ source_captures:
 ![](../images/top-ne.gif)
 ![](../images/top-w.gif)
 Plug-ins
+- Savage
 ![](../images/top-e.gif)
 ![](../images/top-sw.gif)
 ![](../images/top-s.gif)
@@ -41,7 +42,8 @@ Plug-ins
 ![](../images/top-ne.gif)
 ![](../images/top-w.gif)
 **A Matter of Criminal Justice**
-Reviewer: Hyren Game Author: Legendary Fox Productions
+Reviewer: Hyren
+Game Author: Legendary Fox Productions
 **Story 6/10**
 It seemed like a fairly interesting story. It's World War III and you work for the CIA. The U.S. is falling apart politically and someone sabatoged your project to save the world.
 **Graphics 5.5/10**

@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/games/the-wizards-tower/says/index", captured: "20141203164241", sha256: "3621cf8dcb551d79b8c4cab180d65c3786a43243ecbb9e4a13dc343369790e8c", wayback_url: "https://web.archive.org/web/20141203164241/http://rpgtoolkit.net/games/the-wizards-tower/says/"}
 ---

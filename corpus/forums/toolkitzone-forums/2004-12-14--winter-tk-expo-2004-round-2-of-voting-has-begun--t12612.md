@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12612"
 written: "2004-12-14T19:21:00"
 last_post: "2004-12-16T20:57:00"
 date_confidence: "exact"
-captured: ["20041228072837"]
+captured: ["20041228072837", "20050107060422"]
 author: "Chaos"
 repliers: ["TK Game Boy", "rpgmaster24", "Delano", "Brad"]
 authors: ["Chaos", "TK Game Boy", "rpgmaster24", "Delano", "Brad"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_140020_amp_", captured: "20041228072837", sha256: "ab8b2f842646457408074f89dbae7ae5f08d17d4e2350999c9df961f2f462aaf", wayback_url: "https://web.archive.org/web/20041228072837/http://www.toolkitzone.com/forums/viewtopic.php?p=140020&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12612_amp_", captured: "20050107060422", sha256: "a26109deb5453d42405d523b7c42dd31220ec4715eefee46ea66e2e0be8f3723", wayback_url: "https://web.archive.org/web/20050107060422/http://www.toolkitzone.com/forums/viewtopic.php?t=12612&amp="}
 links:
   - {url: "http://thanian-nation.com/expo/viewforum.php?f=43", status: "external", local: null}
   - {url: "http://tkrants.toolkitzone.com/tk_rant_wintexpo04_11.gif", status: "never-captured", local: null}

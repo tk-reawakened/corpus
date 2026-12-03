@@ -16,8 +16,7 @@ f_description: "An epic tale that blends flash and RPGKit in Sharmandra's debut 
 f_led_by: "Sharmandra"
 f_rating: "0 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__game_2039", captured: "20060618135941", sha256: "74294983ecb97ae0e2a1c5f107872676a76d719fa9616e57eb85d63d6c77288e", wayback_url: "https://web.archive.org/web/20060618135941/http://toolkitzone.com:80/games.php?game=2039&PHPSESSID=2fea6a5936e72c0ea33d0dadeea464a0"}
 ---
@@ -27,7 +26,7 @@ source_captures:
 An epic tale that blends flash and RPGKit in Sharmandra's debut game, teaming up with esteemed Flash Artist Specter_General, in a game based on his popular Penndragon Flash.
 **Penndragon: Angel's Journey**
 June 3 2006, 5:36 pm
-SG and I misagreed, hes pretty much doone all he's doing. He's going to make a battle pose, profile, and walking pose of the main characters. I have persmision to use his Flashes in my cartoon. He's agreed that if he gets really interested in this... **[ ] [more](games.php?news=3365)**
+SG and I misagreed, hes pretty much doone all he's doing. He's going to make a battle pose, profile, and walking pose of the main characters. I have persmision to use his Flashes in my cartoon. He's agreed that if he gets really interested in this... **[ [more](games.php?news=3365)]**
 [![Concept MS Paint Battle](games/phpThumb.php?src=../mygames/images/2039/6469.JPG&w=110)](games.php?image=6469)
 [![The Dark Moon- Flash](games/phpThumb.php?src=../mygames/images/2039/6461.JPG&w=110)](games.php?image=6461)
 [![The Weapon- Flash](games/phpThumb.php?src=../mygames/images/2039/6460.JPG&w=110)](games.php?image=6460)

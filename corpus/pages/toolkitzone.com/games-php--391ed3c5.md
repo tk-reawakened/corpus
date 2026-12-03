@@ -14,11 +14,9 @@ authors: ["SonodroidStar"]
 comments_present: 0
 f_description: "The second Dream Land... duh! More comfortable than Dream Land, much harder, too! I'm fill you guy half way in on info later :p It's got a 'version 2' feeling to it, too! (whatever that is...) Anyway, everything but some tiles are going to be custom made. The demo should be finished in less than a week if I ever stop programing my battle system..."
 f_led_by: "SonodroidStar"
-f_other_members: ", , , Xorlak Pezzer Gem_S PickleboyII"
 f_rating: "0 votes cast"
 f_status: "Development"
-f_toolkit_version: "2.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_4703", captured: "20051210153836", sha256: "e640400ea4a1d82be503b025316d1bb9caa38db4561cac98bcc0cbb2749b9b79", wayback_url: "https://web.archive.org/web/20051210153836/http://www.toolkitzone.com/games.php?image=4703"}
 ---

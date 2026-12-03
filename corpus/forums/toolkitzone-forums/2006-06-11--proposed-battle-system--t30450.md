@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=30450"
 written: "2006-06-11T10:55:00"
 last_post: "2006-06-13T23:53:00"
 date_confidence: "exact"
-captured: ["20060621193828"]
+captured: ["20060621193828", "20060628082248"]
 author: "Cedrick Bryan Sagum"
 repliers: ["Cucco", "EnvoyRising", "Malegnis", "forensixman"]
 authors: ["Cedrick Bryan Sagum", "Cucco", "EnvoyRising", "Malegnis", "forensixman"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_327351_amp_3Bsid_0c57ae130f48701185e9e82c931b6e62", captured: "20060621193828", sha256: "8c7bf3268df4a816507ad27d724472ef907b2a640924ec8bc9ece2476d035f32", wayback_url: "https://web.archive.org/web/20060621193828/http://toolkitzone.com/forums/viewtopic.php?p=327351&amp%3Bsid=0c57ae130f48701185e9e82c931b6e62"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_30450_amp_3Bsid_3c64fbe8d7edab80a780b70e61bbd064", captured: "20060628082248", sha256: "72852d95f86c04adac8f7d9f19c437d09a078762947b9c6d35bf6da65f5d3165", wayback_url: "https://web.archive.org/web/20060628082248/http://toolkitzone.com/forums/viewtopic.php?t=30450&amp%3Bsid=3c64fbe8d7edab80a780b70e61bbd064"}
 links: []
 ---
 

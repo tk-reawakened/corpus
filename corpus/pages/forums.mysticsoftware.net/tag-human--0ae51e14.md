@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/tag/human"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Tag: human"
 original_url: "http://forums.mysticsoftware.net/tag/human"
 written: null
 date_confidence: "unknown"
@@ -12,15 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/tag/human", captured: "20211205162733", sha256: "60f52167575e13af86efd55222c9ee9ea2e6b69685c9d111a5dd4ab74c11c853", wayback_url: "https://web.archive.org/web/20211205162733/http://forums.mysticsoftware.net/tag/human"}
 ---
 
-# - Menu ☰
+# Tag: human
 
-Tag: human
-Page: 1 2 3
 [![](/i/thumb/tomek_meets_mara.png)](/art/tomek_meets_mara)
 [![](/i/thumb/eastern_dragoness_powers.png)](/art/eastern_dragoness_powers)
 [![](/i/thumb/fortune_cookie.png)](/art/fortune_cookie)
@@ -45,4 +43,3 @@ Page: 1 2 3
 [![](/i/thumb/appointment.png)](/art/appointment)
 [![](/i/thumb/royal_hip_bump.png)](/art/royal_hip_bump)
 [![](/i/thumb/frog_song_sketch.png)](/art/frog_song_sketch)
-Page: 1 2 3

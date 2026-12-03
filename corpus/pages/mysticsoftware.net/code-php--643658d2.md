@@ -2,7 +2,7 @@
 kind: page
 id: "mysticsoftware.net/mysticsoftware.net/code.php?mode=1&preference=1&type=tilesets"
 site: "mysticsoftware.net"
-title: "Mystic Software"
+title: "Tilesets"
 original_url: "http://www.mysticsoftware.net/code.php?mode=1&type=tilesets&preference=1"
 written: null
 date_confidence: "unknown"
@@ -12,15 +12,14 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/code.php__mode_1_type_tilesets_preference_1", captured: "20070214071421", sha256: "201404657678e7eb6d064fa86fc8d3cdf32152c82eacc3ca4405ee41bb488daa", wayback_url: "https://web.archive.org/web/20070214071421/http://www.mysticsoftware.net/code.php?mode=1&type=tilesets&preference=1"}
 ---
 
-# Mystic Software
+# Tilesets
 
-Tilesets
-> - - - - - -![](images/smallbronze.gif) [Jeff's fun pack](code.php?mode=2&type=tilesets&sort=0&id=220)
+> ![](images/smallbronze.gif) [Jeff's fun pack](code.php?mode=2&type=tilesets&sort=0&id=220)
 > ![](images/smallgold.gif) [RPGMaker Alternate](code.php?mode=2&type=tilesets&sort=0&id=221)
 > ![](images/smallgold.gif) [RPGMaker95 Board sets](code.php?mode=2&type=tilesets&sort=0&id=222)
 > ![](images/smallgold.gif) [RPGMaker95 Charaset](code.php?mode=2&type=tilesets&sort=0&id=223)

@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/tag/charisma"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Tag: charisma"
 original_url: "http://forums.mysticsoftware.net/tag/charisma"
 written: null
 date_confidence: "unknown"
@@ -12,15 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/tag/charisma", captured: "20210922084133", sha256: "3a4966e3379e8e9f26c96754d822e0791e5c977bbb88c298ff7a4539419cda6b", wayback_url: "https://web.archive.org/web/20210922084133/http://forums.mysticsoftware.net/tag/charisma"}
 ---
 
-# - Menu ☰
+# Tag: charisma
 
-Tag: charisma
-Page: 1
 [![](/i/thumb/charisma_sword_afterthoughts.png)](/art/charisma_sword_afterthoughts)
 [![](/i/thumb/charisma_sword,_page_8.png)](/art/charisma_sword%2C_page_8)
 [![](/i/thumb/charisma_sword,_page_7.png)](/art/charisma_sword%2C_page_7)
@@ -32,4 +30,3 @@ Page: 1
 [![](/i/thumb/charisma_sword,_page_1.png)](/art/charisma_sword%2C_page_1)
 [![](/i/thumb/alternate_trident_effects.png)](/art/alternate_trident_effects)
 [![](/i/thumb/alternate_trident_effects_sketch.png)](/art/alternate_trident_effects_sketch)
-Page: 1

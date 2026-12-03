@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=16302"
 written: "2005-03-12T22:28:00"
 last_post: "2005-03-18T01:17:00"
 date_confidence: "exact"
-captured: ["20050317184218", "20050318110302", "20050319035046", "20050319035415"]
+captured: ["20050317182159", "20050317184218", "20050318110302", "20050319035046", "20050319035415"]
 author: "Dredogol"
 repliers: ["Ross L.", "spitfire", "MSAdmin.", "Eternal EoN", "zyrshnikashnu", "joenorton", "Guest", "JMIAH", "Dominea", "Jamic", "Richard Cypher"]
 authors: ["Dredogol", "Ross L.", "spitfire", "MSAdmin.", "Eternal EoN", "zyrshnikashnu", "joenorton", "Guest", "JMIAH", "Dominea", "Jamic", "Richard Cypher"]
@@ -20,14 +20,15 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_179682_amp_", captured: "20050317184218", sha256: "ac1b8f834c39b92af337357a6d7b49764b29a1a51efa639fa162cdbf8b9ed02f", wayback_url: "https://web.archive.org/web/20050317184218/http://www.toolkitzone.com/forums/viewtopic.php?p=179682&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_181976_amp_", captured: "20050319035415", sha256: "e6a2560b03c28c82b498b6ea3fac44f65973823e49c65482f2c249c621992539", wayback_url: "https://web.archive.org/web/20050319035415/http://www.toolkitzone.com/forums/viewtopic.php?p=181976&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_182035", captured: "20050319035046", sha256: "f240b2a821be3f992a97fad09170c1b6c76bdfe4fa87b11fdb2d7179a5b51f07", wayback_url: "https://web.archive.org/web/20050319035046/http://www.toolkitzone.com/forums/viewtopic.php?p=182035"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_182035_amp_", captured: "20050318110302", sha256: "4bf73272047655b4f7c864d0f098bf20513297dea2ed58a59005ef1c3bc32155", wayback_url: "https://web.archive.org/web/20050318110302/http://www.toolkitzone.com/forums/viewtopic.php?p=182035&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_16302_amp_", captured: "20050317182159", sha256: "6b1c686e2832c9ff64879c36808b8b697d142c31c2bac9742b92606e5c27f6c9", wayback_url: "https://web.archive.org/web/20050317182159/http://www.toolkitzone.com/forums/viewtopic.php?t=16302&amp="}
 links:
   - {url: "http://free-web-host.net/", status: "external", local: null}
   - {url: "http://www.illusionfxnet.com", status: "external", local: null}

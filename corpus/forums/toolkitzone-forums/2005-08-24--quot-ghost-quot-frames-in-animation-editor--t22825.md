@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=22825"
 written: "2005-08-24T22:45:00"
 last_post: "2005-09-09T22:27:00"
 date_confidence: "exact"
-captured: ["20051031005505"]
+captured: ["20051031005505", "20051031070127"]
 author: "Wyndikan"
 repliers: ["FysH", "OBCT", "encrypto", "ddl2829", "dthen", "Emperor Lol"]
 authors: ["Wyndikan", "FysH", "OBCT", "encrypto", "ddl2829", "dthen", "Emperor Lol"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "utf-8"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_255744_amp_3Bsid_9d4e085ad8bac9cac2011b8a4ac71b2a", captured: "20051031005505", sha256: "3d9b1a3eadd412d6c87b9c0ff0394a2bb593a6e962e69a220ee71a3c29a87e75", wayback_url: "https://web.archive.org/web/20051031005505/http://www.toolkitzone.com/forums/viewtopic.php?p=255744&amp%3Bsid=9d4e085ad8bac9cac2011b8a4ac71b2a"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_22825_amp_3Bsid_9d4e085ad8bac9cac2011b8a4ac71b2a", captured: "20051031070127", sha256: "0766f3603e5b9baba09ca54aa500de51fffc3bb50dd475c87bb897faa7d46be0", wayback_url: "https://web.archive.org/web/20051031070127/http://www.toolkitzone.com/forums/viewtopic.php?t=22825&amp%3Bsid=9d4e085ad8bac9cac2011b8a4ac71b2a"}
 links: []
 ---
 

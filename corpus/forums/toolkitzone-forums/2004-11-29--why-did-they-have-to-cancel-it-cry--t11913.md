@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11913"
 written: "2004-11-29T15:35:00"
 last_post: "2005-01-05T12:32:00"
 date_confidence: "exact"
-captured: ["20050113181618"]
+captured: ["20050113181618", "20050124025509"]
 author: "eternal gladiator"
 repliers: ["Empirial Dragon", "nova11", "Dark Paladin", "blackpanther6389", "Spyder", "Talyn", "Rabbi May Cry"]
 authors: ["eternal gladiator", "Empirial Dragon", "nova11", "Dark Paladin", "blackpanther6389", "Spyder", "Talyn", "Rabbi May Cry"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_132152_amp_", captured: "20050113181618", sha256: "3a8f4354fd2a72e082e6c989a5be96a11a32a2f7557a9c624791451df4379355", wayback_url: "https://web.archive.org/web/20050113181618/http://www.toolkitzone.com/forums/viewtopic.php?p=132152&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11913_amp_", captured: "20050124025509", sha256: "560ab1320c823d35ad9e5e04d58141ec8fcb010edb454211fcd543819ec56d20", wayback_url: "https://web.archive.org/web/20050124025509/http://www.toolkitzone.com/forums/viewtopic.php?t=11913&amp="}
 links: []
 ---
 

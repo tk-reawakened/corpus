@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=6943"
 written: "2004-08-09T21:58:00"
 last_post: "2004-08-15T13:19:00"
 date_confidence: "exact"
-captured: ["20040823004119", "20040915043511"]
+captured: ["20040823004119", "20040831163424", "20040915043511"]
 author: "serpentine lord"
 repliers: ["word32", "Gnarf", "Ross L.", "zzz", "pixelated", "Eternal EoN"]
 authors: ["serpentine lord", "word32", "Gnarf", "Ross L.", "zzz", "pixelated", "Eternal EoN"]
@@ -20,13 +20,14 @@ pages_present: [1]
 pages_total: 2
 posts_per_page: 15
 complete: false
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps:
   - {page: 2, start: 16, end: 30, url: "http://toolkitzone.com/forums/viewtopic.php?t=6943&start=15", reason: "never-captured"}
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_72356_amp_", captured: "20040823004119", sha256: "85e5b3803ee24a21d0718214a6eb5ece12f1a5d63be3e7cdd2a1044867a4e517", wayback_url: "https://web.archive.org/web/20040823004119/http://www.toolkitzone.com/forums/viewtopic.php?p=72356&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_73842_amp_", captured: "20040915043511", sha256: "cc77bf3e73541503cfcc2006f82df656b4890578e05c244a7418678f3efb5c5a", wayback_url: "https://web.archive.org/web/20040915043511/http://www.toolkitzone.com/forums/viewtopic.php?p=73842&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_6943_amp_", captured: "20040831163424", sha256: "e7132b5848f353eb68e9fbad0825be3e45cde9b0f3350c36831cefa5b3332084", wayback_url: "https://web.archive.org/web/20040831163424/http://www.toolkitzone.com/forums/viewtopic.php?t=6943&amp="}
 links:
   - {url: "http://cobalt.mirc.gatech.edu/~david/firefly/themes/Luna/images/wyvernfang.png", status: "external", local: null}
   - {url: "http://eon.ssxh.net", status: "external", local: null}

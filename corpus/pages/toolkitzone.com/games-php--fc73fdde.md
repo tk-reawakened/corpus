@@ -16,8 +16,7 @@ f_description: "This is a mix of the sims and gta."
 f_led_by: "metalboss"
 f_rating: "2 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_6533", captured: "20060612063348", sha256: "f1c6579973d72fe29b4200ca101b5f9a440c892c1e07ce854d57f7e7025857f2", wayback_url: "https://web.archive.org/web/20060612063348/http://www.toolkitzone.com/games.php?image=6533"}
 ---

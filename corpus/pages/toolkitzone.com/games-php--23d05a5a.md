@@ -16,8 +16,7 @@ f_description: "A young woman awakens in the untamed forest world of Kalahan, un
 f_led_by: "venstor"
 f_rating: "59 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_848", captured: "20060304011923", sha256: "b9bf33025e6973e7682763203406b459e75d2cd1939e19d02178f9b8277d72cb", wayback_url: "https://web.archive.org/web/20060304011923/http://toolkitzone.com/games.php?image=848"}
 ---
@@ -44,7 +43,8 @@ I love the grass and the statues
 August 7 2004, 2:33 pm
 the ramp is too steep. make it a bit longer (maybe half a tile at each end).
 August 9 2004, 8:43 pm
-Or replace it with steps. Awesome graphics though :)
+Or replace it with steps.
+Awesome graphics though :)
 August 13 2004, 7:48 pm
 I tried making the ramp longer and I think it does look better. I suppose I could have used stairs, but I felt like ramps fit the architecture of the ruins better. I'll experiment with it a bit more...
 August 14 2004, 1:55 pm

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=6563"
 written: "2004-07-31T04:45:00"
 last_post: "2004-08-12T19:22:00"
 date_confidence: "exact"
-captured: ["20040821193140", "20040915043629"]
+captured: ["20040821193140", "20040827042449", "20040915043629"]
 author: "seveneternal"
 repliers: ["Ross L.", "Nih", "Pezzer", "Haraldur", "ss4jr", "Eternal EoN", "Cesque", "Doc_Wellsy", "TK Game Boy", "CyberWolf", "DarkwinterDreams", "Memorial"]
 authors: ["seveneternal", "Ross L.", "Nih", "Pezzer", "Haraldur", "ss4jr", "Eternal EoN", "Cesque", "Doc_Wellsy", "TK Game Boy", "CyberWolf", "DarkwinterDreams", "Memorial"]
@@ -20,12 +20,13 @@ pages_present: [1, 2]
 pages_total: 2
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_70158_amp_", captured: "20040821193140", sha256: "220a704533c5e06d8faf7921cfb2b7c11c2330c850b778690d39ae87b8390090", wayback_url: "https://web.archive.org/web/20040821193140/http://www.toolkitzone.com/forums/viewtopic.php?p=70158&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_74122_amp_", captured: "20040915043629", sha256: "0aa1c8076d7eda603635413445e61f1002869782770253686c803327ca9c7236", wayback_url: "https://web.archive.org/web/20040915043629/http://www.toolkitzone.com:80/forums/viewtopic.php?p=74122&amp"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_6563_amp_", captured: "20040827042449", sha256: "96572d156f8240fdfd558350904adbc69b93c8671fa73c7da5f40f44d7d1e4ae", wayback_url: "https://web.archive.org/web/20040827042449/http://www.toolkitzone.com/forums/viewtopic.php?t=6563&amp="}
 links:
   - {url: "http://cesque.mysticsoftware.net", status: "captured", local: "wayback/mysticsoftware.net/cesque.mysticsoftware.net/index-8f86c8"}
   - {url: "http://cesque.mysticsoftware.net/sl_logo.gif", status: "never-captured", local: null}

@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/tag/book"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Tag: book"
 original_url: "http://forums.mysticsoftware.net/tag/book"
 written: null
 date_confidence: "unknown"
@@ -12,15 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/tag/book", captured: "20210725060442", sha256: "854c02f74789f7cc7c79c57111384ae3af9e561478406ce3a2349c1cabdcb47f", wayback_url: "https://web.archive.org/web/20210725060442/http://forums.mysticsoftware.net/tag/book"}
 ---
 
-# - Menu ☰
+# Tag: book
 
-Tag: book
-Page: 1
 [![](/i/thumb/buy_my_book.png)](/art/buy_my_book)
 [![](/i/thumb/goo_potion.png)](/art/goo_potion)
 [![](/i/thumb/kitchen_remodeling_spell.png)](/art/kitchen_remodeling_spell)
@@ -49,4 +47,3 @@ Page: 1
 [![](/i/thumb/jonas2.png)](/art/jonas2)
 [![](/i/thumb/nine_of_diamonds.png)](/art/nine_of_diamonds)
 [![](/i/thumb/jonas_book.png)](/art/jonas_book)
-Page: 1

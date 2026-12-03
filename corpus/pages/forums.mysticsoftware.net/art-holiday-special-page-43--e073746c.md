@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/holiday_special,_page_43"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Holiday Special, page 43"
 original_url: "http://forums.mysticsoftware.net/art/holiday_special,_page_43"
 written: null
 date_confidence: "unknown"
@@ -12,15 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/holiday_special,_page_43", captured: "20210615032628", sha256: "49b36f297bbeb1c86412473f680a307ff256a879f34d55179aa61de4ff49b3a3", wayback_url: "https://web.archive.org/web/20210615032628/http://forums.mysticsoftware.net/art/holiday_special,_page_43"}
 ---
 
-# - Menu ☰
+# Holiday Special, page 43
 
-Holiday Special, page 43
-Holiday Special, page 43
 Drawn **May 9th, 2021**
 It is a reasonable question.
 [url=https://art.by.virmir.com/art/holiday_special,_page_43][img]https://art.by.virmir.com/i/thumb/holiday_special,_page_43.png[/img][/url]

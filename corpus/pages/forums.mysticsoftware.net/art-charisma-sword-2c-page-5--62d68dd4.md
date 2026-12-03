@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/charisma_sword%2C_page_5"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Charisma Sword, Page 5"
 original_url: "http://forums.mysticsoftware.net/art/charisma_sword%2C_page_5"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/charisma_sword%2C_page_5", captured: "20210725071433", sha256: "55105a3163e5f6583123bd544e1f06f38555fac441ec4c33ff7f59701758b775", wayback_url: "https://web.archive.org/web/20210725071433/http://forums.mysticsoftware.net/art/charisma_sword%2C_page_5"}
 ---
 
-# - Menu ☰
+# Charisma Sword, Page 5
 
-Charisma Sword, Page 5
 [![](/i/standard/charisma_sword,_page_5.png)](/art/charisma_sword%2C_page_5?size=big)
-| [Big Version](/art/charisma_sword%2C_page_5?size=big) [Download Hi-Res](/i/full/charisma_sword,_page_5.png)
-Charisma Sword, Page 5
+[Big Version](/art/charisma_sword%2C_page_5?size=big) | [Download Hi-Res](/i/full/charisma_sword,_page_5.png)
 Drawn **July 6th, 2020**
 That had a bigger kick than I expected.
 [url=https://art.by.virmir.com/art/charisma_sword,_page_5][img]https://art.by.virmir.com/i/thumb/charisma_sword,_page_5.png[/img][/url]

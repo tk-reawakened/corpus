@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/software/faq/tags/mmorpg/index", captured: "20111010215928", sha256: "4e892fdba1538cf3740b71ac5d5dfad3c4f6d5028348161af8524f3449c659a2", wayback_url: "https://web.archive.org/web/20111010215928/http://rpgtoolkit.net/software/faq/tags/mmorpg/"}
 ---

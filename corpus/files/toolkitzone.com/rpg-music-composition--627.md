@@ -18,7 +18,7 @@ f_name: "RPG Music Composition"
 f_size: "329.4 kb"
 f_submitted_by: "Rueben"
 f_version: "1.01"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/fileman.php__id_3_file_627", captured: "20040622190928", sha256: "7193609b2db4d1a1ec1f8ec298952f9c45e306526fe25bb4766d0a8fa16475dc", wayback_url: "https://web.archive.org/web/20040622190928/http://toolkitzone.com/fileman.php?id=3&file=627"}
   - {path: "wayback/toolkitzone.com/fileman.php__id_3_file_627-4eec2c", captured: "20040622190928", sha256: "7193609b2db4d1a1ec1f8ec298952f9c45e306526fe25bb4766d0a8fa16475dc", wayback_url: "https://web.archive.org/web/20040622190928/http://www.toolkitzone.com/fileman.php?id=3&file=627"}
@@ -29,7 +29,4 @@ source_captures:
 
 # RPG Music Composition
 
-**password**
-**RPG Music Composition**
 An update of Rueben's classic music tutorial - this guide is excellent, giving tips on how to create sounds for different places / moods etc. It does include some music theory, and I'd reccommend at least a passing knowledge of music before attempting to use this, but its nice, clear and well written.
-no comments

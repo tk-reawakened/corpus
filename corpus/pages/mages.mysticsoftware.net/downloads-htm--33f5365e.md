@@ -12,8 +12,8 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-f_downloads: "This is the section to download the various parts of \"The Mages Trilogy\" and related files. Some files are zipped up in the .zip format and require an unzipping program (like WinZip) from . Download.com"
-converter_version: "1"
+f_downloads: "This is the section to download the various parts of \"The Mages Trilogy\" and related files. Some files are zipped up in the .zip format and require an unzipping program (like WinZip) from Download.com."
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/mages.mysticsoftware.net/downloads.htm", captured: "20030216203130", sha256: "079719adace464079064a1bc3282adc5988e091c1dca34500c8bf04c1bd26059", wayback_url: "https://web.archive.org/web/20030216203130/http://mages.mysticsoftware.net/downloads.htm"}
   - {path: "wayback/mysticsoftware.net/mages.mysticsoftware.net/downloads.htm-e06f02", captured: "20030216203130", sha256: "079719adace464079064a1bc3282adc5988e091c1dca34500c8bf04c1bd26059", wayback_url: "https://web.archive.org/web/20030216203130/http://mages.mysticsoftware.net/downloads.htm"}
@@ -21,7 +21,7 @@ source_captures:
 
 # The official 2nd demo of "The Fourth Dimension"
 
-This is the section to download the various parts of "The Mages Trilogy" and related files. Some files are zipped up in the .zip format and require an unzipping program (like WinZip) from . [Download.com](http://www.download.com)
+This is the section to download the various parts of "The Mages Trilogy" and related files. Some files are zipped up in the .zip format and require an unzipping program (like WinZip) from [Download.com](http://www.download.com).
 [The Fourth Dimension - Demo 2](http://mysticsoftware.net/games/fourth.exe)
 The official 2nd demo of "The Fourth Dimension"
 Readme file for "The Fourth Dimension" - Demo 2

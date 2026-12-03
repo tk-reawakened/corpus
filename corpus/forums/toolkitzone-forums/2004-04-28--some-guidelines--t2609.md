@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=2609"
 written: "2004-04-28T15:58:00"
 last_post: "2004-06-11T15:08:00"
 date_confidence: "exact"
-captured: ["20050119211640"]
+captured: ["20050119211640", "20050129185508"]
 author: "Asimir"
 repliers: ["Dan", "gcn_zelda", "Occasionally_Correct", "R043482"]
 authors: ["Asimir", "Dan", "gcn_zelda", "Occasionally_Correct", "R043482"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_44012_amp_", captured: "20050119211640", sha256: "60208bb822ccd5113ac125a3ed0679991e7e3bd062f1bba2f39c412fc782062a", wayback_url: "https://web.archive.org/web/20050119211640/http://www.toolkitzone.com/forums/viewtopic.php?p=44012&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_2609_amp_", captured: "20050129185508", sha256: "c1bb361693868dd36150a9ceb483e49fe00bbf2529671d266ebb774170a024ed", wayback_url: "https://web.archive.org/web/20050129185508/http://www.toolkitzone.com/forums/viewtopic.php?t=2609&amp="}
 links:
   - {url: "http://www.fierbergs.com/assets/rentals/hamburger.jpg", status: "external", local: null}
   - {url: "http://www.preveahealthplan.com/members/news/2000/images/hamburgertemp.jpg", status: "external", local: null}

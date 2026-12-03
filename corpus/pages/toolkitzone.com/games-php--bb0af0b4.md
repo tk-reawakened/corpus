@@ -16,9 +16,8 @@ f_description: "The first from the the four-volume HERALDRY series. The game pro
 f_led_by: "khin"
 f_rating: "41 votes cast"
 f_status: "Demo"
-f_toolkit_version: "3.x"
 f_website: "Pigments Arts Company"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_1538_bm_true", captured: "20050323221922", sha256: "0b78cc571369de37d088377ebfab5df0b39778a74a26c03d26c3a721693528b5", wayback_url: "https://web.archive.org/web/20050323221922/http://www.toolkitzone.com/games.php?image=1538&bm=true"}
 ---
@@ -40,11 +39,16 @@ Great job khin!
 November 27 2004, 7:03 am
 I hate you. Not a firey passion kind of hate, just a I-wish-I-had-your-game kinda hate. Keep up the excelent work!
 January 19 2005, 12:20 am
-I KNEW i shouldnt have looked. *starts crying again* Damn it. how are the rest of us supposed to compete with THAT!!!!! Someone is alittle too divine for his damn self now isnt he? Is that supposed to be an anime/caroon or a game!?!?!
+I KNEW i shouldnt have looked. *starts crying again*
+Damn it. how are the rest of us supposed to compete with THAT!!!!!
+Someone is alittle too divine for his damn self now isnt he? Is that supposed to be an anime/caroon or a game!?!?!
 January 19 2005, 12:23 am
-I KNEW i shouldnt have looked. *starts crying again* Damn it. how are the rest of us supposed to compete with THAT!!!!! Someone is alittle too divine for his damn self now isnt he? Is that supposed to be an anime/caroon or a game!?!?!
+I KNEW i shouldnt have looked. *starts crying again*
+Damn it. how are the rest of us supposed to compete with THAT!!!!!
+Someone is alittle too divine for his damn self now isnt he? Is that supposed to be an anime/caroon or a game!?!?!
 January 19 2005, 10:46 am
-Okay Okay!!! We are tierd of ur crying!
+Okay Okay!!!
+We are tierd of ur crying!
 January 19 2005, 4:47 pm
 *cries*
 February 11 2005, 9:22 pm

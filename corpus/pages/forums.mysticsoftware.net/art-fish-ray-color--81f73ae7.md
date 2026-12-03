@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/fish_ray_color"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Fish Ray"
 original_url: "http://forums.mysticsoftware.net/art/fish_ray_color"
 written: null
 date_confidence: "unknown"
@@ -12,19 +12,17 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/fish_ray_color", captured: "20211205180248", sha256: "369519d3c3752cc713520410b8d2e11dbc90d218750aa219afd2d6547ee3ef6d", wayback_url: "https://web.archive.org/web/20211205180248/http://forums.mysticsoftware.net/art/fish_ray_color"}
 ---
 
-# - Menu ☰
+# Fish Ray
 
-Fish Ray
 [![](/i/standard/fish_ray_color.png)](/art/fish_ray_color?size=big)
-| [Big Version](/art/fish_ray_color?size=big) [Download Hi-Res](/i/full/fish_ray_color.png)
-Fish Ray
+[Big Version](/art/fish_ray_color?size=big) | [Download Hi-Res](/i/full/fish_ray_color.png)
 Drawn **February 4th, 2012**
-Be careful what your zappers are set to.![](http://art.by.virmir.com/images/gray_wink.gif)
+Be careful what your zappers are set to. ![](http://art.by.virmir.com/images/gray_wink.gif)
 [url=https://art.by.virmir.com/art/fish_ray_color][img]https://art.by.virmir.com/i/thumb/fish_ray_color.png[/img][/url]
 <a href="https://art.by.virmir.com/art/fish_ray_color" target="_blank"><img src="https://art.by.virmir.com/i/thumb/fish_ray_color.png" border="0" title="Fish Ray" /></a>
 [virart]fish_ray_color.png[/virart]

@@ -16,7 +16,7 @@ f_interests: "Obviously videogames..."
 f_joined: "July 24, 2005"
 f_location: "(redacted: location)"
 f_username: "DarkMoon"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/blog.php__mode_view_entry_3715-db76d2", captured: "20060612060002", sha256: "171e5330ada21af6c15694850a60f2e1ac23356816bfdd238ddbe2891b6a355c", wayback_url: "https://web.archive.org/web/20060612060002/http://www.toolkitzone.com/blog.php?mode=view&entry=3715"}
   - {path: "wayback/toolkitzone.com/blog.php__mode_view_entry_3715", captured: "20060617210324", sha256: "171e5330ada21af6c15694850a60f2e1ac23356816bfdd238ddbe2891b6a355c", wayback_url: "https://web.archive.org/web/20060617210324/http://toolkitzone.com/blog.php?mode=view&entry=3715"}
@@ -27,7 +27,6 @@ source_captures:
 
 by DarkMoon on December 1, 2005
 Well, after nearly two months, a week on crutches, two weeks of physical theropy, five doctor visits, an MRI, an X-ray, and a week of medication I am good to go. My knee has healed up quite well and I can get involved in sports all the way now. Actually, it still hurts some, gets sore, and it also pops a lot but it's okay according to the doctor.
-No Comments
 ![](forums/images/avatars/16485659964303dfee4eb67.gif)
 Mar 1, 2006
 Jan 15, 2006

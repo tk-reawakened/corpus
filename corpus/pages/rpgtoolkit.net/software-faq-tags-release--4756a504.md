@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/software/faq/tags/release/index", captured: "20150920184110", sha256: "a8740b782084394ec8dcce8a4ea83799fb2d800a012668b3076a17ce4d73949f", wayback_url: "https://web.archive.org/web/20150920184110/http://rpgtoolkit.net/software/faq/tags/release/"}
 ---

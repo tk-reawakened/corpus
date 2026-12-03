@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/tag/black"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Tag: black"
 original_url: "http://forums.mysticsoftware.net/tag/black"
 written: null
 date_confidence: "unknown"
@@ -12,15 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/tag/black", captured: "20220123113411", sha256: "db3fca022c56493396d48d68357ce296ff8d24071b3ccdcae8e00be8a9611284", wayback_url: "https://web.archive.org/web/20220123113411/http://forums.mysticsoftware.net/tag/black"}
 ---
 
-# - Menu ☰
+# Tag: black
 
-Tag: black
-Page: 1 2
 [![](/i/thumb/alphazeron_magic_cards.png)](/art/alphazeron_magic_cards)
 [![](/i/thumb/mages.png)](/art/mages)
 [![](/i/thumb/salad_greens,_part_2.png)](/art/salad_greens%2C_part_2)
@@ -48,4 +46,3 @@ Page: 1 2
 [![](/i/thumb/cloak_eating.png)](/art/cloak_eating)
 [![](/i/thumb/robert.png)](/art/robert)
 [![](/i/thumb/abyssion.png)](/art/abyssion)
-Page: 1 2

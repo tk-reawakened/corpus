@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=7154"
 written: "2004-08-14T02:49:00"
 last_post: "2004-08-16T17:07:00"
 date_confidence: "exact"
-captured: ["20040917185216"]
+captured: ["20040917185216", "20040918235852"]
 author: "zzz"
 repliers: ["Spyder", "joao_foscarini", "Akura_TheDragonBlader", "seveneternal", "Marc", "Xorlak"]
 authors: ["zzz", "Spyder", "joao_foscarini", "Akura_TheDragonBlader", "seveneternal", "Marc", "Xorlak"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_76556_amp_", captured: "20040917185216", sha256: "ff280217da9eb68ff19abba9b848f6aa48829f3f1e65b66b9806c30c77892568", wayback_url: "https://web.archive.org/web/20040917185216/http://www.toolkitzone.com/forums/viewtopic.php?p=76556&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_7154_amp_", captured: "20040918235852", sha256: "b662ca36df3b89211f8583ddfc12e9a3f9da5c6c45388c3edd3db6f3897828ae", wayback_url: "https://web.archive.org/web/20040918235852/http://www.toolkitzone.com/forums/viewtopic.php?t=7154&amp="}
 links:
   - {url: "http://cywh.com/ot", status: "external", local: null}
   - {url: "http://darkage.mysticsoftware.net/DA2_smallbanner2.jpg", status: "never-captured", local: null}

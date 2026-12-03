@@ -16,8 +16,7 @@ f_description: "I did this in a weekend when I was bored. It's a game that's a b
 f_led_by: "Horizon"
 f_rating: "2 votes cast"
 f_status: "Full Game"
-f_toolkit_version: "2.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__file_144_bm_true_bm_true", captured: "20050311090629", sha256: "9a53fe37c89ae36d591e5cdca54026c311d2ac6b4eefd4203ada77a9bd88beb2", wayback_url: "https://web.archive.org/web/20050311090629/http://www.toolkitzone.com/games.php?file=144&bm=true&bm=true"}
 ---
@@ -29,10 +28,9 @@ February 14, 2005, 2:15 pm
 Full Game
 I did this in a weekend when I was bored. It's a game that's a bit like darts, but different.
 **Shooting Range Tournament**
-> Shooting Range Tournament [Full Game Folder](games.php?mode=files&view=0&game=83)
 February 14 2005, 12:50 pm
 This is an older game I made, but if enough people request it I might upload a better version. There are some slight bugs, but I don't think there's anything mayor. Remember to delete the main.gam file, you'll want the one called GroundZero.gam
-(5) **Download Tracker**
+**Download Tracker** (5)
 v = has voted on file | f = given project feedback | c = commented on file
 No comments.
 [![In-game screenshot](games/phpThumb.php?src=../mygames/images/83/2075.png&w=175)](games.php?image=2075)

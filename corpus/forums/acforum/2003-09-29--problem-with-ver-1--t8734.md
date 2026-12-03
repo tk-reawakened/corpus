@@ -20,8 +20,8 @@ pages_present: []
 pages_total: null
 posts_per_page: null
 complete: null
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/rpgtoolkit.com/cgi-bin/acforum.cgi__forum_1001_mode_1_msg_8734", captured: "20031023232939", sha256: "7a43c33159ee288805a3e556009c712cfda34258bcc7a9a69097a72534aca323", wayback_url: "https://web.archive.org/web/20031023232939/http://www.rpgtoolkit.com/cgi-bin/acforum.cgi?forum=1001&mode=1&msg=8734"}
@@ -39,7 +39,7 @@ links:
 ### furysamurai · 2003-09-29 24:13 · #A1001-8734
 
 Once I download the file, how do I get it to work!?
-~§~
+~ƒ§~
 
 ### vagrant · 2003-09-30 07:01 · #A1001-8741
 

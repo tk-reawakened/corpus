@@ -16,8 +16,7 @@ f_description: "The Horse Smell got its name because I'm sure every horseperson 
 f_led_by: "Lisha"
 f_rating: "12 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__post_575", captured: "20060612053355", sha256: "843398b330795e48d0c2bca827a41944781d1708da70813e4ba9947d75cc1899", wayback_url: "https://web.archive.org/web/20060612053355/http://www.toolkitzone.com/games.php?post=575"}
 ---
@@ -34,7 +33,8 @@ I love this game and continue to watch it grow. I've never seen a game with this
 2 Replies
 **Lisha**
 May 24 2006, 3:44 pm
-Glad to know you're so interested in it! It's this kind of thing that motivates me so much. ^_^ *nodnod* You're making a cheat dealer code? O_O Wow. I really appreciate that. =)
+Glad to know you're so interested in it! It's this kind of thing that motivates me so much. ^_^ *nodnod*
+You're making a cheat dealer code? O_O Wow. I really appreciate that. =)
 **THeanimeguy**
 June 9 2006, 2:48 pm
 Yah, got kind of stuck though, the system was going to be that he pops up in certain places for a certain amount of time. The hard part wasn't the coding, but making it user friendly. Ughhh, why is that always the problem? I can set up the code for 1 place, but I can't set up the code for multiple areas to be later added unless code-work is done.

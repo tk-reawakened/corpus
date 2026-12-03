@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/reviews/reviews_1.htm", captured: "20030224170704", sha256: "b6340a1a472b19e5eb4e9470095023bb6c85939c2bba57206f2f9d6d97553d02", wayback_url: "https://web.archive.org/web/20030224170704/http://www.mysticsoftware.net/reviews/reviews_1.htm"}
 ---
@@ -67,7 +67,6 @@ Dust Ball
 Saryentoss
 82/100 82%
 FAE Mission 1
-MrX
 84/100 84%
 FAE Mission 1+2
 DoddyUK
@@ -87,4 +86,5 @@ Resource Section
 New Files
 Updated Files
 ![](../images/statistics.png)
+in 800x600x32 or higher resolution.
 Mystic Software (HTML) v2.0

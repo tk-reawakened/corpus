@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/manual/page31.htm", captured: "20120618022101", sha256: "2d3da289ce07aba7d030aef014f9fe91f02e7e77c84bdd68efa79b84b9fb60c0", wayback_url: "https://web.archive.org/web/20120618022101/http://rpgtoolkit.net/manual/page31.htm"}
 ---
@@ -21,7 +21,7 @@ source_captures:
 
 Overview
 - This document details the changes and new features in RPGToolkit version 3.1.0 from version 3.0.6.
-- Also refer to the updated help files at and the RPGCode function reference <http://tk3.toolkitzone.com/help/> [http://tk3.toolkitzone.com/help/page19](http://tk3.toolkitzone.com/help/page19.htm)
+- Also refer to the updated help files at <http://tk3.toolkitzone.com/help/> and the RPGCode function reference [http://tk3.toolkitzone.com/help/page19](http://tk3.toolkitzone.com/help/page19.htm)
 RPGToolkit Editor: toolkit3.exe
 -
 Tileset browser
@@ -115,31 +115,32 @@ Movement (see Main File Editor)
 Miscellaneous
 - 'Target' and 'source' may be given as literal handles in an item's activation program. 'Source' refers to the activated item; 'target' refers to the player. Most sprite functions should now accept literal targets as well as item indices.
 - Walking animation frames now change at the speed of the animation, not at a rate determined by the walking speed. **You may need to update your walking animations.**
-- 3.1.0 features a novel RPGCode parser and compiler that generates "machine code" (for the RPGCode virtual machine, not the x86) from a raw text program, which is smaller and runs faster than the raw text. The engine also caches compiled programs so that they load more quickly when run again. The interpreter is based on .
+-
 New interpreter
+3.1.0 features a novel RPGCode parser and compiler that generates "machine code" (for the RPGCode virtual machine, not the x86) from a raw text program, which is smaller and runs faster than the raw text. The engine also caches compiled programs so that they load more quickly when run again. The interpreter is based on [Reverse Polish Notation](http://en.wikipedia.org/wiki/Reverse_Polish_notation).
 -
 Syntax alterations
-- Use = to assign a value to a variable, use == to compare two values or variables (e.g., in an if statement). **= is not the same as == (the assignment operator is distinct from the equality operator).**
+- **= is not the same as == (the assignment operator is distinct from the equality operator).** Use = to assign a value to a variable, use == to compare two values or variables (e.g., in an if statement).
 ```
 x = 12;
 if (x == 10)
 {
-show(x); // Will not show because x == 12.
+    show(x); // Will not show because x == 12.
 }
 if (x = 10)
 {
-show(x); // Will show "10" because x = 10 assigns 10 to x and returns x; the if block runs because x ~= 0.
+    show(x); // Will show "10" because x = 10 assigns 10 to x and returns x; the if block runs because x ~= 0.
 }
 ```
 - **All strings must be quoted.**
 ```
-var = "some string" // Correct.
-var = some string // Error.
+var = "some string"         // Correct.
+var = some string           // Error.
 ```
-- Lines be terminated with a semi-colon. *may*
+- Lines *may* be terminated with a semi-colon.
 ```
-x = 12; // Valid, good practice.
-x = 12 // Valid, but bad practice.
+x = 12;         // Valid, good practice.
+x = 12          // Valid, but bad practice.
 ```
 - Variable types have been decprecated: variables are now dynamic and can hold literal or numerical values. The literal/numerical identifers $ and ! are no longer required.
 - Variables can be concatenated without type casting.
@@ -273,7 +274,7 @@ result = (5 == 3 ? "five equals three" : "five does not equal three")
 ```
 Graphics
 - Partially translucency for sprites. When passing under a tile or image on a higher layer or on an under-vector, only the coincident portion of the sprite will be drawn translucently (see SpriteTranslucency() function).
-- Support for animated gifs for sprite animations. [ ] [link](http://tk3.toolkitzone.com/help/page10.htm)
+- Support for animated gifs for sprite animations. [ [link](http://tk3.toolkitzone.com/help/page10.htm)]
 - Ability to place image files (e.g., PNG) on board layers in a similar way to tiles.
 - The ambient level is now applied to non-tile images used for sprites and background/layered images (see AmbientLevel()). This does not apply to tile shading/lighting.
 Plugins and callbacks

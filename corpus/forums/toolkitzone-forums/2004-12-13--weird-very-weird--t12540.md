@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12540"
 written: "2004-12-13T01:45:00"
 last_post: "2004-12-14T13:42:00"
 date_confidence: "exact"
-captured: ["20041228072730"]
+captured: ["20041228072730", "20050107060611"]
 author: "stanleywuu"
 repliers: ["Spyder", "Michael J. Hill", "matt72186", "Dont_Think_So"]
 authors: ["stanleywuu", "Spyder", "Michael J. Hill", "matt72186", "Dont_Think_So"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_139494_amp_", captured: "20041228072730", sha256: "e1e0a0d0d8c33a9c282207b080bd14a5e71056a6fa010e575b6ac28bd89d8595", wayback_url: "https://web.archive.org/web/20041228072730/http://www.toolkitzone.com/forums/viewtopic.php?p=139494&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12540_amp_", captured: "20050107060611", sha256: "53aac0654b328fc64b1a9b28ce039ff60518cfff0f0c8d02b5fe1ebe29be3822", wayback_url: "https://web.archive.org/web/20050107060611/http://www.toolkitzone.com/forums/viewtopic.php?t=12540&amp="}
 links:
   - {url: "http://bbs.skyhu.com", status: "external", local: null}
 ---

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12583"
 written: "2004-12-14T05:14:00"
 last_post: "2004-12-17T17:59:00"
 date_confidence: "exact"
-captured: ["20041228072429"]
+captured: ["20041228072429", "20050107060635"]
 author: "saberknight"
 repliers: ["matt72186", "dragcash"]
 authors: ["saberknight", "matt72186", "dragcash"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_139481_amp_", captured: "20041228072429", sha256: "9b6598a3fe68a92398d4718557c9ca454600efd7fccc5ae56b41efbc2c628e07", wayback_url: "https://web.archive.org/web/20041228072429/http://www.toolkitzone.com/forums/viewtopic.php?p=139481&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12583_amp_", captured: "20050107060635", sha256: "298a412186c4d9a290c44498298bdb32e36f0a87d7624c431758bcc7e678dafa", wayback_url: "https://web.archive.org/web/20050107060635/http://www.toolkitzone.com:80/forums/viewtopic.php?t=12583&amp"}
 links:
   - {url: "http://sourceforge.net/projects/fury2/", status: "external", local: null}
   - {url: "http://sphere.sf.net/", status: "external", local: null}

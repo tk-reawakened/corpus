@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12003"
 written: "2004-12-01T13:24:00"
 last_post: "2004-12-03T10:06:00"
 date_confidence: "exact"
-captured: ["20050114191642"]
+captured: ["20050114191642", "20050124155229"]
 author: "khin"
 repliers: ["eternal gladiator"]
 authors: ["khin", "eternal gladiator"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_134072_amp_", captured: "20050114191642", sha256: "12940f9613e65606b1e70e62b83ddae33c87b2b89a3ec272bdec6ade0972c87b", wayback_url: "https://web.archive.org/web/20050114191642/http://www.toolkitzone.com/forums/viewtopic.php?p=134072&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12003_amp_", captured: "20050124155229", sha256: "58cc08458b21124eda150d4ca78d005044e4af8c1ea64d476913c4a04f96274e", wayback_url: "https://web.archive.org/web/20050124155229/http://www.toolkitzone.com/forums/viewtopic.php?t=12003&amp="}
 links:
   - {url: "http://www.geocities.com/piartsco/hairull.gif", status: "external", local: null}
 ---

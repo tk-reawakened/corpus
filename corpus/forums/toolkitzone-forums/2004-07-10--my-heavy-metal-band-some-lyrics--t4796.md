@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=4796"
 written: "2004-07-10T20:28:00"
 last_post: "2004-09-17T12:34:00"
 date_confidence: "exact"
-captured: ["20050121023638"]
+captured: ["20050121023638", "20050130093509"]
 author: "Nocturnal_Angel"
 repliers: ["iLoveFluffyPuppy", "Z", "Buzzkill2000", "Deathy", "Sevat Syvalluis"]
 authors: ["Nocturnal_Angel", "iLoveFluffyPuppy", "Z", "Buzzkill2000", "Deathy", "Sevat Syvalluis"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_95692_amp_", captured: "20050121023638", sha256: "52b3755a82544867bc02d05692b0beb0437f6f21d87772c93d207868bf639f58", wayback_url: "https://web.archive.org/web/20050121023638/http://www.toolkitzone.com/forums/viewtopic.php?p=95692&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_4796_amp_", captured: "20050130093509", sha256: "e3e672b997d17ae7167c4ea74ca259e75ec9dae6cfd32bf273bc878fda5f6cbc", wayback_url: "https://web.archive.org/web/20050130093509/http://www.toolkitzone.com/forums/viewtopic.php?t=4796&amp="}
 links:
   - {url: "http://www.Angelfire.com/band2/imperialdarkness", status: "external", local: null}
 ---

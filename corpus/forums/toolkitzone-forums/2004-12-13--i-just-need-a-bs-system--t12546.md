@@ -9,22 +9,23 @@ thread_id: "12546"
 title: "i just need a BS system."
 original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12546"
 written: "2004-12-13T03:09:00"
-last_post: "2004-12-15T22:34:00"
+last_post: "2005-01-21T13:51:00"
 date_confidence: "exact"
-captured: ["20050119034405"]
+captured: ["20050119034405", "20050128065236"]
 author: "jake54"
-repliers: ["catwhowalksbyhimself", "jcb020790"]
-authors: ["jake54", "catwhowalksbyhimself", "jcb020790"]
-posts_present: 4
+repliers: ["catwhowalksbyhimself", "jcb020790", "tc"]
+authors: ["jake54", "catwhowalksbyhimself", "jcb020790", "tc"]
+posts_present: 5
 pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_139692_amp_", captured: "20050119034405", sha256: "9fe80c36a5c04e192f3f944b893df18e68ffe3da8099b7c9784bbf700388ddb0", wayback_url: "https://web.archive.org/web/20050119034405/http://www.toolkitzone.com/forums/viewtopic.php?p=139692&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12546_amp_", captured: "20050128065236", sha256: "9e29b1133371a29a70c60f0d7ef62371c6e041f8023ef846043280f292abf0e6", wayback_url: "https://web.archive.org/web/20050128065236/http://www.toolkitzone.com:80/forums/viewtopic.php?t=12546&amp"}
 links: []
 ---
 
@@ -64,3 +65,7 @@ tried it somewhat, i haven't had success yet however.
 
 A BS system? I make one in the toilet everyday!
 Seriously though, You should look at other people's Battle System Code to get ideas on coding. It will help you learn to code.
+
+### tc · 2005-01-21 13:51 · #B158122
+
+woh do you get does bs's Question Question

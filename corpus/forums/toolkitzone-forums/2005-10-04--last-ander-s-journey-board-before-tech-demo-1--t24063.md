@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=24063"
 written: "2005-10-04T19:24:00"
 last_post: "2005-10-05T02:15:00"
 date_confidence: "exact"
-captured: ["20060114221437"]
+captured: ["20060114214117", "20060114221437"]
 author: "UltimaWizard"
 repliers: ["Ryukenshen"]
 authors: ["UltimaWizard", "Ryukenshen"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "utf-8"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_262547_amp_3Bsid_318e5628a327bc98c54adec11a0a9a3e", captured: "20060114221437", sha256: "84755b969fbe07419ede3e6e423dbabdb2ec39b1548b39e41373acf97f9b483f", wayback_url: "https://web.archive.org/web/20060114221437/http://www.toolkitzone.com/forums/viewtopic.php?p=262547&amp%3Bsid=318e5628a327bc98c54adec11a0a9a3e"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_24063_amp_3Bsid_318e5628a327bc98c54adec11a0a9a3e", captured: "20060114214117", sha256: "6330b24373c206eeeec1d74b918db49ceba70992aa0d0a5817296615ac2e9617", wayback_url: "https://web.archive.org/web/20060114214117/http://www.toolkitzone.com/forums/viewtopic.php?t=24063&amp%3Bsid=318e5628a327bc98c54adec11a0a9a3e"}
 links:
   - {url: "http://www.toolkitzone.com/games.php?image=4650", status: "captured", local: "wayback/toolkitzone.com/games.php__image_4650"}
   - {url: "http://www.toolkitzone.com/mygames/images/1097/4650.png", status: "never-captured", local: null}

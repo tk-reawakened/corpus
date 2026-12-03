@@ -16,8 +16,7 @@ f_description: "Its basically Yahtzee plus a similar game that adds the dememsio
 f_led_by: "peace"
 f_rating: "0 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_6648", captured: "20060622084506", sha256: "1f308ed22ae2dbeeaec27940330d7ced9372f06e71a78c0e39e651bf75626abd", wayback_url: "https://web.archive.org/web/20060622084506/http://www.toolkitzone.com/games.php?image=6648"}
 ---

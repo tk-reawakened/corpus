@@ -3,19 +3,21 @@ kind: file
 id: "toolkitzone.com/101"
 site: "toolkitzone.com"
 title: "Easy Mwin"
-original_url: "http://www.toolkitzone.com/fileman.php?id=3&file=101"
-written: "2003-12-24"
-date_confidence: "day"
-updated: "2003-12-24"
+original_url: "http://toolkitzone.com/fileman.php?id=3&file=101"
+written: null
+date_confidence: "unknown"
+updated: null
 captured: ["20040710071713", "20040710071713", "20041104193520", "20060212235721", "20060222160657"]
 author: "Montai"
 repliers: []
 authors: ["Montai"]
 comments_present: 0
 f_author_source: "Montai"
+f_description: "Simple example program for a custom message window code and graphic. No real explanation for absolute beginners but may prove useful to some."
 f_name: "Easy Mwin"
+f_size: "4.2 kb"
 f_submitted_by: "Montai"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/fileman.php__id_3_file_101", captured: "20040710071713", sha256: "d81dcffd1d27c0a4c48452c6ba077b85d2e7f98f41e3ef1e5c006762737c604c", wayback_url: "https://web.archive.org/web/20040710071713/http://toolkitzone.com/fileman.php?id=3&file=101"}
   - {path: "wayback/toolkitzone.com/fileman.php__id_3_file_101-5623b0", captured: "20040710071713", sha256: "d81dcffd1d27c0a4c48452c6ba077b85d2e7f98f41e3ef1e5c006762737c604c", wayback_url: "https://web.archive.org/web/20040710071713/http://toolkitzone.com/fileman.php?id=3&file=101"}
@@ -27,8 +29,6 @@ source_captures:
 # Easy Mwin
 
 Simple example program for a custom message window code and graphic. No real explanation for absolute beginners but may prove useful to some.
-27 December, 2003
-hehe
-24 April, 2005
-Awesomr mate...the first one that actually worked for me...
-**Browse Sections**
+posted by [Montai](forums/profile.php?mode=viewprofile&u=39) on 2003-12-27 14:26:30
+All you have to do for this is copy and paste the code. Thats all.
+Thats why I call it easy mwin ;)

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=7053"
 written: "2004-08-12T10:30:00"
 last_post: "2004-08-12T18:35:00"
 date_confidence: "exact"
-captured: ["20040915043633"]
+captured: ["20040915043633", "20040917184934"]
 author: "Cesque"
 repliers: ["The_Sleeping_Dragon", "Xavier", "King Haggard", "Haraldur", "Kahn", "Gnarf", "DarkwinterDreams", "seveneternal", "KasiTL"]
 authors: ["Cesque", "The_Sleeping_Dragon", "Xavier", "King Haggard", "Haraldur", "Kahn", "Gnarf", "DarkwinterDreams", "seveneternal", "KasiTL"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_74082_amp_", captured: "20040915043633", sha256: "3c262b832c6634b67f6a92abd4e6632d1d7871cda64ff46903a5cee9a0ae2d06", wayback_url: "https://web.archive.org/web/20040915043633/http://www.toolkitzone.com/forums/viewtopic.php?p=74082&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_7053_amp_", captured: "20040917184934", sha256: "d6c71f35e4a8753561555c913ad2fdd968505494ef30eb36c25a5df3ca7f34e9", wayback_url: "https://web.archive.org/web/20040917184934/http://www.toolkitzone.com/forums/viewtopic.php?t=7053&amp="}
 links:
   - {url: "http://cesque.mysticsoftware.net", status: "captured", local: "wayback/mysticsoftware.net/cesque.mysticsoftware.net/index-8f86c8"}
   - {url: "http://cesque.mysticsoftware.net/mercedes_church.gif", status: "never-captured", local: null}

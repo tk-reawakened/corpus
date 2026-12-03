@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.com/Home/ctl/SendPassword__returnurl_http_3A_2F_2Fmysticsoftware.com_2F", captured: "20190923100730", sha256: "e646b5ade684025a3d4110da5b4df4e68c9bff3f1da7c6acac1977f013e22e17", wayback_url: "https://web.archive.org/web/20190923100730/http://mysticsoftware.com/Home/ctl/SendPassword?returnurl=http://mysticsoftware.com/"}
 ---

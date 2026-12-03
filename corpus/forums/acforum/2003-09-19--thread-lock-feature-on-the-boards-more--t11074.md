@@ -20,8 +20,8 @@ pages_present: []
 pages_total: null
 posts_per_page: null
 complete: null
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/rpgtoolkit.com/cgi-bin/acforum.cgi__forum_1002_mode_1_msg_11074", captured: "20031027002311", sha256: "b4d742e0e2e28b31de0ba5171ce15dbeb7e49ddd1e058b934f04f956350b6fd6", wayback_url: "https://web.archive.org/web/20031027002311/http://www.rpgtoolkit.com/cgi-bin/acforum.cgi?forum=1002&mode=1&msg=11074"}
@@ -81,7 +81,7 @@ ____________________________________________
 
 First of all, just delete the spam,
 Second of all, locking a post because it was on the wrong board makes no sense. Applying a "move" moderator command would suit the circumstance much better.
-**Öÿê®h** [![](http://www.cywh.com/sites/Oyerth/images/gbbann.jpg)](http://www.cywh.com/disc.php?forum=24)
+**Öÿê®†h** [![](http://www.cywh.com/sites/Oyerth/images/gbbann.jpg)](http://www.cywh.com/disc.php?forum=24)
 
 ### kronical · 2003-09-20 16:38 · #A1002-11081
 

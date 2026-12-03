@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/games/an-altered-course/says/5691/index", captured: "20150306054007", sha256: "0f1c1a3f5429b5d00767134dfaa0be14acccb1bd3b3953bf1a955448d9f297e6", wayback_url: "https://web.archive.org/web/20150306054007/http://rpgtoolkit.net/games/an-altered-course/says/5691/"}
 ---

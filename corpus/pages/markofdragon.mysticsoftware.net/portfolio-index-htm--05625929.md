@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/markofdragon.mysticsoftware.net/Portfolio/index.htm", captured: "20030411103835", sha256: "0e79334c41500120d011799812a7afaba09d60ec036c0f85d2c92a4b7194f8c2", wayback_url: "https://web.archive.org/web/20030411103835/http://markofdragon.mysticsoftware.net/Portfolio/index.htm"}
 ---
@@ -24,6 +24,6 @@ PHOTOSHOP CRAP
 My first attempt at a rain effect in PhotoShop. The BG image was not mine, however.
 The title screen graphic for the game being previewed/publicized on this website.
 MUSIC CRAP
-(kinda sucks) [First RPG Battle Theme](battle.mid)
-(is pretty good) [First RPG Title Theme](title.mid)
+[First RPG Battle Theme](battle.mid)(kinda sucks)
+[First RPG Title Theme](title.mid) (is pretty good)
 Hey, I got other stuff, but this is all I feel like showin' off right now.

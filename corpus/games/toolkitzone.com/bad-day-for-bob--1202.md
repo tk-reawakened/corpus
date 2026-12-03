@@ -16,8 +16,7 @@ f_description: "A story about Bob, a 30-year-old man. After being fired from his
 f_led_by: "Occasionally_Correct"
 f_rating: "6 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__game_1202", captured: "20051218065631", sha256: "2b8b1d0edd621ebdb7d8ae87a3ce9d3d81b3a298a2ec0bdf133b34a01f949f12", wayback_url: "https://web.archive.org/web/20051218065631/http://www.toolkitzone.com/games.php?game=1202"}
 ---
@@ -27,7 +26,7 @@ source_captures:
 A story about Bob, a 30-year-old man. After being fired from his job, he tries to get on with his life. A bizarre cast of friends help him along the way, trying to provide certain odd-jobs before he finds out what he wants to do.
 **Bad day for Bob**
 May 29 2005, 11:38 am
-At the moment, everything is functioning properly. The menu system is working just fine, and the game is running as smoothly as I could hope. However, major development will start once TK3.0.7 comes out. I don't want to invest too much energy in codi... **[ ] [more](games.php?news=1876)**
+At the moment, everything is functioning properly. The menu system is working just fine, and the game is running as smoothly as I could hope. However, major development will start once TK3.0.7 comes out. I don't want to invest too much energy in codi... **[ [more](games.php?news=1876)]**
 [![Jerry - full body](games/phpThumb.php?src=../mygames/images/1202/4939.PNG&w=110)](games.php?image=4939)
 [![Frank - full body](games/phpThumb.php?src=../mygames/images/1202/4938.gif&w=110)](games.php?image=4938)
 [![Happy Captain OC - full body](games/phpThumb.php?src=../mygames/images/1202/4347.PNG&w=110)](games.php?image=4347)

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=27201"
 written: "2006-02-07T23:27:00"
 last_post: "2006-02-18T10:16:00"
 date_confidence: "exact"
-captured: ["20060305160027", "20060307182255"]
+captured: ["20060305154424", "20060305160027", "20060307182255"]
 author: "Rage_Rhythm"
 repliers: ["Bagel", "Z", "Colin", "Ross L.", "Oyerth", "Mick"]
 authors: ["Rage_Rhythm", "Bagel", "Z", "Colin", "Ross L.", "Oyerth", "Mick"]
@@ -20,12 +20,13 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "utf-8"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_295912_amp_3Bsid_5c7d0437f9a0f52e8c5666161ac8c57c", captured: "20060307182255", sha256: "6ba43a29da85b98976d68fc74123a8aa6e788ea2bb102a6336a826cd4480305f", wayback_url: "https://web.archive.org/web/20060307182255/http://toolkitzone.com/forums/viewtopic.php?p=295912&amp%3Bsid=5c7d0437f9a0f52e8c5666161ac8c57c"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_299431_amp_3Bsid_41a8f0424612fd95602078968b75364d", captured: "20060305160027", sha256: "f9959df5323717739eeeb54baf31c4bab696163c91df114ad93029f5a1d3f4b2", wayback_url: "https://web.archive.org/web/20060305160027/http://toolkitzone.com/forums/viewtopic.php?p=299431&amp%3Bsid=41a8f0424612fd95602078968b75364d"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_27201_amp_3Bsid_64de71f3a625cd947dac7a68653c70ff", captured: "20060305154424", sha256: "ee9ba223c1887e6ad33eaebff8f15b1802e5dc6bc5e9819a962cfe0ad25d2830", wayback_url: "https://web.archive.org/web/20060305154424/http://toolkitzone.com/forums/viewtopic.php?t=27201&amp%3Bsid=64de71f3a625cd947dac7a68653c70ff"}
 links: []
 ---
 

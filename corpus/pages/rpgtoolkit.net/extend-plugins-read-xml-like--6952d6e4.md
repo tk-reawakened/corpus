@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 duplicate_of: "rpgtoolkit.net/rpgtoolkit.net/extend/plugins/read-xml"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/extend/plugins/read-xml/like/index", captured: "20120520133950", sha256: "64a2ce9ceb1f14441819227c45b74516a270028ea7761f7e12fc0188fa97f7e6", wayback_url: "https://web.archive.org/web/20120520133950/http://rpgtoolkit.net/extend/plugins/read-xml/like/"}
 ---
@@ -22,10 +22,10 @@ source_captures:
 
 Released
 **October 4th, 2009**
-Viewed times **175**
-Downloaded times **90**
-Developed by xavero
+Viewed **175** times
+Downloaded **90** times
 Read XML
+Developed by xavero
 **Read and query XML files, allowing you to access and organise information akin to a database.**
 1. About
 2. Reference

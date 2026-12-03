@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 f_name: "Position"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/rma.mysticsoftware.net/staff.htm", captured: "20031225014343", sha256: "2fe80fa239e38637043e66fe19fd7c49814bea6a9d7a745c489e54a06386b4af", wayback_url: "https://web.archive.org/web/20031225014343/http://rma.mysticsoftware.net/staff.htm"}
   - {path: "wayback/mysticsoftware.net/rma.mysticsoftware.net/staff.htm-0b7876", captured: "20031225014343", sha256: "2fe80fa239e38637043e66fe19fd7c49814bea6a9d7a745c489e54a06386b4af", wayback_url: "https://web.archive.org/web/20031225014343/http://rma.mysticsoftware.net/staff.htm"}
@@ -34,7 +34,6 @@ Matt72186
 (redacted: email)
 Webmaster
 Angela Carvan
-N/A
 Head of Music
 Chris Reeves
 (redacted: email)
@@ -51,7 +50,6 @@ Webmaster
 Marcus Lewton
 (redacted: email)
 Reviews
-MrX
 (redacted: email)
 Reviews/Music
 Ersuis
@@ -61,4 +59,11 @@ Seafroggys
 (redacted: email)
 Reviews
 ![](images/key.png)
+Mystic Software
+RPGToolkit Updates
+Resource Section
+New Files
+Updated Files
 ![](images/statistics.png)
+in 800x600x32 or higher resolution.
+Mystic Software (HTML) v2.0

@@ -14,11 +14,10 @@ authors: ["Noob From The Grave"]
 comments_present: 0
 f_description: "DOTT features characters from toolkit created Games, they all have there paths set and there destinies will soon merge."
 f_led_by: "Noob From The Grave"
-f_other_members: ", , , , PickleboyII skuzzy imoan tc NeverendingWaters"
+f_other_members: "PickleboyII, skuzzy, imoan, tc, NeverendingWaters"
 f_rating: "0 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_4651", captured: "20060321140916", sha256: "2d06b68d724d55e64f43936bd0f3ac01ea1174e83602eb3ee01517778488c4fc", wayback_url: "https://web.archive.org/web/20060321140916/http://www.toolkitzone.com/games.php?image=4651"}
 ---

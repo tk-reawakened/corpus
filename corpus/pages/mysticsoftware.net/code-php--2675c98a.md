@@ -2,7 +2,7 @@
 kind: page
 id: "mysticsoftware.net/mysticsoftware.net/code.php?mode=1&preference=1&type=media"
 site: "mysticsoftware.net"
-title: "Mystic Software"
+title: "Media"
 original_url: "http://www.mysticsoftware.net/code.php?mode=1&type=media&preference=1"
 written: null
 date_confidence: "unknown"
@@ -12,14 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/code.php__mode_1_type_media_preference_1", captured: "20070427034508", sha256: "1804bb401ab95ab1d188729086b2bda44b0cd1b5391c3290a30dd1637e6f1ca6", wayback_url: "https://web.archive.org/web/20070427034508/http://www.mysticsoftware.net/code.php?mode=1&type=media&preference=1"}
 ---
 
-# Mystic Software
+# Media
 
-Media
 > ![](images/smallsilver.gif) [Kingdom Hearts Music](code.php?mode=2&type=media&sort=0&id=275)
 > ![](images/smallbronze.gif) [Linkin Park Midis](code.php?mode=2&type=media&sort=0&id=286)
 > ![](images/smallbronze.gif) [Metallica MIDIs](code.php?mode=2&type=media&sort=0&id=287)

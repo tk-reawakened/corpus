@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/games/sprite-wars/screens", captured: "20121231153155", sha256: "d5c351bf2bb6aee403030b0d06c48af70525e1d77c64a59c1eaaa2cc447ee98f", wayback_url: "https://web.archive.org/web/20121231153155/http://rpgtoolkit.net/games/sprite-wars/screens"}
 ---

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=8739"
 written: "2004-09-14T19:31:00"
 last_post: "2004-09-14T19:31:00"
 date_confidence: "exact"
-captured: ["20050312071744"]
+captured: ["20041103143432", "20050312071026", "20050312071744"]
 author: "Xavier"
 repliers: []
 authors: ["Xavier"]
@@ -20,11 +20,13 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_93812_amp_", captured: "20050312071744", sha256: "64c1e482ea55a7fdb41db14eee811b9b94ede2ea701bfb8ed0d3a6fe47798a75", wayback_url: "https://web.archive.org/web/20050312071744/http://www.toolkitzone.com/forums/viewtopic.php?p=93812&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_8739", captured: "20041103143432", sha256: "18de4046a09fde70f3f9c9d2ba210a01b68abf2fbf91aafd80252622dd0e5018", wayback_url: "https://web.archive.org/web/20041103143432/http://www.toolkitzone.com/forums/viewtopic.php?t=8739"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_8739_amp_", captured: "20050312071026", sha256: "b9e8722fd4b1035d6b9b856577082b87b72e5ae89286dccc0b72fc53ee55af9f", wayback_url: "https://web.archive.org/web/20050312071026/http://www.toolkitzone.com/forums/viewtopic.php?t=8739&amp="}
 links:
   - {url: "http://www.toolkitzone.com/fileman.php?id=3&file=820", status: "captured", local: "wayback/toolkitzone.com/fileman.php__id_3_file_820"}
 ---

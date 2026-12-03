@@ -20,8 +20,8 @@ pages_present: [2]
 pages_total: 2
 posts_per_page: 10
 complete: false
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps:
   - {page: 1, start: 1, end: 10, url: "http://toolkitzone.com/forum/viewtopic.php?t=38416", reason: "never-captured"}
 source_captures:
@@ -108,6 +108,6 @@ Didn't they actually used to be that way?
 > Didn't they actually used to be that way?
 >
 
-Yep, 3.06s help was vary explanatory about what said function did.
+Yep, 3.06’s help was vary explanatory about what said function did.
 And every function was groped as to what they did, which was quite nice if you knew what you wanted to do but not what to use.
 the help was helpful Razz

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=10438"
 written: "2004-10-21T03:30:00"
 last_post: "2004-10-21T04:35:00"
 date_confidence: "exact"
-captured: ["20050109004631"]
+captured: ["20050109004631", "20050121203541"]
 author: "spitfire"
 repliers: ["matt72186", "Colin"]
 authors: ["spitfire", "matt72186", "Colin"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_114242_amp_", captured: "20050109004631", sha256: "9d8c9c550ef2fb433eda86071b29588b26e0ec954951d9551e4ba69074aadef6", wayback_url: "https://web.archive.org/web/20050109004631/http://www.toolkitzone.com/forums/viewtopic.php?p=114242&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_10438_amp_", captured: "20050121203541", sha256: "1d6cded67d56315eb472e956d1ec2707dc1391baee23069b8cafdc5957d4193a", wayback_url: "https://web.archive.org/web/20050121203541/http://www.toolkitzone.com/forums/viewtopic.php?t=10438&amp="}
 links:
   - {url: "http://winace.com", status: "external", local: null}
 ---

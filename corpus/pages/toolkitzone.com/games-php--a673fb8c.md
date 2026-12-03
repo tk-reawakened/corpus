@@ -17,8 +17,7 @@ f_led_by: "TK Game Boy"
 f_other_members: "Blob Dude"
 f_rating: "3 votes cast"
 f_status: "Completed"
-f_toolkit_version: "2.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_2036", captured: "20051212103410", sha256: "d5db377d1110f27354909d7a30eba32e678a4a91bd52fc7ee58d51e3148c737e", wayback_url: "https://web.archive.org/web/20051212103410/http://www.toolkitzone.com/games.php?image=2036"}
 ---

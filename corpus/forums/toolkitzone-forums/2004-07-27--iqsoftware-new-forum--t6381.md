@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=6381"
 written: "2004-07-27T10:39:00"
 last_post: "2004-07-27T10:39:00"
 date_confidence: "exact"
-captured: ["20040913214828"]
+captured: ["20040913214828", "20040917184945"]
 author: "iqsoftware"
 repliers: []
 authors: ["iqsoftware"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_65813_amp_", captured: "20040913214828", sha256: "d78c5c9c4003b643f9707ce5df3f04b132a8b56dc3272439b93375bb59936e6c", wayback_url: "https://web.archive.org/web/20040913214828/http://www.toolkitzone.com/forums/viewtopic.php?p=65813&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_6381_amp_", captured: "20040917184945", sha256: "ef6ab26056f6930ddd76fd87038894068620faf73543323c7b8f36b7a987d9cb", wayback_url: "https://web.archive.org/web/20040917184945/http://www.toolkitzone.com/forums/viewtopic.php?t=6381&amp="}
 links:
   - {url: "http://free.hostultra.com/~iqsoft/index.html", status: "external", local: null}
   - {url: "http://www.avengedsevenfold.com/", status: "external", local: null}

@@ -12,7 +12,7 @@ author: "William"
 repliers: []
 authors: ["William"]
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/rpgstudio.mysticsoftware.net/customstats.htm", captured: "20050111132434", sha256: "6cfb2d0c1cebbfef85f5cad5978c4297ca8cabf480b49cc0b15635b0faa928d4", wayback_url: "https://web.archive.org/web/20050111132434/http://www.rpgstudio.mysticsoftware.net/customstats.htm"}
   - {path: "wayback/mysticsoftware.net/www.rpgstudio.mysticsoftware.net/customstats.htm", captured: "20050111132434", sha256: "6cfb2d0c1cebbfef85f5cad5978c4297ca8cabf480b49cc0b15635b0faa928d4", wayback_url: "https://web.archive.org/web/20050111132434/http://www.rpgstudio.mysticsoftware.net/customstats.htm"}
@@ -39,11 +39,11 @@ Magic - You need Magic (smp) to attack enemies with special moves.
 New:
 Wisdom - You need Wisdom to read books and other scrolls.
 Luck - Much point on luck help you to find special items and gold.
-That is some stats that I like, but you can create many more if you like to. So now we have the stats, so lets move on.
+That is some stats that I like, but you can create many more if you like to. So now we have the stats, so let’s move on.
 Step 2, Stat command:
-This could be the difficult part for newbies. We will create the stats, but its not that hard.
+This could be the difficult part for newbie’s. We will create the stats, but it’s not that hard.
 First off all, we do this:
-Create a character in the Edit Character window. But you cant create the luck and wisdom
+Create a character in the “Edit Character” window. But you can’t create the luck and wisdom
 so put this in the start.prg:
 #Wisdom!=2 *The character start with 2 wisdom.
 #Luck!=3 *The character start with 3 luck.
@@ -52,26 +52,26 @@ But how do we use them?
 Step 3, How to use them:
 So how do we use wisdom? Do this:
 #if (wisdom!>2)
-#Mwin(You have to go to the cave to find the book!)
+#Mwin(“You have to go to the cave to find the book!”)
 #Wait()
 #MwinCls()
 #if! (wisdom!<3)
-#Mwin(Cposfrn spjoc sjsaofo!)
+#Mwin(“Cposfrn spjoc sjsaofo!”)
 #wait()
 #MwinCls()
-You think this is crap, but it isnt. You start with two wisdom. And you need 3 or more to see the foreign man speak. If you have less then 3 then you cant understand his language. Thats a good way to use the stat wisdom. You can also use this to a book. So you need more then five to understand the text in the book. I will give you a example that is a bit better:
+You think this is crap, but it isn’t. You start with two wisdom. And you need 3 or more to see the foreign man speak. If you have less then 3 then you can’t understand his language. That’s a good way to use the stat wisdom. You can also use this to a book. So you need more then five to understand the text in the book. I will give you a example that is a bit better:
 #if (wisdom!>4)
-#Mwin(The secret password is Man from Marovia-)
+#Mwin(“The secret password is –Man from Marovia-”)
 #Wait()
 #MwinCls()
 #if (wisdom!<2)
-#Mwin(Tde sefget padwwogd as Min fadm Maoidvi-)
+#Mwin(“Tde sefget padwwogd as –Min fadm Maoidvi-”)
 #Wait()
 #MwinCls()
 #if (wisdom!<3)
-#Mwin(The secget paswwogd as Min faom Maridva-)
+#Mwin(“The secget paswwogd as –Min faom Maridva-”)
 #Wait()
 #MwinCls()
 So now you know how to use wisdom, and you use luck the same way. But you put the program on the board so when you step on it, then it runs. And then if you have more then 2 luck, then you gain 20 GP. You can do as you like to. Pretty good.
 Step 4, finish:
-This was just a small tutorial about custom stats, and I will make some update later. Thanks for reading this. MSN and Email: .(redacted: email)
+This was just a small tutorial about custom stats, and I will make some update later. Thanks for reading this. MSN and Email: (redacted: email).

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=24266"
 written: "2005-10-12T15:19:00"
 last_post: "2005-10-12T15:19:00"
 date_confidence: "exact"
-captured: ["20060111132603"]
+captured: ["20060111110256", "20060111132603"]
 author: "Caliber Mengsk"
 repliers: []
 authors: ["Caliber Mengsk"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_264214_amp_3Bsid_66f7a85c64583cbb779004febec1e1c5", captured: "20060111132603", sha256: "16a5bf3f430cf1f4fd57b34bff3b312f27beca7920bf4c00e510f336aa4927bf", wayback_url: "https://web.archive.org/web/20060111132603/http://www.toolkitzone.com/forums/viewtopic.php?p=264214&amp%3Bsid=66f7a85c64583cbb779004febec1e1c5"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_24266_amp_3Bsid_66f7a85c64583cbb779004febec1e1c5", captured: "20060111110256", sha256: "35f2167bc1081af9226404630ee9d4664230d385968ee813359ed4a7077b5178", wayback_url: "https://web.archive.org/web/20060111110256/http://www.toolkitzone.com/forums/viewtopic.php?t=24266&amp%3Bsid=66f7a85c64583cbb779004febec1e1c5"}
 links:
   - {url: "http://calibermengsk.toolkitzone.com", status: "captured", local: "wayback/toolkitzone.com/calibermengsk.toolkitzone.com/index-05b44a"}
   - {url: "http://calibermengsk.toolkitzone.com/user/", status: "never-captured", local: null}

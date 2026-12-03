@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=29053"
 written: "2006-04-11T23:19:00"
 last_post: "2006-04-16T20:58:00"
 date_confidence: "exact"
-captured: ["20060612034051"]
+captured: ["20060612034051", "20060612034252", "20060612034427"]
 author: "MrB"
 repliers: ["Oyerth", "Hamster", "Seafroggys", "Ross L.", "UltimaWizard", "Xavier", "drcrazy4", "DrakeLord", "sk7e"]
 authors: ["MrB", "Oyerth", "Hamster", "Seafroggys", "Ross L.", "UltimaWizard", "Xavier", "drcrazy4", "DrakeLord", "sk7e"]
@@ -20,11 +20,13 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_314018", captured: "20060612034051", sha256: "8e737901086369bb06b631628a6528805394e2f9b035998e4b4ba0a22cae06c4", wayback_url: "https://web.archive.org/web/20060612034051/http://www.toolkitzone.com/forums/viewtopic.php?p=314018"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_29033_view_next", captured: "20060612034252", sha256: "719bf8a55bdf0782d714a1d12fe4977cd3e689d46893963d65df1d698efb2871", wayback_url: "https://web.archive.org/web/20060612034252/http://www.toolkitzone.com/forums/viewtopic.php?t=29033&view=next"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_29192_view_previous", captured: "20060612034427", sha256: "c8e5d1431959df4b2418da35e827918246575dd6f265b330e51cb7e891b49dea", wayback_url: "https://web.archive.org/web/20060612034427/http://www.toolkitzone.com/forums/viewtopic.php?t=29192&view=previous"}
 links: []
 ---
 

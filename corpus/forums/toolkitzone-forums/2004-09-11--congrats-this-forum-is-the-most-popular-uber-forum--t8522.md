@@ -3,7 +3,7 @@ kind: forum-thread
 id: "toolkitzone-forums/8522"
 site: "toolkitzone.com"
 board: "toolkitzone.com forums (phpBB2)"
-forum: "Cubic"
+forum: "OT Republic embassy"
 skin: "phpbb2"
 thread_id: "8522"
 title: "Congrats! This forum is the most popular Uber Forum!"
@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=8522"
 written: "2004-09-11T02:24:00"
 last_post: "2004-10-05T01:13:00"
 date_confidence: "exact"
-captured: ["20041226085825"]
+captured: ["20041226085825", "20050107060559"]
 author: "R043482"
 repliers: ["the_slasher07", "edenane", "YSayianZ IIXII"]
 authors: ["R043482", "the_slasher07", "edenane", "YSayianZ IIXII"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_105124_amp_", captured: "20041226085825", sha256: "0cb570964b218831014981ee71abcfffd088674221d80cd37ac16413791fae0b", wayback_url: "https://web.archive.org/web/20041226085825/http://www.toolkitzone.com/forums/viewtopic.php?p=105124&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_8522_amp_", captured: "20050107060559", sha256: "e13b75cf21ec91261b14341bde052851d623af0a5d02a5afbc0d794b62dd3501", wayback_url: "https://web.archive.org/web/20050107060559/http://www.toolkitzone.com/forums/viewtopic.php?t=8522&amp="}
 links:
   - {url: "http://www.sizama.co.za/images/content/zebra-left-main.jpg", status: "external", local: null}
 ---

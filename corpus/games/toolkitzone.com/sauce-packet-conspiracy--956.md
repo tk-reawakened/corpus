@@ -16,8 +16,7 @@ f_description: "Evil Vegetarian Zombies are trying to take over the world..."
 f_led_by: "Hamster"
 f_rating: "12 votes cast"
 f_status: "Abandoned"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__game_956", captured: "20051212195846", sha256: "4ae331df528c1e38c334762dfd7643d573b750e7e0874dd71df586c0f8296c41", wayback_url: "https://web.archive.org/web/20051212195846/http://www.toolkitzone.com:80/games.php?game=956&PHPSESSID=3934c52890fe880668895e691c734b1e"}
   - {path: "wayback/toolkitzone.com/games.php__mode_files_game_956", captured: "20060215060440", sha256: "b95281f3a3e30b8ef802e483b746f45dc7bc624fbe71b53d039c45962948c095", wayback_url: "https://web.archive.org/web/20060215060440/http://www.toolkitzone.com:80/games.php?mode=files&game=956&PHPSESSID=3934c52890fe880668895e691c734b1e"}
@@ -61,11 +60,7 @@ source_captures:
 
 Evil Vegetarian Zombies are trying to take over the world...
 **Sauce Packet Conspiracy**
-(7) **In-Game Gallery**
-thumbnails per page
-4 8 12 16 20 24
-thumbnail size
-small large
+**In-Game Gallery** (7)
 [![for the screenshot board](games/phpThumb.php?src=../mygames/images/956/3916.JPG&w=110)](games.php?image=3916)
 [![Uber Burger and Pizza Tyme](games/phpThumb.php?src=../mygames/images/956/3481.JPG&w=110)](games.php?image=3481)
 [![nerd convention!](games/phpThumb.php?src=../mygames/images/956/3480.JPG&w=110)](games.php?image=3480)
@@ -81,3 +76,49 @@ July 5, 2005
 June 17, 2005
 June 13, 2005
 [![Uber Burger and Pizza Tyme](games/phpThumb.php?src=../mygames/images/956/3481.JPG&w=175)](games.php?image=3481)
+
+## About
+
+**Game Plot.**
+Last Updated: June 17 2005, 12:34 am
+In a distant suburb of a large texas city is a weird place with weird laws that thinks it can do all the weird things it wants called Lakeside Park. Lakeside Park is the most affluent and modern suburb of any city in the world meaning everyone is a vegatarian weirdo. Due to this fact, the Earth Liberation Front seemed to be everywhere, even controlling the town government.
+One day, the ELF calls its sleeper cells and strikes areas all around Lakeside Park that go against their philosophy of living in a cave eating algae and letting a cow make you it's biatch. Places like the new Housing Development outside Lakeside Park and the Genetics lab. at the genetics lab they were contaiminated with a formula giving them zombie powers.The only thing that can destroy them is sauce that is put in packets for fast food chains.
+After 2 years literally playing dead to avoid the FBI and Homeland Security, they attack again. This time though, a local underground resistance group of rednecks is there waiting...
+
+## News
+
+**News Items** (5)
+November 23 2005, 6:59 pm
+well, havent done much, but soon i'll get back to it. Just letting everyone know this isnt a totally dead project...
+September 10 2005, 9:39 pm
+I posted this mainly so this profile wont get deleted if xavier comes and cleans this place out, i havent done much on this game, but i may have a moment when i get inspired and do a whole bunch, so im not going to officially abandon this game, even ...
+August 5 2005, 10:26 pm
+Ive started doing characters for the game. Im Hand Drawing Them and then using gimp to outline and color in them on a second layer. So far here's a pic of one of the characters ive finished. As for other poses and walking animations, im only drawing ...
+July 27 2005, 7:38 pm
+i cant help it, i keep changing the boards.
+Im going to start using bmps instead of tiles as it will making detailed boards much easier, and the characters will be 64*32.
+March 21 2005, 6:29 pm
+everything is different now.. obviously.
+
+## Media
+
+Found a media item for this game? Then click [here](games.php?mode=media&view=report&game=956) and tell us about it!
+[![Character 1: looking around](games/phpThumb.php?src=../mygames/images/956/3948.PNG&w=175)](games.php?image=3948)
+
+## Images
+
+7 images
+[![Beginning Mini Movie](games/phpThumb.php?src=../mygames/images/956/3912.JPG&w=110)](games.php?image=3912)
+August 5, 2005
+
+## Feedback
+
+**Feedback** (1)
+**incogni**
+August 6 2005, 12:08 am
+As of now the game looks very nice, at least your boards. Perfect SNES RPG style. (reminds me alot of the Earth Bound game.) All in all i like it. Keep up the work. Now I did see a board you had with a sodium vapor light. Are they going to be animate...
+1 Reply
+
+## Overview
+
+well, havent done much, but soon i'll get back to it. Just letting everyone know this isnt a totally dead project... **[ [more](games.php?news=2742)]**

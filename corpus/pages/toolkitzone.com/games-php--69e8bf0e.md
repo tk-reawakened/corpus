@@ -16,8 +16,7 @@ f_description: "First sequel to WOR. This is about the story of Jason's life and
 f_led_by: "Jinw"
 f_rating: "14 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__file_255", captured: "20060317030744", sha256: "c4f0d432128341a4222fc9edf98a966aa488d45702ab6a0ab8ceec56010d424d", wayback_url: "https://web.archive.org/web/20060317030744/http://www.toolkitzone.com:80/games.php?file=255&PHPSESSID=08324c50999ce563216639a359033ab8"}
 ---
@@ -31,7 +30,14 @@ First sequel to WOR. This is about the story of Jason's life and how he fought a
 July 20 2005, 10:51 am
 Current Tiles for WOR.
 No votes cast
-(3) **Download Tracker**
+**Download Tracker** (3)
 v = has voted on file | f = given project feedback | c = commented on file
 July 9 2005, 3:27 pm
+Some may be ripped, but many are designed by me!!!
+Ripped:
+bof2mon
+castle
+default
+char
+misc
 [![Entrance to Castle vs 1.1](games/phpThumb.php?src=../mygames/images/1056/3392.JPG&w=175)](games.php?image=3392)

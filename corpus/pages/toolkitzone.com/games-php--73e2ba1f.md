@@ -14,11 +14,9 @@ authors: ["UltimaWizard"]
 comments_present: 0
 f_description: "A loner, Ander, just arrived from a hunting trip in the nearby woods, has his village murdered. On his quest for survival and redemption, he uncovers a myth beyond belief, and a power beyond imagination."
 f_led_by: "UltimaWizard"
-f_other_members: ", , , Ryukenshen Ddreamer Jinw Kiren"
 f_rating: "5 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_4541", captured: "20051212104125", sha256: "ffbb9af8833df29397e6aae1b9f3f9df4d8d0f25073dca14efa7030bc4721cc1", wayback_url: "https://web.archive.org/web/20051212104125/http://www.toolkitzone.com/games.php?image=4541"}
 ---

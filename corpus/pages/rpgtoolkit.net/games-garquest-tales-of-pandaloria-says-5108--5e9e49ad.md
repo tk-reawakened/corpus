@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/games/garquest-tales-of-pandaloria/says/5108/index", captured: "20130524010421", sha256: "f51a0f924b52a62bec9e66463f2daa942e5a20c87b306a9081489957a6385a53", wayback_url: "https://web.archive.org/web/20130524010421/http://rpgtoolkit.net/games/garquest-tales-of-pandaloria/says/5108/"}
 ---

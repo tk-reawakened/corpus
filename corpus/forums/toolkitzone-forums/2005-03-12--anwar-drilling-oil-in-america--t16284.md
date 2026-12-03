@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=16284"
 written: "2005-03-12T06:01:00"
 last_post: "2005-03-18T07:32:00"
 date_confidence: "exact"
-captured: ["20050318110625", "20050319034910", "20050319034915", "20050319035036", "20050319035147", "20050319035152", "20050319035204", "20050319035256", "20050319035326", "20050319035403", "20050319035407", "20050319035411", "20050319035427", "20050319035442", "20050320051558", "20050320051602", "20050329203115", "20050329203122", "20050329203146", "20050329203149", "20050329203213", "20050329203225", "20050329203229", "20050329203253", "20050329203258", "20050329203301", "20050329203305", "20050329203313", "20050329203317", "20050330235557"]
+captured: ["20050318110625", "20050319034910", "20050319034915", "20050319035036", "20050319035147", "20050319035152", "20050319035204", "20050319035256", "20050319035326", "20050319035403", "20050319035407", "20050319035411", "20050319035427", "20050319035442", "20050320051020", "20050320051558", "20050320051602", "20050329203115", "20050329203122", "20050329203146", "20050329203149", "20050329203213", "20050329203225", "20050329203229", "20050329203253", "20050329203258", "20050329203301", "20050329203305", "20050329203313", "20050329203317", "20050330235557"]
 author: "US Patriot"
 repliers: ["Ersuis", "Dominea", "Spyder", "Xavier", "Ryan", "Asimir", "kahless", "oblivious_casualty", "tr|ex", "ForeverNoobish", "Randy", "Cesque"]
 authors: ["US Patriot", "Ersuis", "Dominea", "Spyder", "Xavier", "Ryan", "Asimir", "kahless", "oblivious_casualty", "tr|ex", "ForeverNoobish", "Randy", "Cesque"]
@@ -20,8 +20,8 @@ pages_present: [1, 3]
 pages_total: 8
 posts_per_page: 15
 complete: false
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps:
   - {page: 2, start: 16, end: 30, url: "http://toolkitzone.com/forums/viewtopic.php?t=16284&start=15", reason: "never-captured"}
   - {page: 4, start: 46, end: 60, url: "http://toolkitzone.com/forums/viewtopic.php?t=16284&start=45", reason: "never-captured"}
@@ -60,6 +60,7 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_182129_amp_", captured: "20050320051558", sha256: "1405c59d8491787fb52c23c83e1519ad4c1e29a22faa68024e82a63c5c946de8", wayback_url: "https://web.archive.org/web/20050320051558/http://www.toolkitzone.com/forums/viewtopic.php?p=182129&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_182134", captured: "20050330235557", sha256: "e1498d182f15a44ab767885b64aee07f68fe9166cc98d158e0c174db72300738", wayback_url: "https://web.archive.org/web/20050330235557/http://www.toolkitzone.com/forums/viewtopic.php?p=182134"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_182134_amp_", captured: "20050320051602", sha256: "522500aa8c16ec68ea578163d7fb3e79ba57d3c6fa1d9d2a874769b5be1a904d", wayback_url: "https://web.archive.org/web/20050320051602/http://www.toolkitzone.com/forums/viewtopic.php?p=182134&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_16284_amp_", captured: "20050320051020", sha256: "3d0a04fe1a199f43311b14e9aaa691a750333119f024fb6aacb57dc22a0a7d8d", wayback_url: "https://web.archive.org/web/20050320051020/http://www.toolkitzone.com/forums/viewtopic.php?t=16284&amp="}
 links:
   - {url: "http://projects.edtech.sandi.net/encanto/disaster/goofballs/images/dead%20animmals.jpeg", status: "external", local: null}
   - {url: "http://projects.edtech.sandi.net/encanto/disaster/goofballs/images/map%20of%20oil%20spill.gif", status: "external", local: null}
@@ -304,7 +305,7 @@ There's a bit of a fallacy there. you seem to be implying that drilling in Anwar
 
 **Quote:**
 
-> Because petrochemicals are key components to much more than just the gas in your car. As geologist Dale Allen Pfeiffer points out in his article entitled, Eating Fossil Fuels, approximately 10 calories of fossil fuels are required to produce every 1 calorie of food eaten in the US.
+> Because petrochemicals are key components to much more than just the gas in your car. As geologist Dale Allen Pfeiffer points out in his article entitled, “Eating Fossil Fuels,” approximately 10 calories of fossil fuels are required to produce every 1 calorie of food eaten in the US.
 > The size of this ratio stems from the fact that every step of modern food production is fossil fuel and petrochemical powered:
 > 1. Pesticides are made from oil;
 > 2. Commercial fertilizers are made from ammonia, which is made from

@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 duplicate_of: "rpgtoolkit.net/rpgtoolkit.net/software/faq/tags/mmorpg/"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/software/faq/tags/online/index", captured: "20111005014148", sha256: "7a296ffd1b90cf647ad8241601bff53fc0129151e1d2bd4828e2c55df5379d0f", wayback_url: "https://web.archive.org/web/20111005014148/http://rpgtoolkit.net/software/faq/tags/online/"}
 ---

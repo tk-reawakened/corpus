@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 f_rating: "Alcatraz"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/reviews.php", captured: "20040504142118", sha256: "7a7cd55173e838e9caf6eccce85871cb71c9d7ef4ef7478acdeb200b78e40940", wayback_url: "https://web.archive.org/web/20040504142118/http://mysticsoftware.net/reviews.php"}
 ---

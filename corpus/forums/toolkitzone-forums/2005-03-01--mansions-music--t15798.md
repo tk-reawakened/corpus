@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=15798"
 written: "2005-03-01T00:23:00"
 last_post: "2005-03-14T19:49:00"
 date_confidence: "exact"
-captured: ["20050318103326", "20050318103641", "20050318103829", "20050318103948", "20050318104257", "20050318104554", "20050318104610", "20050318105033", "20050318105107", "20050318105442", "20050318182116", "20050318182148", "20050318182310", "20050318182325", "20050318182347", "20050318182539", "20050318182548", "20050318182552", "20050318182646", "20050318182712"]
+captured: ["20050318012554", "20050318103326", "20050318103641", "20050318103829", "20050318103948", "20050318104257", "20050318104554", "20050318104610", "20050318105033", "20050318105107", "20050318105442", "20050318182116", "20050318182148", "20050318182310", "20050318182325", "20050318182347", "20050318182539", "20050318182548", "20050318182552", "20050318182646", "20050318182712"]
 author: "RDemusX"
 repliers: ["forsaken", "Hardiss", "tsmpaul", "Devastation"]
 authors: ["RDemusX", "forsaken", "Hardiss", "tsmpaul", "Devastation"]
@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_173503", captured: "20050318182548", sha256: "30dc970e70322b43a0229759b333bc79981fa584f60568f90c01b230b6577dcd", wayback_url: "https://web.archive.org/web/20050318182548/http://toolkitzone.com/forums/viewtopic.php?p=173503"}
@@ -44,6 +44,7 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_180296_amp_", captured: "20050318105442", sha256: "d93c31161cc5f39962db5c30d097cfb3ead2358f8740d08e167bec54f1d0495d", wayback_url: "https://web.archive.org/web/20050318105442/http://toolkitzone.com/forums/viewtopic.php?p=180296&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_180345", captured: "20050318182310", sha256: "c2688e6f044f10970d18c8b315b59e99d08de5742d0deb5f637ac66bdf0fdff5", wayback_url: "https://web.archive.org/web/20050318182310/http://toolkitzone.com/forums/viewtopic.php?p=180345"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_180345_amp_", captured: "20050318103641", sha256: "7d680982e1f8e602a20d28b793edadb3d3b0f9f095c45234ddd17fcf075a8d13", wayback_url: "https://web.archive.org/web/20050318103641/http://toolkitzone.com/forums/viewtopic.php?p=180345&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_15798_amp_", captured: "20050318012554", sha256: "43afd2832b78bf521a9c73b1209529c7844535c6001cefcbb44210bf4bfe751a", wayback_url: "https://web.archive.org/web/20050318012554/http://toolkitzone.com/forums/viewtopic.php?t=15798&amp="}
 links:
   - {url: "http://modplug.com/modplug/download.php3?session=&download=Tracker", status: "external", local: null}
   - {url: "http://motm.toolkitzone.com/FOREST.MP3", status: "captured", local: "wayback/toolkitzone.com/motm.toolkitzone.com/FOREST.MP3"}

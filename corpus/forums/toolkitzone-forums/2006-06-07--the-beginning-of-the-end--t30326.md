@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=30326"
 written: "2006-06-07T01:44:00"
 last_post: "2006-06-07T01:44:00"
 date_confidence: "exact"
-captured: ["20060612044428"]
+captured: ["20060612044052", "20060612044428", "20060612044442", "20060612050213"]
 author: "forensixman"
 repliers: []
 authors: ["forensixman"]
@@ -20,11 +20,14 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_325468", captured: "20060612044428", sha256: "a957bc083c03d4cef38e2babe0538441535a733ed5b7c94c10a0958fbb614422", wayback_url: "https://web.archive.org/web/20060612044428/http://www.toolkitzone.com/forums/viewtopic.php?p=325468"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_30093_view_previous", captured: "20060612044442", sha256: "ac9edcb51612fa5aaf517689eb234eefecb900b1e13287f529b291df416185b8", wayback_url: "https://web.archive.org/web/20060612044442/http://www.toolkitzone.com/forums/viewtopic.php?t=30093&view=previous"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_30305_view_next", captured: "20060612044052", sha256: "bb448bd5ee990dc864abcb5ebc1b65a018a78ef82cc05fda69f83bb2d603b2ad", wayback_url: "https://web.archive.org/web/20060612044052/http://www.toolkitzone.com/forums/viewtopic.php?t=30305&view=next"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_30326_highlight_", captured: "20060612050213", sha256: "7172f7723011d1ae7d1a8166220e9709531f8bcc8ffd8633091e7993764187b3", wayback_url: "https://web.archive.org/web/20060612050213/http://www.toolkitzone.com/forums/viewtopic.php?t=30326&highlight="}
 links: []
 ---
 

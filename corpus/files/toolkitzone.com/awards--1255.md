@@ -15,8 +15,7 @@ comments_present: 0
 f_author_source: "moonwolf12"
 f_name: "Awards"
 f_submitted_by: "moonwolf12"
-f_version: "1.0"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/fileman.php__id_3_file_1255", captured: "20060509044956", sha256: "e3ddb9b4dbafe9b68ca1dc2fd90aeea6052a50c0d6225e2e6aac1cb8b0631e2e", wayback_url: "https://web.archive.org/web/20060509044956/http://www.toolkitzone.com:80/fileman.php?id=3&file=1255&PHPSESSID=89b97aee5c8dc51f58cb5618165866c4"}
   - {path: "wayback/toolkitzone.com/fileman.php__id_5_file_1255", captured: "20060526222519", sha256: "daf822a3e474b6503e5fa3ca90195fe4f0ea5cf3a9e87f2cc85717ddbbdb8327", wayback_url: "https://web.archive.org/web/20060526222519/http://www.toolkitzone.com:80/fileman.php?id=5&file=1255&PHPSESSID=3a8228a49817b9a1c23ba87f60366d8d"}
@@ -32,4 +31,3 @@ A rather unique pack of three tilesets that contains thousands of colour variati
 4617 tiles...thats a freakin lot.
 28 April, 2006
 Somebody knows how to waste their time.
-**Browse Sections**

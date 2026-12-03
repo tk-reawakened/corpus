@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/mrgoldsoft.mysticsoftware.net/shack/askmrg.htm", captured: "20020705162838", sha256: "e3850ef648b03d98523acc716e62c149f985b5f47d5c42020147314eeab19a80", wayback_url: "https://web.archive.org/web/20020705162838/http://mrgoldsoft.mysticsoftware.net/shack/askmrg.htm"}
 ---

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11691"
 written: "2004-11-23T10:29:00"
 last_post: "2004-11-23T14:12:00"
 date_confidence: "exact"
-captured: ["20050111163159", "20050412130116", "20050412130120", "20050412131347", "20050412131444", "20050412132101", "20050412132238", "20050412132241", "20051029103250", "20051030010141", "20051031043448", "20051101033618", "20051103223405", "20051107052948", "20051112081244", "20060108234710", "20060109003447", "20060109015231", "20060109015347"]
+captured: ["20050111163159", "20050123145312", "20050412130116", "20050412130120", "20050412131347", "20050412131444", "20050412132101", "20050412132238", "20050412132241", "20051018101215", "20051029103250", "20051030010141", "20051031043448", "20051101033618", "20051103223405", "20051107052948", "20051112081244", "20060108234710", "20060109003447", "20060109014538", "20060109015231", "20060109015347", "20060109044233"]
 author: "Reck"
 repliers: ["Colosseus", "Perdition"]
 authors: ["Reck", "Colosseus", "Perdition"]
@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_128925_amp_", captured: "20050412132101", sha256: "79268ff09cab267102287280ec393387324735def59e4a804af536c555e7b717", wayback_url: "https://web.archive.org/web/20050412132101/http://www.toolkitzone.com/forums/viewtopic.php?p=128925&amp="}
@@ -43,6 +43,10 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_128973", captured: "20050412132241", sha256: "004b72a7e3dbb28c5f954658d722d7defe6d9b30a6d672668ce51dd1c0b89bc1", wayback_url: "https://web.archive.org/web/20050412132241/http://www.toolkitzone.com/forums/viewtopic.php?p=128973"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_128973_amp_", captured: "20050111163159", sha256: "180f8b4aed8c71da6ecd0dae89e782588962549a13660fb0ed9229045a8567ec", wayback_url: "https://web.archive.org/web/20050111163159/http://www.toolkitzone.com/forums/viewtopic.php?p=128973&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_128973_amp_3Bsid_0d65d373dd51b310bbd4b8c62dde1964", captured: "20051029103250", sha256: "24809ff94727a3c15846db474b82175eba75f538b5c46e5e7d888e2e8660f4ed", wayback_url: "https://web.archive.org/web/20051029103250/http://www.toolkitzone.com/forums/viewtopic.php?p=128973&amp%3Bsid=0d65d373dd51b310bbd4b8c62dde1964"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11691_amp_", captured: "20050123145312", sha256: "79036b606eaeb0cf3ce4a193b05bf5055206feab0c2c4d7227a304b6232abbf8", wayback_url: "https://web.archive.org/web/20050123145312/http://www.toolkitzone.com/forums/viewtopic.php?t=11691&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11691_amp_3Bsid_573309f439f96d2c08ae667bc33696e1", captured: "20060109014538", sha256: "30e89a082e3d45244cfade9f514fc23fb78de9b5c67c1ce56c5f60010cddcd6b", wayback_url: "https://web.archive.org/web/20060109014538/http://www.toolkitzone.com/forums/viewtopic.php?t=11691&amp%3Bsid=573309f439f96d2c08ae667bc33696e1"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11691_amp_3Bview_next_amp_3Bsid_46eb86c8aeb1bddc10c8d7284148828e", captured: "20051018101215", sha256: "b310ec46a913d05c11479a2e800cf898077624c691503d4fea0d0e983fb2c6a9", wayback_url: "https://web.archive.org/web/20051018101215/http://www.toolkitzone.com/forums/viewtopic.php?t=11691&amp%3Bview=next&amp%3Bsid=46eb86c8aeb1bddc10c8d7284148828e"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11691_amp_3Bview_previous_amp_3Bsid_573309f439f96d2c08ae667bc33696e1", captured: "20060109044233", sha256: "7a261c0a7edff94dfaeda6fb6ed9eb26ff3cf0ca9abb60ab972f8abe8b5a21f5", wayback_url: "https://web.archive.org/web/20060109044233/http://www.toolkitzone.com/forums/viewtopic.php?t=11691&amp%3Bview=previous&amp%3Bsid=573309f439f96d2c08ae667bc33696e1"}
 links:
   - {url: "http://img99.exs.cx/img99/5062/santa.png", status: "external", local: null}
 ---

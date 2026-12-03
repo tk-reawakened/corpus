@@ -14,11 +14,9 @@ authors: ["catwhowalksbyhimself"]
 comments_present: 0
 f_description: "A superhero rpg in which a group of teenagers are kidnapped and supjected to experiments which give them various superpowers. Escaping, they join a secret government strike force to stop their former captors."
 f_led_by: "catwhowalksbyhimself"
-f_other_members: ", , , Mikeman RPGLand2000 mad_matty VIperX21"
 f_rating: "2 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_1809", captured: "20060306211635", sha256: "4a1df3411a37527b22888e35f56882f1ad88e201db4598eefe00eac816ff8617", wayback_url: "https://web.archive.org/web/20060306211635/http://www.toolkitzone.com/games.php?image=1809"}
 ---
@@ -38,7 +36,8 @@ Not bad. Im not to sure about the colours ...
 December 23 2004, 8:25 pm
 Hmm...
 January 3 2005, 4:36 pm
-What is wrong with the colors? I will gladly change them if it will improve the overall look, but I need to know what needs changing. P.S. I am trying to use grey as my theme color, but that could be changed as well.
+What is wrong with the colors? I will gladly change them if it will improve the overall look, but I need to know what needs changing.
+P.S. I am trying to use grey as my theme color, but that could be changed as well.
 January 3 2005, 4:37 pm
 The screen capture is not perfect though, and some of the colors have been distorted. The item select cursor box, for example, is red, not orange. Still, let me know.
 [![Menu system, phase 2](games/phpThumb.php?src=../mygames/images/406/1170.jpg&w=175)](games.php?image=1170)

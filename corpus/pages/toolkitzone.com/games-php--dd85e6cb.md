@@ -16,8 +16,7 @@ f_description: "Work your way up through the craps world. Learn to cheat, roll \
 f_led_by: "TOPLIZARDS8"
 f_rating: "0 votes cast"
 f_status: "Demo"
-f_toolkit_version: "2.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__file_321", captured: "20051210173010", sha256: "b948d9c485c92963edfda06651f7f687ee819060405fe4da35aab9b207d05719", wayback_url: "https://web.archive.org/web/20051210173010/http://www.toolkitzone.com:80/games.php?file=321&PHPSESSID=34d9506eec020b99f6326bd2c7822fcb"}
 ---
@@ -31,7 +30,7 @@ Work your way up through the craps world. Learn to cheat, roll "scientificly" or
 October 6 2005, 10:34 pm
 The demo. More features will be added with the next release including high scores,more items to buy, hopefully better graphics, and much more! The bytes is an estimate
 No votes cast
-(11) **Download Tracker**
+**Download Tracker** (11)
 v = has voted on file | f = given project feedback | c = commented on file
 October 14 2005, 5:56 pm
 Someone comment please!!

@@ -14,7 +14,7 @@ authors: []
 comments_present: 0
 f_about: "working"
 f_version: "look"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/member/khin/mindmap/index", captured: "20141119165328", sha256: "534bbc38ac01133b52c3f530c708d0fbdd4bf143e89616fc3974ef1142e78246", wayback_url: "https://web.archive.org/web/20141119165328/http://rpgtoolkit.net/member/khin/mindmap/"}
 ---
@@ -23,10 +23,10 @@ source_captures:
 
 there are no other members currently online
 [![Khin](thumb/80/community/images/avatars/upload/157_1297345264.jpg)](member/khin/)
-Artist Guild 2004 Khin
+Khin
+Artist Guild
 much
 expect
-own
 executable
 working
 again
@@ -34,7 +34,6 @@ really
 fine
 copy
 wish
-log
 youll
 than
 quote
@@ -55,9 +54,7 @@ unfortunately
 having
 reviews
 already
-exe
 performance
-any
 games
 doing
 around
@@ -71,9 +68,7 @@ after
 rpgtoolkit
 existing
 dlls
-lot
 note
-new
 code
 stuff
 file
@@ -81,9 +76,7 @@ whole
 project
 work
 setup
-ive
 instead
-run
 program
 first
 better
@@ -94,10 +87,8 @@ seems
 possible
 either
 animations
-off
 actually
 midi
-why
 small
 least
 yeah
@@ -106,10 +97,7 @@ problem
 shading
 what
 right
-but
 view
-two
-one
 sorry
 these
 able
@@ -137,15 +125,10 @@ when
 send
 migration
 never
-old
 guys
 things
-prg
 beta
-see
-low
 where
-who
 battle
 main
 through
@@ -155,20 +138,16 @@ board
 want
 should
 engine
-oop
 properties
 fallout
 said
-far
 talk
 thing
 anyway
 help
-did
 plugin
 line
 quot
-rpg
 couple
 less
 since
@@ -176,29 +155,20 @@ like
 plans
 most
 seafroggys
-way
-let
-yet
-end
 result
 under
 everyone
-try
-fix
 graphics
 problems
 default
 tracker
 good
 render
-hey
 still
 anti
 made
 down
 include
-how
-out
 same
 decided
 mode
@@ -208,10 +178,8 @@ system
 short
 come
 done
-set
 also
 swordmaster
-add
 probably
 make
 thanks
@@ -223,7 +191,6 @@ away
 thought
 bugs
 over
-bug
 github
 support
 know
@@ -232,19 +199,15 @@ plus
 files
 find
 need
-bit
-etc
 even
 different
 started
 https
 very
-ill
 they
 rpgcode
 running
 fullscreen
-com
 page
 without
 changes

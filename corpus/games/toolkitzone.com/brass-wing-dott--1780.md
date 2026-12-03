@@ -14,11 +14,10 @@ authors: ["Pickleboy11"]
 comments_present: 0
 f_description: "A game where characters come together into one world and are forced to do an evil bidding."
 f_led_by: "Pickleboy11"
-f_other_members: ", , , , , , , Greg drcrazy4 Gem_S TK Game Boy Walker-san PickleboyII Seafroggys tc"
+f_other_members: "Greg, drcrazy4, Gem_S, TK Game Boy, Walker-san, PickleboyII, Seafroggys, tc"
 f_rating: "0 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__game_1780", captured: "20060304144509", sha256: "2d2e47412390f968bbd78e0350e7ad05620d735ee98cf1b5a6f885ed404a5dee", wayback_url: "https://web.archive.org/web/20060304144509/http://www.toolkitzone.com:80/games.php?game=1780&PHPSESSID=b425d785ec2d7108d407c1d97d428595"}
   - {path: "wayback/toolkitzone.com/games.php__game_1780_bm_true", captured: "20060325050303", sha256: "28f081b4006247a89ddaf0f9bdc9b74b0306463ff8cbebfacaa31c49ae82c63a", wayback_url: "https://web.archive.org/web/20060325050303/http://www.toolkitzone.com/games.php?game=1780&bm=true"}
@@ -37,22 +36,28 @@ source_captures:
 
 A game where characters come together into one world and are forced to do an evil bidding.
 **Brass Wing (DOTT)**
-0 images
-No images in this gallery.
-0 images
-No images in this gallery.
-0 images
-No images in this gallery.
-2 images
 [![Reahs](games/phpThumb.php?src=../mygames/images/1780/5703.PNG&w=110)](games.php?image=5703)
 [![dudedede](games/phpThumb.php?src=../mygames/images/1780/5608.PNG&w=110)](games.php?image=5608)
 February 17, 2006
 February 10, 2006
-2 images
 [![Reahs (colored)](games/phpThumb.php?src=../mygames/images/1780/5609.PNG&w=110)](games.php?image=5609)
 [![Reahs](games/phpThumb.php?src=../mygames/images/1780/5588.PNG&w=110)](games.php?image=5588)
 February 10, 2006
 February 9, 2006
-0 images
-No images in this gallery.
 [![dudedede](games/phpThumb.php?src=../mygames/images/1780/5608.PNG&w=175)](games.php?image=5608)
+
+## About
+
+**The plot**
+Last Updated: February 9 2006, 6:30 pm
+The characters have been transported to an unknown world called Carvasc. Because of this, all characters will still look like they did in there previous games. The guy (main enemy) brought us here to see which of the worlds warriors are stronger and host's a tournament. However, the enemy just want's us dead so HE could control our worlds. We eventualy figure this out and head on a quest to defeat this guy.
+
+## News
+
+**News Items** (1)
+February 9 2006, 6:31 pm
+All sprites will stay the same, looks and size....
+
+## Media
+
+Found a media item for this game? Then click [here](games.php?mode=media&view=report&game=1780) and tell us about it!

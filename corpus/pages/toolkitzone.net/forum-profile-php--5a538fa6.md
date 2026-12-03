@@ -8,11 +8,12 @@ written: null
 date_confidence: "unknown"
 updated: null
 captured: ["20080402093901"]
-author: null
+author: "E-mail address"
 repliers: []
-authors: []
+authors: ["E-mail address"]
 comments_present: 0
-converter_version: "1"
+f_username: "E-mail address"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.net/forum/profile.php__mode_sendpassword", captured: "20080402093901", sha256: "3601b15272b70eb9109a5c76a9944cdf19392ed0cf23d32956532d928969772b", wayback_url: "https://web.archive.org/web/20080402093901/http://www.toolkitzone.net/forum/profile.php?mode=sendpassword"}
 ---
@@ -20,4 +21,4 @@ source_captures:
 # Forums
 
 Send New Password
-Username E-mail address
+E-mail address

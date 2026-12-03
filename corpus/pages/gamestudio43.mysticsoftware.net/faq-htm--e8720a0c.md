@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/gamestudio43.mysticsoftware.net/faq.htm", captured: "20040214005120", sha256: "d79649597a6d360b165accb530d3a518c15847df7c268cfac3a20af0dc39fa5d", wayback_url: "https://web.archive.org/web/20040214005120/http://gamestudio43.mysticsoftware.net/faq.htm"}
 ---
@@ -25,4 +25,4 @@ source_captures:
 *Yes. As many as you want.*
 3. Can I share the paid artwork with my friend? Or give it away?
 *Yes but I would like to be notified.*
-*Got other questions?Ask Me.
+*Got other questions? Ask Me.

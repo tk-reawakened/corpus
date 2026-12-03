@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/windows.htm", captured: "20151007035225", sha256: "3ead495ebda32571ba76650f7065e29fe4240952bb4d06e2b2825468ced52e3b", wayback_url: "https://web.archive.org/web/20151007035225/http://www.toolkitzone.com/windows.htm"}
 ---
@@ -28,7 +28,7 @@ Types of Windows
 Most home windows are double-paned windows with two sashes on them. The sash is the frame that surrounds the pane and the pane itself. You can get windows that are tinted to prevent ultraviolet rays from getting into your home, and you can also get windows that can reduce the glare of the sun.
 If you want windows that are truly energy efficient, then consider the windows that have gas insulation between the panes. You can only see the insulation when the window panes are cracked, otherwise you would never know it is there. The gas helps keep the outside air from getting into your home, and that significantly reduces your energy bills.
 Why Would You Need New Windows?
-Most new window sashes and frames are made from vinyl and metal because both are good at insulating your home, and both last for a very long time. If you still have single-pane, wooden sash windows, then it is highly advisable that you . The money you will save on your monthly energy bill will pay for those new windows over time. [get your windows replaced](http://www.esfs.org/window-replacement)
+Most new window sashes and frames are made from vinyl and metal because both are good at insulating your home, and both last for a very long time. If you still have single-pane, wooden sash windows, then it is highly advisable that you [get your windows replaced](http://www.esfs.org/window-replacement). The money you will save on your monthly energy bill will pay for those new windows over time.
 The Benefits of New Windows
 If you walk around your home and feel cold spots in some of your rooms during the winter, then you may need new windows. New windows will eliminate those cold spots and make your home more energy efficient. You will save money each month on your energy bills, and your home will become much more comfortable.
 At some point, it is no longer a viable option to repair the caulk on your windows or replace the panes when they crack. Remember that the new window panes are made from specially treated glass that can be difficult to buy at a home improvement warehouse. When you replace a broken pane with a standard piece of glass, you are eliminating any of the efficiency benefits that the pane of glass originally had. That is why replacing your windows is always the best option, especially for windows that are older.

@@ -16,8 +16,7 @@ f_description: "In a era where kingdoms rise and fall like ocean tides, one man 
 f_led_by: "Angel-Of-Osmond"
 f_rating: "0 votes cast"
 f_status: "Demo"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__file_452_view_cadd", captured: "20060612020359", sha256: "9ee96712979a36045a2ab5ef9069301eddd8bbeefbfce9f71f36fc5ba8874c59", wayback_url: "https://web.archive.org/web/20060612020359/http://toolkitzone.com/games.php?file=452&view=cadd"}
   - {path: "wayback/toolkitzone.com/games.php__file_452_view_cadd-df36cc", captured: "20060612020359", sha256: "9ee96712979a36045a2ab5ef9069301eddd8bbeefbfce9f71f36fc5ba8874c59", wayback_url: "https://web.archive.org/web/20060612020359/http://www.toolkitzone.com/games.php?file=452&view=cadd"}
@@ -30,4 +29,5 @@ Demo
 In a era where kingdoms rise and fall like ocean tides, one man will rise up whether he desires it or not.
 **Warrior's Story**
 **Add Feedback - Error(s) Encountered**
-You must login to add a comment. Please wait while you are taken back to the file...
+You must login to add a comment.
+Please wait while you are taken back to the file...

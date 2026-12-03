@@ -20,8 +20,8 @@ pages_present: [6]
 pages_total: 14
 posts_per_page: 10
 complete: false
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps:
   - {page: 1, start: 1, end: 10, url: "http://toolkitzone.com/forum/viewtopic.php?t=34998", reason: "never-captured"}
   - {page: 2, start: 11, end: 20, url: "http://toolkitzone.com/forum/viewtopic.php?t=34998&start=10", reason: "never-captured"}
@@ -117,7 +117,7 @@ don't you mean the lost age. but yeah that game is soooo long. i mean ive beeen 
 > Star Ocean 2, an RPG player's RPG. There are like 80 different endings or something, don't ask me I got stuck after I killed Shin. Probobly wasn't even half way through the game.
 >
 
-Same here, I got to what I think is the last boss, but ran out of Potion, couldnt
+Same here, I got to what I think is the last boss, but ran out of Potion, couldn’t
 go forward or back...
 
 **sasuke wrote:**

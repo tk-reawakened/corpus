@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=7813"
 written: "2004-08-28T01:30:00"
 last_post: "2004-08-28T12:31:00"
 date_confidence: "exact"
-captured: ["20050120115853"]
+captured: ["20050120115853", "20050130235809"]
 author: "Psionic"
 repliers: ["seveneternal", "Gnarf", "Cesque", "Levi"]
 authors: ["Psionic", "seveneternal", "Gnarf", "Cesque", "Levi"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_83437_amp_", captured: "20050120115853", sha256: "742d89f511ed6c98808ab7b9a5810b9aa259ce6a1c2b24776e791f2267c79001", wayback_url: "https://web.archive.org/web/20050120115853/http://www.toolkitzone.com/forums/viewtopic.php?p=83437&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_7813_amp_", captured: "20050130235809", sha256: "cfe4f9ee8e06ed2afbcaac5a3829ac6c784c9aa641f97aecc38e2ac95623127e", wayback_url: "https://web.archive.org/web/20050130235809/http://www.toolkitzone.com/forums/viewtopic.php?t=7813&amp="}
 links: []
 ---
 

@@ -12,12 +12,12 @@ author: "Ifrit Zero"
 repliers: []
 authors: ["Ifrit Zero"]
 comments_present: 0
+f_about: "No information added."
 f_description: "In the near future, the Earth has gone through multiple nuclear holocausts, but somehow managed to live through that and the mysterious creatures the humans have come to know as the Phalial. Now, as members of the Republic of America's Security Team, you must solve the assassination of the president before a new world war breaks out..."
 f_led_by: "Ifrit Zero"
 f_rating: "0 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__game_1274", captured: "20051018033053", sha256: "d8e6122d02529849e8096cd4673290da209b914aa5a97bfd3bd2654a1b729773", wayback_url: "https://web.archive.org/web/20051018033053/http://www.toolkitzone.com/games.php?game=1274"}
   - {path: "wayback/toolkitzone.com/games.php__game_1274_bm_true", captured: "20051226203426", sha256: "a435c85e8d2c5ee5b71b046fb8533d6bd51b304316a4771df192aa24c1b1f30f", wayback_url: "https://web.archive.org/web/20051226203426/http://www.toolkitzone.com/games.php?game=1274&bm=true"}
@@ -36,10 +36,17 @@ source_captures:
 
 In the near future, the Earth has gone through multiple nuclear holocausts, but somehow managed to live through that and the mysterious creatures the humans have come to know as the Phalial. Now, as members of the Republic of America's Security Team, you must solve the assassination of the president before a new world war breaks out...
 **Warpath: Blood Atonement**
-(2) **News Items**
-results per page
-5 10 20 30 40 50
+**News Items** (2)
 July 21 2005, 11:37 am
 I finally finished the story! Work on planning the rest of the game has begun!...
 July 16 2005, 8:52 am
-About 11:20 last night, I changed the name of the game from The God's Wrath to Warpath: Blood Atonement, which will be the first in a trilogy. Here's a full summary of the beginning:* In the near future, the Earth has gone through mult...
+About 11:20 last night, I changed the name of the game from The God's Wrath to Warpath: Blood Atonement, which will be the first in a trilogy. Here's a full summary of the beginning:*
+In the near future, the Earth has gone through mult...
+
+## Media
+
+Found a media item for this game? Then click [here](games.php?mode=media&view=report&game=1274) and tell us about it!
+
+## Overview
+
+I finally finished the story! Work on planning the rest of the game has begun!... **[ [more](games.php?news=2205)]**

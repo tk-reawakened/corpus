@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/tag/fight"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Tag: fight"
 original_url: "http://forums.mysticsoftware.net/tag/fight"
 written: null
 date_confidence: "unknown"
@@ -12,15 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/tag/fight", captured: "20210922090522", sha256: "39cae2d6603291fca210635de37633eb52434c4d16b8ef452eee0e4baaca7a1e", wayback_url: "https://web.archive.org/web/20210922090522/http://forums.mysticsoftware.net/tag/fight"}
 ---
 
-# - Menu ☰
+# Tag: fight
 
-Tag: fight
-Page: 1
 [![](/i/thumb/epidemic,_page_19.png)](/art/epidemic%2C_page_19)
 [![](/i/thumb/the_large_legend_of_melbucon,_page_48.png)](/art/the_large_legend_of_melbucon%2C_page_48)
 [![](/i/thumb/a_more_aggressive_approach.png)](/art/a_more_aggressive_approach)
@@ -35,4 +33,3 @@ Page: 1
 [![](/i/thumb/sword_fight.png)](/art/sword_fight)
 [![](/i/thumb/food_fight.png)](/art/food_fight)
 [![](/i/thumb/cave_fight.png)](/art/cave_fight)
-Page: 1

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12187"
 written: "2004-12-05T16:31:00"
 last_post: "2004-12-08T23:08:00"
 date_confidence: "exact"
-captured: ["20050116235212"]
+captured: ["20050116235212", "20050125050439"]
 author: "Mystinar"
 repliers: ["Nick", "catwhowalksbyhimself", "Dont_Think_So"]
 authors: ["Mystinar", "Nick", "catwhowalksbyhimself", "Dont_Think_So"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_136647_amp_", captured: "20050116235212", sha256: "076347a78ebccd60bf25fcf1245bc30b658ce6005f433dc2d54c217893a075ef", wayback_url: "https://web.archive.org/web/20050116235212/http://www.toolkitzone.com/forums/viewtopic.php?p=136647&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12187_amp_", captured: "20050125050439", sha256: "17ee195021126436e71afa9a5c735606d36243d116568cc494985461fa2cd632", wayback_url: "https://web.archive.org/web/20050125050439/http://www.toolkitzone.com/forums/viewtopic.php?t=12187&amp="}
 links: []
 ---
 

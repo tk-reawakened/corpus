@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/megalograptus"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Megalograptus"
 original_url: "http://forums.mysticsoftware.net/art/megalograptus"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/megalograptus", captured: "20211205174600", sha256: "ce8975aa8cd647af8f3c4191d614de8ce461894cd9e0c37a132d189362c64648", wayback_url: "https://web.archive.org/web/20211205174600/http://forums.mysticsoftware.net/art/megalograptus"}
 ---
 
-# - Menu ☰
+# Megalograptus
 
-Megalograptus
 [![](/i/standard/megalograptus.png)](/art/megalograptus?size=big)
-| [Big Version](/art/megalograptus?size=big) [Download Hi-Res](/i/full/megalograptus.png)
-Megalograptus
+[Big Version](/art/megalograptus?size=big) | [Download Hi-Res](/i/full/megalograptus.png)
 Drawn **June 23rd, 2017**
 Commission for Toast!
 [url=https://art.by.virmir.com/art/megalograptus][img]https://art.by.virmir.com/i/thumb/megalograptus.png[/img][/url]

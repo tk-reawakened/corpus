@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=30490"
 written: "2006-06-12T20:21:00"
 last_post: "2006-06-13T15:14:00"
 date_confidence: "exact"
-captured: ["20060628062326"]
+captured: ["20060628061906", "20060628062326"]
 author: "SuperIsoRPG"
 repliers: ["greybara"]
 authors: ["SuperIsoRPG", "greybara"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_327164_amp_3Bsid_7d08da24988c57a13ad3b528728759c8", captured: "20060628062326", sha256: "62d31eb1c8a3d6e44848fa9152de189da9293491af1f956a4cd73938452cc5ee", wayback_url: "https://web.archive.org/web/20060628062326/http://toolkitzone.com/forums/viewtopic.php?p=327164&amp%3Bsid=7d08da24988c57a13ad3b528728759c8"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_30490_amp_3Bsid_7d08da24988c57a13ad3b528728759c8", captured: "20060628061906", sha256: "9856d7eae4de6bcd00d92a0fd93e01398e6f8bf25df9bd52d197924fc7ac1c7a", wayback_url: "https://web.archive.org/web/20060628061906/http://toolkitzone.com/forums/viewtopic.php?t=30490&amp%3Bsid=7d08da24988c57a13ad3b528728759c8"}
 links: []
 ---
 

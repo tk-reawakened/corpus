@@ -22,7 +22,7 @@ f_occupation: "RPG ILE programmer"
 f_rank: "Member"
 f_rankings: "No rankings."
 f_username: "Cedrick Bryan Sagum"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/community.php__user_4597", captured: "20091112090133", sha256: "d8b2f3a5df525c3c1ca6bd9a374ea96d82cda32741f942fc46432cc57dd04c45", wayback_url: "https://web.archive.org/web/20091112090133/http://www.toolkitzone.com/community.php?user=4597"}
 ---
@@ -30,12 +30,8 @@ source_captures:
 # Cedrick Bryan Sagum
 
 ![Avatar](forum/images/avatars/18757491614867d5bf6a242.png)
-**Sex:**
-Male
-**About Me:**
 A simple boy with a simple smile.
-**E-Mail:**
 Posted on Tuesday 8.29pm, October 2nd, 2007
 Posted on Wednesday 6.47pm, March 30th, 2005
 Posted on Wednesday 4.56pm, March 30th, 2005
-Awesome tutorial, khin!!! I assume that the overpass is an invisible item that displays the graphics. [more![More](templates/default/images/icons/more.gif)](library.php?doc=209#c31423)
+Awesome tutorial, khin!!! I assume that the overpass is an invisible item that displays the graphics. [more ![More](templates/default/images/icons/more.gif)](library.php?doc=209#c31423)

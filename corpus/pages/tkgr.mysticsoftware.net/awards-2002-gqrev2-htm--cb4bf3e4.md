@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 path: "> > Conclusion"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/tkgr.mysticsoftware.net/awards/2002/gqrev2.htm", captured: "20040810175535", sha256: "17cb198e90633b5a134d06388f29a52c896da265d657cf8027d1d7bf9953395b", wayback_url: "https://web.archive.org/web/20040810175535/http://tkgr.mysticsoftware.net/awards/2002/gqrev2.htm"}
 ---
@@ -28,44 +28,44 @@ source_captures:
 > > -Martin.
 > > ________________________________________________________________________________________
 > > Now the winners may download their Award Pics and display them on thier site...or wherever they want :)
-> > ________________________________________________________________________________________ | Toolkit Game Reviews Awards
+> > | Toolkit Game Reviews Awards ________________________________________________________________________________________
 > > ![](2002_tKgR_Graphics_Award.gif)
 > > Winner :
-> > with **Sophia** **Rudolph's Adventure**
+> > **Sophia** with **Rudolph's Adventure**
 > > some space
 > > ![](2002_tKgR_Story_Award.gif)
 > > Winner:
-> > with **EB** **Warrior Legends**
+> > **EB** with **Warrior Legends**
 > > ![](2002_tKgR_Fun_Award.gif)
 > > Winner:
-> > with **Craig Reeves** **Alcatraz**
+> > **Craig Reeves** with **Alcatraz**
 > > ![](2002_tKgR_Music_Award.gif)
 > > Winner:
-> > with **Rueben** **The Fourth Dimension**
+> > **Rueben** with **The Fourth Dimension**
 > > ![](2002_tKgR_Gameplay_Award.gif)
 > > Winner:
-> > with **Rueben** **The Fourth Dimension**
+> > **Rueben** with **The Fourth Dimension**
 > > ![](2002_tKgR_Originality_Award.gif)
 > > Winner :
-> > with **Sophia** **Rudolph's Adventure**
+> > **Sophia** with **Rudolph's Adventure**
 > > ![](2002_tKgR_PUBLIC_Award.gif)
 > > Winner:
-> > with **Craig Reeves** **Alcatraz**
+> > **Craig Reeves** with **Alcatraz**
 > > ![](2002_tKgR_GOTY_Award.gif)
 > > Winner :
-> > with **Doctor Wellsy** **Gendin Quest**
-> > ________________________________________________________________________________________ | Toolkit Game Reviews Mentions
+> > **Doctor Wellsy** with **Gendin Quest**
+> > | Toolkit Game Reviews Mentions ________________________________________________________________________________________
 > > ![](2002_tKgR_Music_Mention.gif)
 > > Winner :
 > > **The Reeves Brothers**
 > > ![](2002_tKgR_Story_Mention.gif)
 > > Winner :
-> > with **Craig Reeves** **Alcatraz**
+> > **Craig Reeves** with **Alcatraz**
 > > ![](2002_tKgR_Graphics_Mention.gif)
 > > Winner :
-> > with **David Holloway** **FF: The Mystery Stone**
+> > **David Holloway** with **FF: The Mystery Stone**
 > > ![](2002_tKgR_Graphics_Mention.gif)
 > > Winner :
-> > with **Doctor Wellsy** **Gendin Quest II**
+> > **Doctor Wellsy** with **Gendin Quest II**
 > > Thanks a lot to every tk game-maker !
 > > ________________________________________________________________________________________

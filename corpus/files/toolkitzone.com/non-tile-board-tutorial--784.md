@@ -17,7 +17,7 @@ f_description: "written by Indy"
 f_name: "Non-Tile Board Tutorial"
 f_size: "84.4 kb"
 f_submitted_by: "reignofmagic"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/fileman.php__id_3_file_784", captured: "20041103043445", sha256: "d48f90b31c4507f1efa825ea47c15e3d68d0a0a80e319ba1f0eba382acdef3f7", wayback_url: "https://web.archive.org/web/20041103043445/http://www.toolkitzone.com/fileman.php?id=3&file=784"}
   - {path: "wayback/toolkitzone.com/fileman.php__id_5_file_784", captured: "20050318043122", sha256: "50b71a6760eed5ccf763ba8c4cebad315dee81367fa85a36c4760eaafa5409c7", wayback_url: "https://web.archive.org/web/20050318043122/http://www.toolkitzone.com/fileman.php?id=5&file=784"}
@@ -26,9 +26,8 @@ source_captures:
 
 # Non-Tile Board Tutorial
 
-For those who dont want to use tiled boards, you can create backgrounds instead. This tutorial will show you how to do that. The example shown is poor, but the tutorial works and is pretty straightforward. The end results will come down to personal artistic skills.
-**screenshots**
-posted by on 2004-09-07 01:32:18 [reignofmagic](forums/profile.php?mode=viewprofile&u=1690)
+For those who don’t want to use tiled boards, you can create backgrounds instead. This tutorial will show you how to do that. The example shown is poor, but the tutorial works and is pretty straightforward. The end results will come down to personal artistic skills.
+posted by [reignofmagic](forums/profile.php?mode=viewprofile&u=1690) on 2004-09-07 01:32:18
 oops, wrong section
-posted by on 2004-09-07 09:26:30 [Xavier](forums/profile.php?mode=viewprofile&u=6)
+posted by [Xavier](forums/profile.php?mode=viewprofile&u=6) on 2004-09-07 09:26:30
 Moved to tutorials.

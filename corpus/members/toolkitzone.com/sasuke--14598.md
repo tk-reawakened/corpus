@@ -22,7 +22,7 @@ f_occupation: "High school Student"
 f_rank: "Member"
 f_rankings: "No rankings."
 f_username: "sasuke"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/community.php__user_14598", captured: "20070301100330", sha256: "4e5f228cd93b4694e9447f7a0434a1fc60f687744d132e0f9ac4e9c43e272cd6", wayback_url: "https://web.archive.org/web/20070301100330/http://www.toolkitzone.com/community.php?user=14598"}
 ---
@@ -30,13 +30,11 @@ source_captures:
 # sasuke
 
 ![Avatar](forum/images/avatars/118070270545c6a18175669.png)
-**Sex:**
-Male
 Posted on Wednesday 12.42am, February 21st, 2007
 Posted on Tuesday 8.48pm, February 20th, 2007
-Fine then, i put togrther a huge pokemon tileset, wich has the veiws of both your and your opponent/enemy's side. Later this month or next month, i will add the pokemon from pokemon pearl and Diamond. All of them. [more![More](templates/default/images/icons/more.gif)](files.php?file=1445#c34403)
+Fine then, i put togrther a huge pokemon tileset, wich has the veiws of both your and your opponent/enemy's side. Later this month or next month, i will add the pokemon from pokemon pearl and Diamond. All of them. [more ![More](templates/default/images/icons/more.gif)](files.php?file=1445#c34403)
 Posted on Monday 1.40am, February 12th, 2007
-This is the first tileset i made, hope you like it. I will continue to make tilesets like this one wich has monsters from both your and opponents veiw. [more![More](templates/default/images/icons/more.gif)](files.php?file=1445#c34172)
+This is the first tileset i made, hope you like it. I will continue to make tilesets like this one wich has monsters from both your and opponents veiw. [more ![More](templates/default/images/icons/more.gif)](files.php?file=1445#c34172)
 Posted on Saturday 6.49am, February 10th, 2007
-kainismine wrote:YAY i like furyx hes cool yes, he's an awsome programmer... but it sounds like you are in love with him, or obssesed!!! you even mention how cool he is in your signature... [more![More](templates/default/images/icons/more.gif)](library.php?doc=272#c34130)
+kainismine wrote:YAY i like furyx hes cool yes, he's an awsome programmer... but it sounds like you are in love with him, or obssesed!!! you even mention how cool he is in your signature... [more ![More](templates/default/images/icons/more.gif)](library.php?doc=272#c34130)
 Posted on Wednesday 5.13am, January 17th, 2007

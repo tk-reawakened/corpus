@@ -16,9 +16,8 @@ f_description: "Your name is Kane Marsh and you're thirteen years old. Your fath
 f_led_by: "JtK"
 f_rating: "3 votes cast"
 f_status: "Abandoned"
-f_toolkit_version: "3.x"
 f_website: "Royal Productions"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_6097", captured: "20060513213427", sha256: "6643e0f8e55ec9eb85ad67d56cae70e0fe00d30a9d68ea17fb378eef6c79c409", wayback_url: "https://web.archive.org/web/20060513213427/http://www.toolkitzone.com/games.php?image=6097"}
 ---

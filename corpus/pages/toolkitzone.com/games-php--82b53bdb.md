@@ -16,8 +16,7 @@ f_description: "Making a living by any means you want, journey from town to town
 f_led_by: "insert name here"
 f_rating: "24 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_6831", captured: "20060713213520", sha256: "fba0036255fab0be13f3d19e6ed00b07a2ca9a2082c6e4d558ce1a4e97b59380", wayback_url: "https://web.archive.org/web/20060713213520/http://toolkitzone.com/games.php?image=6831"}
 ---

@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/darkage.mysticsoftware.net/menu.htm", captured: "20031029102419", sha256: "b09c635660920315cc4940546466b45d9896e0eeac987f94e6b585ba08b6ea4f", wayback_url: "https://web.archive.org/web/20031029102419/http://darkage.mysticsoftware.net/menu.htm"}
 ---

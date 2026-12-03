@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=23961"
 written: "2005-10-01T04:24:00"
 last_post: "2005-10-01T19:51:00"
 date_confidence: "exact"
-captured: ["20060111131037"]
+captured: ["20060111105103", "20060111131037"]
 author: "Buzzkill2000"
 repliers: ["Insanity", "Spyder", "tc", "lavarock09"]
 authors: ["Buzzkill2000", "Insanity", "Spyder", "tc", "lavarock09"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_261649_amp_3Bsid_4324174f595c7258485ba558b2f120f0", captured: "20060111131037", sha256: "1ba9c50e859aa3db28ecc47eb1d05a1e86ee201b974338cfd0681fae4bc9f60f", wayback_url: "https://web.archive.org/web/20060111131037/http://www.toolkitzone.com/forums/viewtopic.php?p=261649&amp%3Bsid=4324174f595c7258485ba558b2f120f0"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_23961_amp_3Bsid_4324174f595c7258485ba558b2f120f0", captured: "20060111105103", sha256: "f6624913f5385a40be9f9c61ca933001caa7b65ff2c0cfa7741a9b6b6d373dfc", wayback_url: "https://web.archive.org/web/20060111105103/http://www.toolkitzone.com/forums/viewtopic.php?t=23961&amp%3Bsid=4324174f595c7258485ba558b2f120f0"}
 links:
   - {url: "http://www.mozilla.org/products/firefox/", status: "external", local: null}
 ---

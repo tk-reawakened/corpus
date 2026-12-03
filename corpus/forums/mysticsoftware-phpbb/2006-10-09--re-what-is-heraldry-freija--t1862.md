@@ -20,8 +20,8 @@ pages_present: []
 pages_total: null
 posts_per_page: null
 complete: null
-encoding: latin-1
-converter_version: "1"
+encoding: "utf-8"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/viewtopic.php__f_65_p_36723", captured: "20071110003132", sha256: "432dfaa9a37605cb29473c3649186d23893b37591db6d46cf133783dec980adc", wayback_url: "https://web.archive.org/web/20071110003132/http://forums.mysticsoftware.net/viewtopic.php?f=65&p=36723"}

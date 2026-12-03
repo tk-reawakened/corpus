@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.com/Mystic41_header.html", captured: "20010803161957", sha256: "0ed8e2a38dc020de2d4f30dabf12b2c350357f8f07b17b150bae0dc8e20a80c0", wayback_url: "https://web.archive.org/web/20010803161957/http://www.mysticsoftware.com/Mystic41_header.html"}
 ---

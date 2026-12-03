@@ -16,7 +16,7 @@ f_author_source: "cbm and contributors"
 f_name: "RPG Toolkit 3.0.3c"
 f_submitted_by: "cbm"
 f_version: "3.0.3c"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/fileman.php__id_5_file_626", captured: "20040815035533", sha256: "31bd0b0b9da1e518d5fcaa578d2513798c0b248dfeae6db46e694625a496c257", wayback_url: "https://web.archive.org/web/20040815035533/http://www.toolkitzone.com/fileman.php?id=5&file=626"}
   - {path: "wayback/toolkitzone.com/fileman.php__id_3_file_626", captured: "20051216011820", sha256: "2fc17fcfccecd211f4c578e16f8494999e0c77605f530fd442b942c6578b1719", wayback_url: "https://web.archive.org/web/20051216011820/http://toolkitzone.com/fileman.php?id=3&file=626"}
@@ -28,7 +28,9 @@ source_captures:
 
 May, 2004 Official TK3 binary release
 **Review**
-An array of fixes and features come along with the latest release of the Toolkit, with the huge addition of object-orientated support for you advanced programmers. The board editor has also had a huge facelift with a new toolbar exposing an array of new features and the engine has undergone a whole slew of fixes. Furthermore, a few commands were added and the TK should no longer crash when you start/close your game.
+An array of fixes and features come along with the latest release of the Toolkit, with the huge addition of object-orientated support for you advanced programmers.
+The board editor has also had a huge facelift with a new toolbar exposing an array of new features and the engine has undergone a whole slew of fixes.
+Furthermore, a few commands were added and the TK should no longer crash when you start/close your game.
 27 May, 2004
 I have one problem with the version three series, but i don't know if its the same in this version, when you rip tiles from a picture, the toolkit turns them into .gph tiles, but there isn't a converter to .tst that i can find inside the toolkit like version 2, if i am wrong please let me know
 27 May, 2004
@@ -69,4 +71,3 @@ Toolkit 3.0.3 seems a little better than 3.0.2, but i still can't test programs.
 After using tk3.0.3, i also cannot change the size or sound of an animation. I remember i had thsi same problem with 3.0.2. I guess there's a little more (bugs) still to tweak out.
 05 September, 2004
 While testing battles, I noticed I can't use special moves for some reason.
-**Browse Sections**

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=5587"
 written: "2004-07-11T14:00:00"
 last_post: "2004-07-11T17:56:00"
 date_confidence: "exact"
-captured: ["20040920062808"]
+captured: ["20040920062808", "20040929152755"]
 author: "Cesque"
 repliers: ["Insanity"]
 authors: ["Cesque", "Insanity"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_57287_amp_", captured: "20040920062808", sha256: "c63352b30f337a89cba34ac7c9728166cb94910532abe2084d803fbfbf4caf73", wayback_url: "https://web.archive.org/web/20040920062808/http://www.toolkitzone.com/forums/viewtopic.php?p=57287&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_5587_amp_", captured: "20040929152755", sha256: "15413059cf5643cd18e0efa1a287610b7241105c578c18676bc74d448e155e39", wayback_url: "https://web.archive.org/web/20040929152755/http://www.toolkitzone.com/forums/viewtopic.php?t=5587&amp="}
 links:
   - {url: "http://cesque.mysticsoftware.net", status: "captured", local: "wayback/mysticsoftware.net/cesque.mysticsoftware.net/index-8f86c8"}
   - {url: "http://ibforums.mysticsoftware.net", status: "captured", local: "wayback/mysticsoftware.net/ibforums.mysticsoftware.net/index-57b2c8"}

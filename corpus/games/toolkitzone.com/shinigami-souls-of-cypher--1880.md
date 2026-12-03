@@ -15,8 +15,7 @@ comments_present: 0
 f_led_by: "Falce"
 f_rating: "0 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__game_1880", captured: "20060714175643", sha256: "4aa72810efa490d12f8c038c862a0f0e59617c758485d607792ad1db586428c4", wayback_url: "https://web.archive.org/web/20060714175643/http://toolkitzone.com:80/games.php?game=1880&PHPSESSID=f932c2a26a4f955b1c9fb5b9ff61b11c"}
 ---

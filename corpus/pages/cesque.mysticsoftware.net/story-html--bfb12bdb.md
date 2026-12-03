@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/cesque.mysticsoftware.net/story.html", captured: "20040212023008", sha256: "d61e4bfe652329d5a14d84bdbe5cc7b57c0de6321d576eddfbaa0a8728cfef84", wayback_url: "https://web.archive.org/web/20040212023008/http://cesque.mysticsoftware.net/story.html"}
 ---

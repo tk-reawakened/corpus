@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11793"
 written: "2004-11-26T17:43:00"
 last_post: "2004-11-29T05:01:00"
 date_confidence: "exact"
-captured: ["20050112162115"]
+captured: ["20050112162115", "20050123145440"]
 author: "forsaken"
 repliers: ["Moo Of Doom", "Bad Kids", "Avathar", "matt72186"]
 authors: ["forsaken", "Moo Of Doom", "Bad Kids", "Avathar", "matt72186"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_131479_amp_", captured: "20050112162115", sha256: "4e8edbbfcaff9f8034ef1b7581642f0faf4dc4045ded0132a6a06581f7d6baf1", wayback_url: "https://web.archive.org/web/20050112162115/http://www.toolkitzone.com/forums/viewtopic.php?p=131479&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11793_amp_", captured: "20050123145440", sha256: "78d9167814337b934a66bbfe5929165a9db3ea5977b0dc01df97c48abfe88101", wayback_url: "https://web.archive.org/web/20050123145440/http://www.toolkitzone.com/forums/viewtopic.php?t=11793&amp="}
 links: []
 ---
 

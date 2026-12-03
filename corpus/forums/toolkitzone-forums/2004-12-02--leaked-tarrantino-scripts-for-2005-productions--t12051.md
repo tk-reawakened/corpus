@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12051"
 written: "2004-12-02T18:21:00"
 last_post: "2004-12-03T20:27:00"
 date_confidence: "exact"
-captured: ["20050114191921"]
+captured: ["20050114191921", "20050124155337"]
 author: "Xavier"
 repliers: ["Moonews", "EB"]
 authors: ["Xavier", "Moonews", "EB"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_134230_amp_", captured: "20050114191921", sha256: "bc0d41d0d26980d2715fbc4b347076aeda3877d2e593d21589b80db333a057c7", wayback_url: "https://web.archive.org/web/20050114191921/http://www.toolkitzone.com/forums/viewtopic.php?p=134230&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12051_amp_", captured: "20050124155337", sha256: "83a13934c5903c222696e6b7030ee8d331ded73f30034de4f6fca78154d525f8", wayback_url: "https://web.archive.org/web/20050124155337/http://www.toolkitzone.com/forums/viewtopic.php?t=12051&amp="}
 links:
   - {url: "http://imdb.com/title/tt0432372/", status: "external", local: null}
   - {url: "http://www.quentintarantinosnextmovie.blogspot.com/", status: "external", local: null}

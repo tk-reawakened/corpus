@@ -15,7 +15,7 @@ comments_present: 0
 f_interests: "Internet, programming, music"
 f_joined: "January 28, 2004"
 f_username: "Night_Elf"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/blog.php__mode_view_entry_1461", captured: "20051212222023", sha256: "eec331fd2183c3abd8c42133e86ee25e1294a1cb26ab03ffba52652959d88636", wayback_url: "https://web.archive.org/web/20051212222023/http://www.toolkitzone.com:80/blog.php?mode=view&entry=1461&PHPSESSID=6984df15b4ee43166f18c0d7e3ee17fe"}
   - {path: "wayback/toolkitzone.com/blog.php__mode_view_view_comment_entry_1461", captured: "20060210232411", sha256: "7e1c1972d3e664df7bdebc7ee521d478e992306e2a0a19ea797deb2d6f547b37", wayback_url: "https://web.archive.org/web/20060210232411/http://www.toolkitzone.com:80/blog.php?mode=view&view=comment&entry=1461&PHPSESSID=6984df15b4ee43166f18c0d7e3ee17fe"}
@@ -24,7 +24,8 @@ source_captures:
 # 10/10/2004 - Jellyphant Forum
 
 by Night_Elf on October 10, 2004
-I am not a happy bunny. Those idiots deleted my entire forum so i've had to start it from scratch! RAR!
+I am not a happy bunny.
+Those idiots deleted my entire forum so i've had to start it from scratch! RAR!
 October 11 2004, 5:15 pm
 Does this mean you're a sad bunny? :)
 October 12 2004, 2:06 pm

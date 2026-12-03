@@ -16,8 +16,7 @@ f_description: "A young woman awakens in the untamed forest world of Kalahan, un
 f_led_by: "venstor"
 f_rating: "60 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_267", captured: "20060329163153", sha256: "678767933f4468acb3c44434f3bbb37e11852798f2b287df51afd06add55fecf", wayback_url: "https://web.archive.org/web/20060329163153/http://toolkitzone.com/games.php?image=267"}
 ---
@@ -40,7 +39,8 @@ Man, that rocks!! Just out of curiosity when you walk behind the top bits of tre
 July 6 2004, 7:35 pm
 Himself: I'm still using Toolkit 2, so for now, the blue arrow remains. I plan on switching over to Toolkit 3 at some point and using the true transparency trick, but that probably won't happen for the first demo release.
 July 16 2004, 11:38 pm
-Awesome tile set Wats that ugly thing that must be a glich unlesssssssssss you are using an ugly char.
+Awesome tile set
+Wats that ugly thing that must be a glich unlesssssssssss you are using an ugly char.
 July 19 2004, 6:53 pm
 Heh. That's the first complaint I've gotten about my character designs, meowy. Obviously, I think they're well done, but I guess not everyone's going to like my cartoony style.
 July 25 2004, 1:50 am

@@ -14,11 +14,9 @@ authors: ["SonodroidStar"]
 comments_present: 0
 f_description: "The second Dream Land... duh! More comfortable than Dream Land, much harder, too! I'm fill you guy half way in on info later :p It's got a 'version 2' feeling to it, too! (whatever that is...) Anyway, everything but some tiles are going to be custom made. The demo should be finished in less than a week if I ever stop programing my battle system..."
 f_led_by: "SonodroidStar"
-f_other_members: ", , , Xorlak Pezzer Gem_S PickleboyII"
 f_rating: "0 votes cast"
 f_status: "Demo"
-f_toolkit_version: "2.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__file_358_dl_true", captured: "20060327165839", sha256: "03f38407da8027727edda6eb9846f3da47c858baa7b58f24a4c374405322f0e2", wayback_url: "https://web.archive.org/web/20060327165839/http://toolkitzone.com:80/games.php?file=358&dl=true&PHPSESSID=bdcceeefceef8ff863ad82d0d089ece4"}
 ---
@@ -33,9 +31,9 @@ The second Dream Land... duh! More comfortable than Dream Land, much harder, too
 January 25 2006, 3:08 pm
 Done with demo, enjoy!
 1 vote cast
-(12) **Download Tracker**
+**Download Tracker** (12)
 v = has voted on file | f = given project feedback | c = commented on file
-(c), , , , , , , (c), , , , [Data 1](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=7677) [FZ](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=6056) [iarion3](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=10877) [lavarock09](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=5650) [lizzyhock](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=9433) [Ovakil](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=8304) [Pickleboy11](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=8922) [SonodroidStar](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=5479) [TK Game Boy](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=304) [Xavier](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=6) [Xorlak](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=312) [Z](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=3094)
+[Data 1](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=7677) (c), [FZ](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=6056), [iarion3](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=10877), [lavarock09](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=5650), [lizzyhock](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=9433), [Ovakil](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=8304), [Pickleboy11](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=8922), [SonodroidStar](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=5479) (c), [TK Game Boy](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=304), [Xavier](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=6), [Xorlak](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=312), [Z](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=3094)
 January 25 2006, 3:22 pm
 Please report any things such as bugs, spelling errors, script errors, ect... 'cause I've tested it, but my computer's too dumb to popup the debug thingie when it needs to.
 January 31 2006, 4:41 pm

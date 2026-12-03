@@ -12,12 +12,12 @@ author: "Tooks"
 repliers: []
 authors: ["Tooks"]
 comments_present: 0
+f_about: "No information added."
 f_description: "This is an upcoming project im working on all by my lonesome! It will feature ripped music, because im a lazy git, and custom everything else =P"
 f_led_by: "Tooks"
 f_rating: "0 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__mode_images_view_4_game_1471", captured: "20051227112442", sha256: "c4283502821644b2f419a6ef5651b35c3732c396852c021d0649343628b6ed86", wayback_url: "https://web.archive.org/web/20051227112442/http://www.toolkitzone.com:80/games.php?mode=images&view=4&game=1471&PHPSESSID=17f851c6aeaeb3d2fc01bfbae3fc494a"}
   - {path: "wayback/toolkitzone.com/games.php__mode_images_game_1471", captured: "20051227114204", sha256: "dceb2ab8c22cf4e443403143e995d41a121c1027b4979e32a56cc7dd23b25f5b", wayback_url: "https://web.archive.org/web/20051227114204/http://www.toolkitzone.com:80/games.php?mode=images&game=1471&PHPSESSID=919670a5fe322799747c85f081c2657e"}
@@ -36,11 +36,7 @@ source_captures:
 
 This is an upcoming project im working on all by my lonesome! It will feature ripped music, because im a lazy git, and custom everything else =P
 **Operation - S.T.E.W**
-(5) **Concept Gallery**
-thumbnails per page
-4 8 12 16 20 24
-thumbnail size
-small large
+**Concept Gallery** (5)
 [![Concept - Sign + Door Preview](games/phpThumb.php?src=../mygames/images/1471/4239.PNG&w=110)](games.php?image=4239)
 [![Concept - Lamp Preview](games/phpThumb.php?src=../mygames/images/1471/4237.jpg&w=110)](games.php?image=4237)
 [![Concept - Basic Shape*Colour*](games/phpThumb.php?src=../mygames/images/1471/4227.png&w=110)](games.php?image=4227)
@@ -52,3 +48,18 @@ August 26, 2005
 [![Concept - Basic Start](games/phpThumb.php?src=../mygames/images/1471/4225.png&w=110)](games.php?image=4225)
 August 26, 2005
 [![Concept - Basic Shape*Colour*](games/phpThumb.php?src=../mygames/images/1471/4227.png&w=175)](games.php?image=4227)
+
+## Media
+
+Found a media item for this game? Then click [here](games.php?mode=media&view=report&game=1471) and tell us about it!
+
+## Feedback
+
+**Feedback** (1)
+**Fuzzman**
+September 3 2005, 12:38 pm
+Three words!--
+KIDS
+NEXT
+DOOR
+(:...

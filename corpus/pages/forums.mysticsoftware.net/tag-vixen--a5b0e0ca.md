@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/tag/vixen?page=2"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Tag: vixen"
 original_url: "http://forums.mysticsoftware.net/tag/vixen?page=2"
 written: null
 date_confidence: "unknown"
@@ -12,15 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/tag/vixen__page_2", captured: "20210725065833", sha256: "cead00b6ac5c495d64a888899e423ec8585c3e2cc2a0e0b2041497ab25085478", wayback_url: "https://web.archive.org/web/20210725065833/http://forums.mysticsoftware.net/tag/vixen?page=2"}
 ---
 
-# - Menu ☰
+# Tag: vixen
 
-Tag: vixen
-Page: 1 2 3
 [![](/i/thumb/charisma_sword,_page_4.png)](/art/charisma_sword%2C_page_4)
 [![](/i/thumb/charisma_sword,_page_3.png)](/art/charisma_sword%2C_page_3)
 [![](/i/thumb/charisma_sword,_page_2.png)](/art/charisma_sword%2C_page_2)
@@ -55,4 +53,3 @@ Page: 1 2 3
 [![](/i/thumb/five_of_clubs.png)](/art/five_of_clubs)
 [![](/i/thumb/crimson_flag_lucile.png)](/art/crimson_flag_lucile)
 [![](/i/thumb/crimson_flag_sierra.png)](/art/crimson_flag_sierra)
-Page: 1 2 3

@@ -12,12 +12,12 @@ author: "tc"
 repliers: []
 authors: ["tc"]
 comments_present: 0
+f_about: "No information added."
 f_description: "in this game you play a duck, you must cross the street, to reach your nest, you must wacht out for the cars and all, if you hit the car to many times you are game over"
 f_led_by: "tc"
 f_rating: "0 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__game_1008", captured: "20060304144433", sha256: "ec01ff968244e205e1e31aeac8d79364e3f778ba615d6f9cde28102d31e89112", wayback_url: "https://web.archive.org/web/20060304144433/http://www.toolkitzone.com:80/games.php?game=1008&PHPSESSID=b425d785ec2d7108d407c1d97d428595"}
   - {path: "wayback/toolkitzone.com/games.php__game_1008_bm_true", captured: "20060317083217", sha256: "e7b00ec44fcbb5d6b1f58f059b47cde69a6771cd721109d460e79287f2b37ea5", wayback_url: "https://web.archive.org/web/20060317083217/http://www.toolkitzone.com/games.php?game=1008&bm=true"}
@@ -33,7 +33,3 @@ source_captures:
 
 in this game you play a duck, you must cross the street, to reach your nest, you must wacht out for the cars and all, if you hit the car to many times you are game over
 **ducks crossing over**
-(0) **Feedback**
-feedback per page
-5 10 20 30 40 50
-No feedback received.

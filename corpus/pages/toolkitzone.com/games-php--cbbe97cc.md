@@ -16,8 +16,7 @@ f_description: "As the King of Kartzen hunts for the Crystals of Existence, You,
 f_led_by: "Tooks"
 f_rating: "0 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_6490_bm_true", captured: "20060614225751", sha256: "81e6f5708c54535182bf72517c7f158ed4ec28a5344663a8d316c620974e354b", wayback_url: "https://web.archive.org/web/20060614225751/http://www.toolkitzone.com/games.php?image=6490&bm=true"}
 ---
@@ -28,12 +27,13 @@ June 8, 2006, 6:47 am
 Design
 As the King of Kartzen hunts for the Crystals of Existence, You, Orion, must decide whether to fight along side the king and enter the lands of unknown Arisamir or betray your country, your army choose your own destiny. War Rages between the East and West as the hunt for the Crystals begins, What will become of the lands of Arisamir?
 **Legends of the Endless Sky**
-> Duggle's Intro - Mwin Preview [In-Game Gallery](games.php?mode=images&view=0&game=1474)
 June 7 2006, 9:25 pm
 Duggle, His house and my custom Mwin. Enjoy? :)
 ![Duggle\'s Intro - Mwin Preview](/mygames/images/1474/6490.PNG)
 June 7 2006, 9:31 pm
-Duggle reminds me of a moogle O_o :P Nice graphics though.
+Duggle reminds me of a moogle O_o
+:P
+Nice graphics though.
 June 8 2006, 4:52 am
 looks impressive.
 June 8 2006, 10:17 pm

@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/tag/gray"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Tag: gray"
 original_url: "http://forums.mysticsoftware.net/tag/gray"
 written: null
 date_confidence: "unknown"
@@ -12,15 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/tag/gray", captured: "20220518120333", sha256: "ef6e8b171ac5d3858dc06224ca3b3bc6ef7cce61a273fc10d72fff2ed5ecd110", wayback_url: "https://web.archive.org/web/20220518120333/http://forums.mysticsoftware.net/tag/gray"}
 ---
 
-# - Menu ☰
+# Tag: gray
 
-Tag: gray
-Page: 1 2 3 4 5 6 7 8 9
 [![](/i/thumb/virmir-world_logo_2020.png)](/art/virmir-world_logo_2020)
 [![](/i/thumb/just_feral_virmir.png)](/art/just_feral_virmir)
 [![](/i/thumb/lucian_urocyon.png)](/art/lucian_urocyon)
@@ -57,4 +55,3 @@ Page: 1 2 3 4 5 6 7 8 9
 [![](/i/thumb/silly_putty.png)](/art/silly_putty)
 [![](/i/thumb/balloon_ride.png)](/art/balloon_ride)
 [![](/i/thumb/pen_in_mouth_doodle_3.png)](/art/pen_in_mouth_doodle_3)
-Page: 1 2 3 4 5 6 7 8 9

@@ -2,7 +2,7 @@
 kind: page
 id: "tkgr.mysticsoftware.net/tkgr.mysticsoftware.net/interact/d.htm"
 site: "tkgr.mysticsoftware.net"
-title: "> by Xorlak- -Dark Age"
+title: "> -Dark Age by Xorlak-"
 original_url: "http://tkgr.mysticsoftware.net/interact/d.htm"
 written: null
 date_confidence: "unknown"
@@ -12,18 +12,18 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/tkgr.mysticsoftware.net/interact/d.htm", captured: "20021007044736", sha256: "dc5bf177c695f6faa6e5b7ef973a0ca887fad666ee9372fb252bdc2749666f54", wayback_url: "https://web.archive.org/web/20021007044736/http://tkgr.mysticsoftware.net/interact/d.htm"}
 ---
 
-# > by Xorlak- -Dark Age
+# > -Dark Age by Xorlak-
 
 =============================================================
-> by Xorlak- **-Dark Age**
+> **-Dark Age** by Xorlak-
 > > >
 > > > >
-> > > > **| **KSNiloc** |**
+> > > > **|**KSNiloc**|**
 > > > >
 > > > > Now to be honest... when I first downloaded, installed, and ran it... I had my doubts... but no more! DarkAge is THE best game I've ever played I'm I can't wait for DarkAge 2!!
 > > > >
@@ -57,7 +57,9 @@ source_captures:
 > > > >
 > > > > All the characters seemed to have there only personalities... especially Mortis: (Mortis quotes:)
 > > > >
-> > > > "Well I did say I was behind you" "Allow me to rephrase that: IT'S NONE OF YOUR BUSSINESS!"
+> > > > "Well I did say I was behind you"
+> > > > "Allow me to rephrase that:
+> > > > IT'S NONE OF YOUR BUSSINESS!"
 > > > >
 > > > > **- Plot 7/10**
 > > > >
@@ -71,11 +73,12 @@ source_captures:
 > > > >
 > > > > The caves were designed excellently! You had to do things like push rocks and venture off the path to take a bridge across. And of course the Dark Place.. oh it was wonderful!
 > > > >
-> > > > Wonderful!! **- Overall 83% A -**
+> > > > **- Overall 83% A -** Wonderful!!
 > > > >
 > > > > -------------------------------------------------------------------------------------------
 > > > >
-> > > > If there is a game with style and a fun plot it is Dark Age. I dont know whether it is the dramatic start or the fast paced gameplay but I would suggest this game to anyone who likes to have fun! **Xzar**
+> > > > **Xzar**
+> > > > If there is a game with style and a fun plot it is Dark Age. I dont know whether it is the dramatic start or the fast paced gameplay but I would suggest this game to anyone who likes to have fun!
 > > > >
 > > > > **- Overall 9/10**
 > > > >

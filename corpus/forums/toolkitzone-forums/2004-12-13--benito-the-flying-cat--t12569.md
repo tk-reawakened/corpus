@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12569"
 written: "2004-12-13T23:22:00"
 last_post: "2004-12-16T07:41:00"
 date_confidence: "exact"
-captured: ["20050119034051"]
+captured: ["20050119034051", "20050129185626"]
 author: "zyrshnikashnu"
 repliers: ["marcos", "Brad", "Rabbi May Cry", "Slasher", "tacofernandez", "Dark Paladin", "mr picso", "rpgmaster24"]
 authors: ["zyrshnikashnu", "marcos", "Brad", "Rabbi May Cry", "Slasher", "tacofernandez", "Dark Paladin", "mr picso", "rpgmaster24"]
@@ -20,12 +20,13 @@ pages_present: [1]
 pages_total: 2
 posts_per_page: 15
 complete: false
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps:
   - {page: 2, start: 16, end: 30, url: "http://toolkitzone.com/forums/viewtopic.php?t=12569&start=15", reason: "never-captured"}
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_139379_amp_", captured: "20050119034051", sha256: "1366b6052cec5b84e969e8eea2bb9ae3da152e57c94434d1b691b5286ac0e038", wayback_url: "https://web.archive.org/web/20050119034051/http://www.toolkitzone.com/forums/viewtopic.php?p=139379&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12569_amp_", captured: "20050129185626", sha256: "3207c1207f4ab4e00fef4ac279d72b2e9cdd3c8e556f14d8d1418c59b111fc41", wayback_url: "https://web.archive.org/web/20050129185626/http://www.toolkitzone.com/forums/viewtopic.php?t=12569&amp="}
 links:
   - {url: "http://invistudios.000k2.com/images/benito1.png", status: "external", local: null}
   - {url: "http://www.picsoisms.tk", status: "external", local: null}

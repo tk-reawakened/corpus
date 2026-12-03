@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/evroxt_face"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Evroxt Face"
 original_url: "http://forums.mysticsoftware.net/art/evroxt_face"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/evroxt_face", captured: "20211024100851", sha256: "43625c0ece155d02fcbc32f0a5ee4d43bf6ab51a01fca5f3f05d0cb43455fe7d", wayback_url: "https://web.archive.org/web/20211024100851/http://forums.mysticsoftware.net/art/evroxt_face"}
 ---
 
-# - Menu ☰
+# Evroxt Face
 
-Evroxt Face
 [![](/i/standard/evroxt_face.png)](/art/evroxt_face?size=big)
-| [Big Version](/art/evroxt_face?size=big) [Download Hi-Res](/i/full/evroxt_face.png)
-Evroxt Face
+[Big Version](/art/evroxt_face?size=big) | [Download Hi-Res](/i/full/evroxt_face.png)
 Drawn **August 11th, 2018**
 Commission for Evroxt!
 [url=https://art.by.virmir.com/art/evroxt_face][img]https://art.by.virmir.com/i/thumb/evroxt_face.png[/img][/url]

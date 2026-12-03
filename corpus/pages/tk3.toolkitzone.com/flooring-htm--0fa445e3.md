@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/tk3.toolkitzone.com/flooring.htm", captured: "20191030003406", sha256: "c9cec1a628492da62431f357da91b1247d566b12e6429835dda0a570d3f8d9d0", wayback_url: "https://web.archive.org/web/20191030003406/http://tk3.toolkitzone.com/flooring.htm"}
 ---
@@ -23,7 +23,7 @@ ToolKitZone
 If you want to make a change that will have an impact on the style and functionality of your home, then consider some new flooring. Not only does a new floor give a different look to your interior decor, but new flooring can also help to make your home more energy efficient.
 Find Flooring Contractors
 Benefits to Installing New Flooring
-Whenever you install a new floor in your home, you have to put a layer of protective material between the floor boards and flooring material. This material is designed to prevent moisture and cold air from warping your new floor from underneath. In this way, a new floor helps to regulate the temperature in your home and make your home . [more energy efficient](http://www.esfs.org/wood-flooring)
+Whenever you install a new floor in your home, you have to put a layer of protective material between the floor boards and flooring material. This material is designed to prevent moisture and cold air from warping your new floor from underneath. In this way, a new floor helps to regulate the temperature in your home and make your home [more energy efficient](http://www.esfs.org/wood-flooring).
 A new floor can also add value to your home by improving the quality of your interior and adding a glossy new style that is sure to impress.
 Types of Flooring
 Hardwood flooring comes in either real wood, or laminate. In some cases, laminate is less expensive and more durable that real hardwood. But if you want that look of real hardwood, then plan on investing in the real materials. Hardwoods use a variety of wood types that include pine, cherry, and oak. Bamboo wood flooring is becoming extremely popular because of its durability and look.

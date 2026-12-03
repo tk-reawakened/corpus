@@ -12,12 +12,12 @@ author: "drcrazy4"
 repliers: []
 authors: ["drcrazy4"]
 comments_present: 0
+f_about: "No information added."
 f_description: "Zelda game i am making for a mate. Have decided to make it public."
 f_led_by: "drcrazy4"
 f_rating: "0 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__game_1562", captured: "20051223174050", sha256: "e6e7bfa64cd176a68b788cd2f692461d51ec24fd43abc357706a5e5e95e74018", wayback_url: "https://web.archive.org/web/20051223174050/http://www.toolkitzone.com:80/games.php?game=1562&PHPSESSID=f94a958cb47362e9983916984c751696"}
   - {path: "wayback/toolkitzone.com/games.php__mode_about_game_1562", captured: "20060213232626", sha256: "2085b18bf16d3167cd2b32bec5d06838a9f2198cfa206ee7decb74e057df2a09", wayback_url: "https://web.archive.org/web/20060213232626/http://www.toolkitzone.com:80/games.php?mode=about&game=1562&PHPSESSID=f94a958cb47362e9983916984c751696"}
@@ -34,18 +34,12 @@ source_captures:
 
 Zelda game i am making for a mate. Have decided to make it public.
 **Zelda: No name yet**
-1 images
 [![Start board](games/phpThumb.php?src=../mygames/images/1562/4649.PNG&w=110)](games.php?image=4649)
 October 4, 2005
-0 images
-No images in this gallery.
-0 images
-No images in this gallery.
-0 images
-No images in this gallery.
-0 images
-No images in this gallery.
-1 images
 [![Logo](games/phpThumb.php?src=../mygames/images/1562/4648.PNG&w=110)](games.php?image=4648)
 October 4, 2005
 [![Start board](games/phpThumb.php?src=../mygames/images/1562/4649.PNG&w=175)](games.php?image=4649)
+
+## Media
+
+Found a media item for this game? Then click [here](games.php?mode=media&view=report&game=1562) and tell us about it!

@@ -21,7 +21,7 @@ f_occupation: "Student"
 f_rank: "Member"
 f_rankings: "No rankings."
 f_username: "Buddha"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/community.php__user_20418", captured: "20080612081859", sha256: "07ce9c655a7b1520b1dbbc06bf5556a1ddf17c13b8db63bf3685bc0fc89b5e44", wayback_url: "https://web.archive.org/web/20080612081859/http://www.toolkitzone.com/community.php?user=20418"}
 ---
@@ -29,8 +29,5 @@ source_captures:
 # Buddha
 
 ![Avatar](forum/images/avatars/154087420484ddeb595efe.jpg)
-**Sex:**
-Male
-**About Me:**
 Besides games, I love to compose, conduct, and play music. I also love computers in general as well as politics and debating.
 Posted on Thursday 1.41am, June 12th, 2008

@@ -12,14 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/mages.mysticsoftware.net/fourth/screenshots.htm", captured: "20021012185014", sha256: "54931e7fdb9e7237b53aa9a6ec2b56335f3248f3a3c323021d88a81a77842fcc", wayback_url: "https://web.archive.org/web/20021012185014/http://mages.mysticsoftware.net/fourth/screenshots.htm"}
 ---
 
 # Outside the Reactor
 
-Screenshots The Fourth Dimension -
+The Fourth Dimension -
+Screenshots
 Here you can view previews and full screens of sections from the game. As the game gets further developed, more images shall be added. Click on the images to enlarge them.
 Please note that the screenshots may be outdated...if so, I shall do my best to make sure that they are updated as soon as possible.
 [![](images/screen1prev.png)](images/screen1.png)
@@ -47,4 +48,3 @@ Please note that the screenshots may be outdated...if so, I shall do my best to 
 **[N.D.I. Office](images/screen8.png)**
 **[Battle with Kane*](images/screen9.png)**
 Images marked with a star (*) are outdated and shall be updated as soon as possible.
-**For best results, it is recommended that you view this website in 800 x 600 resolution, Internet Explorer v4 or more (Netscape recommended v4+, but IE for best results).**

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=10592"
 written: "2004-10-24T16:41:00"
 last_post: "2004-10-27T02:33:00"
 date_confidence: "exact"
-captured: ["20050109194127"]
+captured: ["20050109194127", "20050121203634"]
 author: "Eternal EoN"
 repliers: ["Willy Wonka", "Master Tamer", "zzz", "R043482", "mr picso", "blackpanther6389", "Zap!"]
 authors: ["Eternal EoN", "Willy Wonka", "Master Tamer", "zzz", "R043482", "mr picso", "blackpanther6389", "Zap!"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_117609_amp_", captured: "20050109194127", sha256: "8286bdca04d6dedf21e31b65f6c77af708808a8cc8968357cdc73c230b848a07", wayback_url: "https://web.archive.org/web/20050109194127/http://www.toolkitzone.com/forums/viewtopic.php?p=117609&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_10592_amp_", captured: "20050121203634", sha256: "015db8a97adca881668a46b47848dca7aba353d00bec7aeeac3d71944b1f9db2", wayback_url: "https://web.archive.org/web/20050121203634/http://www.toolkitzone.com/forums/viewtopic.php?t=10592&amp="}
 links:
   - {url: "http://channels.aimtoday.com/music/story.jsp?idq=/ff/story/0001/20041025/1725931201.htm", status: "external", local: null}
   - {url: "http://www.ebaumsworld.com", status: "external", local: null}

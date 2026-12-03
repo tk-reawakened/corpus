@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 duplicate_of: "rpgtoolkit.net/rpgtoolkit.net/?ajax=true&io99t63z="
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/__io99xhiu__object_30", captured: "20160516003005", sha256: "beba667dd8cf6a32af3d76781815a50d905226b46519f863e31ad6be77522eda", wayback_url: "https://web.archive.org/web/20160516003005/http://rpgtoolkit.net/?io99xhiu=&object=30"}
 ---

@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.com/Privacy", captured: "20160331144757", sha256: "0898f264537f67ccac1487c57d64c5c0c2b653667a2a335779266e32e8509c1d", wayback_url: "https://web.archive.org/web/20160331144757/http://mysticsoftware.com/Privacy"}
 ---
@@ -42,4 +42,4 @@ Mystic Software secures your personal information from unauthorized access, use 
 Changes to this Statement
 Mystic Software will occasionally update this Statement of Privacy to reflect company and customer feedback. Mystic Software encourages you to periodically review this Statement to be informed of how Mystic Software is protecting your information.
 Contact Information
-Mystic Software welcomes your comments regarding this Statement of Privacy. If you believe that Mystic Software has not adhered to this Statement, please contact Mystic Software at . We will use commercially reasonable efforts to promptly determine and remedy the (redacted: email)
+Mystic Software welcomes your comments regarding this Statement of Privacy. If you believe that Mystic Software has not adhered to this Statement, please contact Mystic Software at (redacted: email). We will use commercially reasonable efforts to promptly determine and remedy the problem.

@@ -11,21 +11,22 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11190"
 written: "2004-11-10T03:44:00"
 last_post: "2005-03-23T00:44:00"
 date_confidence: "exact"
-captured: ["20050119034139", "20050318183034", "20050318183248", "20050319034934", "20050319035244", "20050319035436", "20050325122715"]
+captured: ["20050119034139", "20050122095315", "20050318183034", "20050318183248", "20050319034934", "20050319035244", "20050319035436", "20050325122715"]
 author: "khin"
-repliers: ["machsprinter", "Devastation", "ss4jr", "Ross L.", "Z", "Sevat Syvalluis", "Legacies", "blackpanther6389", "rpgmaster24", "eternal gladiator"]
-authors: ["khin", "machsprinter", "Devastation", "ss4jr", "Ross L.", "Z", "Sevat Syvalluis", "Legacies", "blackpanther6389", "rpgmaster24", "eternal gladiator"]
-posts_present: 24
+repliers: ["nova11", "machsprinter", "eternal gladiator", "blackpanther6389", "Sevat Syvalluis", "sivart", "Kitsokai", "Devastation", "ss4jr", "Ross L.", "Z", "Legacies", "rpgmaster24"]
+authors: ["khin", "nova11", "machsprinter", "eternal gladiator", "blackpanther6389", "Sevat Syvalluis", "sivart", "Kitsokai", "Devastation", "ss4jr", "Ross L.", "Z", "Legacies", "rpgmaster24"]
+posts_present: 37
 pages_present: [1, 5]
-pages_total: 5
+pages_total: 6
 posts_per_page: 15
 complete: false
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps:
   - {page: 2, start: 16, end: 30, url: "http://toolkitzone.com/forums/viewtopic.php?t=11190&start=15", reason: "never-captured"}
   - {page: 3, start: 31, end: 45, url: "http://toolkitzone.com/forums/viewtopic.php?t=11190&start=30", reason: "never-captured"}
   - {page: 4, start: 46, end: 60, url: "http://toolkitzone.com/forums/viewtopic.php?t=11190&start=45", reason: "never-captured"}
+  - {page: 6, start: 76, end: 90, url: "http://toolkitzone.com/forums/viewtopic.php?t=11190&start=75", reason: "never-captured"}
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_123315_amp_", captured: "20050318183034", sha256: "b8547faefdac69096e7cde79835a66270b6d32a6c1d4588866f013b198a1f36d", wayback_url: "https://web.archive.org/web/20050318183034/http://www.toolkitzone.com/forums/viewtopic.php?p=123315&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_123746_amp_", captured: "20050318183248", sha256: "39b2491b8d7499c4ee8e651ba5e807feaa824358beedaf5097032bfd6c4027b7", wayback_url: "https://web.archive.org/web/20050318183248/http://www.toolkitzone.com/forums/viewtopic.php?p=123746&amp="}
@@ -34,6 +35,7 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_179920_amp_", captured: "20050319034934", sha256: "20209d1b943d36d7250fee3f44a9cc90e8a3a1784fe3717df3a0ca06721ad5bf", wayback_url: "https://web.archive.org/web/20050319034934/http://www.toolkitzone.com/forums/viewtopic.php?p=179920&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_180274_amp_", captured: "20050319035436", sha256: "6d9a15adb60406f997c2cb3d05caf5f213ff44bb1dfa30bdeb1ce7ee9d1d8c73", wayback_url: "https://web.archive.org/web/20050319035436/http://www.toolkitzone.com:80/forums/viewtopic.php?p=180274&amp"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_181362", captured: "20050319035244", sha256: "9d714ea75b668fc42b58ceb302162dc8e27498893818d3f51b2821537b1dad58", wayback_url: "https://web.archive.org/web/20050319035244/http://www.toolkitzone.com/forums/viewtopic.php?p=181362"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11190_amp_", captured: "20050122095315", sha256: "8c26582e916e9c4f18fc2fa6ad3450b700a2e4f0077f231868536ead47a27f3a", wayback_url: "https://web.archive.org/web/20050122095315/http://www.toolkitzone.com/forums/viewtopic.php?t=11190&amp="}
 links:
   - {url: "http://piarts.mysticsoftware.net/HGD/GDHistory.htm", status: "captured", local: "wayback/mysticsoftware.net/piarts.mysticsoftware.net/HGD/GDHistory.htm"}
   - {url: "http://www.geocities.com/piartsco/SpriteMaker.zip", status: "external", local: null}
@@ -188,9 +190,80 @@ Here is a list of races you may want to join into:
 
 Please download [this](http://www.geocities.com/piartsco/SpriteMaker.zip) and then mke your character. PM me the code you recieve once you are done making your character. Then, go [here](http://www.toolkitzone.com/forums/viewtopic.php?t=10393) and place where you want your clan to be on the map. If you want a clan icon, PM Ross, tell him what you want and give him a few minutes/hoursto make it.
 
+### nova11 · 2004-11-11 04:02 · #B123743
+
+Name: Leon Gemmex
+Race: Human
+Occupation:Artillery
+Specialty: Robotics
+Clan: My own clan, Nexus.
+Edited.
+
 ### machsprinter · 2004-11-11 04:06 · #B123746
 
 I don't feel like spamming the thread with posts, so yea, good point EG...for all new registrants: please read the rules and check the official site before registering and looking, well...your at liberty to imagine what you look like...
+
+### eternal gladiator · 2004-11-11 04:09 · #B123749
+
+and it has to be a sector (1-9)
+
+### blackpanther6389 · 2004-11-11 04:16 · #B123754
+
+Why does people want to be a human? That is so boring, we are already humans, lets experiment with something else like another race for instance.
+
+### Sevat Syvalluis · 2004-11-16 14:07 · #B125856
+
+Humans are often chose because of the familerarty (spelled wrong as hell) of the race
+
+### sivart · 2004-11-16 20:12 · #B125911
+
+Can you still join ? Thanks
+Travis
+
+### eternal gladiator · 2004-11-16 20:59 · #B125926
+
+not mirag-vor-sath but you can join anywhere else (bleeding garden's will win) so hurry and register
+
+### machsprinter · 2004-11-16 21:08 · #B125928
+
+stop persuading these people to one side or another...let them choose who they want to play as and with, whether that be friend or foe.
+*Note: this reply goes for everyone already registered...chances are your tactics are going to annoy them and thus intentionally not join your team.
+
+### eternal gladiator · 2004-11-16 21:24 · #B125938
+
+kay I know it's up to them in the end beside's I make a lot of (bad) joke's srry
+
+### Sevat Syvalluis · 2004-11-17 13:09 · #B126296
+
+Mirag Vor-sath isnt full, Worgfell has quit due to his sitiuation.
+
+### eternal gladiator · 2004-11-17 18:49 · #B126372
+
+oh *mutter's many curse words* I guess that good (hope he does get better)
+
+### Kitsokai · 2004-11-29 03:43 · #B131425
+
+Name: Zeroth
+Occupation :
+Horns-- Transfigurators. Built for both combat and engineering purposes.
+Specific skill: Combat; Fighting with Fists, mainly swords.
+Croissan Dragon: Kitsokai
+Dragon Herd Name: Darkened Sun
+
+### machsprinter · 2004-11-29 04:03 · #B131447
+
+Kitsokai, you're occupation would be Horns, just Horns will do, and for skill choose from one of these 3:
+Transfiguration
+Crest Magick
+Flight
+-Transfiguration is the abiltiy to morph into magical beasts.
+-Crest Magick is the ability to combine and cast multiple spells at a time (I believe)
+-Flight is the ability to tame and control dragons
+and i'm going to assume that you are croissan...right?
+
+### Sevat Syvalluis · 2004-11-29 13:22 · #B131541
+
+Revalation!! a crossian yay.
 
 ### Devastation · 2005-03-13 16:54 · #B179920
 
@@ -254,13 +327,13 @@ Innate: Light
 YAY! Welcome Miraduel! Very Happy Enjoy your time in Nahcram!
 
 > [!missing] gap:16-30 · http://toolkitzone.com/forums/viewtopic.php?t=11190&start=15 · never-captured
-> Page 2 of 5 was not recovered.
+> Page 2 of 6 was not recovered.
 
 > [!missing] gap:31-45 · http://toolkitzone.com/forums/viewtopic.php?t=11190&start=30 · never-captured
-> Page 3 of 5 was not recovered.
+> Page 3 of 6 was not recovered.
 
 > [!missing] gap:46-60 · http://toolkitzone.com/forums/viewtopic.php?t=11190&start=45 · never-captured
-> Page 4 of 5 was not recovered.
+> Page 4 of 6 was not recovered.
 
 ### blackpanther6389 · 2004-12-14 21:48 · #B139656
 
@@ -346,3 +419,6 @@ listen newcomers if you all keep making new clans ur gonna get wupped join a pre
 >
 
 Yeah lol and Mirag is currently the best there is. Razz Just kidding, I think Bleeding Gardens is currently in the lead just because of their level of characters and all of the scenarios they have been in, makin them stronger than us but well catch up in no time.
+
+> [!missing] gap:76-90 · http://toolkitzone.com/forums/viewtopic.php?t=11190&start=75 · never-captured
+> Page 6 of 6 was not recovered.

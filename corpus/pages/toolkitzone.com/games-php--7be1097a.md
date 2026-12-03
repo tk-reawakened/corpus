@@ -16,8 +16,7 @@ f_description: "The Horse Smell got its name because I'm sure every horseperson 
 f_led_by: "Lisha"
 f_rating: "7 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_5757", captured: "20060323235337", sha256: "c2b98ff85bb4fefc376e242448083297c68b0759e27b8da26ad1692d937c66c7", wayback_url: "https://web.archive.org/web/20060323235337/http://toolkitzone.com/games.php?image=5757"}
 ---
@@ -28,7 +27,6 @@ March 16, 2006, 8:11 pm
 Development
 The Horse Smell got its name because I'm sure every horseperson alive must love that smell when you walk into a barn. Well, I could think of no more worthy name for my new Horse Simulation game. In The Horse Smell, you can own and care for your own horse, as well as show it, exercise it, and more.
 **The Horse Smell**
-> Another barn screenshot [In-Game Gallery](games.php?mode=images&view=0&game=1782)
 February 22 2006, 3:09 pm
 Just another screenshot from your barn. This one is looking down the isle. Not the best quality image, I know, but I was in a rush and didn't have time to adjust the jpeg quality settings.
 1 vote cast

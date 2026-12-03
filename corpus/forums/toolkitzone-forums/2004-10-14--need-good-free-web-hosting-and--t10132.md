@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=10132"
 written: "2004-10-14T20:34:00"
 last_post: "2004-10-19T20:39:00"
 date_confidence: "exact"
-captured: ["20050109004552"]
+captured: ["20050109004552", "20050121023445"]
 author: "Buzzkill2000"
 repliers: ["muffinman", "sivart", "reignofmagic"]
 authors: ["Buzzkill2000", "muffinman", "sivart", "reignofmagic"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_113175_amp_", captured: "20050109004552", sha256: "6adf68115c28347ab4b92e627127221c9983ed9422c915850bf691bf55c35bbc", wayback_url: "https://web.archive.org/web/20050109004552/http://www.toolkitzone.com/forums/viewtopic.php?p=113175&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_10132_amp_", captured: "20050121023445", sha256: "ea1223b9aabfa549864765325c54fe2716adcfcd749762bcb1878f53ad4d4902", wayback_url: "https://web.archive.org/web/20050121023445/http://www.toolkitzone.com/forums/viewtopic.php?t=10132&amp="}
 links:
   - {url: "http://tkcafe.dontemailmeanycrap.com", status: "external", local: null}
   - {url: "http://www.freepgs.com", status: "external", local: null}

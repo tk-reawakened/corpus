@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/manual/page26.htm", captured: "20120618020551", sha256: "18a4c0552f36fb2e8a529689d5ad55ba4ef82f100de90884ece1685455510d18", wayback_url: "https://web.archive.org/web/20120618020551/http://rpgtoolkit.net/manual/page26.htm"}
 ---

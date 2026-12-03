@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/devlog/project/fluff-heroes/feed/4498/index", captured: "20110928100320", sha256: "14d9fbdec05bd1939b589ec815065126fa46261606ecfd170388720c2d17bbeb", wayback_url: "https://web.archive.org/web/20110928100320/http://rpgtoolkit.net/devlog/project/fluff-heroes/feed/4498/"}
 ---
@@ -21,4 +21,4 @@ source_captures:
 
 [
 ![jcmendoza09](thumb/80/community/images/avatars/upload/29482_1311084164.jpg)
-Platformer 2011 Fluff Heroes
+Fluff Heroes Platformer

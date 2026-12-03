@@ -9,22 +9,23 @@ thread_id: "12510"
 title: "i must be stupid.....please help"
 original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12510"
 written: "2004-12-12T15:49:00"
-last_post: "2004-12-24T17:31:00"
+last_post: "2005-01-06T21:31:00"
 date_confidence: "exact"
-captured: ["20041227215446"]
+captured: ["20041227215446", "20050107060604"]
 author: "bam7767"
 repliers: ["Angel of Death", "Dont_Think_So", "Guest", "Serge", "JJ12121616", "Doc_Wellsy", "meowy"]
 authors: ["bam7767", "Angel of Death", "Dont_Think_So", "Guest", "Serge", "JJ12121616", "Doc_Wellsy", "meowy"]
-posts_present: 11
+posts_present: 13
 pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_138565_amp_", captured: "20041227215446", sha256: "54f7fd5eb00030f5bc657ff0db823634742e566001fe006f677007c36d94f02d", wayback_url: "https://web.archive.org/web/20041227215446/http://www.toolkitzone.com/forums/viewtopic.php?p=138565&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12510_amp_", captured: "20050107060604", sha256: "2304959dc2443116aec47b3f165ca0b844e69d4b007c64ae1b6bafc5d39de213", wayback_url: "https://web.archive.org/web/20050107060604/http://www.toolkitzone.com/forums/viewtopic.php?t=12510&amp="}
 links: []
 ---
 
@@ -146,3 +147,11 @@ thanks alot you guys. im glas that there are nice people here, i realy appriciat
 ### meowy · 2004-12-24 17:31 · #B145129
 
 Can u do art?
+
+### Guest · 2005-01-06 21:29 · #B152265
+
+yes, my art skills are very worthy Very Happy but my scanners broke so any i draw cannot be shown, but i also do comp. art well too
+
+### meowy · 2005-01-06 21:31 · #B152266
+
+Can i see ur comp art?

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=22948"
 written: "2005-08-27T21:56:00"
 last_post: "2005-08-30T17:55:00"
 date_confidence: "exact"
-captured: ["20051029105618"]
+captured: ["20051029105618", "20051031070444"]
 author: "zzz"
 repliers: ["Caliber Mengsk", "zyrshnikashnu", "jello", "Sander", "Colin"]
 authors: ["zzz", "Caliber Mengsk", "zyrshnikashnu", "jello", "Sander", "Colin"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_252272_amp_3Bsid_9cb115aff7d3b8ba5814f106b2283f26", captured: "20051029105618", sha256: "cf2d650f0faa45fc94e0fbd44ca08e284309a9fba960ba0b28f82b1f85fd95ea", wayback_url: "https://web.archive.org/web/20051029105618/http://www.toolkitzone.com/forums/viewtopic.php?p=252272&amp%3Bsid=9cb115aff7d3b8ba5814f106b2283f26"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_22948_amp_3Bsid_9cb115aff7d3b8ba5814f106b2283f26", captured: "20051031070444", sha256: "8fb553fb24a534a7fbd7ec9898aec610734023c05d283b50b61f4e728740ca4d", wayback_url: "https://web.archive.org/web/20051031070444/http://www.toolkitzone.com/forums/viewtopic.php?t=22948&amp%3Bsid=9cb115aff7d3b8ba5814f106b2283f26"}
 links: []
 ---
 
@@ -59,6 +60,7 @@ Anyway, If it is in an echo, you can't use both "s and 's. You have to have a co
 **Code:**
 
 ```
+
 ECHO "<input type='hidden' value='$_POST[p1]' name='nm1'>";
 ```
 
@@ -67,6 +69,7 @@ That will get the results as you want it. You don't have to have containing quot
 **Code:**
 
 ```
+
 $_POST[p1]
 
 $_SESSION[p1]
@@ -109,6 +112,7 @@ He probably meant something like that, but he forgot an echo and put in an =. As
 **Code:**
 
 ```
+
 <input type="hidden" value="<? Echo $_POST[pl]; ?>" name="nm1">
 ```
 
@@ -120,6 +124,7 @@ You could also set it all to a string (personally I do this for easier template 
 **Code:**
 
 ```
+
 $Poll = "<input type='hidden' value='<? Echo $_POST[pl]; ?>' name='nm1'>";
 
 /* At this point, instead of keeping multiple strings, you can simply add to the above string like this. */
@@ -173,6 +178,9 @@ The above code would make it so that it only adds the options if there is someth
 > **Code:**
 >
 > ```
+>
+>
+>
 > <input type="hidden" value="<? Echo $_POST[pl]; ?>" name="nm1">
 > ```
 >

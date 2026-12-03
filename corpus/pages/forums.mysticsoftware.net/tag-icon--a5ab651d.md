@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/tag/icon"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Tag: icon"
 original_url: "http://forums.mysticsoftware.net/tag/icon"
 written: null
 date_confidence: "unknown"
@@ -12,15 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/tag/icon", captured: "20210615043651", sha256: "86ed9bfefdd3f8b0714043bb1aa319a63bd0c966f46d5bb00fb49df7b84281a6", wayback_url: "https://web.archive.org/web/20210615043651/http://forums.mysticsoftware.net/tag/icon"}
 ---
 
-# - Menu ☰
+# Tag: icon
 
-Tag: icon
-Page: 1
 [![](/i/thumb/virmir_icon.png)](/art/virmir_icon)
 [![](/i/thumb/evroxt_face.png)](/art/evroxt_face)
 [![](/i/thumb/cobra_face.png)](/art/cobra_face)
@@ -39,4 +37,3 @@ Page: 1
 [![](/i/thumb/jacoyotequest_face.png)](/art/jacoyotequest_face)
 [![](/i/thumb/the_true_story_of_winter_icon.png)](/art/the_true_story_of_winter_icon)
 [![](/i/thumb/bartolo_avatar.png)](/art/bartolo_avatar)
-Page: 1

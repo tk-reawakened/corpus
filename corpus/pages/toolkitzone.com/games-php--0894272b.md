@@ -16,8 +16,7 @@ f_description: "I am sorry, great King, for the acts in which I have committed. 
 f_led_by: "Enzix"
 f_rating: "6 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_7592", captured: "20061006224523", sha256: "1bafd3ac612803a613a4f819282c431cb9d2c4b5baf6eec28124516542509d4c", wayback_url: "https://web.archive.org/web/20061006224523/http://toolkitzone.com/games.php?image=7592"}
 ---
@@ -27,7 +26,7 @@ source_captures:
 October 5, 2006, 4:17 pm
 Development
 *I am sorry, great King, for the acts in which I have committed. I attempted to control time itself with powers summoned from the darkest corners of our world. I did not gain control...in that way I have failed. But, where I have not failed, my dearest King, is eliminating you. You stand before me, yet you are dead. Deader than a man could ever be.*
-*The Second World **- Kharlik,***
+***- Kharlik,** The Second World*
 **Everworld**
 October 5 2006, 4:17 pm
 Battle system update.

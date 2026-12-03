@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/zinc_attack"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Wild Zinc Attack"
 original_url: "http://forums.mysticsoftware.net/art/zinc_attack"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/zinc_attack", captured: "20220123114741", sha256: "99981ca480eb035c2d82c61d899822e177a09bc4b2eca2323da59358fdfa3132", wayback_url: "https://web.archive.org/web/20220123114741/http://forums.mysticsoftware.net/art/zinc_attack"}
 ---
 
-# - Menu ☰
+# Wild Zinc Attack
 
-Wild Zinc Attack
 [![](/i/standard/zinc_attack.png)](/art/zinc_attack?size=big)
-| [Big Version](/art/zinc_attack?size=big) [Download Hi-Res](/i/full/zinc_attack.png)
-Wild Zinc Attack
+[Big Version](/art/zinc_attack?size=big) | [Download Hi-Res](/i/full/zinc_attack.png)
 Drawn **October 10th, 2020**
 Commission for Zinc!
 [url=https://art.by.virmir.com/art/zinc_attack][img]https://art.by.virmir.com/i/thumb/zinc_attack.png[/img][/url]

@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/cesque.mysticsoftware.net/locations.html", captured: "20040212045009", sha256: "c05a429c0cce5b3951b49f4e4e0169a8ce3f1aac5eb391181de5920eb11247e2", wayback_url: "https://web.archive.org/web/20040212045009/http://cesque.mysticsoftware.net/locations.html"}
 ---
@@ -38,5 +38,5 @@ Capital: Albion
 Other cities: Fogbell, St Francis
 Nifle is an island country, which mostly grew in power by colonialism and conquering far realms. Nifle is ruled by queen Victoria, which tries not to side in incoming conflict, but rather mind her own business.
 Plutonia
-Capital: Tyr
+Capital:
 Plutonia is an isolated island, inhabited by the dwarves. It is relatively close to the Great Glacier, and contains glacial caves itself.

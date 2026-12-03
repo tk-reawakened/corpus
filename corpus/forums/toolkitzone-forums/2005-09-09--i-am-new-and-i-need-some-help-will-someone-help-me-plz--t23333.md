@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=23333"
 written: "2005-09-09T00:25:00"
 last_post: "2005-09-09T16:48:00"
 date_confidence: "exact"
-captured: ["20051107035430"]
+captured: ["20051031071205", "20051107035430"]
 author: "Demoneko"
 repliers: ["Xavier"]
 authors: ["Demoneko", "Xavier"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "utf-8"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_255649_amp_3Bsid_3fbefe8bbeb7e326407723096016219a", captured: "20051107035430", sha256: "a1ca0b7726276d69b14c11837f27382d76275797a6392a83f44459abba0cc15d", wayback_url: "https://web.archive.org/web/20051107035430/http://www.toolkitzone.com/forums/viewtopic.php?p=255649&amp%3Bsid=3fbefe8bbeb7e326407723096016219a"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_23333_amp_3Bsid_3fbefe8bbeb7e326407723096016219a", captured: "20051031071205", sha256: "ede2f798a7b81bb31ff33eb190acc09bf8290e6f8f9f19b30c8f93ed0b3be70e", wayback_url: "https://web.archive.org/web/20051031071205/http://www.toolkitzone.com/forums/viewtopic.php?t=23333&amp%3Bsid=3fbefe8bbeb7e326407723096016219a"}
 links:
   - {url: "http://tk3.toolkitzone.com/help/", status: "captured", local: "wayback/toolkitzone.com/tk3.toolkitzone.com/help/index"}
 ---

@@ -16,8 +16,7 @@ f_description: "G_Dragon, Moo Of Doom, and Talyn proudly present... the product 
 f_led_by: "Moo Of Doom"
 f_rating: "4 votes cast"
 f_status: "Full Game"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_5908", captured: "20060612062525", sha256: "8013f0008eebd0567aa1d803da589c038519c7d146324a27e855a5982ffd0715", wayback_url: "https://web.archive.org/web/20060612062525/http://www.toolkitzone.com/games.php?image=5908"}
 ---
@@ -34,6 +33,7 @@ Quick shot showing the beautiful custom graphics of G_Dragon, the skillfully arr
 March 13 2006, 12:42 pm
 Beautiful? I wouldn't say that, they're all right, but they look a bit low res.
 March 13 2006, 2:49 pm
-Not bad for one night. Custom Mwin wouldn't have hurt though, they're not exactly hard to throw together.
+Not bad for one night.
+Custom Mwin wouldn't have hurt though, they're not exactly hard to throw together.
 March 13 2006, 4:49 pm
 You guys make a great team but maybe the grass could be varied a bit. It looks like concrete. 4/5

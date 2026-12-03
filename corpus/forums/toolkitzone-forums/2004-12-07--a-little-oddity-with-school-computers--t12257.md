@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12257"
 written: "2004-12-07T01:55:00"
 last_post: "2004-12-23T13:52:00"
 date_confidence: "exact"
-captured: ["20041227214925"]
+captured: ["20041227214925", "20050102201356"]
 author: "Akura_TheDragonBlader"
 repliers: ["Mystinar", "Moonews", "EB", "zyrshnikashnu", "Nih", "Spyder", "Compugeek", "Morlark", "solaceinsilence"]
 authors: ["Akura_TheDragonBlader", "Mystinar", "Moonews", "EB", "zyrshnikashnu", "Nih", "Spyder", "Compugeek", "Morlark", "solaceinsilence"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_137115_amp_", captured: "20041227214925", sha256: "1588a936dadaec65557c91940c94387b43baec899e0797b544dce74923d29a13", wayback_url: "https://web.archive.org/web/20041227214925/http://www.toolkitzone.com/forums/viewtopic.php?p=137115&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12257_amp_", captured: "20050102201356", sha256: "2645dc512a979f185c6a10897425ab531b544dc0bb8c074a7651c8b937fbc154", wayback_url: "https://web.archive.org/web/20050102201356/http://www.toolkitzone.com/forums/viewtopic.php?t=12257&amp="}
 links: []
 ---
 

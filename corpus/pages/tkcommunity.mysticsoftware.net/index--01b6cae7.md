@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/tkcommunity.mysticsoftware.net/__rid_2_id_16", captured: "20030411221256", sha256: "84a9fe7e9d3bb075cbf90027a2cb7326004eeea9786bbb69bd4ad255f8097b04", wayback_url: "https://web.archive.org/web/20030411221256/http://tkcommunity.mysticsoftware.net/?rid=2&id=16"}
 ---
@@ -20,7 +20,7 @@ source_captures:
 # Humor
 
 Windows 1895
-" "![](http://shopping.yahoo.com/catz/images/c7/64/catz.tn.y.1990561762.jpg)
-What not shout of thee be from my dear
+![](http://shopping.yahoo.com/catz/images/c7/64/catz.tn.y.1990561762.jpg)
+"What not shout of thee be from my dear"
 ![](userimages/image4.jpg)
 | Sunday | March 9, 2003 | 12:51.09 AM |

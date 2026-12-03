@@ -16,9 +16,8 @@ f_description: "Jellyphant's first proper game. Based in a medieval period. A sa
 f_led_by: "Night_Elf"
 f_rating: "2 votes cast"
 f_status: "Development"
-f_toolkit_version: "2.x"
 f_website: "Jellyphant"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__gpage_255", captured: "20051030214043", sha256: "003935dd84d41ae931b73e61c1e04955e9a5e68bc0acf29dd4540a6d37b38e6c", wayback_url: "https://web.archive.org/web/20051030214043/http://www.toolkitzone.com:80/games.php?gpage=255&PHPSESSID=eaa9c9280dabed579d7cb6e60f0d2acb"}
 ---
@@ -29,7 +28,7 @@ May 13, 2005, 2:19 pm
 Development
 Jellyphant's first proper game. Based in a medieval period. A saboteur called Faller was sent into a rebellious faction and was betrayed, and forced to flee. He must return to the king, and kill the traitor.
 **The Rising**
-by Night_Elf **The Team**
+**The Team** by Night_Elf
 August 21 2004, 7:36 am
 **Chief Designer: Andrew "Night-Elf"**
 **Story Writter: Andrew "Night-Elf", and "Montgomarry"**

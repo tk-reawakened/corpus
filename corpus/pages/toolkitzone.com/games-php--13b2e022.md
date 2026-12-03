@@ -16,8 +16,7 @@ f_description: "A young woman awakens in the untamed forest world of Kalahan, un
 f_led_by: "venstor"
 f_rating: "60 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_2096", captured: "20060314161035", sha256: "9cce5cfda07c2a7796448246f6603e458ad10307b124d227daec34d3395b8079", wayback_url: "https://web.archive.org/web/20060314161035/http://toolkitzone.com/games.php?image=2096"}
 ---
@@ -40,7 +39,8 @@ It looks awesome, but the sprite seems somehow out of place at first glance.
 July 21 2005, 12:38 am
 Hmm... Out of place how, exactly?
 August 7 2005, 12:32 am
-I can't put my finger on it.... Oh well, just keep it. It looks fine.
+I can't put my finger on it....
+Oh well, just keep it. It looks fine.
 September 21 2005, 9:27 pm
 I've got it! The sprite is at a 90 degree angle, like you're looking at it from the side. The terrain, however, is at an angle, a bird's eye view. They don't match.
 September 22 2005, 12:47 pm

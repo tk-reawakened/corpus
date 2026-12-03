@@ -16,8 +16,7 @@ f_description: "A young woman awakens in the untamed forest world of Kalahan, un
 f_led_by: "venstor"
 f_rating: "64 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_2448", captured: "20060622084306", sha256: "bf4f358fc64136d47b1a971caf5728b66917f35d445d151665e76f8f93d9d39f", wayback_url: "https://web.archive.org/web/20060622084306/http://www.toolkitzone.com/games.php?image=2448"}
 ---
@@ -28,12 +27,12 @@ April 27, 2006, 7:46 am
 Development
 A young woman awakens in the untamed forest world of Kalahan, unsure of her origin or purpose. Along with a band of fast friends, she'll embark on a mission of self-discovery, and indeed, discover the very nature of the cosmos.
 **Illicit Soul**
-> Battle on the Open Plains [Concept Gallery](games.php?mode=images&view=4&game=58)
 March 29 2005, 4:19 pm
 A piece of promotional artwork I probably spent more time on than I should have. Each character is a separate pencil drawing that's been colorized. Once done, they were all composited together on top of a digital painting.
 ![Battle on the Open Plains](/mygames/images/58/2448.jpg)
 August 14 2005, 10:27 pm
-Spent too much time on it? So what! This is an awesome drawing!
+Spent too much time on it?
+So what! This is an awesome drawing!
 August 23 2005, 11:33 pm
 Oh, it turned out well enough. It's just that it was time I probably should have spent actually working on my game.
 August 28 2005, 2:17 pm
@@ -43,7 +42,8 @@ Everything here was done in Photoshop. I colored each scanned character in a sep
 November 29 2005, 2:06 pm
 Poor Brownee Sparrow... (:
 November 29 2005, 4:13 pm
-Lol. I feel more sorry for the purple thing. Onc again, another great art work. Keep it up.
+Lol. I feel more sorry for the purple thing.
+Onc again, another great art work. Keep it up.
 November 30 2005, 12:08 am
 No one feels sorry for the Dandelion getting its throat slit? ;)
 December 30 2005, 6:46 pm

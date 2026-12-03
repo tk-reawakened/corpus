@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 duplicate_of: "rpgtoolkit.net/rpgtoolkit.net/extend/utilities/racegen"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/extend/utilities/racegen/like/index", captured: "20120520132111", sha256: "32d6f46264b5890f1b7dae8667e2d2134dd3e954d0c9d331d3b27dbe3735caba", wayback_url: "https://web.archive.org/web/20120520132111/http://rpgtoolkit.net/extend/utilities/racegen/like/"}
 ---
@@ -23,9 +23,9 @@ source_captures:
 [![Mark_of_the_Dragon](thumb/80/community/images/avatars/upload/5346337504cdf0232ebce4.png)](member/mark-of-the-dragon/)
 Released
 **May 12th, 2004**
-Viewed times **978**
-Downloaded times **654**
-Developed by Mark_of_the_Dragon
+Viewed **978** times
+Downloaded **654** times
 RaceGen
+Developed by Mark_of_the_Dragon
 **Generates random descriptions of characters or races.**
 None

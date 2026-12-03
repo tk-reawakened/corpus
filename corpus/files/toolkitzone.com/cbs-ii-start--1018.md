@@ -16,7 +16,7 @@ f_author_source: "Cedrick Bryan Sagum"
 f_name: "CBS II: Start"
 f_submitted_by: "Cedrick Bryan Sagum"
 f_version: "version 1"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/fileman.php__id_3_file_1018", captured: "20060213040747", sha256: "47099b14feeea563d3221f3c1012505d9f559036f25de37367db298ba09888f0", wayback_url: "https://web.archive.org/web/20060213040747/http://www.toolkitzone.com:80/fileman.php?id=3&file=1018&PHPSESSID=56960325ea1b48eb3bf121ef4207b37f"}
   - {path: "wayback/toolkitzone.com/fileman.php__id_5_file_1018", captured: "20060222192915", sha256: "0a76dc853d59b314a36450d6b1579063e78ddff1fdd9424c6be6405996b7e707", wayback_url: "https://web.archive.org/web/20060222192915/http://www.toolkitzone.com:80/fileman.php?id=5&file=1018&PHPSESSID=9e94a0bfd739af13980670d1e820a329"}
@@ -31,5 +31,5 @@ Will also be placed in the library at the weekend.
 16 March, 2005
 ABSOLUTE QUALITY. Well done my son!!!
 27 March, 2005
-So this is the CBS: II-tutorial... where the f*** is CBS: I?
-**Browse Sections**
+So this is the CBS: II-tutorial...
+where the f*** is CBS: I?

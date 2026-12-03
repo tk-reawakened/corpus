@@ -16,8 +16,7 @@ f_description: "First sequel to WOR. This is about the story of Jason's life and
 f_led_by: "Jinw"
 f_rating: "14 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__file_216", captured: "20060314172251", sha256: "89bb5be312fae39a42c608acce255a9d7e00ea7f199d4429df190c99e086e9ff", wayback_url: "https://web.archive.org/web/20060314172251/http://www.toolkitzone.com:80/games.php?file=216&PHPSESSID=08324c50999ce563216639a359033ab8"}
 ---
@@ -31,7 +30,7 @@ First sequel to WOR. This is about the story of Jason's life and how he fought a
 May 17 2005, 11:32 pm
 The patch for people with version 0.125 who will update to 0.265. This will have almost double of the first version. However, after the update is done, please change your folder name from MyGames to War of Rage. Then you can update later patches.
 No votes cast
-(1) **Download Tracker**
+**Download Tracker** (1)
 v = has voted on file | f = given project feedback | c = commented on file
 No comments.
 [![Underworld City 1 vs 1.1](games/phpThumb.php?src=../mygames/images/1056/3400.JPG&w=175)](games.php?image=3400)

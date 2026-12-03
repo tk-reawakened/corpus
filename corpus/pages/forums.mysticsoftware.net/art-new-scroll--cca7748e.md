@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/new_scroll"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "New Scroll"
 original_url: "http://forums.mysticsoftware.net/art/new_scroll"
 written: null
 date_confidence: "unknown"
@@ -12,19 +12,18 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/new_scroll", captured: "20220626043929", sha256: "30a0a0e71bee40f1020abbba39ffb23303fdfbfe40be64129dde2e8edf019fe1", wayback_url: "https://web.archive.org/web/20220626043929/http://forums.mysticsoftware.net/art/new_scroll"}
 ---
 
-# - Menu ☰
+# New Scroll
 
-New Scroll
 [![](/i/standard/new_scroll.png)](/art/new_scroll?size=big)
-| [Big Version](/art/new_scroll?size=big) [Download Hi-Res](/i/full/new_scroll.png)
-New Scroll
+[Big Version](/art/new_scroll?size=big) | [Download Hi-Res](/i/full/new_scroll.png)
 Drawn **February 17th, 2014**
-Has side effects. Kuri (left!) belongs to Donnie!![](http://art.by.virmir.com/images/gray_wink.gif)
+Has side effects. ![](http://art.by.virmir.com/images/gray_wink.gif)
+Kuri (left!) belongs to Donnie!
 [url=https://art.by.virmir.com/art/new_scroll][img]https://art.by.virmir.com/i/thumb/new_scroll.png[/img][/url]
 <a href="https://art.by.virmir.com/art/new_scroll" target="_blank"><img src="https://art.by.virmir.com/i/thumb/new_scroll.png" border="0" title="New Scroll" /></a>
 [virart]new_scroll.png[/virart]

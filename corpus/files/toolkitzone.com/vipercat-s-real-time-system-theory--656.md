@@ -7,16 +7,17 @@ original_url: "http://www.toolkitzone.com/fileman.php?id=10&file=656"
 written: null
 date_confidence: "unknown"
 updated: null
-captured: ["20041101052411", "20041106165103", "20041106165204"]
+captured: ["20041101052411", "20041106165103", "20041106165204", "20041106202320"]
 author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/fileman.php__id_3_file_656", captured: "20041101052411", sha256: "8901bcc977c8e5a2e95d188d6b62f4a58e9f93366f5f41ae581687517f72a09f", wayback_url: "https://web.archive.org/web/20041101052411/http://www.toolkitzone.com/fileman.php?id=3&file=656"}
   - {path: "wayback/toolkitzone.com/fileman.php__id_5_file_656", captured: "20041106165103", sha256: "2b668d03b35fa8083b2717515dbd678438a03c76538a7377bdddf2db7745c3f2", wayback_url: "https://web.archive.org/web/20041106165103/http://www.toolkitzone.com/fileman.php?id=5&file=656"}
   - {path: "wayback/toolkitzone.com/fileman.php__id_10_file_656", captured: "20041106165204", sha256: "6f898c9b8be34e6a4204dabfaa58f6bc7302a07913eaf10e141f200b4dbe89fb", wayback_url: "https://web.archive.org/web/20041106165204/http://www.toolkitzone.com/fileman.php?id=10&file=656"}
+  - {path: "wayback/toolkitzone.com/fileman.php__id_7_file_656", captured: "20041106202320", sha256: "ecc3785cdcbc47100c8f563062191a712a5f542ca12a0530d46cbaf23e840b58", wayback_url: "https://web.archive.org/web/20041106202320/http://www.toolkitzone.com/fileman.php?id=7&file=656"}
 ---
 
 # ViperCat's Real Time System theory
@@ -47,7 +48,7 @@ Now we have to make the item attack the character -
 #Animation("Atk.anm",x!,y!+3)
 #Animation("Atk.anm",x!,y!+4)
 #Animation("Atk.anm",x!,y!+5)
-#GiveHP("
+#GiveHP("<playerHandle[0]$",-enedmg!)
 #Branch(:top)
 Well I've kinda ran short of time so,I'll just submit this and be on my way. I'll try to expand on this later,and I hope you will too.See yah -
 -ViperCat-

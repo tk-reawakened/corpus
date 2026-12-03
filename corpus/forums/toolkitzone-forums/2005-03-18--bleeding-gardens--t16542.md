@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=16542"
 written: "2005-03-18T01:44:00"
 last_post: "2005-03-18T03:04:00"
 date_confidence: "exact"
-captured: ["20050318105653", "20050320051014", "20050320051218", "20050320051423"]
+captured: ["20050318105653", "20050320051014", "20050320051218", "20050320051225", "20050320051423"]
 author: "eternal gladiator"
 repliers: ["Ross L."]
 authors: ["eternal gladiator", "Ross L."]
@@ -20,14 +20,15 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_182052", captured: "20050320051218", sha256: "8f0dbb306f104d4dcd33b4959fec9797e268d1cfccfce7672a9727f76822a13a", wayback_url: "https://web.archive.org/web/20050320051218/http://www.toolkitzone.com/forums/viewtopic.php?p=182052"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_182052_amp_", captured: "20050318105653", sha256: "f7a403a76183d17b1937a19f789c0f912b988aa7c38335e668ebc8a003d30145", wayback_url: "https://web.archive.org/web/20050318105653/http://www.toolkitzone.com/forums/viewtopic.php?p=182052&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_182077_amp_", captured: "20050320051423", sha256: "1d145b19779ad5bb864827fb757d5f98259a57cce06d2719c41f8b6afbdf28b2", wayback_url: "https://web.archive.org/web/20050320051423/http://www.toolkitzone.com/forums/viewtopic.php?p=182077&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_182084_amp_", captured: "20050320051014", sha256: "264d9b43cd22536628d58d3ceab1794aa2d1a345721a7222f725a5d84b7f3e04", wayback_url: "https://web.archive.org/web/20050320051014/http://www.toolkitzone.com/forums/viewtopic.php?p=182084&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_16542_amp_", captured: "20050320051225", sha256: "8197356ef2e997031d268348340fe0f237c306fe25dcffb32f714b94882a9cba", wayback_url: "https://web.archive.org/web/20050320051225/http://www.toolkitzone.com/forums/viewtopic.php?t=16542&amp="}
 links: []
 ---
 

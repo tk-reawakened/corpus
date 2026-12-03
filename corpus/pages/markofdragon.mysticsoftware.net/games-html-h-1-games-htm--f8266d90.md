@@ -8,14 +8,13 @@ written: null
 date_confidence: "unknown"
 updated: null
 captured: ["20031214201814", "20031214201814"]
-author: "N/A"
+author: "Company:"
 repliers: []
-authors: ["N/A"]
+authors: ["Company:"]
 comments_present: 0
-f_author: "N/A"
-f_rating: "N/A"
+f_author: "Company:"
 f_title: "Hero's Quest, A"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/markofdragon.mysticsoftware.net/games_html/h_1_games.htm", captured: "20031214201814", sha256: "fdd282232479c360ac5932525b58ecb47bbbd5c36cedad2787699a52e09dab7c", wayback_url: "https://web.archive.org/web/20031214201814/http://markofdragon.mysticsoftware.net/games_html/h_1_games.htm"}
   - {path: "wayback/mysticsoftware.net/markofdragon.mysticsoftware.net/games_html/h_1_games.htm-0ff186", captured: "20031214201814", sha256: "fdd282232479c360ac5932525b58ecb47bbbd5c36cedad2787699a52e09dab7c", wayback_url: "https://web.archive.org/web/20031214201814/http://markofdragon.mysticsoftware.net/games_html/h_1_games.htm"}
@@ -40,3 +39,4 @@ Company:
 Blayze Studios
 Release:
 Demo 1 (6.58 MB)
+*Rating is based on public feedback and not the sole opinion of MS.

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=16467"
 written: "2005-03-16T20:34:00"
 last_post: "2005-03-18T00:12:00"
 date_confidence: "exact"
-captured: ["20050318110305", "20050319034938", "20050319035118", "20050319035231"]
+captured: ["20050318110305", "20050318130726", "20050319034938", "20050319035118", "20050319035231"]
 author: "Ross L."
 repliers: ["Sevat Syvalluis"]
 authors: ["Ross L.", "Sevat Syvalluis"]
@@ -20,14 +20,15 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_181374_amp_", captured: "20050319035231", sha256: "ef045fdac0e7946ecb96dc033da664f17deeaefade5f3954f4c77694c46e1758", wayback_url: "https://web.archive.org/web/20050319035231/http://www.toolkitzone.com/forums/viewtopic.php?p=181374&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_181769_amp_", captured: "20050319035118", sha256: "a0516a9e7238ca67d82d81bead06e0cbcdca422d2ab0cf54f1becc57fda4d823", wayback_url: "https://web.archive.org/web/20050319035118/http://www.toolkitzone.com/forums/viewtopic.php?p=181769&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_182003", captured: "20050319034938", sha256: "b39ac497e7bfdb8ccf1a32b3c681c854c2fda01eb7c4677d57824d10fb0fd825", wayback_url: "https://web.archive.org/web/20050319034938/http://www.toolkitzone.com/forums/viewtopic.php?p=182003"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_182003_amp_", captured: "20050318110305", sha256: "678f5de02c8f2efe96c6a6444aedfed33ed0fe321b56508041f20c39fd601430", wayback_url: "https://web.archive.org/web/20050318110305/http://www.toolkitzone.com/forums/viewtopic.php?p=182003&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_16467_amp_", captured: "20050318130726", sha256: "926ef38765d1d3a1665f705caaad77a528c94e49d490fc110a50138fb576a64c", wayback_url: "https://web.archive.org/web/20050318130726/http://www.toolkitzone.com/forums/viewtopic.php?t=16467&amp="}
 links:
   - {url: "http://piarts.mysticsoftware.net/HGD/hgdguide.htm", status: "never-captured", local: null}
   - {url: "http://www.cia.gov/cia/publications/factbook/maps/rp-map.gif", status: "external", local: null}

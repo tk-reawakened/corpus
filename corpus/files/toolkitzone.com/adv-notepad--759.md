@@ -17,8 +17,7 @@ f_description: "written by Asimir"
 f_name: "Adv Notepad"
 f_size: "44.3 kb"
 f_submitted_by: "Linkin"
-f_version: "1.2"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/fileman.php__id_3_file_759", captured: "20060304114849", sha256: "1ef8834d497d5676ba88ffccdcd638a4f7308f8a138a7fe70e89dc6de28f0d34", wayback_url: "https://web.archive.org/web/20060304114849/http://www.toolkitzone.com/fileman.php?id=3&file=759"}
   - {path: "wayback/toolkitzone.com/fileman.php__id_5_file_759", captured: "20060312125305", sha256: "70be5ad84e8a92a8ec2f825eb15b6ebfa9e4ea928dbfc0944c7c5ff2e7fa3d8d", wayback_url: "https://web.archive.org/web/20060312125305/http://www.toolkitzone.com:80/fileman.php?id=5&file=759&PHPSESSID=83c58fc51bb6861f454153cef6d5d2c8"}
@@ -27,15 +26,16 @@ source_captures:
 
 # Adv Notepad
 
-A rather simple notepad type program. It allows you to open multiple files at once, but that's really the only advantage it has over notepad. It comes with the source code though, which is nice.
-**screenshots**
-posted by on 2004-08-22 00:50:02 [Linkin](forums/profile.php?mode=viewprofile&u=397)
+A rather simple notepad type program.
+It allows you to open multiple files at once, but that's really the only advantage it has over notepad.
+It comes with the source code though, which is nice.
+posted by [Linkin](forums/profile.php?mode=viewprofile&u=397) on 2004-08-22 00:50:02
 Just to let everyone know, its done in C, C++
-posted by on 2004-08-22 01:12:10 [Colosseus](forums/profile.php?mode=viewprofile&u=718)
+posted by [Colosseus](forums/profile.php?mode=viewprofile&u=718) on 2004-08-22 01:12:10
 Good start... But it's not much of a coding tool, so I dunno if coding > utilities would be the right place for it yet.
-posted by on 2004-08-22 01:43:49 [Colin](forums/profile.php?mode=viewprofile&u=226)
+posted by [Colin](forums/profile.php?mode=viewprofile&u=226) on 2004-08-22 01:43:49
 It's also simply the product of the application wizard.
-posted by on 2004-08-22 03:21:30 [Dude Man](forums/profile.php?mode=viewprofile&u=670)
+posted by [Dude Man](forums/profile.php?mode=viewprofile&u=670) on 2004-08-22 03:21:30
 What wizard? A wizard of what? And no offenice but I would not call this the "advanced" note pad. Because in notepad you can put down the date you can sellect all text, you can also change how the font looks. But I like that multi window thing!
-posted by on 2004-08-22 16:16:31 [Colosseus](forums/profile.php?mode=viewprofile&u=718)
+posted by [Colosseus](forums/profile.php?mode=viewprofile&u=718) on 2004-08-22 16:16:31
 The wizard you can use to start off with a pre-made application and then build it further from there. In this case, and MDI wizard...

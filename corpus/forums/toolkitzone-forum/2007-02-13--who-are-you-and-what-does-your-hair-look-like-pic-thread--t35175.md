@@ -20,8 +20,8 @@ pages_present: [1, 2, 3, 31, 32, 34, 35, 36, 37, 38]
 pages_total: 38
 posts_per_page: 10
 complete: false
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps:
   - {page: 4, start: 31, end: 40, url: "http://toolkitzone.com/forum/viewtopic.php?t=35175&start=30", reason: "never-captured"}
   - {page: 5, start: 41, end: 50, url: "http://toolkitzone.com/forum/viewtopic.php?t=35175&start=40", reason: "never-captured"}
@@ -156,7 +156,7 @@ You have to try?
 
 ### k-hos · 2007-02-13 06:32 · #K379497
 
-*puts on a series face* Yah Im so fly Rolling Eyes Razz
+*puts on a series face* Yah I’m so fly Rolling Eyes Razz
 ![](http://toolkitzone.com/vault/stuff/13905_me.jpg)
 
 ### OBCT · 2007-02-13 06:52 · #K379498

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=23568"
 written: "2005-09-16T17:27:00"
 last_post: "2005-09-16T19:18:00"
 date_confidence: "exact"
-captured: ["20060114025639"]
+captured: ["20060114020210", "20060114025639"]
 author: "P-WURM"
 repliers: ["darth duck", "Z"]
 authors: ["P-WURM", "darth duck", "Z"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "utf-8"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_257817_amp_3Bsid_a91b6a4b985b6d46ad3d570b770ae057", captured: "20060114025639", sha256: "7b88729837697f0fd1594c8c4bf09ca77ba32583c42369babeb47d7253bc1b76", wayback_url: "https://web.archive.org/web/20060114025639/http://www.toolkitzone.com/forums/viewtopic.php?p=257817&amp%3Bsid=a91b6a4b985b6d46ad3d570b770ae057"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_23568_amp_3Bsid_a91b6a4b985b6d46ad3d570b770ae057", captured: "20060114020210", sha256: "fe49ae32c297acc41c68ab594322d43367d493ca317eed63a3ec2a123b91b35a", wayback_url: "https://web.archive.org/web/20060114020210/http://www.toolkitzone.com/forums/viewtopic.php?t=23568&amp%3Bsid=a91b6a4b985b6d46ad3d570b770ae057"}
 links:
   - {url: "http://img218.imageshack.us/img218/8638/sortame3ky.png", status: "external", local: null}
 ---

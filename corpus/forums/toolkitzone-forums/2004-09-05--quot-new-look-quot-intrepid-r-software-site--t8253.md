@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=8253"
 written: "2004-09-05T13:18:00"
 last_post: "2004-09-13T16:22:00"
 date_confidence: "exact"
-captured: ["20050121023646"]
+captured: ["20050121023646", "20050130235957"]
 author: "Pezzer"
 repliers: ["Xavier", "Ross L.", "IQsoftware", "Colin", "Gnarf"]
 authors: ["Pezzer", "Xavier", "Ross L.", "IQsoftware", "Colin", "Gnarf"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_93104_amp_", captured: "20050121023646", sha256: "ae1f86439722abb9e750241f9ff697d2dd8bc1190d580acc2a1fd3200fd81e7f", wayback_url: "https://web.archive.org/web/20050121023646/http://www.toolkitzone.com/forums/viewtopic.php?p=93104&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_8253_amp_", captured: "20050130235957", sha256: "7bfd732677e50037fd749b4930782446393e4b2311d550ed425a6b204cf3715d", wayback_url: "https://web.archive.org/web/20050130235957/http://www.toolkitzone.com/forums/viewtopic.php?t=8253&amp="}
 links:
   - {url: "http://intrepidrsoftware.superihost.com", status: "external", local: null}
 ---

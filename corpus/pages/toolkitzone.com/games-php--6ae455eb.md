@@ -12,9 +12,9 @@ author: "Dream Land 2 by SonodroidStar"
 repliers: []
 authors: ["Dream Land 2 by SonodroidStar"]
 comments_present: 0
-f_status: "All Design Development Demo Full Game Completed"
+f_status: "AllDesignDevelopmentDemoFull GameCompleted"
 f_username: "Dream Land 2 by SonodroidStar"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__user_1060", captured: "20051105123721", sha256: "aed90eb709c9e0659d2ed909e5d053cb9de56ce415be5781e97bba4117dc652a", wayback_url: "https://web.archive.org/web/20051105123721/http://www.toolkitzone.com/games.php?user=1060"}
 ---
@@ -23,28 +23,28 @@ source_captures:
 
 **GAME**
 [![Airship Dock](games/phpThumb.php?src=../mygames/images/404/1762.png&w=176&bw=2&bg=000000)](games.php?game=404)
-Everyone has a pair of wings inside them. Just waiting to be set free...... [Andromeda Sky - Angel Tears](games.php?game=404)
+Everyone has a pair of wings inside them. Just waiting to be set free...... **[ [more](games.php?game=404)]**
 **IMAGE**
 [![S-I-N](games/phpThumb.php?src=../mygames/images/774/2742.PNG&w=176&bw=2&bg=000000)](games.php?image=2742)
-Leader of Mercury Clan.... [Horizon](games.php?image=2742)
 S-I-N
+Leader of Mercury Clan.... **[ [more](games.php?image=2742)]**
 **FILE**
 [![Zhol Castle](games/phpThumb.php?src=../mygames/images/10/16.jpg&w=176&bw=2&bg=000000)](games.php?file=127)
-Dark Age 2 is a medieval fantasy role playing game filled with wizards, dragons, kings, castles, ogres, and the like. Unlike its predecessor, Dark Age 2 does not contain elements ripped from professional games, but rather is a completely original wor... [Dark Age 2](games.php?file=127)
 Dark Age 2
+Dark Age 2 is a medieval fantasy role playing game filled with wizards, dragons, kings, castles, ogres, and the like. Unlike its predecessor, Dark Age 2 does not contain elements ripped from professional games, but rather is a completely original wor... **[ [more](games.php?file=127)]**
 **SEARCH > USERNAME**
 **filters**
-All Design Development Demo Full Game Completed
-All 1.x 2.x 3.x
+AllDesignDevelopmentDemoFull GameCompleted
+All1.x2.x3.x
 last update
-All This Week Last Week This Month Last Month
+AllThis WeekLast WeekThis MonthLast Month
 min. rating
-All 4.5 4 3.5 3 2.5 2 1.5
+All4.543.532.521.5
 **extras**
 sort by
-Last Update Rating Name
+Last UpdateRatingName
 results per page
-5 10 15 20
+5101520
 October 11, 2005, 1:20 pm
 status: development - toolkit: 2.x - images: 5 - pages: 0 - news: 1 - files: 0
 The second Dream Land... duh! More comfortable than Dream Land, much harder, too! I'm fill you guy half way in on info later :p It's got a 'version 2' feeling to it, too! (whatever that is...) Anyway, everything but some tiles are going to be custom made. The demo should be finished in less than a week if I ever stop programing my battle system...

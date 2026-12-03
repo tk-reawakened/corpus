@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/piarts.mysticsoftware.net/HGD/GDItems.htm", captured: "20050318000219", sha256: "91ca892e8f66376f59db994bc93627c5a6f0e43e32b4ee3d703ebbdbe225e222", wayback_url: "https://web.archive.org/web/20050318000219/http://piarts.mysticsoftware.net/HGD/GDItems.htm"}
 ---
@@ -22,24 +22,24 @@ source_captures:
 Name Category Cost (dymnos) Req Tech Req Min Lvl Description
 Tears of Flaura
 Weapon
-270
 Basic Medicine, Basic Magic
 Revives a KO'd ally. Heals 40% HP,20% MP.
 Ninja Stars
 Weapon
 Martial Arts: Way of the Ninja
-+1ATK. +5RNG(Both-Hands). Purchased in packs of 10. NOTE: must be a ninja to use
++1ATK. +5RNG(Both-Hands). Purchased in packs of 10.
+NOTE: must be a ninja to use
 Katana
 Weapon
 Martial Arts: Way of the Samurai/Ninja
-+3ATK, +1RNG (Both-Hands) NOTE: becomes Two-handed for samurai
++3ATK, +1RNG (Both-Hands)
+NOTE: becomes Two-handed for samurai
 Wakisashi
 Weapon
 Martial Arts: Way of the Samurai
 +2ATK(One-Hand). Gives 1 extra turn.
 Ruby Necklace
 Accessory
-500
 Jewelry
 Nullifies Fire damage
 Healing Potion
@@ -56,7 +56,6 @@ Basic Medicine
 Revives KO'd players. Heals 5 HP
 Silver Ring
 Accessory
-100
 Jewelry
 Amplifies Lightning Magic by 20%
 Wind Whip
@@ -142,7 +141,8 @@ Basic Weapon
 Naginata
 Weapon
 Martial Arts: Way of the Samurai
-+3RNG. +1ATK.(Two-Hands) NOTE: Becomes a +2ATK. When you hit from 2 or 3 squares away
++3RNG. +1ATK.(Two-Hands)
+NOTE: Becomes a +2ATK. When you hit from 2 or 3 squares away
 Spear
 Weapon
 Basic Weapon
@@ -177,7 +177,6 @@ Leather Clothing
 +2 DEF
 Cloak of Protection
 Accessory
-100
 Leather Clothing
 +1 DEF, +1 MDEF
 Leather Boots

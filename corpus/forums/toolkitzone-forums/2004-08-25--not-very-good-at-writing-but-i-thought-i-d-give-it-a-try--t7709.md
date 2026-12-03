@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=7709"
 written: "2004-08-25T23:21:00"
 last_post: "2004-08-26T06:00:00"
 date_confidence: "exact"
-captured: ["20050120115821"]
+captured: ["20050120115821", "20050130235721"]
 author: "Nih"
 repliers: ["ForeverNoobish", "Levi"]
 authors: ["Nih", "ForeverNoobish", "Levi"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_81905_amp_", captured: "20050120115821", sha256: "d8e51c93bd3fac04eaebbaf8a03246c3ee9a80e2c8ebee40b2428ea5dfa58a06", wayback_url: "https://web.archive.org/web/20050120115821/http://www.toolkitzone.com:80/forums/viewtopic.php?p=81905&amp"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_7709_amp_", captured: "20050130235721", sha256: "abb2aa4a5d9b97f61b91af40d88d70005c575f22cefbbb0dfd75494dd0885cae", wayback_url: "https://web.archive.org/web/20050130235721/http://www.toolkitzone.com/forums/viewtopic.php?t=7709&amp="}
 links: []
 ---
 
@@ -37,11 +38,11 @@ It's kinda crappy... I tried to leave a lot up to the reader's imagination. Anyw
 **Quote:**
 
 > You are about to hear the story of a man and his tragic end. This man, your average slave to the modern society, was faced with quite an ordeal of the mind. Under the weight of utter guilt, this man would collapse. This once-average gentleman employed at your average monopolistic cooperation was faced with a quite manageable responsibility. Due to the shortcomings of a subordinate employee, the man who is the center of this story was given no choice but to fire the young man. There ensued a bitter verbal confrontation between the two. The younger man sulked off to his quite battered vehicle. His brakes screeched as he drove off.
-> As the mans alarm clock went off, he was expecting another ordinary day. Dragging his weary body off of his living room couch, he found the days newspaper resting on the floor beside him. The mans pet dog had just brought it in. After much bathing to prepare for another work day he finally settled into his splintering wooden chair for a warm serving of coffee. He lay the newspaper down in front of him. Shown on the front page was a photograph of a wrecked car. The man looked closely and discovered, to his horror, that the vehicle was similar, if not identical to the car of the man he had fired last night. The man, having been quite shaken up by the photo, proceeded to read the article. To the mans even greater surprise, the man killed in the accident happened to be the exact age of the man who had been laid off only the night before. No name was given.
+> As the man’s alarm clock went off, he was expecting another ordinary day. Dragging his weary body off of his living room couch, he found the day’s newspaper resting on the floor beside him. The man’s pet dog had just brought it in. After much bathing to prepare for another work day he finally settled into his splintering wooden chair for a warm serving of coffee. He lay the newspaper down in front of him. Shown on the front page was a photograph of a wrecked car. The man looked closely and discovered, to his horror, that the vehicle was similar, if not identical to the car of the man he had fired last night. The man, having been quite shaken up by the photo, proceeded to read the article. To the man’s even greater surprise, the man killed in the accident happened to be the exact age of the man who had been laid off only the night before. No name was given.
 > The striking facts seemed impossible to be just coincidence. The man was now certain that because of his bad temper, another person was dead. He screamed in agony.
-> The man, now soaked in tears, viewed the city streets below through his apartment window. On the street, a small group of young men played a game of basketball. The young men only reminded the man of his terror inside. It was too much for the man to bear. He rummaged through his musty closet for his most prized possession  a firearm given to him by a coworker as a gift many years ago.
+> The man, now soaked in tears, viewed the city streets below through his apartment window. On the street, a small group of young men played a game of basketball. The young men only reminded the man of his terror inside. It was too much for the man to bear. He rummaged through his musty closet for his most prized possession – a firearm given to him by a coworker as a gift many years ago.
 > The man was dead long before he pulled the trigger.
-> Not but a week later the mans funeral was held. Friends, family and coworkers all mourned the loss of their beloved friend. Attending the funeral out of an act of respect was the young man who, nights before, had been fired from his job by the man now laying dead in a coffin.
+> Not but a week later the man’s funeral was held. Friends, family and coworkers all mourned the loss of their beloved friend. Attending the funeral out of an act of respect was the young man who, nights before, had been fired from his job by the man now laying dead in a coffin.
 >
 
 Again, I am by no means a good writer... Any ideas on how to improve the writing style would be greatly appreciated. Thanks.

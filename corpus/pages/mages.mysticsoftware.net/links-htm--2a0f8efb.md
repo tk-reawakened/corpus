@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/mages.mysticsoftware.net/links.htm", captured: "20030216000240", sha256: "9296a766947464275df009f49b8c7737559cc888f507484fa98b007be927c00e", wayback_url: "https://web.archive.org/web/20030216000240/http://mages.mysticsoftware.net/links.htm"}
   - {path: "wayback/mysticsoftware.net/mages.mysticsoftware.net/links.htm-f4b2f7", captured: "20030216000240", sha256: "9296a766947464275df009f49b8c7737559cc888f507484fa98b007be927c00e", wayback_url: "https://web.archive.org/web/20030216000240/http://mages.mysticsoftware.net/links.htm"}
@@ -20,7 +20,7 @@ source_captures:
 
 # RPG Toolkit related Websites
 
-Want to have your site linked here? Then email me at with the banner you wish to have as an attachment or a link to (redacted: email)
+Want to have your site linked here? Then email me at (redacted: email) with the banner you wish to have as an attachment or a link to it.
 RPG Toolkit related Websites
 [![RPG Toolkit Home](images/banner-rpg.png)](http://www.rpgtoolkit.com)
 [![STEEL Software](steel.png)](http://steelsoftware.0catch.com)

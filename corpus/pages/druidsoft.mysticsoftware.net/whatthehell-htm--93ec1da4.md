@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/druidsoft.mysticsoftware.net/whatthehell.htm", captured: "20030411200510", sha256: "dc4c4967402eef6be28e3b2e265eeb935dc532fff1d30d337a075fcbfad5c925", wayback_url: "https://web.archive.org/web/20030411200510/http://druidsoft.mysticsoftware.net/whatthehell.htm"}
 ---

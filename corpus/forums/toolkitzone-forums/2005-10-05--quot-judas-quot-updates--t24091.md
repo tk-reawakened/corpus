@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=24091"
 written: "2005-10-05T16:50:00"
 last_post: "2005-10-06T21:10:00"
 date_confidence: "exact"
-captured: ["20060114204836"]
+captured: ["20060114204836", "20060114214230"]
 author: "Insanity"
 repliers: ["Tao-Kun", "I_Cant_Believe_Its_Me", "Ryukenshen", "OBCT", "Mr.Troublesome", "Z", "CyberWolf"]
 authors: ["Insanity", "Tao-Kun", "I_Cant_Believe_Its_Me", "Ryukenshen", "OBCT", "Mr.Troublesome", "Z", "CyberWolf"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "utf-8"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_262939_amp_3Bsid_318e5628a327bc98c54adec11a0a9a3e", captured: "20060114204836", sha256: "3ffe0dfbd0f937f3864e527709ad23029d9182e0a9b99e4fbdf9361b4bf61afd", wayback_url: "https://web.archive.org/web/20060114204836/http://www.toolkitzone.com/forums/viewtopic.php?p=262939&amp%3Bsid=318e5628a327bc98c54adec11a0a9a3e"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_24091_amp_3Bsid_318e5628a327bc98c54adec11a0a9a3e", captured: "20060114214230", sha256: "d06f456950b262e7b57df7fb74769da163624415e8290bf148df8cd926105e0f", wayback_url: "https://web.archive.org/web/20060114214230/http://www.toolkitzone.com/forums/viewtopic.php?t=24091&amp%3Bsid=318e5628a327bc98c54adec11a0a9a3e"}
 links:
   - {url: "http://img.photobucket.com/albums/v474/tkcyberwolf/WallEdenFloorEffect.png", status: "external", local: null}
   - {url: "http://img.photobucket.com/albums/v474/tkcyberwolf/WallEdenFloorEffect2.png", status: "external", local: null}

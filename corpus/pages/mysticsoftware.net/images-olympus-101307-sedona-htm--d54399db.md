@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/images/olympus/101307/sedona.htm", captured: "20081120061500", sha256: "81fc11cd23bdd2601815a433da7ff48d3b6cf4f0d7261b2e148cb5e40b404e1f", wayback_url: "https://web.archive.org/web/20081120061500/http://www.mysticsoftware.net/images/olympus/101307/sedona.htm"}
 ---

@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "utf-8"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_279995_amp_3Bsid_5328a2466eba999e8fe7a001f925d625", captured: "20051230034148", sha256: "6cffc2c63e737a659092fe23970526a796084d564fd48b7ce75d0e689b78b96b", wayback_url: "https://web.archive.org/web/20051230034148/http://toolkitzone.com/forums/viewtopic.php?p=279995&amp%3Bsid=5328a2466eba999e8fe7a001f925d625"}
@@ -94,6 +94,7 @@ EDIT: If you want to print out the character that was pressed use getche().
 **Code:**
 
 ```
+
 int ch = getch();
 ```
 
@@ -102,6 +103,7 @@ Will not output anything
 **Code:**
 
 ```
+
 int ch = getche();
 ```
 

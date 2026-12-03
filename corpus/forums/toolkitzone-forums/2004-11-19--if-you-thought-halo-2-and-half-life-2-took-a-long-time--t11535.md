@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11535"
 written: "2004-11-19T17:07:00"
 last_post: "2004-11-20T01:35:00"
 date_confidence: "exact"
-captured: ["20041226222658"]
+captured: ["20041226222658", "20050102200936"]
 author: "Spyder"
 repliers: ["Randy", "EB", "Michael J. Hill", "eternal gladiator", "Akura_TheDragonBlader", "Gnarf"]
 authors: ["Spyder", "Randy", "EB", "Michael J. Hill", "eternal gladiator", "Akura_TheDragonBlader", "Gnarf"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_127204_amp_", captured: "20041226222658", sha256: "c68b36d54dbce5e4329350f38fa54372300c589971c11370d699a6d11112778d", wayback_url: "https://web.archive.org/web/20041226222658/http://www.toolkitzone.com/forums/viewtopic.php?p=127204&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11535_amp_", captured: "20050102200936", sha256: "5fca437acaa8c7a1955bbb69068d8963664747afb7158872552bb973ee34b6ee", wayback_url: "https://web.archive.org/web/20050102200936/http://www.toolkitzone.com/forums/viewtopic.php?t=11535&amp="}
 links:
   - {url: "http://www.gamespot.com/news/2004/11/10/news_6112875.html", status: "external", local: null}
   - {url: "http://www.gamespot.com/news/2004/11/18/news_6113505.html", status: "external", local: null}

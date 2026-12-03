@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/gamestudio43.mysticsoftware.net/about_dustball2.htm", captured: "20030215175641", sha256: "7d338dbb20af47b1ab336eb5f86b0e9d4b366c36e7a52aef6ee783bc4bf9bd39", wayback_url: "https://web.archive.org/web/20030215175641/http://gamestudio43.mysticsoftware.net/about_dustball2.htm"}
 ---
@@ -24,7 +24,7 @@ DustBall
 ![](dustball/screen2.jpg)
 Game Designer: Sophia Y. Hsu
 Time in Production: May 2001~ Aug 2001
-Current Status: (6 MB) [Demo](http://www.godivaalpha.com/games/dustball_demo.zip)
+Current Status: [Demo](http://www.godivaalpha.com/games/dustball_demo.zip) (6 MB)
 ![](dustball/screen1.jpg)
 *The Story*
 In this game, you play the role of DustBall... A cat who has been throw out of comfortable homes due to his ability to speak. When a peasant boy name James took DustBall in, the clever little cat is determined to somehow repay James... whether he likes it or not.

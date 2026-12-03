@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11735"
 written: "2004-11-24T21:19:00"
 last_post: "2004-11-26T09:02:00"
 date_confidence: "exact"
-captured: ["20050112161955"]
+captured: ["20050112161955", "20050123145340"]
 author: "Buzzkill2000"
 repliers: ["Levi", "Abramowski", "Ross L.", "mr picso", "Perdition", "Gnarf", "nova11", "codenothing"]
 authors: ["Buzzkill2000", "Levi", "Abramowski", "Ross L.", "mr picso", "Perdition", "Gnarf", "nova11", "codenothing"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_130412_amp_", captured: "20050112161955", sha256: "21d6b80f069ca9cc6b9e6c4123859c53236af7e71c63ddae43162dbea10d511e", wayback_url: "https://web.archive.org/web/20050112161955/http://www.toolkitzone.com/forums/viewtopic.php?p=130412&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11735_amp_", captured: "20050123145340", sha256: "8be34c5abccdf92f6315607756b38b3519c8aa0aee60a29c1ef338639042e16b", wayback_url: "https://web.archive.org/web/20050123145340/http://www.toolkitzone.com/forums/viewtopic.php?t=11735&amp="}
 links:
   - {url: "http://img112.exs.cx/img112/2521/MyFirst3dModel.png", status: "external", local: null}
 ---

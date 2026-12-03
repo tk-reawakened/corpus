@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/mages"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Mages"
 original_url: "http://forums.mysticsoftware.net/art/mages"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/mages", captured: "20211205173516", sha256: "7a2289613845cd048929eda3f148d45d8c52b0a8bac642f45134358e81dde569", wayback_url: "https://web.archive.org/web/20211205173516/http://forums.mysticsoftware.net/art/mages"}
 ---
 
-# - Menu ☰
+# Mages
 
-Mages
 [![](/i/standard/mages.png)](/art/mages?size=big)
-| [Big Version](/art/mages?size=big) [Download Hi-Res](/i/full/mages.png)
-Mages
+[Big Version](/art/mages?size=big) | [Download Hi-Res](/i/full/mages.png)
 Drawn **January 13th, 2020**
 Which FF1 class are yooooou?
 [url=https://art.by.virmir.com/art/mages][img]https://art.by.virmir.com/i/thumb/mages.png[/img][/url]

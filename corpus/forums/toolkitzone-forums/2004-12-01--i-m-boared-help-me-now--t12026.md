@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12026"
 written: "2004-12-01T22:07:00"
 last_post: "2004-12-02T02:54:00"
 date_confidence: "exact"
-captured: ["20050113181518"]
+captured: ["20050113181518", "20050124155300"]
 author: "zzz"
 repliers: ["seveneternal", "Levi", "Gnarf", "nova11"]
 authors: ["zzz", "seveneternal", "Levi", "Gnarf", "nova11"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_133383_amp_", captured: "20050113181518", sha256: "50a2a784c568606e3aafb4959d0935230ab081c90e2360f4a333ea77d38f75fe", wayback_url: "https://web.archive.org/web/20050113181518/http://www.toolkitzone.com/forums/viewtopic.php?p=133383&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12026_amp_", captured: "20050124155300", sha256: "0b0ece58910a20799c601672b24f46ccd4b2d9f797e27f74ccc7b7b2f9d743dd", wayback_url: "https://web.archive.org/web/20050124155300/http://www.toolkitzone.com/forums/viewtopic.php?t=12026&amp="}
 links:
   - {url: "http://www.lnrproductions.uni.cc", status: "external", local: null}
   - {url: "http://www.toolkitzone.com/mygames/images/121/1672.jpg", status: "never-captured", local: null}

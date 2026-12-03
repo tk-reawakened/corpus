@@ -14,7 +14,7 @@ authors: []
 comments_present: 0
 path: "Library > Fiction"
 f_about: "The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects."
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/library.php__mode_browse_sec_42_page_5", captured: "20060612052629", sha256: "9ec7e660a54daf039cdf45db7b3ba7d7d49809834cd44053fbc2341dff8f743a", wayback_url: "https://web.archive.org/web/20060612052629/http://toolkitzone.com/library.php?mode=browse&sec=42&page=5"}
   - {path: "wayback/toolkitzone.com/library.php__mode_browse_sec_42_page_5-6187e6", captured: "20060612052629", sha256: "9ec7e660a54daf039cdf45db7b3ba7d7d49809834cd44053fbc2341dff8f743a", wayback_url: "https://web.archive.org/web/20060612052629/http://www.toolkitzone.com/library.php?mode=browse&sec=42&page=5"}
@@ -24,11 +24,11 @@ source_captures:
 
 **Library > Fiction**
 **Sub-Categories**
-(23) **Documents**
+**Documents** (23)
 results per page
-5 10 20 30 40 50
+51020304050
 sort by
-author date added title type
+authordate addedtitletype
 Library > Fiction > The Adventures of Porno Fred
 December 8 2004, 6:16 pm
 The third chapter sees Freddy have his first fight with a familiar community name, pitting the tk-mons Spydie and Asimir against eachother.
@@ -41,8 +41,8 @@ From the surreal and often far too perverse mind of Marz comes the start of a ne
 The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects.
 **Single Keyword**
 **Search In**
-keywords author
+keywordsauthor
 **Results per Page**
-5 10 20 30 40 50
+51020304050
 **Sort By**
-author date added title type
+authordate addedtitletype

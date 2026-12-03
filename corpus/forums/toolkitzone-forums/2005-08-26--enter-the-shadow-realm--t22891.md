@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=22891"
 written: "2005-08-26T16:21:00"
 last_post: "2005-08-26T17:46:00"
 date_confidence: "exact"
-captured: ["20051102201725"]
+captured: ["20051102201725", "20051105130543"]
 author: "P-WURM"
 repliers: ["darth duck", "Black_Rapier"]
 authors: ["P-WURM", "darth duck", "Black_Rapier"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_250451_amp_3Bsid_3dfec6c696c575ddb43b3703dbb81065", captured: "20051102201725", sha256: "d9449cafaa5b2d0af9fffe6767760e6e74425f506e0c94384b37968beaf85d75", wayback_url: "https://web.archive.org/web/20051102201725/http://www.toolkitzone.com/forums/viewtopic.php?p=250451&amp%3Bsid=3dfec6c696c575ddb43b3703dbb81065"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_22891_amp_3Bsid_3dfec6c696c575ddb43b3703dbb81065", captured: "20051105130543", sha256: "6b6fed44967185625e670465731a32006949ff88fc45d61a98b184f1617d060d", wayback_url: "https://web.archive.org/web/20051105130543/http://www.toolkitzone.com/forums/viewtopic.php?t=22891&amp%3Bsid=3dfec6c696c575ddb43b3703dbb81065"}
 links:
   - {url: "http://img18.imageshack.us/img18/5176/ghostknight33rt.gif", status: "external", local: null}
 ---

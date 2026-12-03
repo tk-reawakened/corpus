@@ -14,8 +14,7 @@ authors: ["Z"]
 comments_present: 0
 f_name: "MWins Backgrounds"
 f_submitted_by: "Z"
-f_version: "1.0"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/fileman.php__id_3_file_923", captured: "20041225151959", sha256: "6692a468e348ac220fcef73e32d96822955d65e0bf9ff1cb73c93080c76e0edb", wayback_url: "https://web.archive.org/web/20041225151959/http://toolkitzone.com/fileman.php?id=3&file=923"}
   - {path: "wayback/toolkitzone.com/fileman.php__id_5_file_923", captured: "20060222225830", sha256: "9c04405befe3e6a26776350a147706f0357e9afc8085961835330cb1fb2715ab", wayback_url: "https://web.archive.org/web/20060222225830/http://www.toolkitzone.com:80/fileman.php?id=5&file=923&PHPSESSID=e70a6775813e1d7d1f5f34ce74e884e3"}
@@ -39,4 +38,3 @@ Nice set of mwins, some much betta than the sample
 I like number 7.
 29 June, 2005
 I like number 7.
-**Browse Sections**

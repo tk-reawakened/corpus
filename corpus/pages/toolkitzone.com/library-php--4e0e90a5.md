@@ -13,22 +13,22 @@ repliers: []
 authors: []
 comments_present: 0
 f_about: "The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects."
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/library.php__user_18", captured: "20051031044812", sha256: "76609e49261edb0e86e590f85bf5d73854156e631d0b9b907b6dcb37b99b60be", wayback_url: "https://web.archive.org/web/20051031044812/http://www.toolkitzone.com/library.php?user=18"}
 ---
 
 # 1 Results
 
-by gcn_zelda **[Learn to Play Guitar[Lesson 1]](library.php?mode=read&doc=220)**
+**[Learn to Play Guitar[Lesson 1]](library.php?mode=read&doc=220)** by gcn_zelda
 Library > Music
 April 9 2005, 9:21 pm
 The guitar is one of the most popular instrument of modern day culture and society. It is heard in rock, jazz, classical, and other genres of music. A new series from Gcn_zelda which hopes to teach inexperienced musicians how to enjoy the true quality of guitar-playing.
 The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects.
 **Single Keyword**
 **Search In**
-keywords author
+keywordsauthor
 **Results per Page**
-5 10 20 30 40 50
+51020304050
 **Sort By**
-author date added title type
+authordate addedtitletype

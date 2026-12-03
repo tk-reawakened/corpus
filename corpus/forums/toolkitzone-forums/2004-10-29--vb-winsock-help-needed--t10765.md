@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=10765"
 written: "2004-10-29T00:52:00"
 last_post: "2004-10-30T00:49:00"
 date_confidence: "exact"
-captured: ["20041226085704"]
+captured: ["20041226085704", "20041228174811"]
 author: "t0m"
 repliers: ["nova11", "sivart", "Levi", "Akura_TheDragonBlader"]
 authors: ["t0m", "nova11", "sivart", "Levi", "Akura_TheDragonBlader"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_118920_amp_", captured: "20041226085704", sha256: "b96f241224f9e7863cddb52847f5f8c74061fa3cd8bd5a7d5fbf0227b9e19bcc", wayback_url: "https://web.archive.org/web/20041226085704/http://www.toolkitzone.com/forums/viewtopic.php?p=118920&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_10765_amp_", captured: "20041228174811", sha256: "1793c1dbcfc876943207ce93d7c8eb1735f794da8885e5decf8dda75c0880ba5", wayback_url: "https://web.archive.org/web/20041228174811/http://www.toolkitzone.com/forums/viewtopic.php?t=10765&amp="}
 links:
   - {url: "http://mire.alt-man.co.uk/errorwinsock.JPG", status: "external", local: null}
 ---
@@ -150,6 +151,7 @@ Private Sub Winsock1_SendComplete()
 Label3.Caption = "Completed Data Transmission"
 
 End Sub
+
 ```
 
 that is all the code in my client program, most of which is from an example i found on the net. the declared variable at the top fixed my first problem, although i know it shouldnt have to be there, but it doesnt work without it.

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=16394"
 written: "2005-03-14T22:58:00"
 last_post: "2005-03-15T02:57:00"
 date_confidence: "exact"
-captured: ["20050329203128"]
+captured: ["20050320051517", "20050329203128", "20050330235734"]
 author: "Dredogol"
 repliers: ["RDemusX", "joenorton"]
 authors: ["Dredogol", "RDemusX", "joenorton"]
@@ -20,11 +20,13 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_180666_amp_", captured: "20050329203128", sha256: "84613143134679cc04d69d33697e0f54e430a59a7a01231d3a72bd9175fbed78", wayback_url: "https://web.archive.org/web/20050329203128/http://www.toolkitzone.com/forums/viewtopic.php?p=180666&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_16394", captured: "20050320051517", sha256: "3c00c7e254ba456f8b1f647795af16d4d05bad53bc86520cdfe942a03897eb91", wayback_url: "https://web.archive.org/web/20050320051517/http://www.toolkitzone.com/forums/viewtopic.php?t=16394"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_16394_amp_", captured: "20050330235734", sha256: "9ccd0aa7cc5b47e7849c941b055295631b72f89a24005aeb8f47ecc525a4e601", wayback_url: "https://web.archive.org/web/20050330235734/http://www.toolkitzone.com/forums/viewtopic.php?t=16394&amp="}
 links:
   - {url: "http://i2.photobucket.com/albums/y47/aeDredogol/Auron03.jpg", status: "external", local: null}
   - {url: "http://i2.photobucket.com/albums/y47/aeDredogol/Auron_Orig.jpg", status: "external", local: null}

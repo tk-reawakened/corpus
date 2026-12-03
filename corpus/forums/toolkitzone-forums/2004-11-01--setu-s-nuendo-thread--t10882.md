@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=10882"
 written: "2004-11-01T13:45:00"
 last_post: "2004-12-23T11:20:00"
 date_confidence: "exact"
-captured: ["20041215092807", "20050109193942", "20050109194248", "20050109194252", "20050109194352", "20050110142727", "20050110143121", "20050115140555", "20050115140754"]
+captured: ["20041215092807", "20050109193942", "20050109194248", "20050109194252", "20050109194352", "20050110142727", "20050110143121", "20050115140555", "20050115140754", "20050121203901"]
 author: "Setu_Firestorm"
 repliers: ["nova11", "Pezzer", "DarkwinterDreams", "blackpanther6389"]
 authors: ["Setu_Firestorm", "nova11", "Pezzer", "DarkwinterDreams", "blackpanther6389"]
@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_119928_amp_", captured: "20050109194248", sha256: "ff24b28f60f01146882e461e3398eee5d3297573e5f117c83d01998f0107fb65", wayback_url: "https://web.archive.org/web/20050109194248/http://www.toolkitzone.com/forums/viewtopic.php?p=119928&amp="}
@@ -33,6 +33,7 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_135523_amp_", captured: "20050115140754", sha256: "d4ec8aecbee3d3e3b3d82c1e86852376f82ef44cc52754664a5ea48f395633d1", wayback_url: "https://web.archive.org/web/20050115140754/http://www.toolkitzone.com/forums/viewtopic.php?p=135523&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_135571", captured: "20050115140555", sha256: "9c9b3ab9d6683181a7126a153e70a6c1ea105d4add76e3bc6b04dc81d0ef6b10", wayback_url: "https://web.archive.org/web/20050115140555/http://www.toolkitzone.com/forums/viewtopic.php?p=135571"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_135571_amp_", captured: "20041215092807", sha256: "a374d1a3e175396ce9ddcdab32b2b94a2faf88b4ff2ecf065f6feb601ef690bd", wayback_url: "https://web.archive.org/web/20041215092807/http://www.toolkitzone.com/forums/viewtopic.php?p=135571&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_10882_amp_", captured: "20050121203901", sha256: "df8fce54183d76ae7df5dc5745f3009e235a6fdb733750597f1c9e05651a7636", wayback_url: "https://web.archive.org/web/20050121203901/http://www.toolkitzone.com/forums/viewtopic.php?t=10882&amp="}
 links:
   - {url: "http://setu.castleparadox.com/05-Project", status: "external", local: null}
   - {url: "http://setu.castleparadox.com/orchy/01-Know_Better-master.mp3", status: "external", local: null}

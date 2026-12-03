@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/local_cuisine"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Local Cuisine"
 original_url: "http://forums.mysticsoftware.net/art/local_cuisine"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/local_cuisine", captured: "20211024101051", sha256: "855fa5d76c5f5593db6fcbb5f41ab0a9893534b6430a3bd831c5094bbc3771d7", wayback_url: "https://web.archive.org/web/20211024101051/http://forums.mysticsoftware.net/art/local_cuisine"}
 ---
 
-# - Menu ☰
+# Local Cuisine
 
-Local Cuisine
 [![](/i/standard/local_cuisine.png)](/art/local_cuisine?size=big)
-| [Big Version](/art/local_cuisine?size=big) [Download Hi-Res](/i/full/local_cuisine.png)
-Local Cuisine
+[Big Version](/art/local_cuisine?size=big) | [Download Hi-Res](/i/full/local_cuisine.png)
 Drawn **January 7th, 2019**
 I asked who to make fat next and Pontos immediately said BlueDragon62.
 [url=https://art.by.virmir.com/art/local_cuisine][img]https://art.by.virmir.com/i/thumb/local_cuisine.png[/img][/url]

@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 f_name: "(Required)"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/ls.mysticsoftware.net/archives/2006/10/what_is_in_that.php", captured: "20061128070011", sha256: "3eeaad8d0dd31f00859c2772a0f8e580e5c93b7142e91804dff8b88ff2e190ba", wayback_url: "https://web.archive.org/web/20061128070011/http://ls.mysticsoftware.net/archives/2006/10/what_is_in_that.php"}
 ---
@@ -22,7 +22,7 @@ source_captures:
 
 What is in that jam? Do I want to know? - Kanon 2006 - Episode 2
 October 2006 - 13:23
-Comments | | Posted in: , [0](http://ls.mysticsoftware.net/archives/2006/10/what_is_in_that.php#comments) [Post a Comment](http://ls.mysticsoftware.net/archives/2006/10/what_is_in_that.php#comments) [Anime](http://ls.mysticsoftware.net/archives/anime/) [Kanon](http://ls.mysticsoftware.net/archives/anime/kanon/)
+[0](http://ls.mysticsoftware.net/archives/2006/10/what_is_in_that.php#comments) Comments | [Post a Comment](http://ls.mysticsoftware.net/archives/2006/10/what_is_in_that.php#comments) | Posted in: [Anime](http://ls.mysticsoftware.net/archives/anime/), [Kanon](http://ls.mysticsoftware.net/archives/anime/kanon/)
 It just gets better and better. While you may be expecting an image related to the jam, I think this one is more amusing.
 ![See Ayu. See Ayu run. See Ayu run into a tree!.](/images/anime/kanon-02-00.jpg)
 **See Ayu. See Ayu run. See Ayu run into a tree!**

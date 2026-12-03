@@ -16,7 +16,7 @@ f_interests: "drugs and girls"
 f_joined: "October 13, 2004"
 f_location: "(redacted: location)"
 f_username: "sephy"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/blog.php__mode_view_entry_3958", captured: "20060222123846", sha256: "ea93e1fa0b2b4a86ec03b3a78fe53e99a89bb352a9996ca751b2f6a3d149bca3", wayback_url: "https://web.archive.org/web/20060222123846/http://www.toolkitzone.com:80/blog.php?mode=view&entry=3958&PHPSESSID=34d9506eec020b99f6326bd2c7822fcb"}
 ---
@@ -24,7 +24,8 @@ source_captures:
 # where is my soda!?!?!?
 
 by sephy on February 10, 2006
-First my brother had his freind over. And the kid started groping my leg like a fucking dog, and wouldn't stop! So I had to shake the wierdo off. After that my gay brother (yes, he is gay) stole my soda and took it to his freinds house. What he is doing there i cannot bear even to imagine, and disgusts me. Which is extremely rare considering I'm a sociopath and don't have much feeling (aside anger and depression) I guess the thing that disturbed me the most was the kid groping my leg. Ian
+First my brother had his freind over. And the kid started groping my leg like a fucking dog, and wouldn't stop! So I had to shake the wierdo off. After that my gay brother (yes, he is gay) stole my soda and took it to his freinds house. What he is doing there i cannot bear even to imagine, and disgusts me. Which is extremely rare considering I'm a sociopath and don't have much feeling (aside anger and depression) I guess the thing that disturbed me the most was the kid groping my leg.
+Ian
 February 10 2006, 10:47 pm
 Whoa... I'm not touching that with a 100-foot pole.
 February 11 2006, 2:26 am
@@ -36,11 +37,13 @@ That's what I was wondering, though I imagine many sociopaths do indeed get angr
 February 11 2006, 11:40 am
 sociopaths lack most feelings and dont care about others feelings.
 February 11 2006, 12:43 pm
-Sounds like another term to make people feel unique and buy drugs. I doubt it's very common for someone to label themselves sociopath, I don't think someone would realise...Unless you go to a shrink, in any case, you are just looking for attention. You give all Ians a bad name :(
+Sounds like another term to make people feel unique and buy drugs. I doubt it's very common for someone to label themselves sociopath, I don't think someone would realise...Unless you go to a shrink, in any case, you are just looking for attention.
+You give all Ians a bad name :(
 February 11 2006, 2:45 pm
 Your name is Lan? Your bro is gay? Sucks to be you. Then again, it isn't all roses being me. Oh well, at least my bro aint gay, though I suspect he's a pedo too.
 February 11 2006, 3:02 pm
-Whats so bad about someone being gay? Its not like he fucks you when your sleeping, or does he? IF he does then it sucks to be you. Icalledfrog, looking for some company, eh?
+Whats so bad about someone being gay? Its not like he fucks you when your sleeping, or does he? IF he does then it sucks to be you.
+Icalledfrog, looking for some company, eh?
 February 11 2006, 4:09 pm
 Lol. Shut up, toplizard. :P
 February 11 2006, 4:23 pm
@@ -52,11 +55,15 @@ Your bro is a freak. Not cuz he's gay, cuz he wants to spoon with you, HIS BROTH
 February 11 2006, 7:40 pm
 That is fucked up. Your brother spoons you? SICK NASTY. Tell him you don't fuck your sister so he shouldn't fuck with you (assuming you have a sister).
 February 11 2006, 8:12 pm
-Eww... *Locked* (fo'sho)
+Eww...
+*Locked* (fo'sho)
 February 12 2006, 12:17 pm
-You see, if you were a sociopath, you wouldn't get upset when someone calls you an idiot or post shit at forums, you'd most likely act like a teenage version of Hannibal Lecter. *sociopaths lack most feelings and dont care about others feelings.*
+*sociopaths lack most feelings and dont care about others feelings.*
+You see, if you were a sociopath, you wouldn't get upset when someone calls you an idiot or post shit at forums, you'd most likely act like a teenage version of Hannibal Lecter.
 February 12 2006, 9:29 pm
-"Sounds like another term to make people feel unique and buy drugs. I doubt it's very common for someone to label themselves sociopath, I don't think someone would realise...Unless you go to a shrink, in any case, you are just looking for attention. You give all Ians a bad name :(" Most Ians I know are total asses. I played hockey with one, he was a real peice of work. So during practice one day, I crosschecked him into the boards.
+"Sounds like another term to make people feel unique and buy drugs. I doubt it's very common for someone to label themselves sociopath, I don't think someone would realise...Unless you go to a shrink, in any case, you are just looking for attention.
+You give all Ians a bad name :("
+Most Ians I know are total asses. I played hockey with one, he was a real peice of work. So during practice one day, I crosschecked him into the boards.
 ![](forums/images/avatars/211634884243f2519c8330b.gif)
 Feb 21, 2006
 Feb 20, 2006

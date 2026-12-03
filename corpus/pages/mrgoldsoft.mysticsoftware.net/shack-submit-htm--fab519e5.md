@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/mrgoldsoft.mysticsoftware.net/shack/submit.htm", captured: "20030810174107", sha256: "729d19f84c34fbbcabea2848c7c4aa64944086108b0b62eb434f5bb3e519bc53", wayback_url: "https://web.archive.org/web/20030810174107/http://mrgoldsoft.mysticsoftware.net/shack/submit.htm"}
 ---

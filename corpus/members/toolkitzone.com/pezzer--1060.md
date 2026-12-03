@@ -20,7 +20,7 @@ f_location: "(redacted: location)"
 f_occupation: "Student"
 f_rank: "Member"
 f_username: "Pezzer"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/community.php__user_1060", captured: "20070326193037", sha256: "b7b812bf3e3151cb4c76ce0c35b9d030126241c1ea2ed096748d42f8293ff8db", wayback_url: "https://web.archive.org/web/20070326193037/http://toolkitzone.com/community.php?user=1060"}
 ---
@@ -28,15 +28,10 @@ source_captures:
 # Pezzer
 
 ![Avatar](forum/images/avatars/624791244072666415f0.gif)
-**Awards:**
 Total of 16 places and 47 users.
-**MSN:**
-(redacted: email)
 ![Box](templates/default/images/icons/more.gif) **Awards (3)**
-My Awards
 [![Thumb](../thumb.php?src=vault/contests/7.jpg&iar=1&aoe=1&bw=1&h=80)](../community.php?award=6)
 Runner-Up
 First Place
 [![Thumb](../thumb.php?src=vault/contests/31.png&iar=1&aoe=1&bw=1&h=80)](../community.php?award=10)
-Winner
-Who's Online: , , , , , , , , , , , , [7LegionArmy](community.php?user=7614) [Chicken_Of_Doom](community.php?user=16072) [Desh](community.php?user=11101) [Icbim](community.php?user=3770) [Juice](community.php?user=7931) [Lawck](community.php?user=2988) [Marz](community.php?user=33) [Montai](community.php?user=39) [Night_Elf](community.php?user=69) [Piper730](community.php?user=15602) [RainboKat](community.php?user=9667) [SuperIsoRPG](community.php?user=9987) [Z](community.php?user=3094)
+Who's Online: [7LegionArmy](community.php?user=7614), [Chicken_Of_Doom](community.php?user=16072), [Desh](community.php?user=11101), [Icbim](community.php?user=3770), [Juice](community.php?user=7931), [Lawck](community.php?user=2988), [Marz](community.php?user=33), [Montai](community.php?user=39), [Night_Elf](community.php?user=69), [Piper730](community.php?user=15602), [RainboKat](community.php?user=9667), [SuperIsoRPG](community.php?user=9987), [Z](community.php?user=3094)

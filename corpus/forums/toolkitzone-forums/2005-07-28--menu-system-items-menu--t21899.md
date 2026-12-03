@@ -3,7 +3,7 @@ kind: forum-thread
 id: "toolkitzone-forums/21899"
 site: "toolkitzone.com"
 board: "toolkitzone.com forums (phpBB2)"
-forum: "Advanced Coding"
+forum: "Code"
 skin: "phpbb2"
 thread_id: "21899"
 title: "MENU SYSTEM ITEMS MENU"
@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=21899"
 written: "2005-07-28T21:14:00"
 last_post: "2005-07-29T21:30:00"
 date_confidence: "exact"
-captured: ["20051018071844", "20060109091057", "20060109091359", "20060109092741", "20060109094334", "20060109094422", "20060109094807", "20060109095403", "20060109100009", "20060109101755", "20060109111320"]
+captured: ["20051018071844", "20051112074516", "20060109091057", "20060109091359", "20060109092741", "20060109093833", "20060109094334", "20060109094422", "20060109094807", "20060109095403", "20060109100009", "20060109101755", "20060109111134", "20060109111320"]
 author: "ddl2829"
 repliers: ["TKFanBoy", "catwhowalksbyhimself"]
 authors: ["ddl2829", "TKFanBoy", "catwhowalksbyhimself"]
@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "utf-8"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_239183_amp_3Bsid_43abd61ce3c902b961cb495eee757c4b", captured: "20060109094807", sha256: "19f33a08f406328f5968e5ecefc0b3f49437228bcd4a7c1bb43e150df76b1598", wayback_url: "https://web.archive.org/web/20060109094807/http://www.toolkitzone.com/forums/viewtopic.php?p=239183&amp%3Bsid=43abd61ce3c902b961cb495eee757c4b"}
@@ -35,6 +35,9 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_239444_amp_3Bsid_43abd61ce3c902b961cb495eee757c4b", captured: "20060109091359", sha256: "5f3c016665c7f749dc90f28a2089a5ea4e9cdd441eb98affe95c89c8d0568f62", wayback_url: "https://web.archive.org/web/20060109091359/http://www.toolkitzone.com/forums/viewtopic.php?p=239444&amp%3Bsid=43abd61ce3c902b961cb495eee757c4b"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_239585", captured: "20060109101755", sha256: "67ef2a3ee317b8977c91da384352b28f6d634b4e35bb4a248dd36ad991d2086d", wayback_url: "https://web.archive.org/web/20060109101755/http://www.toolkitzone.com/forums/viewtopic.php?p=239585"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_239585_amp_3Bsid_7cde889a94523dc3911efb6795047320", captured: "20051018071844", sha256: "902bd749074e57efa951d89d3727e2147804102a0cac2bcfd05b36f2b0f774c9", wayback_url: "https://web.archive.org/web/20051018071844/http://www.toolkitzone.com/forums/viewtopic.php?p=239585&amp%3Bsid=7cde889a94523dc3911efb6795047320"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_21899_amp_3Bsid_7cde889a94523dc3911efb6795047320", captured: "20051112074516", sha256: "8566402732d8eebd91bc8a98214f07ddedc1c36e779af2adb519d4474e54903d", wayback_url: "https://web.archive.org/web/20051112074516/http://www.toolkitzone.com/forums/viewtopic.php?t=21899&amp%3Bsid=7cde889a94523dc3911efb6795047320"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_21899_amp_3Bview_next_amp_3Bsid_43abd61ce3c902b961cb495eee757c4b", captured: "20060109093833", sha256: "d4913823c25c4d1ecc5bd0736a5b9359e9e72e35b6b70011d796587407b169d6", wayback_url: "https://web.archive.org/web/20060109093833/http://www.toolkitzone.com/forums/viewtopic.php?t=21899&amp%3Bview=next&amp%3Bsid=43abd61ce3c902b961cb495eee757c4b"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_21899_amp_3Bview_previous_amp_3Bsid_43abd61ce3c902b961cb495eee757c4b", captured: "20060109111134", sha256: "c09de7c8b687d552ce291f7f2d978c0417b3da27d6f7409ea85f80c85721e03b", wayback_url: "https://web.archive.org/web/20060109111134/http://www.toolkitzone.com/forums/viewtopic.php?t=21899&amp%3Bview=previous&amp%3Bsid=43abd61ce3c902b961cb495eee757c4b"}
 links: []
 ---
 
@@ -61,6 +64,7 @@ and here's the while loop
 **Code:**
 
 ```
+
 While (Done!=0)
 
 {
@@ -117,6 +121,7 @@ so when you press up, you should do something like
 **Code:**
 
 ```
+
 if (count!>0)
 
 {

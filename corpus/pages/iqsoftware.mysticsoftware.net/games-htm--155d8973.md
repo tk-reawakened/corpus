@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/iqsoftware.mysticsoftware.net/games.htm", captured: "20040926031927", sha256: "7d369a7683a784de87916679142380cb897a8fdc624f490a58f2a45a2642a769", wayback_url: "https://web.archive.org/web/20040926031927/http://iqsoftware.mysticsoftware.net/games.htm"}
   - {path: "wayback/mysticsoftware.net/iqsoftware.mysticsoftware.net/games.htm-563c8f", captured: "20040926031927", sha256: "7d369a7683a784de87916679142380cb897a8fdc624f490a58f2a45a2642a769", wayback_url: "https://web.archive.org/web/20040926031927/http://iqsoftware.mysticsoftware.net/games.htm"}
@@ -21,5 +21,5 @@ source_captures:
 # GAMES
 
 ![img78.gif](img78.gif)
-** GAMES
+**GAMES
 Coming soon...

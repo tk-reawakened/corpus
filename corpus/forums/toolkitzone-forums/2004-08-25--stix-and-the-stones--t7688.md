@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=7688"
 written: "2004-08-25T13:24:00"
 last_post: "2004-08-27T12:06:00"
 date_confidence: "exact"
-captured: ["20041228072405", "20041228072602", "20050320051502"]
+captured: ["20041224174403", "20041228072405", "20041228072602", "20050320051502"]
 author: "Dragonmaster"
 repliers: ["sivart"]
 authors: ["Dragonmaster", "sivart"]
@@ -20,13 +20,14 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_81363_amp_", captured: "20041228072602", sha256: "787c9303c1eaa9d534b5e404ecab9ab1c355d35e60a8344d7d3fcb9b8083f769", wayback_url: "https://web.archive.org/web/20041228072602/http://www.toolkitzone.com/forums/viewtopic.php?p=81363&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_82741", captured: "20041228072405", sha256: "e548c463160b971da2c4c6db7a87982cb974f8c91710839775892949f3fbc699", wayback_url: "https://web.archive.org/web/20041228072405/http://www.toolkitzone.com/forums/viewtopic.php?p=82741"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_82741_amp_", captured: "20050320051502", sha256: "2071cda1a2c3e7d24eac20927a39616c2126cff42a236481a18a26ade22ff169", wayback_url: "https://web.archive.org/web/20050320051502/http://www.toolkitzone.com/forums/viewtopic.php?p=82741&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_7688_amp_", captured: "20041224174403", sha256: "752cbd03bb895b5d2caf281e985716e28994d74fd2044485a086fe89f7169f04", wayback_url: "https://web.archive.org/web/20041224174403/http://www.toolkitzone.com/forums/viewtopic.php?t=7688&amp="}
 links: []
 ---
 

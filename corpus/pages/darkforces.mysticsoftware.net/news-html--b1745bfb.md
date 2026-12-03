@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/darkforces.mysticsoftware.net/news.html", captured: "20040413232145", sha256: "a4f1d721a459e130cc72b4a0875fef4442ce4487c07a8af019da30bd7c940284", wayback_url: "https://web.archive.org/web/20040413232145/http://darkforces.mysticsoftware.net/news.html"}
 ---

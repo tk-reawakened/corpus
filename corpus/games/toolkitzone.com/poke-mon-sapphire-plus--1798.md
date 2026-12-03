@@ -17,8 +17,7 @@ f_led_by: "Pickleboy11"
 f_other_members: "PickleboyII"
 f_rating: "2 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__game_1798", captured: "20060325050047", sha256: "a7482f34ef640875b7f2c12483b3596857f2fc0df56e85c71bae90b96c64a042", wayback_url: "https://web.archive.org/web/20060325050047/http://www.toolkitzone.com:80/games.php?game=1798&PHPSESSID=b425d785ec2d7108d407c1d97d428595"}
 ---

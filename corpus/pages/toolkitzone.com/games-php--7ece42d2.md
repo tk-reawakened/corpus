@@ -16,8 +16,7 @@ f_description: "A young woman awakens in the untamed forest world of Kalahan, un
 f_led_by: "venstor"
 f_rating: "48 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_4509_bm_true", captured: "20051228050620", sha256: "ace161553e1cd8873a405955e86d4a3dff55b2fb11c1463121012a1f00fa66ca", wayback_url: "https://web.archive.org/web/20051228050620/http://www.toolkitzone.com/games.php?image=4509&bm=true"}
 ---
@@ -32,7 +31,8 @@ September 19 2005, 5:44 pm
 Just testing out some ideas for mwins. Using an old mwin originally created for the default battle system that may or may not be changed.
 ![Mwin Testing](/mygames/images/58/4509.gif)
 September 20 2005, 7:05 pm
-Interesting.... How are there two mwins on the screen at once?
+Interesting....
+How are there two mwins on the screen at once?
 September 21 2005, 12:09 am
 You don't have to abide by the one mwin limit if you program them yourself. These are really simple programming, just #savescreen, a couple of #setimages, then lay #text on top of them.
 September 21 2005, 9:22 pm
@@ -42,7 +42,10 @@ I'm redrawing the bushes and trees, but the graphics will still use a low number
 October 10 2005, 10:40 pm
 Haha, I think borders around the profile images will make it look more proffesional; that, and maybe a larger font.
 November 10 2005, 11:34 pm
-Nice. I like the way that there aren't a huge amount of different colours. It makes the characters stand out more. A larger font on the mwin could be nice, and maybe a colour which shows up better.
+Nice.
+I like the way that there aren't a huge amount of different colours. It makes the characters stand out more.
+A larger font on the mwin could be nice, and maybe a colour which shows up better.
 December 5 2005, 4:11 am
-the whole game looks excellent. according to me it's the best looking tk game so far, i really look forward playing it. of course there are several minor improvements that could be made; but I prefer this style than Freija, Quintessence that are more popular (i think, but i haven't been here for a while)
+the whole game looks excellent. according to me it's the best looking tk game so far, i really look forward playing it.
+of course there are several minor improvements that could be made; but I prefer this style than Freija, Quintessence that are more popular (i think, but i haven't been here for a while)
 [![Arakat](games/phpThumb.php?src=../mygames/images/58/599.gif&w=175)](games.php?image=599)

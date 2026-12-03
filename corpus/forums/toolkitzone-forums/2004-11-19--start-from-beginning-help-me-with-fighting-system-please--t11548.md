@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11548"
 written: "2004-11-19T21:29:00"
 last_post: "2004-11-19T23:55:00"
 date_confidence: "exact"
-captured: ["20050111163047"]
+captured: ["20050111163047", "20050122223151"]
 author: "The Beginner"
 repliers: ["Dont_Think_So"]
 authors: ["The Beginner", "Dont_Think_So"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_127330_amp_", captured: "20050111163047", sha256: "7c81a4cdb93fed28524f695a89d6cd68fe473970d6ea6c3e307e3dd95b89f6fb", wayback_url: "https://web.archive.org/web/20050111163047/http://www.toolkitzone.com/forums/viewtopic.php?p=127330&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11548_amp_", captured: "20050122223151", sha256: "b549d961bc8eefa02698ab3fe9579e7f2bcd99169a1e2cfba55bb97f9c32dd0c", wayback_url: "https://web.archive.org/web/20050122223151/http://www.toolkitzone.com/forums/viewtopic.php?t=11548&amp="}
 links: []
 ---
 
@@ -44,6 +45,7 @@ Just think about what you want to do in your battle system. What order will thin
 **Code:**
 
 ```
+
 DrawBKG() //Draw background
 
 DrawEnemies() //Draw Enemies and players
@@ -107,6 +109,7 @@ DrawEnemies() //Draw Enemies and players
 DrawGUI(0) //Draw GUI
 
 }
+
 ```
 
 Then, you can think of the battle system in pieces, instead of all at once. So, at the bottom, add the DrawBKG() method, which handles the background. Go down the list and fill out each item.

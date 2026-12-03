@@ -16,8 +16,7 @@ f_description: "As the King of Kartzen hunts for the Crystals of Existence, You,
 f_led_by: "Tooks"
 f_rating: "0 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_6492", captured: "20060619155117", sha256: "5fa2aec33f08c0987298fb85b14b823a16fedeed02449d7abd0d53f6a393a88a", wayback_url: "https://web.archive.org/web/20060619155117/http://toolkitzone.com:80/games.php?image=6492&PHPSESSID=791c6df67d51ddcefe299c1fee2b9cdd"}
 ---
@@ -35,5 +34,7 @@ Custom Made Title Screen, Not much of an artist so the leaves don't exactly look
 June 8 2006, 4:53 am
 I think the backround needs to be changed and get rid of the plant. It just doesnt look like it lives up to the games title.
 June 11 2006, 1:42 pm
-Tooks... as in the Tooks that was around for the threaded forums? That would be quite the surprise... I haven't seen you for years. Not that I ever really knew you, but still crazy. (I'm Xontu)
+Tooks... as in the Tooks that was around for the threaded forums?
+That would be quite the surprise... I haven't seen you for years. Not that I ever really knew you, but still crazy.
+(I'm Xontu)
 [![Dug\'s Alternative Digs](games/phpThumb.php?src=../mygames/images/1474/6489.PNG&w=175)](games.php?image=6489)

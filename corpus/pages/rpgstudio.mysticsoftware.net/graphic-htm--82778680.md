@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/rpgstudio.mysticsoftware.net/graphic.htm", captured: "20050212132740", sha256: "c072781159ce83c0f2f2c76bafc07f543fd2398b45221caa12def1944224382a", wayback_url: "https://web.archive.org/web/20050212132740/http://rpgstudio.mysticsoftware.net/graphic.htm"}
   - {path: "wayback/mysticsoftware.net/rpgstudio.mysticsoftware.net/graphic.htm-ed3c4e", captured: "20050212132740", sha256: "c072781159ce83c0f2f2c76bafc07f543fd2398b45221caa12def1944224382a", wayback_url: "https://web.archive.org/web/20050212132740/http://rpgstudio.mysticsoftware.net/graphic.htm"}

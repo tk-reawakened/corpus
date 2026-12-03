@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=22233"
 written: "2005-08-08T16:29:00"
 last_post: "2005-08-08T20:59:00"
 date_confidence: "exact"
-captured: ["20051103224607"]
+captured: ["20051103224607", "20051112095841"]
 author: "~Shadow~"
 repliers: ["Noob From The Grave", "Z"]
 authors: ["~Shadow~", "Noob From The Grave", "Z"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "utf-8"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_243014_amp_3Bsid_7cde889a94523dc3911efb6795047320", captured: "20051103224607", sha256: "f760e9435d4f3b826cb1195a225270b95b1285f83d36af0f1269cb13d724c0d2", wayback_url: "https://web.archive.org/web/20051103224607/http://www.toolkitzone.com/forums/viewtopic.php?p=243014&amp%3Bsid=7cde889a94523dc3911efb6795047320"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_22233_amp_3Bsid_7cde889a94523dc3911efb6795047320", captured: "20051112095841", sha256: "8176819f01ebf7e211cac336b4305e29d55cb3b7bf269f865551569e25f7cf8f", wayback_url: "https://web.archive.org/web/20051112095841/http://www.toolkitzone.com/forums/viewtopic.php?t=22233&amp%3Bsid=7cde889a94523dc3911efb6795047320"}
 links: []
 ---
 
@@ -37,6 +38,7 @@ ok, i made a custom menu for my game but whenever i click on a button the deubgg
 **Code:**
 
 ```
+
 Error: Details menu is obsolete!-- internalmenu(3)
 
 Error: Details menu is obsolete!-- internalmenu(3)
@@ -53,6 +55,7 @@ heres my code:
 **Code:**
 
 ```
+
 *Menu Build Generated Code
 
 #Bitmap("background.jpg")
@@ -720,6 +723,7 @@ now this comes up when i use your one!
 **Code:**
 
 ```
+
 Error: Method not found!-- Menu Build Generated Code
 
 Error: Invalid conjunction-- == -- done! = 0 +0+0

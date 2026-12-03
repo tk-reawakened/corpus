@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=15810"
 written: "2005-03-01T02:43:00"
 last_post: "2005-03-14T17:02:00"
 date_confidence: "exact"
-captured: ["20050325131906"]
+captured: ["20050325131906", "20050326002611"]
 author: "Codester"
 repliers: ["oblivious_casualty", "Delano", "Colin", "Sander", "AlienDude"]
 authors: ["Codester", "oblivious_casualty", "Delano", "Colin", "Sander", "AlienDude"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_180384_amp_", captured: "20050325131906", sha256: "5a3c31cad51404d2a49dde24c2c18a0e19138c813ee2f6de49d429980db848bc", wayback_url: "https://web.archive.org/web/20050325131906/http://toolkitzone.com:80/forums/viewtopic.php?p=180384&amp"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_15810_amp_", captured: "20050326002611", sha256: "120238d0b7a10ef8c6a04dedebfbe8538cb717d8a8b98d3cc52259f7bc71e2fc", wayback_url: "https://web.archive.org/web/20050326002611/http://toolkitzone.com/forums/viewtopic.php?t=15810&amp="}
 links:
   - {url: "http://colin.mysticsoftware.net", status: "external", local: null}
 ---

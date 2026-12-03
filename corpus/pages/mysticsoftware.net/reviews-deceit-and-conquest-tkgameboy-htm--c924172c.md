@@ -14,7 +14,7 @@ authors: ["Reviewer:"]
 comments_present: 0
 f_author: "Reviewer:"
 f_rating: "9/10"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/reviews/Deceit_and_Conquest_TKGameBoy.htm", captured: "20040419134713", sha256: "42bddef305b0471447cfb99fb18e782f04ba9ef81ac1cc86f3398d40d05f3573", wayback_url: "https://web.archive.org/web/20040419134713/http://mysticsoftware.net/reviews/Deceit_and_Conquest_TKGameBoy.htm"}
 ---
@@ -55,4 +55,5 @@ Resource Section
 New Files
 Updated Files
 ![](../images/statistics.png)
+in 800x600x32 or higher resolution.
 Mystic Software (HTML) v2.0

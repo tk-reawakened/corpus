@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/ls.mysticsoftware.net/archives/anime/hanbun_no_tsuki_ga_noboru_sora/index", captured: "20070119041252", sha256: "85f2d56c96e8235b00f58f58b1ca2d6b427b48323172837213f4148cb64148f9", wayback_url: "https://web.archive.org/web/20070119041252/http://ls.mysticsoftware.net/archives/anime/hanbun_no_tsuki_ga_noboru_sora/"}
 ---

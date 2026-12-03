@@ -14,13 +14,11 @@ authors: ["William"]
 comments_present: 0
 f_author_source: "William"
 f_description: "written by John@aljo"
-f_downloads: "123"
 f_name: "Custom Menu System"
 f_size: "21.8 kb"
 f_submitted_by: "William"
-f_version: "1.0"
 f_website: "www.rpgstudio.mysticsoftware.net"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/fileman.php__id_3_file_657", captured: "20041101053704", sha256: "7c86ab60eea909ea3ba02752b7b775924edc152082b97c96b358569d798d757a", wayback_url: "https://web.archive.org/web/20041101053704/http://www.toolkitzone.com/fileman.php?id=3&file=657"}
   - {path: "wayback/toolkitzone.com/fileman.php__id_5_file_657", captured: "20041106165351", sha256: "084619d1a0d2ceaa5298f3c131e14b4de5f85a563e6f0b9a63010b660410f5c6", wayback_url: "https://web.archive.org/web/20041106165351/http://www.toolkitzone.com/fileman.php?id=5&file=657"}
@@ -29,6 +27,7 @@ source_captures:
 
 # Custom Menu System
 
-Not a bad menu program at all. Gives you a few vague pointers and then supplies a nice program to go along with it which William believes you can understand as long as you can read the comments. If all this fails he leaves you with a wonderful e-mail address so that he may assist you in your quest for the perfect menu. (Note from editor: Sarcasm abound? Hehe)
-posted by on 2004-06-14 18:02:09 [William](forums/profile.php?mode=viewprofile&u=65)
+Not a bad menu program at all. Gives you a few vague pointers and then supplies a nice program to go along with it which William believes you can understand as long as you can read the comments.
+If all this fails he leaves you with a wonderful e-mail address so that he may assist you in your quest for the perfect menu. (Note from editor: Sarcasm abound? Hehe)
+posted by [William](forums/profile.php?mode=viewprofile&u=65) on 2004-06-14 18:02:09
 I did'nt know it was hard to understand, but maybe you guys can help me with the english grammar, then it will be much better. So post it if you have time to change anything. Thanks!

@@ -15,8 +15,7 @@ comments_present: 0
 f_led_by: "hunterish"
 f_rating: "0 votes cast"
 f_status: "Abandoned"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__game_1511", captured: "20051212200300", sha256: "9aa1cf8a781ee436ad729b29a57d6b5c9c7ccd7f9636b9e920e389383e33f1f5", wayback_url: "https://web.archive.org/web/20051212200300/http://www.toolkitzone.com:80/games.php?game=1511&PHPSESSID=f94a958cb47362e9983916984c751696"}
 ---

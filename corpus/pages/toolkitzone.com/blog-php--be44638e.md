@@ -12,20 +12,20 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/blog.php__id_210", captured: "20041117235322", sha256: "f2c55cd73b38e40c9b710ca21da887e93144e9e504254a7d003d53eaf25c1915", wayback_url: "https://web.archive.org/web/20041117235322/http://www.toolkitzone.com/blog.php?id=210"}
 ---
 
 # number of recent entries
 
-5 10 20 30 40 50
+51020304050
 **results per page**
-5 10 20 30 40 50
+51020304050
 **characters shown**
-entire entry 100 200 300 400 500
+entire entry100200300400500
 blogs > recent entries
-(10) **recent entries**
+**recent entries** (10)
 17 November, 2004
 "I wake up I eat i go to school My elbow sartes swelling up I go home i eat I watch the drew carry show I go on the Computer where i sit right now (4:07 P.M)"...
 17 November, 2004

@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 duplicate_of: "tsunamirpg.mysticsoftware.net/tsunamirpg.mysticsoftware.net/?m=D"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/tsunamirpg.mysticsoftware.net/__N_A", captured: "20020814032533", sha256: "2eb8b62817658fa35387c6a3ef898cc21f4a988fc2bacb75188dc29193a30a89", wayback_url: "https://web.archive.org/web/20020814032533/http://tsunamirpg.mysticsoftware.net/?N=A"}
   - {path: "wayback/mysticsoftware.net/tsunamirpg.mysticsoftware.net/__N_A-6a5055", captured: "20020814032533", sha256: "2eb8b62817658fa35387c6a3ef898cc21f4a988fc2bacb75188dc29193a30a89", wayback_url: "https://web.archive.org/web/20020814032533/http://tsunamirpg.mysticsoftware.net/?N=A"}

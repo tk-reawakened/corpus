@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=16374"
 written: "2005-03-14T06:17:00"
 last_post: "2005-03-15T05:37:00"
 date_confidence: "exact"
-captured: ["20050318123659", "20050322144905", "20050322150802", "20050323022902", "20050323022942", "20050323022945", "20050323023156", "20050323023226", "20050323023230", "20050323023352", "20050323023437", "20050323023441", "20050323023459", "20050323023558", "20050323023645", "20050323023726", "20050323023903"]
+captured: ["20050318123659", "20050318130445", "20050322144905", "20050322150802", "20050323022902", "20050323022942", "20050323022945", "20050323023156", "20050323023226", "20050323023230", "20050323023352", "20050323023437", "20050323023441", "20050323023459", "20050323023558", "20050323023645", "20050323023726", "20050323023903"]
 author: "khin"
 repliers: ["Ross L.", "eternal gladiator", "akura davis", "blackpanther6389"]
 authors: ["khin", "Ross L.", "eternal gladiator", "akura davis", "blackpanther6389"]
@@ -20,8 +20,8 @@ pages_present: [1, 2]
 pages_total: 2
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_180287_amp_", captured: "20050322144905", sha256: "530c5251bedfbe2d0c5c003e0176b0ddd55d11dd8feb90afd46a63913668d633", wayback_url: "https://web.archive.org/web/20050322144905/http://www.toolkitzone.com/forums/viewtopic.php?p=180287&amp="}
@@ -41,6 +41,7 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_180750_amp_", captured: "20050323022902", sha256: "d8139c0ccf58e8996faed4d05ce7059e2e320755a3876a5ca78ac6f7b3f39c3a", wayback_url: "https://web.archive.org/web/20050323022902/http://www.toolkitzone.com/forums/viewtopic.php?p=180750&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_180757", captured: "20050323022945", sha256: "2ff63559a55973e99bfe3a5675693eb3ea939ec036482ff94d9f41e7fad62772", wayback_url: "https://web.archive.org/web/20050323022945/http://www.toolkitzone.com/forums/viewtopic.php?p=180757"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_180757_amp_", captured: "20050318123659", sha256: "0adde40cd79a2d3db4ebdba9787bb497f44e81ce6f0b0eda494ec942d2165611", wayback_url: "https://web.archive.org/web/20050318123659/http://www.toolkitzone.com/forums/viewtopic.php?p=180757&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_16374_amp_", captured: "20050318130445", sha256: "2e386ade3619e10de95b6686bd915b0fe243d3d3a7ccd4d01563ca49746cf4cf", wayback_url: "https://web.archive.org/web/20050318130445/http://www.toolkitzone.com/forums/viewtopic.php?t=16374&amp="}
 links:
   - {url: "http://img.photobucket.com/albums/v325/brent329/sector1.jpg", status: "external", local: null}
 ---

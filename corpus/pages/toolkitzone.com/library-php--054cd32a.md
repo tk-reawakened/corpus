@@ -14,7 +14,7 @@ authors: []
 comments_present: 0
 path: "Library > Toolkit Zone"
 f_about: "The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects."
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/library.php__mode_browse_sec_5_page_3", captured: "20060612052903", sha256: "7ddcf02165bbc5916dfb57f10ecdbaddbc0d9f08d36baa3fc76b5bd14bdbac38", wayback_url: "https://web.archive.org/web/20060612052903/http://toolkitzone.com/library.php?mode=browse&sec=5&page=3"}
   - {path: "wayback/toolkitzone.com/library.php__mode_browse_sec_5_page_3-9fefca", captured: "20060612052903", sha256: "7ddcf02165bbc5916dfb57f10ecdbaddbc0d9f08d36baa3fc76b5bd14bdbac38", wayback_url: "https://web.archive.org/web/20060612052903/http://www.toolkitzone.com/library.php?mode=browse&sec=5&page=3"}
@@ -26,11 +26,11 @@ source_captures:
 **Featured Sub-Categories**
 45 documents
 Official news for the site, archive since version 5.5 (September 1st, 2004).
-(45) **Documents**
+**Documents** (45)
 results per page
-5 10 20 30 40 50
+51020304050
 sort by
-author date added title type
+authordate addedtitletype
 Library > Toolkit Zone > News
 May 10 2005, 10:16 am
 The succesful donation scheme that was started last year will close its doors on new signups due to the initial aim of all server costs being covered having now been acheived.
@@ -49,8 +49,8 @@ Just a quick note about pending resources and a site anniversary.
 The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects.
 **Single Keyword**
 **Search In**
-keywords author
+keywordsauthor
 **Results per Page**
-5 10 20 30 40 50
+51020304050
 **Sort By**
-author date added title type
+authordate addedtitletype

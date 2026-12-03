@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/darkage.mysticsoftware.net/future.htm", captured: "20020605053825", sha256: "8bd346ebe3b0850eb27a8d136b39f02880c501059e47fc8f42d9e3b5bc6dc667", wayback_url: "https://web.archive.org/web/20020605053825/http://darkage.mysticsoftware.net/future.htm"}
 ---
@@ -38,16 +38,19 @@ The battle system is complete for the most part. I originally was planning to ma
 -Levels of attack: choose how strong your physical attack will be, as well as stanima cost
 -Breaker Attacks (a.k.a. limit breaks, heh)
 -Active time battle: speed bars indicate who will attack next.
--Extreme special attacks!![Fireball!!!](Fireballsmall.gif)
+-Extreme special attacks! ![Fireball!!!](Fireballsmall.gif)
 -Keyboard cursor selector, no cheap mouse clicking needed.
 -One character with up to two enemies in battles
 -Keyboard combination attacks
 -Status effects (i.e. Poison, Slow, etc.)
 ***Increasing your strength:***
-[***![](newscreenshot4small.gif)***](newscreenshot4.jpg) I'm trying something different than the generic 'level up' system that is employed in 99% of the RPGs out there. Basically, after a battle you are awarded a certain number of points. You then can choose to distibute these points to increase your stats however you want. So, you can actually mold your character into a heavy-hitting fighter, a spell happy wizard, or anything in between. You can also determine which element of spells you want to develop, if any. Will you develop your magic evenly and gain a wide assortment of elemental attacks, or will you master one element, gaining its powers more quickly? On top of that, if one element significantly dominates the others, your character will become that element type. That means your character will become strong against some elemental attacks and weak against others...
+[***![](newscreenshot4small.gif)***](newscreenshot4.jpg)I'm trying something different than the generic 'level up' system that is employed in 99% of the RPGs out there. Basically, after a battle you are awarded a certain number of points. You then can choose to distibute these points to increase your stats however you want. So, you can actually mold your character into a heavy-hitting fighter, a spell happy wizard, or anything in between. You can also determine which element of spells you want to develop, if any. Will you develop your magic evenly and gain a wide assortment of elemental attacks, or will you master one element, gaining its powers more quickly? On top of that, if one element significantly dominates the others, your character will become that element type. That means your character will become strong against some elemental attacks and weak against others...
 ***General game details:***
-The game will not contain of the RPG Toolkit's default systems. I'm programming all the user menus, etc. myself. Also, everything is cursor driven, as opposed to the default 'Windows-like' menus. The following shots include my message window and main in-game menu. (No, his name is not Xorlak; you will get to name him yourself.) *any*
-[![](newscreenshot1small.gif)](newscreenshot1.jpg)* The FIRST translucent message window the Toolkit ever saw! (heh...)
+The game will not contain *any* of the RPG Toolkit's default systems. I'm programming all the user menus, etc. myself. Also, everything is cursor driven, as opposed to the default 'Windows-like' menus. The following shots include my message window and main in-game menu. (No, his name is not Xorlak; you will get to name him yourself.)
+[![](newscreenshot1small.gif)](newscreenshot1.jpg)*
+The FIRST translucent message
+window the Toolkit ever saw!
+(heh...)
 [![](newscreenshot3small.gif)](newscreenshot3.jpg)
 [![](DA2_1small.gif)](DA2_1.jpg)
 **![](Hero_Fire_fightrest.GIF)

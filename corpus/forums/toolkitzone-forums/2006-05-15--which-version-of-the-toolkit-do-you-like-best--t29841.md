@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=29841"
 written: "2006-05-15T02:33:00"
 last_post: "2006-06-15T18:43:00"
 date_confidence: "exact"
-captured: ["20060628062428"]
+captured: ["20060628061431", "20060628062428"]
 author: "daman"
 repliers: ["Seafroggys", "RPGLand2000", "spoopryme", "Moonews", "phantom_x1986", "Hamster", "DrakeLord", "OBCT", "Tag", "comfox"]
 authors: ["daman", "Seafroggys", "RPGLand2000", "spoopryme", "Moonews", "phantom_x1986", "Hamster", "DrakeLord", "OBCT", "Tag", "comfox"]
@@ -20,12 +20,13 @@ pages_present: [1]
 pages_total: 2
 posts_per_page: 15
 complete: false
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps:
   - {page: 2, start: 16, end: 30, url: "http://toolkitzone.com/forums/viewtopic.php?t=29841&start=15", reason: "never-captured"}
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_327350_amp_3Bsid_7d08da24988c57a13ad3b528728759c8", captured: "20060628062428", sha256: "73650efcda50160e19202bc16b9cde70e46b82ebf37fa6fd8d85f9196ae3a592", wayback_url: "https://web.archive.org/web/20060628062428/http://toolkitzone.com/forums/viewtopic.php?p=327350&amp%3Bsid=7d08da24988c57a13ad3b528728759c8"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_29841_amp_3Bsid_7d08da24988c57a13ad3b528728759c8", captured: "20060628061431", sha256: "693d9b68debd30943ce69a5ed74f673a4f62ab52cf990565efcf41b8ed31dc1e", wayback_url: "https://web.archive.org/web/20060628061431/http://toolkitzone.com/forums/viewtopic.php?t=29841&amp%3Bsid=7d08da24988c57a13ad3b528728759c8"}
 links: []
 ---
 

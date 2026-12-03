@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/spider-jackal"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Spider-Jackal"
 original_url: "http://forums.mysticsoftware.net/art/spider-jackal"
 written: null
 date_confidence: "unknown"
@@ -12,19 +12,18 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/spider-jackal", captured: "20220518140743", sha256: "65d0a48e0c83883942374e46b1a143d695f2f27807b3945b6e22f9fbc5f85d5a", wayback_url: "https://web.archive.org/web/20220518140743/http://forums.mysticsoftware.net/art/spider-jackal"}
 ---
 
-# - Menu ☰
+# Spider-Jackal
 
-Spider-Jackal
 [![](/i/standard/spider-jackal.png)](/art/spider-jackal?size=big)
-| [Big Version](/art/spider-jackal?size=big) [Download Hi-Res](/i/full/spider-jackal.png)
-Spider-Jackal
+[Big Version](/art/spider-jackal?size=big) | [Download Hi-Res](/i/full/spider-jackal.png)
 Drawn **September 17th, 2011**
-Careful with those transmutation spells in the attic. Yaaaay for weird CF chat shout-outs!![](http://art.by.virmir.com/images/gray_wink.gif)
+Careful with those transmutation spells in the attic. ![](http://art.by.virmir.com/images/gray_wink.gif)
+Yaaaay for weird CF chat shout-outs!
 [url=https://art.by.virmir.com/art/spider-jackal][img]https://art.by.virmir.com/i/thumb/spider-jackal.png[/img][/url]
 <a href="https://art.by.virmir.com/art/spider-jackal" target="_blank"><img src="https://art.by.virmir.com/i/thumb/spider-jackal.png" border="0" title="Spider-Jackal" /></a>
 [virart]spider-jackal.png[/virart]

@@ -17,9 +17,8 @@ f_led_by: "drcrazy4"
 f_other_members: "JaK"
 f_rating: "1 vote cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
 f_website: "JS Arts"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_4318", captured: "20051018050854", sha256: "2bf9faff6030654de8e882d96bab0f0670e0aa21e076323fbcc16bc4e146ed08", wayback_url: "https://web.archive.org/web/20051018050854/http://www.toolkitzone.com/games.php?image=4318"}
 ---

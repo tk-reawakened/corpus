@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/ultrax.mysticsoftware.net/library.htm", captured: "20031221152947", sha256: "f9288dffa2e85fb596b60e0e72700d78374341e3dd40056224cb19ae79d9c028", wayback_url: "https://web.archive.org/web/20031221152947/http://ultrax.mysticsoftware.net/library.htm"}
   - {path: "wayback/mysticsoftware.net/ultrax.mysticsoftware.net/library.htm-eb3b43", captured: "20031221152947", sha256: "f9288dffa2e85fb596b60e0e72700d78374341e3dd40056224cb19ae79d9c028", wayback_url: "https://web.archive.org/web/20031221152947/http://ultrax.mysticsoftware.net/library.htm"}

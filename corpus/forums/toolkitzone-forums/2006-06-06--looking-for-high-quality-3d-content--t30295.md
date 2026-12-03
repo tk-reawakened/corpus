@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=30295"
 written: "2006-06-06T04:21:00"
 last_post: "2006-06-06T04:21:00"
 date_confidence: "exact"
-captured: ["20060612045845"]
+captured: ["20060612045845", "20060612045903"]
 author: "Dominea"
 repliers: []
 authors: ["Dominea"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_325254", captured: "20060612045845", sha256: "8bf9fbe5c9fcfc654333b1db1fe7100b7fe62a5c38c37b822eb4c790f1ada209", wayback_url: "https://web.archive.org/web/20060612045845/http://www.toolkitzone.com/forums/viewtopic.php?p=325254"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_30295_highlight_", captured: "20060612045903", sha256: "0fe0a3f589341784264f4947d024d96ff739ebe8b9e0e8fab405649fbd68db77", wayback_url: "https://web.archive.org/web/20060612045903/http://www.toolkitzone.com/forums/viewtopic.php?t=30295&highlight="}
 links:
   - {url: "http://www.avengersoft.com", status: "external", local: null}
   - {url: "http://www.igda.org/indie", status: "external", local: null}

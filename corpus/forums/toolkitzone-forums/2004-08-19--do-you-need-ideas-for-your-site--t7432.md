@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=7432"
 written: "2004-08-19T13:25:00"
 last_post: "2004-08-26T02:58:00"
 date_confidence: "exact"
-captured: ["20050120115817"]
+captured: ["20050120115817", "20050130093818"]
 author: "William"
 repliers: ["Buzzkill2000", "nova11", "Ersuis", "Mark_of_the_Dragon", "DBZ FAN Y2K"]
 authors: ["William", "Buzzkill2000", "nova11", "Ersuis", "Mark_of_the_Dragon", "DBZ FAN Y2K"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_81774_amp_", captured: "20050120115817", sha256: "655eeeacc964427d1841bca6e93f362cfa66a0b0d87fb27dfc308f6689bfa8bf", wayback_url: "https://web.archive.org/web/20050120115817/http://www.toolkitzone.com/forums/viewtopic.php?p=81774&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_7432_amp_", captured: "20050130093818", sha256: "b0f5ad9e181a93d73c4a7609a8e45bff1587080563b4ad79d5ce3b26af35bbb4", wayback_url: "https://web.archive.org/web/20050130093818/http://www.toolkitzone.com/forums/viewtopic.php?t=7432&amp="}
 links:
   - {url: "http://ffdragonsgate.tk", status: "external", local: null}
   - {url: "http://fusionova.fcpages.com", status: "external", local: null}

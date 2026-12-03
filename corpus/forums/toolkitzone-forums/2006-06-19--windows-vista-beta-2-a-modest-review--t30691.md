@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 3
 posts_per_page: 15
 complete: false
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps:
   - {page: 2, start: 16, end: 30, url: "http://toolkitzone.com/forums/viewtopic.php?t=30691&start=15", reason: "never-captured"}
   - {page: 3, start: 31, end: 45, url: "http://toolkitzone.com/forums/viewtopic.php?t=30691&start=30", reason: "never-captured"}
@@ -52,7 +52,7 @@ But there's more to an operating system than its look. To show my open-mindednes
 Windows Vista also includes an interesting new "ratings" system, with which it will decide what software you can use (and not allow you to manually override it!):
 ![](http://img503.imageshack.us/img503/4102/ratings3vz.png)
 (Higher is better.) My pretty good processor and memory are averaged to one, the lowest rating, because of the lack of "gaming graphics", whatever that is supposed to mean. And more amusingly, each time I refresh, my processor and ram fluctuate from three to seven. That is an extremely high margin of error.
-Windows Vista is also quite possibly the first operating system to check if it's okay to do everything. Is it okay to open that folder? Is it okay to copy that file? Is it okay to open the control panel?  it's dangerous, you know. Is it okay to print to that printer?  the admin may not like it, you know. Is it okay to launch that program? Is it okay to uninstall Windows Vista? Is it really, really okay? Really, really, really okay? Hmm, well, is it really, really, really, really okay?
+Windows Vista is also quite possibly the first operating system to check if it's okay to do everything. Is it okay to open that folder? Is it okay to copy that file? Is it okay to open the control panel? — it's dangerous, you know. Is it okay to print to that printer? — the admin may not like it, you know. Is it okay to launch that program? Is it okay to uninstall Windows Vista? Is it really, really okay? Really, really, really okay? Hmm, well, is it really, really, really, really okay?
 I gave up on uninstalling it if not only because the install took literally twelve hours (the Beta 1 install took only forty minutes!).
 
 ### Mick · 2006-06-19 22:55 · #B329000
@@ -108,6 +108,7 @@ By the way, if you installed Vista and want to uninstall it, the fastest way is 
 **Code:**
 
 ```
+
 fixmbr
 
 fixboot

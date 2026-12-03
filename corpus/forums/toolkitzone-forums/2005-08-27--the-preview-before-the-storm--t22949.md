@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=22949"
 written: "2005-08-27T22:36:00"
 last_post: "2005-08-28T22:03:00"
 date_confidence: "exact"
-captured: ["20060109180210", "20060109185229", "20060109185253", "20060109191030", "20060109192843", "20060109195504", "20060109195935", "20060109200000"]
+captured: ["20051018060841", "20060109180210", "20060109185229", "20060109185253", "20060109191030", "20060109192843", "20060109195504", "20060109195935", "20060109200000", "20060109215516", "20060109223351"]
 author: "Tooks"
 repliers: ["Tao-Kun", "RPGLand2000"]
 authors: ["Tooks", "Tao-Kun", "RPGLand2000"]
@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_251082_amp_3Bsid_5f01baa8d85dafe296db95461bd39cf4", captured: "20060109180210", sha256: "a75adc61d31863c78912e5a4381951f5e56d3f56365d186fd4334c08da910ccf", wayback_url: "https://web.archive.org/web/20060109180210/http://www.toolkitzone.com/forums/viewtopic.php?p=251082&amp%3Bsid=5f01baa8d85dafe296db95461bd39cf4"}
@@ -32,6 +32,9 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_251432_amp_3Bsid_5f01baa8d85dafe296db95461bd39cf4", captured: "20060109185253", sha256: "6a54b3daeaff056efcaa2d581460f2d4a11ba3d66e2630229c7f648ae3b0c32d", wayback_url: "https://web.archive.org/web/20060109185253/http://www.toolkitzone.com/forums/viewtopic.php?p=251432&amp%3Bsid=5f01baa8d85dafe296db95461bd39cf4"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_251439_amp_3Bsid_5f01baa8d85dafe296db95461bd39cf4", captured: "20060109195935", sha256: "54c738ad9862603ab8f7b2a33f9eff02f31bfe65d8744a2c74a48567fb50b400", wayback_url: "https://web.archive.org/web/20060109195935/http://www.toolkitzone.com/forums/viewtopic.php?p=251439&amp%3Bsid=5f01baa8d85dafe296db95461bd39cf4"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_251441_amp_3Bsid_5f01baa8d85dafe296db95461bd39cf4", captured: "20060109200000", sha256: "fb5bb0149564d222ba2b6ad619f39ce0249beafb1176e12e7c802a75631b1954", wayback_url: "https://web.archive.org/web/20060109200000/http://www.toolkitzone.com/forums/viewtopic.php?p=251441&amp%3Bsid=5f01baa8d85dafe296db95461bd39cf4"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_22949_amp_3Bsid_7c95990c6f37ba05cb8f6df4fafb4745", captured: "20051018060841", sha256: "db4cfde1213e7641102cb798d2d2d9906bdb2834cca9e83a1f9228997779bf0b", wayback_url: "https://web.archive.org/web/20051018060841/http://www.toolkitzone.com/forums/viewtopic.php?t=22949&amp%3Bsid=7c95990c6f37ba05cb8f6df4fafb4745"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_22949_amp_3Bview_next_amp_3Bsid_5f01baa8d85dafe296db95461bd39cf4", captured: "20060109215516", sha256: "640f5c0971628c9154281fcee22dc1fa875cc74f34947661c23d3de1acffe448", wayback_url: "https://web.archive.org/web/20060109215516/http://www.toolkitzone.com/forums/viewtopic.php?t=22949&amp%3Bview=next&amp%3Bsid=5f01baa8d85dafe296db95461bd39cf4"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_22949_amp_3Bview_previous_amp_3Bsid_5f01baa8d85dafe296db95461bd39cf4", captured: "20060109223351", sha256: "c9dec1719b9ac98501550707b5616ab5de6750939478d5a603395bb8813029d5", wayback_url: "https://web.archive.org/web/20060109223351/http://www.toolkitzone.com/forums/viewtopic.php?t=22949&amp%3Bview=previous&amp%3Bsid=5f01baa8d85dafe296db95461bd39cf4"}
 links:
   - {url: "http://tooks.50megs.com/Game-LOS/Preview-unfinished-2.jpg", status: "external", local: null}
   - {url: "http://www.toolkitzone.com/forums/viewtopic.php?t=22917", status: "captured", local: "wayback/toolkitzone.com/forums/viewtopic.php__t_22917_amp_3Bsid_7c95990c6f37ba05cb8f6df4fafb4745"}

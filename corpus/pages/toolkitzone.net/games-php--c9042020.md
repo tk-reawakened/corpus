@@ -9,27 +9,43 @@ date_confidence: "unknown"
 updated: null
 captured: ["20080402114505"]
 author: null
-repliers: []
-authors: []
-comments_present: 0
-converter_version: "1"
+repliers: ["Zappy", "Juice", "slipknot42388", "munkeeboi"]
+authors: ["Zappy", "Juice", "slipknot42388", "munkeeboi"]
+comments_present: 6
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.net/games.php__image_10758", captured: "20080402114505", sha256: "f7411751d894285480c5586aa0493f1a51ce00acbae0e7149b4684d4398256c7", wayback_url: "https://web.archive.org/web/20080402114505/http://www.toolkitzone.net/games.php?image=10758"}
 ---
 
 # 6 votes cast.
 
-Posted on by (6 ) Talking to Caleb
-**Monday 1.01am, March 24th 2008** **[Zappy](community.php?user=18194)**
+Talking to Caleb
+Posted on **Monday 1.01am, March 24th 2008** by **[Zappy](community.php?user=18194)**
+(6 comments)
 This is where you meet Caleb and he joins your party!
 *6 votes cast.*
-[![TBD](thumb.php?src=forum/images/avatars/11148582094799315251b7a.png&w=60&h=60&iar=false&bw=1)](forum/profile.php?mode=viewprofile&u=18194)
+
+### Zappy · 2008-03-24 18:48 · #c1
+
 Rofl, I love my ratings!
-Dunno who's voting, but they dont deserve 1's, I suggest ignoring them. Looks pretty good - all of them.
-[![TBD](thumb.php?src=forum/images/avatars/111113642547bc6844a51a6.jpg&w=60&h=60&iar=false&bw=1)](forum/profile.php?mode=viewprofile&u=9204)
+
+### Juice · 2008-03-24 21:18 · #c2
+
+Dunno who's voting, but they dont deserve 1's, I suggest ignoring them.
+Looks pretty good - all of them.
+
+### slipknot42388 · 2008-03-24 23:38 · #c3
+
 I would suggest adding a shadow behind the characters. They look really flat. And the blue carpet looks weird. But other then that it's pretty good.
-[![TBD](thumb.php?src=forum/images/avatars/11148582094799315251b7a.png&w=60&h=60&iar=false&bw=1)](forum/profile.php?mode=viewprofile&u=18194)
+
+### Zappy · 2008-03-26 00:17 · #c4
+
 Thanks Guys, but I know none of you will get this game until you play the demo, it has a nice feel when you play, this could be the only game where music with lyrics fit in, thanks for commented, but its impossible for you to feel this games feeling by just looking at some pics, trust me! (Demo's almost complete!)
+
+### munkeeboi · 2008-03-30 12:45 · #c5
+
 What happened to your Pokemon game?
-[![TBD](thumb.php?src=forum/images/avatars/11148582094799315251b7a.png&w=60&h=60&iar=false&bw=1)](forum/profile.php?mode=viewprofile&u=18194)
+
+### Zappy · 2008-03-30 13:50 · #c6
+
 I was never making a pokemon game...

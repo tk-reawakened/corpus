@@ -16,8 +16,7 @@ f_description: "An adventure throughout the land of lynisia fighting darkness an
 f_led_by: "Alexol"
 f_rating: "0 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__file_390", captured: "20060508180128", sha256: "bb501088074203b3380bf7753034bcf4dfb3c6a76788a8c78af5266de6ae6a5d", wayback_url: "https://web.archive.org/web/20060508180128/http://www.toolkitzone.com:80/games.php?file=390&PHPSESSID=2935edb81846252363206946b037afda"}
 ---
@@ -31,7 +30,7 @@ An adventure throughout the land of lynisia fighting darkness and the evil empir
 April 23 2006, 2:16 pm
 This Demo allows you to visit three boards and have a conversation with a spirit
 No votes cast
-(8) **Download Tracker**
+**Download Tracker** (8)
 v = has voted on file | f = given project feedback | c = commented on file
 April 23 2006, 3:19 pm
 holy crap! After no game activity for almost a month, we got 2 demos on the same day!

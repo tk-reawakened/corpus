@@ -20,8 +20,8 @@ pages_present: []
 pages_total: null
 posts_per_page: null
 complete: null
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forum/viewtopic.php__p_487628", captured: "20100101204544", sha256: "2c98f30518edbc4e59f13eef0cad53b935b7ed2536ac588714563dfa1b90e328", wayback_url: "https://web.archive.org/web/20100101204544/http://toolkitzone.com/forum/viewtopic.php?p=487628"}
@@ -40,6 +40,7 @@ Well if any of the few who did play my game (The Deal) they will remember the pr
 **Code:**
 
 ```
+
 Method DealerOfferPrice()
 
 {
@@ -163,6 +164,7 @@ First of all
 **Code:**
 
 ```
+
 n = s[1] + s[2] + s[3] + s[4] + s[5] + s[6] + s[7] + s[8] + s[9] + s[10]/ p
 ```
 
@@ -171,6 +173,7 @@ is
 **Code:**
 
 ```
+
 n = (s[10]/p) + s[1] + s[2] + s[3] + s[4] + s[5] + s[6] + s[7] + s[8] + s[9]
 ```
 
@@ -180,6 +183,7 @@ You should use
 **Code:**
 
 ```
+
 n = (s[1] + s[2] + s[3] + s[4] + s[5] + s[6] + s[7] + s[8] + s[9] + s[10])/p
 ```
 
@@ -196,6 +200,7 @@ I'm not entirely sure why I made this a function but I did. This is where n & z 
 **Code:**
 
 ```
+
 function round()
 
 {

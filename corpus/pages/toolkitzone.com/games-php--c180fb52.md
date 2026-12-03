@@ -16,8 +16,7 @@ f_description: "A spin off of Final Fantasy 7. Play as Cloud and team up with ot
 f_led_by: "Tooks"
 f_rating: "2 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_6478", captured: "20060622013706", sha256: "580ecd7bdccd0071e5c69c25341f73aa1f4929db7f6c908327dc892489d01d07", wayback_url: "https://web.archive.org/web/20060622013706/http://toolkitzone.com/games.php?image=6478"}
 ---

@@ -12,12 +12,12 @@ author: "Tolchok"
 repliers: []
 authors: ["Tolchok"]
 comments_present: 0
+f_about: "No information added."
 f_description: "Enter a world of Gar (anthromorphic bears) instead of human characters. Custom combat in comic style. Contains many subquests and optional items/dungeons for the explorer-type of gamer."
 f_led_by: "Tolchok"
 f_rating: "15 votes cast"
 f_status: "Full Game"
-f_toolkit_version: "2.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__game_764_mode_media", captured: "20060208131201", sha256: "e73c00115e61dd17f3bd88d2f4284f5a1a2ef8f80aa5b74c35b1767c72bd832b", wayback_url: "https://web.archive.org/web/20060208131201/http://www.toolkitzone.com:80/games.php?game=764&mode=media&PHPSESSID=34d9506eec020b99f6326bd2c7822fcb"}
   - {path: "wayback/toolkitzone.com/games.php__mode_files_view_5_game_764", captured: "20060312131156", sha256: "03810a24ddaa230f8fe86f6440cc10b5ac296ee526ed94b75d599f4331763f2e", wayback_url: "https://web.archive.org/web/20060312131156/http://www.toolkitzone.com:80/games.php?mode=files&view=5&game=764&PHPSESSID=4f9de47f615cdf7ab322fff0e26afc0c"}
@@ -40,10 +40,13 @@ source_captures:
 Enter a world of Gar (anthromorphic bears) instead of human characters. Custom combat in comic style. Contains many subquests and optional items/dungeons for the explorer-type of gamer.
 **Garquest**
 September 20 2005, 3:52 am
-After three years of work, Garquest is finally finished, and I am quite satisfied with the full version. The demo that you can download here is obsolete already. The full version has music, improved gameplay, etc.. Download it here now...
-**Latest File**
+After three years of work, Garquest is finally finished, and I am quite satisfied with the full version. The demo that you can download here is obsolete already. The full version has music, improved gameplay, etc..
+Download it here now... **[ [more](games.php?news=2556)]**
 February 2 2006, 6:51 pm
-1. Download this and install it. 2. Download \'Chrs.zip\' and unzip it into C:/program files/garquest/game/garquest2 3. Use trans2.exe and load \'garquest2.gam\' I know it\'s a hassle, but I\'ve tried ever...
+1. Download this and install it.
+2. Download \'Chrs.zip\' and unzip it into C:/program files/garquest/game/garquest2
+3. Use trans2.exe and load \'garquest2.gam\'
+I know it\'s a hassle, but I\'ve tried ever... **[ [more](games.php?file=360)]**
 [![Dark Rider](games/phpThumb.php?src=../mygames/images/764/4487.gif&w=110)](games.php?image=4487)
 [![Darrick the witch hunter](games/phpThumb.php?src=../mygames/images/764/4486.gif&w=110)](games.php?image=4486)
 [![The full version in box.](games/phpThumb.php?src=../mygames/images/764/4042.gif&w=110)](games.php?image=4042)
@@ -53,3 +56,53 @@ September 19, 2005
 August 14, 2005
 May 31, 2005
 [![The full version in box.](games/phpThumb.php?src=../mygames/images/764/4042.gif&w=175)](games.php?image=4042)
+
+## News
+
+**News Items** (3)
+Download it here now...
+July 6 2005, 5:13 am
+I would be glad to share with you that I met someone who is able to create good music.
+Therefore the full version of garquest will have original music....
+June 1 2005, 4:59 am
+Garquest will be in the Summer Expo, with a few extra images that aren't here, and some info that isn't here. You might want to check it out!
+http://expo.indreams-studios.com...
+
+## Files
+
+The server is experiencing difficulties, we apologise for the loss of service and have contacted our hosts. Please try again later.
+[Download Toolkit 3.0.6](http://toolkitzone.com/fileman/files/1058.exe)
+
+## Media
+
+Found a media item for this game? Then click [here](games.php?mode=media&view=report&game=764) and tell us about it!
+1 items
+Source: Toolkit Gamer
+I felt this game deserved its overall score of five stars as it is what an RPG Toolkit is made for. There are hundreds of chests, items and NPCs, as well as guilds you can join and increase your skill level such as thief and warrior.
+[![The Toll gate](games/phpThumb.php?src=../mygames/images/764/1843.gif&w=175)](games.php?image=1843)
+
+## Images
+
+January 1, 2005
+December 28, 2004
+March 7, 2005
+
+## Feedback
+
+**Provide Feedback - Error(s) Encountered**
+You must login to provide feedback.
+Please wait while you are taken back to the feedback page...
+
+## mode=files, view=0
+
+**Full Game Folder** (1)
+I know it\'s a hassle, but I\'ve tried ever...
+
+## mode=files, view=5
+
+**Other Folder** (2)
+February 2 2006, 6:54 pm
+This covers all the enemies, characters, items and spells of garquest.
+It's huge. Watch out, contains spoilers. It is a .PDF...
+January 31 2005, 7:42 pm
+Read this to learn a few things about garquest....

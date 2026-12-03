@@ -2,7 +2,7 @@
 kind: page
 id: "toolkitzone.com/toolkitzone.com/blog.php?mode=view&user=101&view=user"
 site: "toolkitzone.com"
-title: "Spanish:"
+title: "06 February, 2005"
 original_url: "http://www.toolkitzone.com/blog.php?mode=view&view=user&user=101"
 written: "2004-01-28"
 date_confidence: "day"
@@ -16,25 +16,26 @@ f_interests: "Programming, Robotics"
 f_joined: "January 28, 2004"
 f_location: "(redacted: location)"
 f_username: "Dont_Think_So"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/blog.php__mode_view_view_user_user_101", captured: "20051018041529", sha256: "009debc827bd7bbeeb9438b4973da7e876a3f14c330ee9385e5279a1f00a2277", wayback_url: "https://web.archive.org/web/20051018041529/http://www.toolkitzone.com/blog.php?mode=view&view=user&user=101"}
 ---
 
-# Spanish:
+# 06 February, 2005
 
-**User Entries** (2)
-06 February, 2005
-Long story short, here are my grades: A- : A- A A+ A- A 4.5 Yay. 4.5. A personal best. Now I just need more extracurricular activities to be better than the other kid that I know of that has a 4.5... Grr....
-**Spanish:**
-**Hon English**
-**Bio-Technology:**
-**Hon Algebra 2:**
-**Drama:**
-**Hon Biology:**
-*GPA:*
+Long story short, here are my grades:
+**Spanish:** A-
+**Hon English**: A-
+**Bio-Technology:** A
+**Hon Algebra 2:** A+
+**Drama:** A-
+**Hon Biology:** A
+*GPA:* 4.5
+Yay. 4.5. A personal best.
+Now I just need more extracurricular activities to be better than the other kid that I know of that has a 4.5... Grr....
 21 September, 2004
-Yes! I finally got my STAR test results back today. All 90's :) For those that don't know what STAR is, it compares you with every other student in your state (California), then gives you a percentage. 99% means you got teh same score or better than 99% of the people in your state. 1% is the opposite. I got two 99's, a 97 and a 93.
+Yes! I finally got my STAR test results back today. All 90's :)
+For those that don't know what STAR is, it compares you with every other student in your state (California), then gives you a percentage. 99% means you got teh same score or better than 99% of the people in your state. 1% is the opposite. I got two 99's, a 97 and a 93.
 ![](forums/images/avatars/12032526974109e49412700.jpg)
 Dont_Think_So
 January 28, 2004

@@ -2,7 +2,7 @@
 kind: page
 id: "rpgtoolkit.net/rpgtoolkit.net/member/seafroggys/achievements/"
 site: "rpgtoolkit.net"
-title: "Darkened Worlds / Grindalf"
+title: "Golden Sword for Topics"
 original_url: "http://rpgtoolkit.net/member/seafroggys/achievements/"
 written: null
 date_confidence: "unknown"
@@ -12,49 +12,63 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/member/seafroggys/achievements/index", captured: "20140309070549", sha256: "ff9b484faab6b738ae693f03391dd8df70dec2613ea685365539e78e20f4fce1", wayback_url: "https://web.archive.org/web/20140309070549/http://rpgtoolkit.net/member/seafroggys/achievements/"}
 ---
 
-# Darkened Worlds / Grindalf
+# Golden Sword for Topics
 
+Darkened Worlds / Grindalf
 there are no other members currently online
 [![Seafroggys](thumb/80/community/images/avatars/upload/141_1333507216.GIF)](member/seafroggys/)
-Official Reviewer, Musician Guild 2004 Seafroggys
-January 13th, 2009 **Golden Sword for Topics**
+Seafroggys
+Official Reviewer, Musician Guild
+**Golden Sword for Topics**
+January 13th, 2009
 Seafroggys has been awarded a Golden Sword after starting 100 topics
 10 members have this achievement
-December 22nd, 2009 **Golden Sword for Activity**
+**Golden Sword for Activity**
+December 22nd, 2009
 Seafroggys has been awarded a Golden Sword after being active on 1,000 different days
 4 members have this achievement
-December 31st, 2010 **Golden Stripes**
+**Golden Stripes**
+December 31st, 2010
 Seafroggys has been awarded the Golden Stripes after becoming a staff member
 9 members have this achievement
-November 25th, 2008 **Silver Sword for Posting**
+**Silver Sword for Posting**
+November 25th, 2008
 Seafroggys has been awarded a Silver Sword after writing 1,000 posts
 7 members have this achievement
-November 18th, 2008 **Bronze Sword for Downloads**
+**Bronze Sword for Downloads**
+November 18th, 2008
 Seafroggys has been awarded a Bronze Sword after downloading 10 games
 46 members have this achievement
-December 13th, 2008 **Bronze Sword for Comments**
+**Bronze Sword for Comments**
+December 13th, 2008
 Seafroggys has been awarded a Bronze Sword after giving 100 comments
 23 members have this achievement
-Yesterday at 6:05pm **Bronze Sword for Likes**
+**Bronze Sword for Likes**
+Yesterday at 6:05pm
 Seafroggys has been awarded a Bronze Sword after liking 100 things
 12 members have this achievement
-January 31st, 2010 **Bronze Sword for Reviews**
+**Bronze Sword for Reviews**
+January 31st, 2010
 Seafroggys has been awarded a Bronze Sword after reviewing 10 games
 4 members have this achievement
-April 8th, 2010 **Stone Sword for Feedback**
+**Stone Sword for Feedback**
+April 8th, 2010
 Seafroggys has been awarded a Stone Sword after being liked 50 times
 35 members have this achievement
-December 17th, 2006 **Stone Sword for Shares**
+**Stone Sword for Shares**
+December 17th, 2006
 Seafroggys has been awarded a Stone Sword after sharing 25 things
 45 members have this achievement
-October 6th, 2013 **Stone Sword for Helpfulness**
+**Stone Sword for Helpfulness**
+October 6th, 2013
 Seafroggys has been awarded a Stone Sword after being helpful 25 times
 13 members have this achievement
-January 25th, 2007 **Wooden Sword for Contributions**
+**Wooden Sword for Contributions**
+January 25th, 2007
 Seafroggys has been awarded a Wooden Sword after contributing 1 thing
 41 members have this achievement

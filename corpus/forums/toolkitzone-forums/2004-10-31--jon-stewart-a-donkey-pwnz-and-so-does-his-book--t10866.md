@@ -3,7 +3,7 @@ kind: forum-thread
 id: "toolkitzone-forums/10866"
 site: "toolkitzone.com"
 board: "toolkitzone.com forums (phpBB2)"
-forum: "Cubic"
+forum: "OT Republic embassy"
 skin: "phpbb2"
 thread_id: "10866"
 title: "Jon Stewart (a donkey) pwnz, and so does his book!"
@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=10866"
 written: "2004-10-31T23:40:00"
 last_post: "2004-11-02T04:25:00"
 date_confidence: "exact"
-captured: ["20041226085901"]
+captured: ["20041226085901", "20041228174823"]
 author: "ForeverNoobish"
 repliers: ["Dark Paladin", "Gnarf", "the_slasher07"]
 authors: ["ForeverNoobish", "Dark Paladin", "Gnarf", "the_slasher07"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_120227_amp_", captured: "20041226085901", sha256: "05b5df505e13b2820e14adfc1fa5ee1954c5607cf65021aa97cdb64b6eec7bc5", wayback_url: "https://web.archive.org/web/20041226085901/http://www.toolkitzone.com/forums/viewtopic.php?p=120227&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_10866_amp_", captured: "20041228174823", sha256: "cfc7e31b75354d1f640c8d798673d9b473c938e7f951235a19f54945b8d545e9", wayback_url: "https://web.archive.org/web/20041228174823/http://www.toolkitzone.com/forums/viewtopic.php?t=10866&amp="}
 links:
   - {url: "http://www.mssu.edu/projectsouthasia/DigitalImagery/Maps/Asia-Physical/Asia1920Physical.jpg", status: "external", local: null}
 ---

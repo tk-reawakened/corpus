@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=24350"
 written: "2005-10-16T21:16:00"
 last_post: "2005-10-17T11:48:00"
 date_confidence: "exact"
-captured: ["20051212023210"]
+captured: ["20051212023210", "20060111110642"]
 author: "Scott92002000"
 repliers: ["zzz", "hazard-9", "OBCT", "Buzzkill2000"]
 authors: ["Scott92002000", "zzz", "hazard-9", "OBCT", "Buzzkill2000"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "utf-8"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_264979_amp_3Bsid_b4534c849086ea60f22aa5790d1e69a7", captured: "20051212023210", sha256: "462f715c49c8588b0fba1c83554c3cfa5a1c875d618604458b48811698394524", wayback_url: "https://web.archive.org/web/20051212023210/http://toolkitzone.com/forums/viewtopic.php?p=264979&amp%3Bsid=b4534c849086ea60f22aa5790d1e69a7"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_24350_amp_3Bsid_4324174f595c7258485ba558b2f120f0", captured: "20060111110642", sha256: "7ea402d4d8254228151524e93468bcecdee5724365dd6339e1dcf529b58e15e9", wayback_url: "https://web.archive.org/web/20060111110642/http://www.toolkitzone.com/forums/viewtopic.php?t=24350&amp%3Bsid=4324174f595c7258485ba558b2f120f0"}
 links: []
 ---
 

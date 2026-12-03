@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=23475"
 written: "2005-09-13T05:19:00"
 last_post: "2005-09-13T05:19:00"
 date_confidence: "exact"
-captured: ["20051107040754"]
+captured: ["20051107040754", "20051107055107"]
 author: "Zio"
 repliers: []
 authors: ["Zio"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "utf-8"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_256753_amp_3Bsid_2d4b9306af6d1b871ab294752492fbe1", captured: "20051107040754", sha256: "ddcd6073305128a2556338f07d20c3e44dad1bd3fbb641459560ba4ff6f70c65", wayback_url: "https://web.archive.org/web/20051107040754/http://www.toolkitzone.com/forums/viewtopic.php?p=256753&amp%3Bsid=2d4b9306af6d1b871ab294752492fbe1"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_23475_amp_3Bhighlight__amp_3Bsid_2d4b9306af6d1b871ab294752492fbe1", captured: "20051107055107", sha256: "d0837f563ccc3960a1d4a17ee48a81c587cee5b4272bd7fce6fae1567cdf63ae", wayback_url: "https://web.archive.org/web/20051107055107/http://www.toolkitzone.com/forums/viewtopic.php?t=23475&amp%3Bhighlight=&amp%3Bsid=2d4b9306af6d1b871ab294752492fbe1"}
 links: []
 ---
 

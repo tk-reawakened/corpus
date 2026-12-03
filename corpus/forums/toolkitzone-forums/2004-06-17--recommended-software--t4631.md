@@ -11,17 +11,17 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=4631"
 written: "2004-06-17T18:04:00"
 last_post: "2005-04-05T21:06:00"
 date_confidence: "exact"
-captured: ["20040912085320", "20040925162120", "20050110142957", "20050406052614", "20050414100851", "20050414100919", "20050414101026", "20050414101724", "20050414205517", "20050414205521", "20050414205528", "20050414210026", "20050414210055", "20050414210132", "20050414210246", "20050414210308"]
+captured: ["20040912085320", "20040925162120", "20040929152703", "20050110142957", "20050406052614", "20050414100851", "20050414100919", "20050414101026", "20050414101724", "20050414205517", "20050414205521", "20050414205528", "20050414210026", "20050414210055", "20050414210132", "20050414210246", "20050414210308"]
 author: "Xavier"
-repliers: ["gcn_zelda", "The_Anonym0us", "Deathy", "Moo Of Doom", "DarkwinterDreams", "tacofernandez", "Ross L.", "Rueben", "TKGB", "Michael J. Hill", "ArchGaden", "lavarock09"]
-authors: ["Xavier", "gcn_zelda", "The_Anonym0us", "Deathy", "Moo Of Doom", "DarkwinterDreams", "tacofernandez", "Ross L.", "Rueben", "TKGB", "Michael J. Hill", "ArchGaden", "lavarock09"]
-posts_present: 17
+repliers: ["gcn_zelda", "The_Anonym0us", "Deathy", "Moo Of Doom", "DarkwinterDreams", "tacofernandez", "Chaos", "Grant", "Pezzer", "Randy", "Seafroggys", "Ross L.", "Rueben", "TKGB", "Michael J. Hill", "ArchGaden", "lavarock09"]
+authors: ["Xavier", "gcn_zelda", "The_Anonym0us", "Deathy", "Moo Of Doom", "DarkwinterDreams", "tacofernandez", "Chaos", "Grant", "Pezzer", "Randy", "Seafroggys", "Ross L.", "Rueben", "TKGB", "Michael J. Hill", "ArchGaden", "lavarock09"]
+posts_present: 24
 pages_present: [1, 2]
 pages_total: 2
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_121833_amp_", captured: "20050110142957", sha256: "7af5979a8b9aa86ec02fa2f72543ed3d58f8587b70162e8e9d931acbba86773f", wayback_url: "https://web.archive.org/web/20050110142957/http://www.toolkitzone.com/forums/viewtopic.php?p=121833&amp="}
@@ -40,14 +40,28 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_75680_amp_", captured: "20040912085320", sha256: "87fa32572f68ec261e1b08548cb3a54a4c3d25612abe6ed5fd9d90383f0419cb", wayback_url: "https://web.archive.org/web/20040912085320/http://www.toolkitzone.com/forums/viewtopic.php?p=75680&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_75887_amp_", captured: "20050414210026", sha256: "7533e3a06daf661a7995dc4a19be2dd8aaf0ac73931ad85eec26fd9dbfa5cd84", wayback_url: "https://web.archive.org/web/20050414210026/http://www.toolkitzone.com/forums/viewtopic.php?p=75887&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_76058_amp_", captured: "20040925162120", sha256: "5551314112061b72771470c4d9516b0207ffd668783dc060e7f20b5f94f205b8", wayback_url: "https://web.archive.org/web/20040925162120/http://www.toolkitzone.com/forums/viewtopic.php?p=76058&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_4631_amp_", captured: "20040929152703", sha256: "f609a6bf900b3498f847501add72466d09eb9fae4c410783e637858ee8c99ded", wayback_url: "https://web.archive.org/web/20040929152703/http://www.toolkitzone.com/forums/viewtopic.php?t=4631&amp="}
 links:
   - {url: "http://amazon.com", status: "external", local: null}
+  - {url: "http://intrepidrsoftware.superihost.com", status: "external", local: null}
   - {url: "http://modplug.com", status: "external", local: null}
+  - {url: "http://mysticsoftware.net/images/banner_tkarmy.png", status: "captured", local: "wayback/mysticsoftware.net/images/banner_tkarmy.png"}
+  - {url: "http://soulforgemusic.com", status: "external", local: null}
+  - {url: "http://thanian-nation.com/dwd/", status: "external", local: null}
+  - {url: "http://thanian-nation.com/dwd/site/img/dwdbanner.jpg", status: "external", local: null}
   - {url: "http://www.anvilstudio.com/", status: "external", local: null}
+  - {url: "http://www.cblade.geahost.com/banner.gif", status: "external", local: null}
+  - {url: "http://www.cywh.com/ot/", status: "external", local: null}
   - {url: "http://www.goldwave.com", status: "external", local: null}
+  - {url: "http://www.intrepidmusic.moonfruit.com", status: "external", local: null}
+  - {url: "http://www.intrepidrsoftware.tk", status: "external", local: null}
   - {url: "http://www.jazzware.com/", status: "external", local: null}
+  - {url: "http://www.mysticsoftware.net/images/tk_army.png", status: "captured", local: "wayback/mysticsoftware.net/images/tk_army.png"}
   - {url: "http://www.powertabs.net", status: "external", local: null}
   - {url: "http://www.skale.org/", status: "external", local: null}
+  - {url: "http://www.toolkitzone.com/blog.php?id=210", status: "captured", local: "wayback/toolkitzone.com/blog.php__id_210"}
+  - {url: "http://www.toolkitzone.com/blog.php?user=Chaos", status: "never-captured", local: null}
+  - {url: "http://www.toolkitzone.com/stuff/files/1060/king_xavier.gif", status: "never-captured", local: null}
 ---
 
 # Recommended Software
@@ -98,6 +112,77 @@ A free module tracker which supports all major module formats, VST plugins, MP3 
 >
 
 Thanks for that one. I swear I could not remember what it was called...
+
+### Chaos · 2004-06-18 21:55 · #B47388
+
+As Dwd did i too definately reccomend Cubase. In the past ive used:
+Magix Audio and Midi Studio Delux 2004
+Fruityloops
+Anvil Studio
+Before going onto Cubase. Ide have to say that Anvil studio and Fruityloops were the most user freindly. However Magix had alot of nice extra features at the cost of easy usability. I dont think Magix know the meaning of the words "User Freindly" and are probably baffled by the concept of a "Simple and clean interface".
+_________________
+Welcome to MY world...
+[my blog, yeh its dull](http://www.toolkitzone.com/blog.php?user=Chaos)
+![](http://www.cblade.geahost.com/banner.gif)
+<http://soulforgemusic.com>
+Im ALWAYS the mage..... boom!
+
+### DarkwinterDreams · 2004-06-19 09:53 · #B47545
+
+I once started with the program midisoft about 11 or 12 years ago (Back when i knew nothing about music except that it was sound and some of it was cool)
+Looking back midisoft was a very nice program to start out with however in October 2003 I'd been working with cubase AV for 5 years and now I am working with Cubase SL since october 2003 and it just is wonderfull
+_________________
+[![](http://thanian-nation.com/dwd/site/img/dwdbanner.jpg)](http://thanian-nation.com/dwd/)
+
+### Grant · 2004-06-23 00:01 · #B48985
+
+I own Magix and yeah its really complicated, but Anvil Studios is good. Its easy to use, you can be making music in a matter of minutes.
+<http://www.anvilstudio.com/>
+
+### Pezzer · 2004-07-04 09:32 · #B53883
+
+I'd have to say go with cubasis, one of the best avaliable music creation software. As DwD said, get yourself SL if you've got money to spend!
+_________________
+.:: [Intrepid R Software](http://www.intrepidrsoftware.tk):: ["New Look" Intrepid R Software Site](http://intrepidrsoftware.superihost.com):: [Intrepid Music](http://www.intrepidmusic.moonfruit.com)::.
+![](http://www.toolkitzone.com/stuff/files/1060/king_xavier.gif)
+Bow down to our lord and master... King Xavier
+![](http://www.mysticsoftware.net/images/tk_army.png)
+-Pezzer
+
+### Randy · 2004-07-07 03:37 · #B55127
+
+I still use Midisoft Musicmagic. :p (no link..it's an archaic program)
+Yes, it's limited, but I can do a lot with it in combination with my collection of soundfonts.
+To make mp3s/recording I use Cool Edit Pro 2.0 (www.syntrillium.com).
+_________________
+[![](http://mysticsoftware.net/images/banner_tkarmy.png)](http://www.cywh.com/ot/)
+I wanna conquer the world, give all the the idiots a brand new religion.
+Blog - [Click Here](http://www.toolkitzone.com/blog.php?id=210)
+
+### Seafroggys · 2004-07-07 06:22 · #B55165
+
+I have Cakewalk Sonar 2, though sadly it is a downloaded version Sad
+(Oh dear lord, for those who remember the warez days will never let me live that one down)
+Though I do own Cakewalk Express 8, which I was fine with using, its just I needed Sonar for a couple of the extra midi benefits.
+Anvil Studios suck. It was me who introduced it into this community (yay!) and it was fine, until they started coming out with new versions that took away many of the midi options and made it availble only in purchase.
+Luckily I have a version from December 2000 still on my computer, even though its bug-ridden as hell.
+_________________
+Ignore the propaganda. Focus on what you see.
+- Jeffrey Sinclair
+
+### DarkwinterDreams · 2004-07-07 10:29 · #B55183
+
+**Randy wrote:**
+
+> I still use Midisoft Musicmagic. :p (no link..it's an archaic program)
+> Yes, it's limited, but I can do a lot with it in combination with my collection of soundfonts.
+> To make mp3s/recording I use Cool Edit Pro 2.0 (www.syntrillium.com).
+>
+
+I loved midisoft it really hurt me when I had to let it go as i got a new comp about 6 years ago however i got cubase AV instead of it and I was very fast addicted to it
+then i got a new comp in december and I just had to buy Cubase SL wonderfull program a shame that windows just sucks next comp will be a mac if i will get a new one ever as currenly I would rather work with hardware.....
+_________________
+[![](http://thanian-nation.com/dwd/site/img/dwdbanner.jpg)](http://thanian-nation.com/dwd/)
 
 ### Ross L. · 2004-07-15 22:04 · #B59578
 

@@ -16,8 +16,7 @@ f_description: "Making a living by any means you want, journey from town to town
 f_led_by: "insert name here"
 f_rating: "24 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_6829", captured: "20060713213507", sha256: "788377605b0b49dd286c151fa9437a1488c77e7122845b3ff5593e213a309d3f", wayback_url: "https://web.archive.org/web/20060713213507/http://toolkitzone.com/games.php?image=6829"}
 ---
@@ -29,7 +28,8 @@ Design
 Making a living by any means you want, journey from town to town, travel the continents, meet fun and mysterious people, explore dungeons...all as Lyonde'er, the mischevous gnome.
 **Lyonde'er : The journey begins**
 July 11 2006, 4:15 am
-The first in-game board, and the first board of the *DEMO* Yeah, im excited too. Its not exactly detailed, but I think its got a "smooth" look to it, kind of like the very first boards for this game, if any of you remember them.
+The first in-game board, and the first board of the *DEMO* Yeah, im excited too.
+Its not exactly detailed, but I think its got a "smooth" look to it, kind of like the very first boards for this game, if any of you remember them.
 ![In-Game-Mwin](/mygames/images/1674/6829.PNG)
 July 11 2006, 8:59 am
 I liked the other style better, on your first boards. More realistic

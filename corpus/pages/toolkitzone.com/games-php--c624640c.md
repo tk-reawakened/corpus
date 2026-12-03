@@ -16,9 +16,8 @@ f_description: "I am making possibly a series of games called: Burning Horizon"
 f_led_by: "ageofpies"
 f_rating: "0 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
 f_website: "Ageofpies Productions"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_6878", captured: "20060718014354", sha256: "f9ba3c20ca85da3b619962df612f7861abd811694df0ffe4cc8f42fad05da5a1", wayback_url: "https://web.archive.org/web/20060718014354/http://www.toolkitzone.com/games.php?image=6878"}
 ---
@@ -29,7 +28,6 @@ July 17, 2006, 1:18 pm
 Development
 I am making possibly a series of games called: Burning Horizon
 **Burning Horizon series**
-> The Demos World Map corner! [In-Game Gallery](games.php?mode=images&view=0&game=2033)
 July 15 2006, 5:13 pm
 The demos world map, curently just the top right corner of the world map but blocked off! ... in the full game the mountains blocking off arent there ... duhh ... comments plz!
 No votes cast

@@ -14,11 +14,10 @@ authors: ["Linkin"]
 comments_present: 0
 f_author_source: "Ripped by Linkin"
 f_description: "Set of three slashes in different directions from RPG Maker."
-f_downloads: "195"
 f_name: "RM2K Slash"
 f_size: "4.9 kb"
 f_submitted_by: "Linkin"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/fileman.php__id_5_file_356", captured: "20041114084058", sha256: "31bd33708bf4770bfaf9cca30ed3ce0896db7ceedc180e51d40116a80314a18b", wayback_url: "https://web.archive.org/web/20041114084058/http://www.toolkitzone.com/fileman.php?id=5&file=356"}
   - {path: "wayback/toolkitzone.com/fileman.php__id_3_file_356", captured: "20060302211037", sha256: "130afc49e92b9a28b84fb204f8222dbfc76cb2a92ee59ffd101481c12af85874", wayback_url: "https://web.archive.org/web/20060302211037/http://www.toolkitzone.com/fileman.php?id=3&file=356"}
@@ -28,4 +27,3 @@ source_captures:
 # RM2K Slash
 
 Set of three slashes in different directions from RPG Maker.
-**screenshots**

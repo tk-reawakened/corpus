@@ -14,7 +14,7 @@ authors: []
 comments_present: 0
 path: "Library > Games"
 f_about: "The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects."
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/library.php__mode_browse_sec_4", captured: "20051212204945", sha256: "dc07ea0858501d58684a141da393d76b6275090b21124bf8f87dbfb0e119bcd0", wayback_url: "https://web.archive.org/web/20051212204945/http://toolkitzone.com:80/library.php?mode=browse&sec=4&PHPSESSID=22af9c29bceeb94dce4bcfc8b732692e"}
 ---
@@ -23,11 +23,11 @@ source_captures:
 
 **Library > Games**
 **Sub-Categories**
-(23) **Documents**
+**Documents** (23)
 results per page
-5 10 20 30 40 50
+51020304050
 sort by
-author date added title type
+authordate addedtitletype
 Library > Games > Design
 December 7 2005, 6:04 am
 Following up his piece on bosses, Yammy takes his unique approach of creating characters to troops.
@@ -46,8 +46,8 @@ October 3 2005, 4:20 pm
 The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects.
 **Single Keyword**
 **Search In**
-keywords author
+keywordsauthor
 **Results per Page**
-5 10 20 30 40 50
+51020304050
 **Sort By**
-author date added title type
+authordate addedtitletype

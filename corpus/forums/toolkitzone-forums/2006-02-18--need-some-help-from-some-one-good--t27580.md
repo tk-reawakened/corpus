@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "utf-8"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_301117_amp_3Bsid_23600f9be0666c28742bdbbf47a91ce0", captured: "20060303102326", sha256: "934c0d4b274f54805c498fb4a0622516c501b6009cbae5fee39babc59691901a", wayback_url: "https://web.archive.org/web/20060303102326/http://toolkitzone.com/forums/viewtopic.php?p=301117&amp%3Bsid=23600f9be0666c28742bdbbf47a91ce0"}
@@ -138,6 +138,7 @@ for example in a program you can set a varible to a value for example
 **Code:**
 
 ```
+
 random(2, setvarible!)
 
 if(setvarible!==1){var!=true}
@@ -150,6 +151,7 @@ Then somewhere else you can check to see what a varible is, running a program ac
 **Code:**
 
 ```
+
 if(var!==true)
 
 {
@@ -190,6 +192,7 @@ There are two different types of variables in RPGCode. Numerical variables can o
 **Code:**
 
 ```
+
 numapple! = prompt("How many apples do you want to buy?")
 
 mwin("You purchased <numapple!> apples!")
@@ -203,6 +206,7 @@ Okay, same program but with a loop to add the apples to the player's inventory. 
 **Code:**
 
 ```
+
 numapple! = prompt("How many apples do you want to buy?")
 
 // So we have the same program as above minus a line.  The

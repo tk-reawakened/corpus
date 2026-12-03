@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/reviews/apocoliptium_hyren.htm", captured: "20020804054502", sha256: "92652e113eb56675bb971f9a3dbfb435d3d9974d05a5cca395ccd7623f1d130e", wayback_url: "https://web.archive.org/web/20020804054502/http://www.mysticsoftware.net/reviews/apocoliptium_hyren.htm"}
 ---
@@ -32,6 +32,7 @@ source_captures:
 ![](../images/top-ne.gif)
 ![](../images/top-w.gif)
 Plug-ins
+- Savage
 ![](../images/top-e.gif)
 ![](../images/top-sw.gif)
 ![](../images/top-s.gif)
@@ -41,7 +42,8 @@ Plug-ins
 ![](../images/top-ne.gif)
 ![](../images/top-w.gif)
 **Apocoliptium**
-Reviewer: Hyren Game Author: Virtue Software
+Reviewer: Hyren
+Game Author: Virtue Software
 First off, it's got a stupid name. I mean, Apocliptiwhat!?
 **Graphics 6/10**
 All ripped, but well used. Except for the mysterious lack of walls and some profile images...

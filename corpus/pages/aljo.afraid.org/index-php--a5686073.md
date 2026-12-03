@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/aljo.afraid.org/index.php__page_17", captured: "20060620185310", sha256: "6a0b115922658880c42d05e1d40571d830ba04eec93fb9f90882f8e9e74a676b", wayback_url: "https://web.archive.org/web/20060620185310/http://aljo.afraid.org:80/index.php?page=17"}
 ---

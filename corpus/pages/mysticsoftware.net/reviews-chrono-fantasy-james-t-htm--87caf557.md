@@ -13,7 +13,7 @@ repliers: []
 authors: ["Reviewer:"]
 comments_present: 0
 f_author: "Reviewer:"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/reviews/Chrono_Fantasy_James_T.htm", captured: "20040419135034", sha256: "a44736ecd3c646ac5851daffcff72c16539d5c78837f7b676aec4d69aa0d9fd0", wayback_url: "https://web.archive.org/web/20040419135034/http://mysticsoftware.net/reviews/Chrono_Fantasy_James_T.htm"}
 ---
@@ -31,7 +31,8 @@ James T
 50/100
 Main/Start
 69/100
-The start up screen is good in this game. It has a 3D picture and...and (um) that's it. The thing that tells you the story at the top is to slow and you have to go through about 50 of them to start the game.
+The start up screen is good in this game. It has a 3D picture and...and (um) that's it.
+The thing that tells you the story at the top is to slow and you have to go through about 50 of them to start the game.
 Graphics:
 40/100
 All the tiles in Chrono Fantasy are the default ones and for the characters and enemies are from RPG Maker tiles.
@@ -54,4 +55,5 @@ Resource Section
 New Files
 Updated Files
 ![](../images/statistics.png)
+in 800x600x32 or higher resolution.
 Mystic Software (HTML) v2.0

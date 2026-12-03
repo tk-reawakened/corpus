@@ -12,8 +12,8 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-f_links: "Pigments Arts Company All rights reserved 2004"
-converter_version: "1"
+f_links: "Pigments Arts Company"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/piarts.mysticsoftware.net/index", captured: "20041010231439", sha256: "9c1b0b2b0b4a9768afacdbc34d22d72f49d049d6dba0a54a5302030bc4308787", wayback_url: "https://web.archive.org/web/20041010231439/http://piarts.mysticsoftware.net/"}
   - {path: "wayback/mysticsoftware.net/piarts.mysticsoftware.net/index-59d800", captured: "20041010231439", sha256: "9c1b0b2b0b4a9768afacdbc34d22d72f49d049d6dba0a54a5302030bc4308787", wayback_url: "https://web.archive.org/web/20041010231439/http://piarts.mysticsoftware.net/"}

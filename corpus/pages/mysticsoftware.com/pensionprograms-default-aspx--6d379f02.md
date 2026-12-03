@@ -12,18 +12,18 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.com/PensionPrograms/Default.aspx__tabid_35_amp_", captured: "20040902111902", sha256: "3f1c88abfeef8383356cd5a830e980e3ca431ad3eaeec4ad2054e420c1282642", wayback_url: "https://web.archive.org/web/20040902111902/http://www.mysticsoftware.com:80/PensionPrograms/Default.aspx?tabid=35&amp"}
 ---
 
 # --Dwight Harris, CLU
 
-[Home![*](/PensionPrograms/images/breadcrumb.gif)](/PensionPrograms/Default.aspx?tabid=35)
+[![*](/PensionPrograms/images/breadcrumb.gif)Home](/PensionPrograms/Default.aspx?tabid=35)
 About Us
 Your Pension
 ![](Portals/2/Skins/SC_PP/Leads2.png)
-*“ **PUT TAX SAVINGS FIRST...RATE OF RETURN SECOND“***
+*“**PUT TAX SAVINGS FIRST...RATE OF RETURN SECOND“***
 **--Dwight Harris, CLU**
 Welcome
 Advanced Pension Programs is The premier source for the high income/high net worth professional seeking income tax deferral and asset protection strategies.

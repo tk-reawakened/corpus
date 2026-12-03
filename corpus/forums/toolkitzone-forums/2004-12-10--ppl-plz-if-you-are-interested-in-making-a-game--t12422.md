@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12422"
 written: "2004-12-10T23:17:00"
 last_post: "2004-12-14T21:36:00"
 date_confidence: "exact"
-captured: ["20050119034031"]
+captured: ["20050119034031", "20050125195143"]
 author: "locke7779"
 repliers: ["sivart", "Flicky", "TheBrainchild", "Gnarf", "akura davis", "Caliber Mengsk", "nascarjake"]
 authors: ["locke7779", "sivart", "Flicky", "TheBrainchild", "Gnarf", "akura davis", "Caliber Mengsk", "nascarjake"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_139641_amp_", captured: "20050119034031", sha256: "ee26070e49d427ddfbab9caa9b2458c21841e97fa147d1c9cff55bf6df4238b8", wayback_url: "https://web.archive.org/web/20050119034031/http://www.toolkitzone.com:80/forums/viewtopic.php?p=139641&amp"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12422_amp_", captured: "20050125195143", sha256: "3e4e3071d10bb7c5a745650caab97146aed4b9b149c5f3a0f8a3056a65378c87", wayback_url: "https://web.archive.org/web/20050125195143/http://www.toolkitzone.com/forums/viewtopic.php?t=12422&amp="}
 links:
   - {url: "http://onrpg.com/contentid-3.html", status: "external", local: null}
 ---

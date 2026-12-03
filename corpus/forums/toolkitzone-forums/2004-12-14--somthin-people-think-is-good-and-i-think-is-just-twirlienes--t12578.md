@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12578"
 written: "2004-12-14T02:42:00"
 last_post: "2004-12-15T18:32:00"
 date_confidence: "exact"
-captured: ["20050119034150"]
+captured: ["20050119034150", "20050129185645"]
 author: "zzz"
 repliers: ["nova11", "machsprinter", "seveneternal"]
 authors: ["zzz", "nova11", "machsprinter", "seveneternal"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_139397_amp_", captured: "20050119034150", sha256: "a8af2743479084c0f8e24bb6a907c8ab6ff7ad47be710a1038414510bbb65e71", wayback_url: "https://web.archive.org/web/20050119034150/http://www.toolkitzone.com/forums/viewtopic.php?p=139397&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12578_amp_", captured: "20050129185645", sha256: "53ddc1e860b53f73d3764806458f53eb614022d9ea09131a822e795ed3ab9c44", wayback_url: "https://web.archive.org/web/20050129185645/http://www.toolkitzone.com/forums/viewtopic.php?t=12578&amp="}
 links:
   - {url: "http://www.deviantart.com/view/13147035/", status: "external", local: null}
 ---

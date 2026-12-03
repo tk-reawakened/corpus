@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/crystalproductions.mysticsoftware.net/index", captured: "20030426081048", sha256: "b597a53c3b2bed471aacd4e8e0b1be4c6f09dba7d4b5a9e21136d8b8d323a621", wayback_url: "https://web.archive.org/web/20030426081048/http://crystalproductions.mysticsoftware.net/"}
   - {path: "wayback/mysticsoftware.net/crystalproductions.mysticsoftware.net/index-8659ea", captured: "20030426081048", sha256: "b597a53c3b2bed471aacd4e8e0b1be4c6f09dba7d4b5a9e21136d8b8d323a621", wayback_url: "https://web.archive.org/web/20030426081048/http://crystalproductions.mysticsoftware.net/"}

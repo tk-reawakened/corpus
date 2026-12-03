@@ -3,7 +3,7 @@ kind: forum-thread
 id: "toolkitzone-forums/9205"
 site: "toolkitzone.com"
 board: "toolkitzone.com forums (phpBB2)"
-forum: "Cubic"
+forum: "OT Republic embassy"
 skin: "phpbb2"
 thread_id: "9205"
 title: "Elephants / Donkeys"
@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=9205"
 written: "2004-09-22T11:30:00"
 last_post: "2004-09-26T21:23:00"
 date_confidence: "exact"
-captured: ["20041226085829"]
+captured: ["20041226085829", "20050108024850"]
 author: "joao_foscarini"
 repliers: ["Dark Paladin", "threefjefff", "edenane", "R043482", "sivart"]
 authors: ["joao_foscarini", "Dark Paladin", "threefjefff", "edenane", "R043482", "sivart"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_101203_amp_", captured: "20041226085829", sha256: "315319ca62c7350692f6ac4f5614afeb7f0f7069e49c5492b79eb49850a90ffb", wayback_url: "https://web.archive.org/web/20041226085829/http://www.toolkitzone.com/forums/viewtopic.php?p=101203&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_9205_amp_", captured: "20050108024850", sha256: "443760475dd9833318c255ac8f47322541c7ff8652c9a465e0c06393970ab1b5", wayback_url: "https://web.archive.org/web/20050108024850/http://www.toolkitzone.com/forums/viewtopic.php?t=9205&amp="}
 links:
   - {url: "http://img.slate.msn.com/media/93000/93555/Nov13_IP-DonkeyElephant.jpg", status: "external", local: null}
   - {url: "http://people.bu.edu/democrat/img/donkey-elephant.gif", status: "external", local: null}

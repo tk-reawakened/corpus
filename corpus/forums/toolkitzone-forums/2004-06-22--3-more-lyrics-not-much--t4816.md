@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=4816"
 written: "2004-06-22T20:24:00"
 last_post: "2004-09-21T12:19:00"
 date_confidence: "exact"
-captured: ["20040707042520", "20050121023441"]
+captured: ["20040707042520", "20050121023441", "20050130093324"]
 author: "Cesque"
 repliers: ["Sevat Syvalluis"]
 authors: ["Cesque", "Sevat Syvalluis"]
@@ -20,12 +20,13 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_48876_amp_", captured: "20040707042520", sha256: "608869824eaa8fd9b4f158ea10ce6e8e92a04c9c951b9dbfa2e791e023a34bd8", wayback_url: "https://web.archive.org/web/20040707042520/http://toolkitzone.com/forums/viewtopic.php?p=48876&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_98164_amp_", captured: "20050121023441", sha256: "7559dc11d8befe35472ca764f2222dfb94145871f6da49d1d78bf3526e1fb43e", wayback_url: "https://web.archive.org/web/20050121023441/http://www.toolkitzone.com/forums/viewtopic.php?p=98164&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_4816_amp_", captured: "20050130093324", sha256: "d86ec66b300b0a3a7849aa43881aa2020537bdf2bd011e56c5863024d28462ef", wayback_url: "https://web.archive.org/web/20050130093324/http://www.toolkitzone.com/forums/viewtopic.php?t=4816&amp="}
 links:
   - {url: "http://cesque.mysticsoftware.net", status: "captured", local: "wayback/mysticsoftware.net/cesque.mysticsoftware.net/index-8f86c8"}
   - {url: "http://www.boohbah.com", status: "external", local: null}

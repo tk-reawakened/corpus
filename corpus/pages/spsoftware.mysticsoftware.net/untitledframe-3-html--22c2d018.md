@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/spsoftware.mysticsoftware.net/UntitledFrame-3.html", captured: "20020719113423", sha256: "8feb0495abd5f68a4638e69206c36026860a5044ca0aeb39a17074b1a2655966", wayback_url: "https://web.archive.org/web/20020719113423/http://spsoftware.mysticsoftware.net/UntitledFrame-3.html"}
 ---

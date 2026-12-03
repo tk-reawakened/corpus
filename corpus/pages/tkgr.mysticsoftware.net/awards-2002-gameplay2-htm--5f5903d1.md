@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 path: "> > The Fourth Dimension by Rueben"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/tkgr.mysticsoftware.net/awards/2002/gameplay2.htm", captured: "20030811041326", sha256: "4a3affc894f3b35eb47bb6adf7b14be6972f970c535f20a67e3860c8a5b70086", wayback_url: "https://web.archive.org/web/20030811041326/http://tkgr.mysticsoftware.net/awards/2002/gameplay2.htm"}
 ---

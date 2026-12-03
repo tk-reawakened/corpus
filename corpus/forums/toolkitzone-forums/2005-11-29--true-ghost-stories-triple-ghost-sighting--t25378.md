@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=25378"
 written: "2005-11-29T20:54:00"
 last_post: "2005-11-29T22:11:00"
 date_confidence: "exact"
-captured: ["20051231091112"]
+captured: ["20051231075748", "20051231091112"]
 author: "Squoo"
 repliers: ["Yammy"]
 authors: ["Squoo", "Yammy"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "utf-8"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_275499_amp_3Bsid_5e1ce08435705ca1f9909fe7ca7dab30", captured: "20051231091112", sha256: "0f122b06f2df01ed6742af3a3b63fff04b540511b0ad65dfc62535396432f789", wayback_url: "https://web.archive.org/web/20051231091112/http://www.toolkitzone.com/forums/viewtopic.php?p=275499&amp%3Bsid=5e1ce08435705ca1f9909fe7ca7dab30"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_25378_amp_3Bsid_5e1ce08435705ca1f9909fe7ca7dab30", captured: "20051231075748", sha256: "22277d36abb75d8d56117da007376199bc0b9b2036c2cb281ab0d8b978a900a1", wayback_url: "https://web.archive.org/web/20051231075748/http://www.toolkitzone.com/forums/viewtopic.php?t=25378&amp%3Bsid=5e1ce08435705ca1f9909fe7ca7dab30"}
 links: []
 ---
 

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12643"
 written: "2004-12-15T02:47:00"
 last_post: "2004-12-15T02:47:00"
 date_confidence: "exact"
-captured: ["20050119211808"]
+captured: ["20050119211808", "20050129185837"]
 author: "Moonews"
 repliers: []
 authors: ["Moonews"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_139906_amp_", captured: "20050119211808", sha256: "4166880d535d7a7fde433d1dd5e0357cbbe2905a3a42294478d67bcb391c7364", wayback_url: "https://web.archive.org/web/20050119211808/http://www.toolkitzone.com/forums/viewtopic.php?p=139906&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12643_amp_", captured: "20050129185837", sha256: "2863dfcf120f4b8d22f1b9e6e971c57c24abe5594ce87b777f92f1865e91cb66", wayback_url: "https://web.archive.org/web/20050129185837/http://www.toolkitzone.com/forums/viewtopic.php?t=12643&amp="}
 links:
   - {url: "http://www.ifilm.com/ifilmdetail/2655362", status: "external", local: null}
 ---

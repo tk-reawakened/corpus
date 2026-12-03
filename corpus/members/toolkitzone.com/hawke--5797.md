@@ -21,7 +21,7 @@ f_occupation: "student"
 f_rank: "Member"
 f_rankings: "No rankings."
 f_username: "hawke"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/community.php__user_5797", captured: "20070308130626", sha256: "5f9100a1455d4839c9c42e5caaefd68d4ce5a3f5506dcfc17e4cb7ec54afdd8c", wayback_url: "https://web.archive.org/web/20070308130626/http://toolkitzone.com/community.php?user=5797"}
 ---
@@ -29,4 +29,4 @@ source_captures:
 # hawke
 
 Posted on Tuesday 12.17pm, April 12th, 2005
-You know it is free to download RPG Maker XP from RPG Existence. It's got loads of stuff. I made my first game on it and it is pritty easy to use. Just copy this and put it in in the address bit. http://www.bur.st/~rpgxst/rpgmaker/rpgmakerxp.html#RPGMAKER [more![More](templates/default/images/icons/more.gif)](files.php?file=917#c15569)
+You know it is free to download RPG Maker XP from RPG Existence. It's got loads of stuff. I made my first game on it and it is pritty easy to use. Just copy this and put it in in the address bit. http://www.bur.st/~rpgxst/rpgmaker/rpgmakerxp.html#RPGMAKER [more ![More](templates/default/images/icons/more.gif)](files.php?file=917#c15569)

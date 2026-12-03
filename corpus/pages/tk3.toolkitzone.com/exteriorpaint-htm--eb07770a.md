@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/tk3.toolkitzone.com/exteriorpaint.htm", captured: "20191030003401", sha256: "feb5acf30822f341276ca2f64b334fcbd0955449aa3d0cbffb37451d82486d71", wayback_url: "https://web.archive.org/web/20191030003401/http://tk3.toolkitzone.com/exteriorpaint.htm"}
 ---
@@ -24,7 +24,7 @@ There are the growing number of people who love the charm and character of havin
 Find Exterior Home Painters
 Types of Exterior Paint
 When it comes to exterior paint, you can choose from oil-based or water-based. Oil-based paint tends to look much smoother when it dries, but water-based paint is much easier to clean. Oil-based paint penetrates deeper into your wood to offer more protection, but water-based gloss paint tends to retain its glossy look much better.
-Which one should you choose for your project? When you hire a professional exterior painting contractor, then you can with the contractor and your contractor can make the best recommendation. [discuss your options](http://www.esfs.org/exterior-painting)
+Which one should you choose for your project? When you hire a professional exterior painting contractor, then you can [discuss your options](http://www.esfs.org/exterior-painting) with the contractor and your contractor can make the best recommendation.
 Eco-Friendly Paints
 In recent years, paint manufacturers have been able to create eco-friendly exterior paints that offer the penetration and protection of oil-based paints, and the glossy look of water-based. When you talk to your painting contractor, discuss your eco-friendly options to see which ones may be right for your project. It is just one more way that you can have a green home and do your part to keep the environment clean.
 Benefits of Exterior Painting

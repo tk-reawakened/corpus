@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/tag/scotch"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Tag: scotch"
 original_url: "http://forums.mysticsoftware.net/tag/scotch"
 written: null
 date_confidence: "unknown"
@@ -12,15 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/tag/scotch", captured: "20211205171529", sha256: "3715c17754844ab8cb260e0117cfa23d9d17e1782d0cd954435a5b0f1db9a22a", wayback_url: "https://web.archive.org/web/20211205171529/http://forums.mysticsoftware.net/tag/scotch"}
 ---
 
-# - Menu ☰
+# Tag: scotch
 
-Tag: scotch
-Page: 1
 [![](/i/thumb/sake.png)](/art/sake)
 [![](/i/thumb/foxbunnyroo_hexafusion.png)](/art/foxbunnyroo_hexafusion)
 [![](/i/thumb/chat_doodles_232020.png)](/art/chat_doodles_232020)
@@ -41,4 +39,3 @@ Page: 1
 [![](/i/thumb/these_two.png)](/art/these_two)
 [![](/i/thumb/250_points.png)](/art/250_points)
 [![](/i/thumb/riolu_zone.png)](/art/riolu_zone)
-Page: 1

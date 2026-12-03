@@ -22,7 +22,7 @@ f_occupation: "Deranged"
 f_rank: "Member"
 f_rankings: "No rankings."
 f_username: "gamezombe92"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/community.php__user_18607", captured: "20100101181025", sha256: "1ab55f95552ed251166feafa867ebb497605b44280a07fda558c5ce5b9010384", wayback_url: "https://web.archive.org/web/20100101181025/http://toolkitzone.com/community.php?user=18607"}
 ---
@@ -30,15 +30,13 @@ source_captures:
 # gamezombe92
 
 ![Avatar](forum/images/avatars/133717248247a23a5037fa9.png)
-**Sex:**
-Male
-**About Me:**
-Im a strong kid that likes long walks on the beach and...what the hell am i doing!? im just a kid that would like to get away from paridise once in a while,FLorida is so filled with old people, GOSH!! If i can, i will blow it up and make a place called,Bobbygokillme. What? cant i make a place just like Kilimanjaro. Hey Jaro, go kill a man while Bobby goes and kills me.(sigh) aint life peachy!?
+Im a strong kid that likes long walks on the beach and...what the hell am i doing!? im just a kid that would like to get away from paridise once in a while,FLorida is so filled with old people, GOSH!!
+If i can, i will blow it up and make a place called,Bobbygokillme. What? cant i make a place just like Kilimanjaro. Hey Jaro, go kill a man while Bobby goes and kills me.(sigh) aint life peachy!?
 Posted on Monday 3.36am, July 7th, 2008
 Posted on Thursday 7.49pm, June 19th, 2008
-You gatta be %^&$in me! Someone finally making Megaman BN! Next someone would make FF Tactics. [more![More](templates/default/images/icons/more.gif)](games.php?image=11041#c46141)
+You gatta be %^&$in me! Someone finally making Megaman BN! Next someone would make FF Tactics. [more ![More](templates/default/images/icons/more.gif)](games.php?image=11041#c46141)
 Posted on Thursday 7.35pm, June 19th, 2008
 Posted on Monday 6.48pm, June 16th, 2008
-I like it. Good Field texture. If I may, if you were to add flowers,moving NCP animals like foxes, Oh and shading, ya need some of that. I love the creativity tho so, nice. [more![More](templates/default/images/icons/more.gif)](games.php?image=11033#c46096)
+I like it. Good Field texture. If I may, if you were to add flowers,moving NCP animals like foxes, Oh and shading, ya need some of that. I love the creativity tho so, nice. [more ![More](templates/default/images/icons/more.gif)](games.php?image=11033#c46096)
 Posted on Monday 6.46pm, June 16th, 2008
-what? when do you ever see a RUSTY WOODEN SHEILD? wood aint metal [more![More](templates/default/images/icons/more.gif)](games.php?image=11034#c46095)
+what? when do you ever see a RUSTY WOODEN SHEILD? wood aint metal [more ![More](templates/default/images/icons/more.gif)](games.php?image=11034#c46095)

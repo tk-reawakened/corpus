@@ -18,18 +18,18 @@ SCHEMA.md          what a corpus file looks like
 
 | Kind | Entries | What it is |
 |---|---:|---|
-| `forum-thread` | 3,653 | Every captured thread with all its replies in order, by post, with authors and dates |
-| `page` | 8,120 | Everything else that was a page: home pages, news entries, personal member sites |
-| `member` | 937 | Member profiles: handle, join date, rank, occupation, interests, bio |
-| `file` | 829 | The toolkitzone.com file database: plugins, method packs, resources |
-| `game` | 537 | Game profiles from toolkitzone.com and mysticsoftware.net |
+| `forum-thread` | 4,359 | Every captured thread with all its replies in order, by post, with authors and dates |
+| `page` | 8,042 | Everything else that was a page: home pages, news entries, personal member sites |
+| `member` | 933 | Member profiles: handle, join date, rank, occupation, interests, bio |
+| `file` | 830 | The toolkitzone.com file database: plugins, method packs, resources |
+| `game` | 524 | Game profiles from toolkitzone.com and mysticsoftware.net |
 | `download` | 446 | The binaries the archive recovered, with size, hash and provenance |
-| `blog` | 399 | Community blogs |
+| `blog` | 542 | Community blogs |
 | `doc` | 280 | News, tutorials, articles and help documents |
 | `code` | 254 | RPG Code submissions: menus, methods, plugins |
 | `review` | 125 | Game reviews from mysticsoftware.net |
 
-Roughly 15,600 files, 53 MB of Markdown, 35,000 searchable posts and pages.
+Roughly 16,300 files, 63 MB of Markdown, 53,000 searchable posts and pages.
 
 The **games themselves** are not here — they are in
 [`tk-reawakened/ludotheque`](https://github.com/tk-reawakened/ludotheque). The **engine

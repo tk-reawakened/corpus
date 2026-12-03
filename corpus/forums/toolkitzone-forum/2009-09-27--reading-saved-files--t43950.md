@@ -20,8 +20,8 @@ pages_present: [2]
 pages_total: 2
 posts_per_page: 10
 complete: false
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps:
   - {page: 1, start: 1, end: 10, url: "http://toolkitzone.com/forum/viewtopic.php?t=43950", reason: "never-captured"}
 source_captures:
@@ -45,6 +45,7 @@ Not sure if you figured it out or not yet, but this is what I currently use to c
 **Code:**
 
 ```
+
 ///////////////////////////
 
 //Checks if a file exists//
@@ -75,6 +76,7 @@ False is returned if the file does not exist.
 **Code:**
 
 ```
+
 ////////////////////////////////////////////
 
 //If files doesn't exists, file is created//

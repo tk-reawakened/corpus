@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=7779"
 written: "2004-08-27T13:10:00"
 last_post: "2004-09-30T02:40:00"
 date_confidence: "exact"
-captured: ["20050108025742"]
+captured: ["20050108025742", "20050130235800"]
 author: "Z"
 repliers: ["Deathy", "IQsoftware", "zzz", "nova11", "hip-hop", "matt72186", "reignofmagic", "sivart", "machsprinter", "spitfire"]
 authors: ["Z", "Deathy", "IQsoftware", "zzz", "nova11", "hip-hop", "matt72186", "reignofmagic", "sivart", "machsprinter", "spitfire"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_102649_amp_", captured: "20050108025742", sha256: "87f9517acb7f517cbab5863ae61ff76547ee91497628ebc9a78d6cb85b338a08", wayback_url: "https://web.archive.org/web/20050108025742/http://www.toolkitzone.com/forums/viewtopic.php?p=102649&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_7779_amp_", captured: "20050130235800", sha256: "1e60e271e59d5d41f30f64cf75614f13ba1eb1c00ff21c806f0e0a0b6ea5835d", wayback_url: "https://web.archive.org/web/20050130235800/http://www.toolkitzone.com/forums/viewtopic.php?t=7779&amp="}
 links:
   - {url: "http://127.0.0.1/", status: "external", local: null}
   - {url: "http://741.com", status: "external", local: null}

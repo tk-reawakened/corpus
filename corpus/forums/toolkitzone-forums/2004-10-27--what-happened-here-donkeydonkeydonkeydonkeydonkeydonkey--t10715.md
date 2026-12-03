@@ -3,7 +3,7 @@ kind: forum-thread
 id: "toolkitzone-forums/10715"
 site: "toolkitzone.com"
 board: "toolkitzone.com forums (phpBB2)"
-forum: "Cubic"
+forum: "OT Republic embassy"
 skin: "phpbb2"
 thread_id: "10715"
 title: "What happened here?! DONKEYDONKEYDONKEYDONKEYDONKEYDONKEY"
@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=10715"
 written: "2004-10-27T21:28:00"
 last_post: "2004-11-17T06:54:00"
 date_confidence: "exact"
-captured: ["20041226222823"]
+captured: ["20041226222823", "20041228174943"]
 author: "somebody"
 repliers: ["blackpanther6389", "Dark Paladin", "R043482", "the_slasher07", "Buzzkill2000", "zyrshnikashnu", "ForeverNoobish"]
 authors: ["somebody", "blackpanther6389", "Dark Paladin", "R043482", "the_slasher07", "Buzzkill2000", "zyrshnikashnu", "ForeverNoobish"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_126252_amp_", captured: "20041226222823", sha256: "2c1e5e8d6a0abd67a57878d9a142dc7912ed0c6b4b8454e165d51eca93f1cae7", wayback_url: "https://web.archive.org/web/20041226222823/http://www.toolkitzone.com/forums/viewtopic.php?p=126252&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_10715_amp_", captured: "20041228174943", sha256: "ed7b954b6abddb23c7a382c0c82aa67678204d1732ed62d6a75e4cec91d63add", wayback_url: "https://web.archive.org/web/20041228174943/http://www.toolkitzone.com/forums/viewtopic.php?t=10715&amp="}
 links: []
 ---
 

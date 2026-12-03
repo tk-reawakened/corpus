@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12406"
 written: "2004-12-10T09:48:00"
 last_post: "2004-12-20T19:10:00"
 date_confidence: "exact"
-captured: ["20050117155141"]
+captured: ["20050117155141", "20050125194809"]
 author: "Flicky"
 repliers: ["Spyder", "matt72186", "Ages of the Dark", "Brad"]
 authors: ["Flicky", "Spyder", "matt72186", "Ages of the Dark", "Brad"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_137641_amp_", captured: "20050117155141", sha256: "98295d5306e163b395a24033c7f999f490b988499a2d3b0de61cf85eb8d36205", wayback_url: "https://web.archive.org/web/20050117155141/http://www.toolkitzone.com/forums/viewtopic.php?p=137641&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12406_amp_", captured: "20050125194809", sha256: "e1f69710d6458f954921b323eb4cb551245f6f6f8f9a157e36dfeea4a6e0546f", wayback_url: "https://web.archive.org/web/20050125194809/http://www.toolkitzone.com/forums/viewtopic.php?t=12406&amp="}
 links: []
 ---
 

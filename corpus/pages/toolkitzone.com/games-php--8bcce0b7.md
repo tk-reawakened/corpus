@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__view_browse_mode_view_status_1", captured: "20040903231557", sha256: "d3cef063d89af11d05ba5e63a5510374f2ba256ecd7f259a5080bbf512010ce9", wayback_url: "https://web.archive.org/web/20040903231557/http://www.toolkitzone.com/games.php?view=browse&mode=view&status=1"}
 ---
@@ -20,10 +20,10 @@ source_captures:
 # sort
 
 **sort by**
-title last update
+titlelast update
 **results per page**
-10 20 30 40 50
-(197) **games**
+1020304050
+**games** (197)
 last update on 03 September, 2004, game by [seveneternal](forums/profile.php?mode=viewprofile&u=1377)
 A game.
 last update on 03 September, 2004, game by [Dragonmaster](forums/profile.php?mode=viewprofile&u=2210)

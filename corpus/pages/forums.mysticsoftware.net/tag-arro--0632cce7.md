@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/tag/arro"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Tag: arro"
 original_url: "http://forums.mysticsoftware.net/tag/arro"
 written: null
 date_confidence: "unknown"
@@ -12,15 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/tag/arro", captured: "20220123120616", sha256: "079d64079f401fecef761b48856363dca0ce5d3d165048e5f26d9c4ce1e3f5f3", wayback_url: "https://web.archive.org/web/20220123120616/http://forums.mysticsoftware.net/tag/arro"}
 ---
 
-# - Menu ☰
+# Tag: arro
 
-Tag: arro
-Page: 1
 [![](/i/thumb/clamming.png)](/art/clamming)
 [![](/i/thumb/lionfishing.png)](/art/lionfishing)
 [![](/i/thumb/arro_flammie.png)](/art/arro_flammie)
@@ -37,4 +35,3 @@ Page: 1
 [![](/i/thumb/shinx_strike.png)](/art/shinx_strike)
 [![](/i/thumb/spiny-backed_orb-weaver.png)](/art/spiny-backed_orb-weaver)
 [![](/i/thumb/arro_faces.png)](/art/arro_faces)
-Page: 1

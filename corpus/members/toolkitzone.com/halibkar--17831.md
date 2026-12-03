@@ -22,7 +22,7 @@ f_occupation: "Student, Gamer ! : )"
 f_rank: "Member"
 f_rankings: "No rankings."
 f_username: "Halibkar"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/community.php__user_17831", captured: "20100101181956", sha256: "46ab15f3f52fa6cd551f2bcc5e67d62351e8569f6f97cba6274e044845049e99", wayback_url: "https://web.archive.org/web/20100101181956/http://toolkitzone.com/community.php?user=17831"}
 ---
@@ -30,10 +30,5 @@ source_captures:
 # Halibkar
 
 ![Avatar](forum/images/avatars/27808223146c771495cf14.gif)
-**Sex:**
-Male
-**About Me:**
-N/A
-Recent Blog Entries
 Added on Thursday 10.08am, August 9th, 2007
-hi! (As promised in subject entry) I searched the net for an appropriate tool for my game in my mind. Then I encountered with this site. Man this site is amazing. The community, the toolkit, everything is just great! So I decided to stay here for my game. Hope my stay benefits for both c... [more![More](templates/default/images/icons/more.gif)](community.php?blog=5433)
+hi! (As promised in subject entry) I searched the net for an appropriate tool for my game in my mind. Then I encountered with this site. Man this site is amazing. The community, the toolkit, everything is just great! So I decided to stay here for my game. Hope my stay benefits for both c... [more ![More](templates/default/images/icons/more.gif)](community.php?blog=5433)

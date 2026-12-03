@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=10648"
 written: "2004-10-25T21:40:00"
 last_post: "2004-12-09T22:26:00"
 date_confidence: "exact"
-captured: ["20050117155019"]
+captured: ["20050117155019", "20050121203710"]
 author: "Willy Wonka"
 repliers: ["mr picso", "Levi"]
 authors: ["Willy Wonka", "mr picso", "Levi"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_137117_amp_", captured: "20050117155019", sha256: "68dd6b136ede526268564e4f1425b3c75df990e0526b651d6c305a95e3e989db", wayback_url: "https://web.archive.org/web/20050117155019/http://www.toolkitzone.com/forums/viewtopic.php?p=137117&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_10648_amp_", captured: "20050121203710", sha256: "4b41a9fd488d93fc67c0d80bf5de01972f5d4f1ac5fb663d8c8a3a6f07e9c758", wayback_url: "https://web.archive.org/web/20050121203710/http://www.toolkitzone.com/forums/viewtopic.php?t=10648&amp="}
 links: []
 ---
 

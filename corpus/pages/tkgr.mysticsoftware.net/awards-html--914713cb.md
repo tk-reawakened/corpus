@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/tkgr.mysticsoftware.net/awards.html", captured: "20050204132011", sha256: "1a0d4966caa0753318196c4eac57dd041df36b30b6216da838e5e28c6edd8867", wayback_url: "https://web.archive.org/web/20050204132011/http://tkgr.mysticsoftware.net/awards.html"}
 ---

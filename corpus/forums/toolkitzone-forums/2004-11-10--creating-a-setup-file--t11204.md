@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11204"
 written: "2004-11-10T15:25:00"
 last_post: "2004-11-11T01:26:00"
 date_confidence: "exact"
-captured: ["20050110143026"]
+captured: ["20050110143026", "20050122095359"]
 author: "prowlor"
 repliers: ["Akura_TheDragonBlader", "Colin", "catwhowalksbyhimself"]
 authors: ["prowlor", "Akura_TheDragonBlader", "Colin", "catwhowalksbyhimself"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_123678_amp_", captured: "20050110143026", sha256: "d794705ddc8884cde1bdd453e0a8d88cdc8f27ab690bdf12da3a83f7a4dd9b90", wayback_url: "https://web.archive.org/web/20050110143026/http://www.toolkitzone.com/forums/viewtopic.php?p=123678&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11204_amp_", captured: "20050122095359", sha256: "f24262eaee0bd5651023957486cb39c58febfc89b2f097cc215e973e6a38b5d4", wayback_url: "https://web.archive.org/web/20050122095359/http://www.toolkitzone.com/forums/viewtopic.php?t=11204&amp="}
 links: []
 ---
 

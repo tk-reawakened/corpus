@@ -14,7 +14,7 @@ authors: []
 comments_present: 0
 f_size: "MS Music Pak"
 f_title: "Artist/Ripper"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/media/media_1.htm", captured: "20030425115158", sha256: "26d4d02cb69c9c56e6ef5988e9eb39aaa817c3e6b60e69268274bc9b6124ed61", wayback_url: "https://web.archive.org/web/20030425115158/http://www.mysticsoftware.net/media/media_1.htm"}
 ---
@@ -28,7 +28,6 @@ Library
 Artist/Ripper
 Tracks
 [MS Music Pak](ms_music_pak.zip)
-MrX
 7.7Kb
 [Music Pak](psychopathic_music_pak.zip)
 Psychopathic
@@ -47,7 +46,6 @@ Mark of Dragon
 15Kb
 [RM2K Wav Pak](rpgmaker2ksounds.zip)
 Spyder
-203
 7.4MB
 ![](../images/key.png)
 RPGToolkit Updates
@@ -55,4 +53,5 @@ Resource Section
 New Files
 Updated Files
 ![](../images/statistics.png)
+in 800x600x32 or higher resolution.
 Mystic Software (HTML) v2.0

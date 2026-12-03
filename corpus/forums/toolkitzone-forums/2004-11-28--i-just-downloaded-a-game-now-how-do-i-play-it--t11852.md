@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11852"
 written: "2004-11-28T06:10:00"
 last_post: "2004-11-28T21:02:00"
 date_confidence: "exact"
-captured: ["20050112162047"]
+captured: ["20050112162047", "20050124025306"]
 author: "NoOsEnCe"
 repliers: ["Talyn"]
 authors: ["NoOsEnCe", "Talyn"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_131231_amp_", captured: "20050112162047", sha256: "6c9486b12d052b048460d89558751adf35b6458cdf94d8432431c8aaef435d73", wayback_url: "https://web.archive.org/web/20050112162047/http://www.toolkitzone.com/forums/viewtopic.php?p=131231&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11852_amp_", captured: "20050124025306", sha256: "0f4d3d4323b0d6f4287363926db58aa7ab4ec0be7bc0704f3beb74727b1f4b11", wayback_url: "https://web.archive.org/web/20050124025306/http://www.toolkitzone.com/forums/viewtopic.php?t=11852&amp="}
 links:
   - {url: "http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=1384", status: "captured", local: "wayback/toolkitzone.com/forums/profile.php__mode_viewprofile_amp_3Bu_1384_amp_3Bsid_1c851afe37ccbb9fb1374d4ef5cd908a"}
 ---

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11192"
 written: "2004-11-10T03:48:00"
 last_post: "2005-03-22T01:41:00"
 date_confidence: "exact"
-captured: ["20050119211749", "20050318123656", "20050321161046", "20050321161331", "20050321161403", "20050321161459", "20050321161544", "20050321161553", "20050321161557", "20050321161644", "20050321161811", "20050321161903", "20050321161923", "20050321161938", "20050321161947", "20050321161951", "20050321161954", "20050322145329", "20050322150612", "20050322150806"]
+captured: ["20050119211749", "20050122095323", "20050318123656", "20050321161046", "20050321161331", "20050321161403", "20050321161459", "20050321161544", "20050321161553", "20050321161557", "20050321161644", "20050321161811", "20050321161903", "20050321161923", "20050321161938", "20050321161947", "20050321161951", "20050321161954", "20050322145329", "20050322150612", "20050322150806"]
 author: "khin"
 repliers: ["blackpanther6389", "eternal gladiator", "machsprinter", "Ross L.", "Sevat Syvalluis", "stanleywuu"]
 authors: ["khin", "blackpanther6389", "eternal gladiator", "machsprinter", "Ross L.", "Sevat Syvalluis", "stanleywuu"]
@@ -20,8 +20,8 @@ pages_present: [1, 6, 9]
 pages_total: 9
 posts_per_page: 15
 complete: false
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps:
   - {page: 2, start: 16, end: 30, url: "http://toolkitzone.com/forums/viewtopic.php?t=11192&start=15", reason: "never-captured"}
   - {page: 3, start: 31, end: 45, url: "http://toolkitzone.com/forums/viewtopic.php?t=11192&start=30", reason: "never-captured"}
@@ -50,6 +50,7 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_154268_amp_", captured: "20050322145329", sha256: "c6f4c40881f7839ab83198120d2c61edf4330c8fbdd449b0a8ba90644796d431", wayback_url: "https://web.archive.org/web/20050322145329/http://www.toolkitzone.com/forums/viewtopic.php?p=154268&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_154985", captured: "20050322150806", sha256: "421f04e6778bbda8dddd8b92972def61364f7256d6198d6b6387ab9847d0e002", wayback_url: "https://web.archive.org/web/20050322150806/http://www.toolkitzone.com/forums/viewtopic.php?p=154985"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_154985_amp_", captured: "20050318123656", sha256: "1e1bde40b8d20ae913f54c7fac962e745a18087e654b98cb82e74e3a1cea96d3", wayback_url: "https://web.archive.org/web/20050318123656/http://www.toolkitzone.com/forums/viewtopic.php?p=154985&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11192_amp_", captured: "20050122095323", sha256: "3c360e1b90bed518c5eea23e77752f5032473072ec4efb95f3d2a29eaf89b234", wayback_url: "https://web.archive.org/web/20050122095323/http://www.toolkitzone.com/forums/viewtopic.php?t=11192&amp="}
 links: []
 ---
 
@@ -67,6 +68,7 @@ I would like to propose this
 **Code:**
 
 ```
+
 Land Shoes
 
 Jinnees
@@ -137,6 +139,7 @@ Here's one:
 **Code:**
 
 ```
+
 Fitness Center
 
 20 days
@@ -164,6 +167,7 @@ Counter Proposals:
 **Code:**
 
 ```
+
 name: giant lily pads
 
 race: ErthKeepers
@@ -207,6 +211,7 @@ Training Grounds
 25 mineral
 
 Desc: +10 exp points, -2 turns
+
 ```
 
 Hmm..i'm having a dilemma about that training ground..don't you think it'll become way to easy for all of your to gain levels? With just five turns you'll gain one..that's just 2 weeks. In no time you'll be able to use a lot of techs and skills..causing our game to advance too fast. That's why i made it +10exp, -2 turns...now it seemed like it's no longer beneficial...suggestions, anyone?
@@ -276,6 +281,7 @@ Ok I have two
 **Code:**
 
 ```
+
 Water Pump(stone)
 
 500 dymnos
@@ -288,6 +294,7 @@ Water Pump(stone)
 **Code:**
 
 ```
+
 Recycler
 
 500 dymnos
@@ -483,6 +490,7 @@ Technology
 **Code:**
 
 ```
+
 Name: Chemical Reaction
 
 Category: Technology
@@ -507,6 +515,7 @@ We have a spear already.
 **Code:**
 
 ```
+
 Name: Pitchfork (basic trident)
 
 Category: Weapon
@@ -523,6 +532,7 @@ Desc: +2ATK, +1RNG (two-handed), +1 Water Damage
 **Code:**
 
 ```
+
 Name: Pitchfork (basic trident)
 
 Category: Weapon
@@ -559,6 +569,7 @@ I thought about it when I took a shower Wink
 **Code:**
 
 ```
+
 Name: Kungfu Basic
 
 Race: Human
@@ -622,6 +633,7 @@ Duration: 10 days
 Cost: 200 dyn
 
 Upgradable
+
 ```
 
 ### khin · 2005-01-11 10:39 · #B154268
@@ -631,6 +643,7 @@ Counter Proposals
 **Code:**
 
 ```
+
 (tech)
 
 Name: Kungfu Basic
@@ -678,6 +691,7 @@ Description: 20% current HP converts to additional MP
 Cost: 20% current HP
 
 Upgradable
+
 ```
 
 ### stanleywuu · 2005-01-13 02:04 · #B154985

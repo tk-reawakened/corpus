@@ -14,7 +14,7 @@ authors: []
 comments_present: 0
 path: "Library > Fiction > Short Story Contest: Summer 05"
 f_about: "The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects."
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/library.php__mode_browse_sec_44", captured: "20060612052623", sha256: "b93458807451dd55251651302e8cf593ddf0521d6eefdd1057d7c01b4e73344d", wayback_url: "https://web.archive.org/web/20060612052623/http://toolkitzone.com/library.php?mode=browse&sec=44"}
   - {path: "wayback/toolkitzone.com/library.php__mode_browse_sec_44-f9fb22", captured: "20060612052623", sha256: "b93458807451dd55251651302e8cf593ddf0521d6eefdd1057d7c01b4e73344d", wayback_url: "https://web.archive.org/web/20060612052623/http://www.toolkitzone.com/library.php?mode=browse&sec=44"}
@@ -23,11 +23,11 @@ source_captures:
 # Short Story Contest: Summer 05
 
 **Library > Fiction > Short Story Contest: Summer 05**
-(10) **Documents**
+**Documents** (10)
 results per page
-5 10 20 30 40 50
+51020304050
 sort by
-author date added title type
+authordate addedtitletype
 Library > Fiction > Short Story Contest: Summer 05
 August 22 2005, 2:30 pm
 A month on from launching our inaugural short story contest, the final results are finally in. Our judge (redacted: name) deliberated over the shortlist and after reviewing each entry gave us his winner and runner-ups and boy was it close!
@@ -46,8 +46,8 @@ Sixth collection of three entries in our first ever short story contest, with to
 The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects.
 **Single Keyword**
 **Search In**
-keywords author
+keywordsauthor
 **Results per Page**
-5 10 20 30 40 50
+51020304050
 **Sort By**
-author date added title type
+authordate addedtitletype

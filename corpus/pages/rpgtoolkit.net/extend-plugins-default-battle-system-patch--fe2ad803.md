@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/extend/plugins/default-battle-system-patch", captured: "20120116141900", sha256: "6b0606c324681cda8c017f8e75a0e468364af0365d7c1c46ba3f1d3c47ab30b6", wayback_url: "https://web.archive.org/web/20120116141900/http://rpgtoolkit.net/extend/plugins/default-battle-system-patch"}
 ---
@@ -22,10 +22,10 @@ source_captures:
 [![jackyboy](thumb/80/community/images/avatars/upload/1418298804b3fb83022279.jpg)](member/jackyboy/)
 Released
 **February 21st, 2009**
-Viewed times **477**
-Downloaded times **312**
-Developed by jackyboy
+Viewed **477** times
+Downloaded **312** times
 Default Battle System Patch
+Developed by jackyboy
 **Fixes several bugs within the default battle system.**
 1. About
 2. Reference

@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 duplicate_of: "rpgtoolkit.net/rpgtoolkit.net/community/discussion/15515/3"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/community/social/entertainment/2", captured: "20150428164705", sha256: "e082d7d95ce22a6008133889466dadab398913a63b0370b44d2b2523284dee14", wayback_url: "https://web.archive.org/web/20150428164705/http://rpgtoolkit.net/community/social/entertainment/2"}
 ---

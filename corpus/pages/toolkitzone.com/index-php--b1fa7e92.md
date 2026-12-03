@@ -12,18 +12,18 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/index.php__id_59", captured: "20051230113255", sha256: "c3d66256b2bc14ddb24fe591f6e19cb4482550b991f00fd0db750c674c90132d", wayback_url: "https://web.archive.org/web/20051230113255/http://www.toolkitzone.com:80/index.php?id=59&PHPSESSID=06925a02454d887da937f92f2c6d31e7"}
 ---
 
 # About Powerhouse
 
-submitted by on 24 February, 2004 [John@aljo](forums/profile.php?mode=viewprofile&u=76)
+submitted by [John@aljo](forums/profile.php?mode=viewprofile&u=76) on 24 February, 2004
 All the help files for the updated Power House edition of the Toolkit.
-submitted by on 24 February, 2004 [John@aljo](forums/profile.php?mode=viewprofile&u=76)
+submitted by [John@aljo](forums/profile.php?mode=viewprofile&u=76) on 24 February, 2004
 The source code update for the Power House editon of the Toolkit. Have a gander if you own the PH.
-submitted by on 24 February, 2004 [John@aljo](forums/profile.php?mode=viewprofile&u=76)
+submitted by [John@aljo](forums/profile.php?mode=viewprofile&u=76) on 24 February, 2004
 The official update for 2.20b! Very important file to download if you have the Power House Edition and it isn't up to date!
 **About Powerhouse**
 Files relating to the Powerhouse version of Toolkit 2.x for those who bought it before TK 3.x went open source.

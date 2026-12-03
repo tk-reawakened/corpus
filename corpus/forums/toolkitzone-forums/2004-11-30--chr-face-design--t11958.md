@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11958"
 written: "2004-11-30T20:58:00"
 last_post: "2004-12-01T08:54:00"
 date_confidence: "exact"
-captured: ["20050113181454"]
+captured: ["20050113181454", "20050124025614"]
 author: "Empirial Dragon"
 repliers: ["Buzzkill2000", "mr picso", "angelis"]
 authors: ["Empirial Dragon", "Buzzkill2000", "mr picso", "angelis"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_132777_amp_", captured: "20050113181454", sha256: "cbce0b307699a0b55c46a26fb9d849ae3d012662f0339a198ee3fcccf6334a9c", wayback_url: "https://web.archive.org/web/20050113181454/http://www.toolkitzone.com:80/forums/viewtopic.php?p=132777&amp"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11958_amp_", captured: "20050124025614", sha256: "25eb88188c79f362b4cc34518935c4d815c4320b7d445e6335ff7c83ed5cc32c", wayback_url: "https://web.archive.org/web/20050124025614/http://www.toolkitzone.com/forums/viewtopic.php?t=11958&amp="}
 links:
   - {url: "http://www.toolkitzone.com/games.php?view=image&mode=view&game=693&image=1637", status: "never-captured", local: null}
 ---

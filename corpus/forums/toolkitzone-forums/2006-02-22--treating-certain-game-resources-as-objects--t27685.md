@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=27685"
 written: "2006-02-22T12:08:00"
 last_post: "2006-02-22T18:07:00"
 date_confidence: "exact"
-captured: ["20060305160426"]
+captured: ["20060305160426", "20060306071104"]
 author: "Euix"
 repliers: ["Sander", "TK Game Boy"]
 authors: ["Euix", "Sander", "TK Game Boy"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "utf-8"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_300710_amp_3Bsid_41a8f0424612fd95602078968b75364d", captured: "20060305160426", sha256: "30fab92af129ecf6958ff77b9d203b063d876129223c86e29fb11158c84cdf14", wayback_url: "https://web.archive.org/web/20060305160426/http://toolkitzone.com/forums/viewtopic.php?p=300710&amp%3Bsid=41a8f0424612fd95602078968b75364d"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_27685_amp_3Bsid_5fe00ad6aca1b5a6d7360f31b1134460", captured: "20060306071104", sha256: "cd4b70fb7c80f035aa92bc4a80828f6551e1802a89f5ba1b028c827d072e3839", wayback_url: "https://web.archive.org/web/20060306071104/http://toolkitzone.com/forums/viewtopic.php?t=27685&amp%3Bsid=5fe00ad6aca1b5a6d7360f31b1134460"}
 links: []
 ---
 
@@ -38,6 +39,7 @@ An example:
 **Code:**
 
 ```
+
 Ghost = Game.Boards[Boards.Current].Items[0]
 
 Ghost.Opacity = 50
@@ -54,6 +56,7 @@ note: This would call for a new code structure (namespace)
 **Code:**
 
 ```
+
 // Showing an example of Managed RPGCode
 
 Graphics.Screen.Clear()

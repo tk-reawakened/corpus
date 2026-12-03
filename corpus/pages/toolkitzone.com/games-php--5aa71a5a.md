@@ -16,8 +16,7 @@ f_description: "An epic tale of good vs evil, giving the player the ultimate con
 f_led_by: "Doc_Wellsy"
 f_rating: "7 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_4512", captured: "20051212103951", sha256: "ce74a8e2f272f85e65a61f262b149e3217c31c019d07a535ef84396b21e36bd4", wayback_url: "https://web.archive.org/web/20051212103951/http://www.toolkitzone.com/games.php?image=4512"}
 ---

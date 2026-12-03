@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12361"
 written: "2004-12-09T05:52:00"
 last_post: "2004-12-09T21:55:00"
 date_confidence: "exact"
-captured: ["20041227215150"]
+captured: ["20041227215150", "20050106135046"]
 author: "Colin"
 repliers: ["Levi", "matt72186", "Mike", "Master Tamer"]
 authors: ["Colin", "Levi", "matt72186", "Mike", "Master Tamer"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_137102_amp_", captured: "20041227215150", sha256: "a251e5d0055a5dba5a5ce15046f0b1dbe3e5cdbe21445757b293b7a5e078ff64", wayback_url: "https://web.archive.org/web/20041227215150/http://www.toolkitzone.com/forums/viewtopic.php?p=137102&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12361_amp_", captured: "20050106135046", sha256: "b4b0e3541689c06527d66c1c735d4864581f89af9cb202583db6d157fd834f4e", wayback_url: "https://web.archive.org/web/20050106135046/http://www.toolkitzone.com/forums/viewtopic.php?t=12361&amp="}
 links:
   - {url: "http://catb.org/~esr/jargon/", status: "external", local: null}
 ---

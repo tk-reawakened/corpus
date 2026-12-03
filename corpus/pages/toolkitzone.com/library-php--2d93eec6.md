@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 f_about: "The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects."
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/library.php__user_226", captured: "20060612020207", sha256: "4ea3e7560ac5361f3c1aa11cf74549ea3e13af8c47e1b6d6dc6f84f398beca10", wayback_url: "https://web.archive.org/web/20060612020207/http://www.toolkitzone.com/library.php?user=226"}
 ---
@@ -31,7 +31,7 @@ February 7 2005, 11:25 am
 The speed of RPGCode is only criticized, and justifiably so. Even the simplest of scripts seem to lag beyond belief. While the language could use some serious optimization, you are not without things you can do to improve the speed of your code. If you find your code running slower than you like, then this is the mini-series to read.
 Library > Toolkit 3.x > TK3 Amelioration
 January 30 2005, 6:58 pm
-Creating fluid animated is something oft required in programming. Unlike its predecessor, TK3 provides you with relatively simple ways to accomplish one such technique  backbuffering.
+Creating fluid animated is something oft required in programming. Unlike its predecessor, TK3 provides you with relatively simple ways to accomplish one such technique – backbuffering.
 Library > Toolkit 3.x > TK3 Amelioration
 January 16 2005, 3:22 pm
 After a New Year break, Colin returns with his weekly look at programming concepts and their application in RPG Code. This week, it's copy constructing and its part in object-orientated coding.
@@ -53,8 +53,8 @@ As well as outlining and providing an example of the completely overhauled movem
 The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects.
 **Single Keyword**
 **Search In**
-keywords author
+keywordsauthor
 **Results per Page**
-5 10 20 30 40 50
+51020304050
 **Sort By**
-author date added title type
+authordate addedtitletype

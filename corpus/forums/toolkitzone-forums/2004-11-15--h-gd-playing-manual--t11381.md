@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11381"
 written: "2004-11-15T15:04:00"
 last_post: "2004-12-03T14:06:00"
 date_confidence: "exact"
-captured: ["20050114191849"]
+captured: ["20050114191849", "20050122222903"]
 author: "Sevat Syvalluis"
 repliers: ["Ross L.", "khin"]
 authors: ["Sevat Syvalluis", "Ross L.", "khin"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_134120_amp_", captured: "20050114191849", sha256: "61e86aa08c74183d17fcf1b8a38a37a88fa44a0f0d27463f09e3500f0aaa0938", wayback_url: "https://web.archive.org/web/20050114191849/http://www.toolkitzone.com/forums/viewtopic.php?p=134120&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11381_amp_", captured: "20050122222903", sha256: "e8b66b923258e3f96df5774a4d7775bdae2cef0b5ddbae8dd0f86c5a28b4455b", wayback_url: "https://web.archive.org/web/20050122222903/http://www.toolkitzone.com/forums/viewtopic.php?t=11381&amp="}
 links:
   - {url: "http://www.icestormcity.com/piarts/heraldry/GD/hgdguide.htm", status: "external", local: null}
 ---

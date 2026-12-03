@@ -16,8 +16,7 @@ f_description: "This is a game that will keep you on the edge of your seat.It is
 f_led_by: "Drixinity"
 f_rating: "1 vote cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_6726", captured: "20060707191649", sha256: "84343c377cbece9567bedcaf180786885dd7520abe9e9bea87e70c482d305db3", wayback_url: "https://web.archive.org/web/20060707191649/http://toolkitzone.com/games.php?image=6726"}
 ---
@@ -36,9 +35,12 @@ Why are they talking while battling?
 June 28 2006, 9:37 pm
 Its after the battle is over
 July 1 2006, 6:04 am
-like the bs menu THATS THE EXACT CHARACTER IM USING sorry but the profile looks fuk all like him lol dont warry about your char sprite i will be changing mine soon anyway
+like the bs menu THATS THE EXACT CHARACTER IM USING sorry but the profile looks fuk all like him lol
+dont warry about your char sprite i will be changing mine soon anyway
 July 1 2006, 7:06 am
-Is the screen for real? I mean, they're fighting on top of the sea surface? Also, the command texts are hard to read. Keep it up! :D
+Is the screen for real? I mean, they're fighting on top of the sea surface?
+Also, the command texts are hard to read.
+Keep it up! :D
 July 1 2006, 10:00 am
 The bkg on the sea surface will be changed I through it all togther in like all of 5min but yyea I will have a way better bkg.& srry about the sprite
 1 vote cast

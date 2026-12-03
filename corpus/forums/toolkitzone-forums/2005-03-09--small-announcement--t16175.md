@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=16175"
 written: "2005-03-09T07:07:00"
 last_post: "2005-03-09T16:12:00"
 date_confidence: "exact"
-captured: ["20050317182944"]
+captured: ["20050317182944", "20050317183823"]
 author: "Rhodes."
 repliers: ["meowy", "Spyder"]
 authors: ["Rhodes.", "meowy", "Spyder"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_178112_amp_", captured: "20050317182944", sha256: "92b1ffd29eecdfd124394197df4645847f504c7ffc40f991c0924e0fc5980170", wayback_url: "https://web.archive.org/web/20050317182944/http://www.toolkitzone.com/forums/viewtopic.php?p=178112&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_16175_amp_", captured: "20050317183823", sha256: "30a5fc89f81fbe3c068654d30d14839f5f82a5c9d0253368819011d0085bdb63", wayback_url: "https://web.archive.org/web/20050317183823/http://www.toolkitzone.com/forums/viewtopic.php?t=16175&amp="}
 links:
   - {url: "http://pub48.bravenet.com/chat/show.php/4098913902", status: "external", local: null}
 ---

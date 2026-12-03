@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11921"
 written: "2004-11-29T18:10:00"
 last_post: "2004-12-05T17:04:00"
 date_confidence: "exact"
-captured: ["20050115140550"]
+captured: ["20050115140550", "20050124025535"]
 author: "muffinman"
 repliers: ["machsprinter", "Serge", "nascarjake", "Chamgorie Chanbear", "Doc_Wellsy", "muffinman(not logged)", "Gnarf", "jo_potato", "Red", "muffinman (Not in)"]
 authors: ["muffinman", "machsprinter", "Serge", "nascarjake", "Chamgorie Chanbear", "Doc_Wellsy", "muffinman(not logged)", "Gnarf", "jo_potato", "Red", "muffinman (Not in)"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_135086_amp_", captured: "20050115140550", sha256: "862300aab4e90fd9a62e67b6c43b422ef41152b7da943074a6c16a644be0ea21", wayback_url: "https://web.archive.org/web/20050115140550/http://www.toolkitzone.com/forums/viewtopic.php?p=135086&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11921_amp_", captured: "20050124025535", sha256: "f3a4153b9bd4451f3a250aa147415e9a41ec22918e711255deee8fa0aef9c5d2", wayback_url: "https://web.archive.org/web/20050124025535/http://www.toolkitzone.com/forums/viewtopic.php?t=11921&amp="}
 links:
   - {url: "http://www.tdgaming.150m.com", status: "external", local: null}
 ---

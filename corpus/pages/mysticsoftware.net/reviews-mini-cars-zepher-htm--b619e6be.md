@@ -13,7 +13,7 @@ repliers: []
 authors: ["Reviewer:"]
 comments_present: 0
 f_author: "Reviewer:"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/reviews/Mini_Cars_Zepher.htm", captured: "20040420071931", sha256: "559ea2774ad70b09a9c9efa460577504a53c5accd7f5bb53be31bda8e53a4585", wayback_url: "https://web.archive.org/web/20040420071931/http://mysticsoftware.net/reviews/Mini_Cars_Zepher.htm"}
 ---
@@ -57,4 +57,5 @@ Resource Section
 New Files
 Updated Files
 ![](../images/statistics.png)
+in 800x600x32 or higher resolution.
 Mystic Software (HTML) v2.0

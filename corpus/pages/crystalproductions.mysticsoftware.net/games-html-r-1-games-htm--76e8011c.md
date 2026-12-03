@@ -2,25 +2,24 @@
 kind: page
 id: "crystalproductions.mysticsoftware.net/crystalproductions.mysticsoftware.net/games_html/r_1_games.htm"
 site: "crystalproductions.mysticsoftware.net"
-title: "Games"
+title: "Intenso Studios"
 original_url: "http://crystalproductions.mysticsoftware.net/games_html/r_1_games.htm"
 written: null
 date_confidence: "unknown"
 updated: null
 captured: ["20040103182049"]
-author: "N/A"
+author: "Company:"
 repliers: []
-authors: ["N/A"]
+authors: ["Company:"]
 comments_present: 0
-f_author: "N/A"
-f_rating: "N/A"
+f_author: "Company:"
 f_title: "RbR: The Game"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/crystalproductions.mysticsoftware.net/games_html/r_1_games.htm", captured: "20040103182049", sha256: "ac42c0b08bb2e61748a3905763576d7972369f9854762911e87406eb39d3629c", wayback_url: "https://web.archive.org/web/20040103182049/http://crystalproductions.mysticsoftware.net/games_html/r_1_games.htm"}
 ---
 
-# Games
+# Intenso Studios
 
 [RbR: The Game](games/rbr_demo.zip)
 Intenso Studios

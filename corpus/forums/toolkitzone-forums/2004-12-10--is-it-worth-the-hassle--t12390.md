@@ -8,31 +8,147 @@ skin: "phpbb2"
 thread_id: "12390"
 title: "Is it worth the hassle?"
 original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12390"
-written: "2004-12-10T10:40:00"
+written: "2004-12-10T01:32:00"
 last_post: "2004-12-12T14:10:00"
 date_confidence: "exact"
-captured: ["20041227215246"]
-author: "Doc_Wellsy"
-repliers: ["marcos", "Xavier", "Woozy", "Levi", "Mystinar", "guest_9999999966", "Caliber Mengsk", "Alex0Xander", "RPGLand2000", "Occasionally_Correct", "Talyn"]
-authors: ["Doc_Wellsy", "marcos", "Xavier", "Woozy", "Levi", "Mystinar", "guest_9999999966", "Caliber Mengsk", "Alex0Xander", "RPGLand2000", "Occasionally_Correct", "Talyn"]
-posts_present: 12
-pages_present: [2]
+captured: ["20041227215246", "20050106135242"]
+author: "Marz"
+repliers: ["Levi", "jo_potato", "Rabbi May Cry", "oblivious_casualty", "Gnarf", "zyrshnikashnu", "Mystinar", "Serge", "TheBrainchild", "seveneternal", "Dont_Think_So", "Doc_Wellsy", "marcos", "Xavier", "Woozy", "guest_9999999966", "Caliber Mengsk", "Alex0Xander", "RPGLand2000", "Occasionally_Correct", "Talyn"]
+authors: ["Marz", "Levi", "jo_potato", "Rabbi May Cry", "oblivious_casualty", "Gnarf", "zyrshnikashnu", "Mystinar", "Serge", "TheBrainchild", "seveneternal", "Dont_Think_So", "Doc_Wellsy", "marcos", "Xavier", "Woozy", "guest_9999999966", "Caliber Mengsk", "Alex0Xander", "RPGLand2000", "Occasionally_Correct", "Talyn"]
+posts_present: 27
+pages_present: [1, 2]
 pages_total: 2
 posts_per_page: 15
-complete: false
-encoding: latin-1
-converter_version: "1"
-gaps:
-  - {page: 1, start: 1, end: 15, url: "http://toolkitzone.com/forums/viewtopic.php?t=12390", reason: "never-captured"}
+complete: true
+encoding: "windows-1252"
+converter_version: "2"
+gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_138394_amp_", captured: "20041227215246", sha256: "b7bf53fa08c90a7f01717c62fe9dacbd9db11f73a1c28b8c0dc67971acdbe84d", wayback_url: "https://web.archive.org/web/20041227215246/http://www.toolkitzone.com/forums/viewtopic.php?p=138394&amp="}
-links: []
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12390_amp_", captured: "20050106135242", sha256: "a221143fa3d558f71b1d82ad497ab260aa5f3bfa35070fcda367ca7b1cc42019", wayback_url: "https://web.archive.org/web/20050106135242/http://www.toolkitzone.com/forums/viewtopic.php?t=12390&amp="}
+links:
+  - {url: "http://demo.invisionboard.com/v2/", status: "external", local: null}
 ---
 
 # Is it worth the hassle?
 
-> [!missing] gap:1-15 · http://toolkitzone.com/forums/viewtopic.php?t=12390 · never-captured
-> Page 1 of 2 was not recovered.
+### Marz · 2004-12-10 01:32 · #B137232
+
+Read the front page to gain further information on what's going on.
+For all those for the forum change, please state your reasons why. Personally, I haven't used IPB forums, so I wouldn't know what their advantages are to this forum. However, I haven't noticed any disadvantages using these forums compared to other bulletin board systems, so I don't understand why a forum change is necessary.
+
+### Levi · 2004-12-10 01:43 · #B137243
+
+<http://demo.invisionboard.com/v2/>
+That's a sample of an IPB board. At least I think that's what Invsion Power Board is. Reminds me of those horrible InvisionFree boards. Not sure myself what the abilities are expected to be. I find no reason for a change. If it works, it works. Don't fix it if it ain't broke sort of thing.
+
+### jo_potato · 2004-12-10 01:45 · #B137247
+
+I COULD, UM, UH, REALLY CARE LESS. BUT I THINK THERE IS NO NEED FOR A CHANGE.
+
+### Rabbi May Cry · 2004-12-10 02:14 · #B137272
+
+**jo_potato wrote:**
+
+> I COULD, UM, UH, REALLY CARE LESS. BUT I THINK THERE IS NO NEED FOR A CHANGE.
+>
+
+You're really not going to listen to anyone telling you to stop that, are you?
+Anyway, I simply hate the idea of changing these forums! No no no no NO!!
+Please, Xavier, don't get all hop-skippy and change something just for the sake of changing it. Not that I'm saying you are, but just remember that the grass is always greener on the other side, until you go there. Then it's all... brown. And soggy. With smelly cow-turds all over it.
+
+### oblivious_casualty · 2004-12-10 02:15 · #B137274
+
+if we get IPB, Xavier could add an arcade for our gaming goodness. Smile
+
+### Gnarf · 2004-12-10 02:24 · #B137283
+
+**oblivious_casualty wrote:**
+
+> if we get IPB, Xavier could add an arcade for our gaming goodness. Smile
+>
+
+That sounds sexy...
+PS: Yes, I said sexy.
+
+### zyrshnikashnu · 2004-12-10 02:28 · #B137290
+
+I had an IPB once, it came free with 000k. The features were probably limited (because it was free to me), but I didn't find anything excessively useful. Sure, there were some nice skinning options, as well as password protected forums and such, but nothing great. This implies one of two things:
+1. I wasn't aware of the board's full potential.
+2. The board didn't have much potential.
+Make of it what you will.
+P.S.: I've noticed that 000k has stopped offering IPBs. This is likely either because they got too expensive to provide for free or the suck.
+
+### Mystinar · 2004-12-10 02:36 · #B137298
+
+I don't really care much about whether or not the forums are changed, but if it means that drastic changes are made to the site, then I am against it.
+
+### Serge · 2004-12-10 03:22 · #B137349
+
+I figure I don't really care. I mean, it's no hassle to me Razz
+
+### TheBrainchild · 2004-12-10 03:48 · #B137374
+
+Don't think we should change. We're so used to this.
+
+### jo_potato · 2004-12-10 04:38 · #B137412
+
+**Rabbi May Cry wrote:**
+
+>
+> **jo_potato wrote:**
+>
+> > I COULD, UM, UH, REALLY CARE LESS. BUT I THINK THERE IS NO NEED FOR A CHANGE.
+> >
+>
+> You're really not going to listen to anyone telling you to stop that, are you?
+>
+
+tch. fine. if it bothers all you guys so much, i'll stop.
+
+### seveneternal · 2004-12-10 04:45 · #B137419
+
+Feh, I don't think we need a change...
+I'm fine with this.
+.......
+
+### Gnarf · 2004-12-10 04:46 · #B137420
+
+**jo_potato wrote:**
+
+>
+> **Rabbi May Cry wrote:**
+>
+> >
+> > **jo_potato wrote:**
+> >
+> > > I COULD, UM, UH, REALLY CARE LESS. BUT I THINK THERE IS NO NEED FOR A CHANGE.
+> > >
+> >
+> > You're really not going to listen to anyone telling you to stop that, are you?
+> >
+>
+> tch. fine. if it bothers all you guys so much, i'll stop.
+>
+
+Don't be an idiot, CAPS GET REALLY ANNOYING!!!111one!!!one!!!1111!one!
+I'm sure it bothers everyone.
+
+### jo_potato · 2004-12-10 04:49 · #B137422
+
+*minimizes screen and decides not to come back to tk for a few days*
+*returns in a matter of seconds*
+cant....leave.....this place.....aaaug!
+
+### Dont_Think_So · 2004-12-10 04:52 · #B137427
+
+**Mystinar wrote:**
+
+> I don't really care much about whether or not the forums are changed, but if it means that drastic changes are made to the site, then I am against it.
+>
+
+That's what they said when we were switching to PHPBB.
+Except that several people left because of that reason.
 
 ### Doc_Wellsy · 2004-12-10 10:40 · #B137494
 

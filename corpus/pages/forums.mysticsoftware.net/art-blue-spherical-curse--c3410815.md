@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/blue_spherical_curse"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Blue Spherical Curse"
 original_url: "http://forums.mysticsoftware.net/art/blue_spherical_curse"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/blue_spherical_curse", captured: "20211024082404", sha256: "835ee2852130e809d4b11fe4dc533d898b590c0c0e4a7df05b3f873dda4f79b3", wayback_url: "https://web.archive.org/web/20211024082404/http://forums.mysticsoftware.net/art/blue_spherical_curse"}
 ---
 
-# - Menu ☰
+# Blue Spherical Curse
 
-Blue Spherical Curse
 [![](/i/standard/blue_spherical_curse.png)](/art/blue_spherical_curse?size=big)
-| [Big Version](/art/blue_spherical_curse?size=big) [Download Hi-Res](/i/full/blue_spherical_curse.png)
-Blue Spherical Curse
+[Big Version](/art/blue_spherical_curse?size=big) | [Download Hi-Res](/i/full/blue_spherical_curse.png)
 Drawn **November 29th, 2020**
 Doodle for Railfox!
 [url=https://art.by.virmir.com/art/blue_spherical_curse][img]https://art.by.virmir.com/i/thumb/blue_spherical_curse.png[/img][/url]

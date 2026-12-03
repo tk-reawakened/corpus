@@ -17,9 +17,8 @@ f_description: "The evil Blue Blob has taken over Santa's mind and made him deli
 f_led_by: "Blob Dude"
 f_rating: "3 votes cast"
 f_status: "Full Game"
-f_toolkit_version: "2.x"
 f_website: "Impossible Productions"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_92", captured: "20051018045104", sha256: "b52e6fa04eafbf0759a3e2d2a5f25901ecc894be0638ff3afc3e3239dbcd53e1", wayback_url: "https://web.archive.org/web/20051018045104/http://www.toolkitzone.com/games.php?image=92"}
 ---
@@ -30,7 +29,6 @@ May 24, 2005, 11:34 am
 Full Game
 The evil Blue Blob has taken over Santa's mind and made him deliver bombs in all the presents to try blow everyone up and ruin Christmas for the world!
 **TheBlobs:Christmas Catastrophe**
-> Christmas Catastrophe Picture [In-Game Gallery](games.php?mode=images&view=0&game=79)
 May 11 2004, 12:02 pm
 Ingame menu from the game
 ![Christmas Catastrophe Picture](/mygames/images/79/92.png)

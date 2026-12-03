@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12444"
 written: "2004-12-11T07:18:00"
 last_post: "2004-12-11T20:49:00"
 date_confidence: "exact"
-captured: ["20041227215338"]
+captured: ["20041227215338", "20050106135016"]
 author: "Caliber Mengsk"
 repliers: ["Richard Cypher", "G_Dragon", "zyrshnikashnu"]
 authors: ["Caliber Mengsk", "Richard Cypher", "G_Dragon", "zyrshnikashnu"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_138105_amp_", captured: "20041227215338", sha256: "807b5f877af998a9f63e422fe4a0880824fbf403354fe3ea239cefe321992b72", wayback_url: "https://web.archive.org/web/20041227215338/http://www.toolkitzone.com/forums/viewtopic.php?p=138105&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12444_amp_", captured: "20050106135016", sha256: "d2c9d72b59717f08a18c4af2fe691a1775590f2711624f217081d93f0c3e984a", wayback_url: "https://web.archive.org/web/20050106135016/http://www.toolkitzone.com/forums/viewtopic.php?t=12444&amp="}
 links:
   - {url: "http://www.toolkitzone.com/games.php?game=731", status: "never-captured", local: null}
 ---

@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/virumiru_origins,_page_16"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Virumiru Origins, page 16"
 original_url: "http://forums.mysticsoftware.net/art/virumiru_origins,_page_16"
 written: null
 date_confidence: "unknown"
@@ -12,19 +12,17 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/virumiru_origins,_page_16", captured: "20220812113358", sha256: "f519c2f1778104dc2117a1dc4e82b66b73683bfccd45559002217d7ca945b3b2", wayback_url: "https://web.archive.org/web/20220812113358/http://forums.mysticsoftware.net/art/virumiru_origins,_page_16"}
 ---
 
-# - Menu ☰
+# Virumiru Origins, page 16
 
-Virumiru Origins, page 16
 [![](/i/standard/virumiru_origins,_page_16.png)](/art/virumiru_origins%2C_page_16?size=big)
-| [Big Version](/art/virumiru_origins%2C_page_16?size=big) [Download Hi-Res](/i/full/virumiru_origins,_page_16.png)
-Virumiru Origins, page 16
+[Big Version](/art/virumiru_origins%2C_page_16?size=big) | [Download Hi-Res](/i/full/virumiru_origins,_page_16.png)
 Drawn **February 15th, 2014**
-To clarify, I'm poking fun moreso at fox characters with extra tails slapped on and handed a sword and labeled "kitsune" without the creator having done research beyond watching anime than actual Asian themes... just to cover my bases!![](http://art.by.virmir.com/images/gray_wink.gif)
+To clarify, I'm poking fun moreso at fox characters with extra tails slapped on and handed a sword and labeled "kitsune" without the creator having done research beyond watching anime than actual Asian themes... just to cover my bases! ![](http://art.by.virmir.com/images/gray_wink.gif)
 [url=https://art.by.virmir.com/art/virumiru_origins,_page_16][img]https://art.by.virmir.com/i/thumb/virumiru_origins,_page_16.png[/img][/url]
 <a href="https://art.by.virmir.com/art/virumiru_origins,_page_16" target="_blank"><img src="https://art.by.virmir.com/i/thumb/virumiru_origins,_page_16.png" border="0" title="Virumiru Origins, page 16" /></a>
 [virart]virumiru_origins,_page_16.png[/virart]

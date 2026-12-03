@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/games/garquest-tales-of-pandaloria/download/index", captured: "20130803140039", sha256: "141d633291bee8ea87da0e2f192dbb95ab7c17adb33a60d17dfa24ff243bf787", wayback_url: "https://web.archive.org/web/20130803140039/http://rpgtoolkit.net/games/garquest-tales-of-pandaloria/download/"}
 ---
@@ -34,8 +34,17 @@ Recently downloaded by...
 [![mrgrimm](thumb/40/community/images/avatars/upload/29910_1334077493.jpg)](member/mrgrimm/)
 [![IntaFlex](thumb/40/community/images/avatars/upload/11747_1344271531.jpg)](member/intaflex/)
 [![EzekielRemirez](thumb/40/community/images/avatars/upload/9529_1361317576.jpg)](member/ezekielremirez/)
-Downloaded times **528**
+Downloaded **528** times
 **Optional Patch**
-If you want to play in windowed mode or suffer from the 'flood fill bug', then download this optional patch. Download this, unzip it and replace the original .gam file. Click to download. [here](http://rpgtoolkit.net/download/4194/)
+If you want to play in windowed mode or suffer from the 'flood fill bug', then download this optional patch. Download this, unzip it and replace the original .gam file. Click [here](http://rpgtoolkit.net/download/4194/) to download.
 **Controls**
-S: Save Game Menu L: Load Game Menu Q: Quit Game Menu G: Game Speed Menu C: Close Message Window (Important!!) M: Menu (Inventory, Status, Equip etc.) Arrows: Walk Around Space Bar: Select, Talk, Action, Pick Up P: Change Party Leader X: Enter Light Space (If you have this ability)
+S: Save Game Menu
+L: Load Game Menu
+Q: Quit Game Menu
+G: Game Speed Menu
+C: Close Message Window (Important!!)
+M: Menu (Inventory, Status, Equip etc.)
+Arrows: Walk Around
+Space Bar: Select, Talk, Action, Pick Up
+P: Change Party Leader
+X: Enter Light Space (If you have this ability)

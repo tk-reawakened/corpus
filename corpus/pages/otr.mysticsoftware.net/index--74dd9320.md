@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/otr.mysticsoftware.net/__i_government_outline_amp_3BPHPSESSID_2c550dbba7dc584ff38024ff0ee63abf", captured: "20060113172048", sha256: "08a4c3aef82d4b25d75e9b9198262fc4b54adffb2a4a7baae5dd40dc66b4a886", wayback_url: "https://web.archive.org/web/20060113172048/http://otr.mysticsoftware.net/?i=government_outline&amp%3BPHPSESSID=2c550dbba7dc584ff38024ff0ee63abf"}
 ---
@@ -20,7 +20,7 @@ source_captures:
 # Government of the Off Topic Republic
 
 Document prepared by Colin on August 2nd, 2005
-The Off Topic Republic is governed as a Constitutional Monarchy, based on the principles of Republicanism and separation of powers, with Emperor Diddums as its reigning Head of State. The organization of Government is illustrated hierarchically . [here](files/otr_gov.PNG)
+The Off Topic Republic is governed as a Constitutional Monarchy, based on the principles of Republicanism and separation of powers, with Emperor Diddums as its reigning Head of State. The organization of Government is illustrated hierarchically [here](files/otr_gov.PNG).
 Emperor Diddums
 Emperor Diddums is an embodiment of the Off Topic Republic, capturing the spirit of the country and showing it to the outside world. His Excellency possesses the power to:
 - swear new members into His Privy Council;
@@ -62,4 +62,4 @@ The first Premiership election for the Off Topic Republic will occur on Septembe
 - Asimir;
 - Colin; and
 - Rob.
-Detailed candidate information is available on . [another page](?i=election_2005_candidate_info)
+Detailed candidate information is available on [another page](?i=election_2005_candidate_info).

@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.com/Terms", captured: "20160331143358", sha256: "4812bda5f471b507ee4285147dfef9754a9f4fdaf3ac0378df0d90429cb57481", wayback_url: "https://web.archive.org/web/20160331143358/http://mysticsoftware.com/Terms"}
 ---
@@ -63,3 +63,4 @@ TRADEMARKS
 The names of actual companies and products mentioned herein may be the trademarks of their respective owners.
 The example companies, organizations, products, people and events depicted herein are fictitious. No association with any real company, organization, product, person, or event is intended or should be inferred.
 Any rights not expressly granted herein are reserved.
+Pursuant to Title 17, United States Code, Section 512(c)(2), notifications of claimed copyright infringement under United States copyright law should be sent to Service Provider's Designated Agent. ALL INQUIRIES NOT RELEVANT TO THE FOLLOWING PROCEDURE WILL RECEIVE NO RESPONSE. See Notice and Procedure for Making Claims of Copyright Infringement.

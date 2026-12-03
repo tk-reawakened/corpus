@@ -16,8 +16,7 @@ f_description: "A fantasy, combay orientated RPG where anybody can contribute co
 f_led_by: "Seafroggys"
 f_rating: "2 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__game_2086", captured: "20060709184933", sha256: "48b64e1a8499ad4da4f4778bb1886d80de64596970e1de34042f61b32e6d7ba7", wayback_url: "https://web.archive.org/web/20060709184933/http://www.toolkitzone.com/games.php?game=2086"}
 ---
@@ -27,7 +26,8 @@ source_captures:
 A fantasy, combay orientated RPG where anybody can contribute content!
 **Dungeon Crawl**
 June 25 2006, 7:39 pm
-I decided to finally post some news on this side project of mine, though currently it is my main project as I am lacking heavily in the art department of Colony RPG right now. Anyways, the demo is going along quite well. Nasty Class b...
+I decided to finally post some news on this side project of mine, though currently it is my main project as I am lacking heavily in the art department of Colony RPG right now.
+Anyways, the demo is going along quite well. Nasty Class b... **[ [more](games.php?news=3499)]**
 [![Inventory Screen](games/phpThumb.php?src=../mygames/images/2086/6756.jpg&w=110)](games.php?image=6756)
 [![Shop Screen](games/phpThumb.php?src=../mygames/images/2086/6755.jpg&w=110)](games.php?image=6755)
 July 1, 2006

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11917"
 written: "2004-11-29T16:37:00"
 last_post: "2005-01-02T04:20:00"
 date_confidence: "exact"
-captured: ["20050113181650"]
+captured: ["20050113181650", "20050124025526"]
 author: "eternal gladiator"
 repliers: ["Gnarf", "Brad", "Randy", "CyberWolf", "Rabbi May Cry", "Slasher"]
 authors: ["eternal gladiator", "Gnarf", "Brad", "Randy", "CyberWolf", "Rabbi May Cry", "Slasher"]
@@ -20,12 +20,13 @@ pages_present: [1]
 pages_total: 2
 posts_per_page: 15
 complete: false
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps:
   - {page: 2, start: 16, end: 30, url: "http://toolkitzone.com/forums/viewtopic.php?t=11917&start=15", reason: "never-captured"}
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_131826_amp_", captured: "20050113181650", sha256: "d0391eb7d9067d16c4bd4de9659ae6d4d2fba18d47777a9ed8eaabf2e9655445", wayback_url: "https://web.archive.org/web/20050113181650/http://www.toolkitzone.com/forums/viewtopic.php?p=131826&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11917_amp_", captured: "20050124025526", sha256: "64e5e8c55a95d97ba415ec397b961634e64379a7479d9f47e55c91f7864ad414", wayback_url: "https://web.archive.org/web/20050124025526/http://www.toolkitzone.com/forums/viewtopic.php?t=11917&amp="}
 links:
   - {url: "http://www.actionflash.com/ronin.php", status: "external", local: null}
 ---

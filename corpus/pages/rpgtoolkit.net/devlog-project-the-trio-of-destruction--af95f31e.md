@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/devlog/project/the-trio-of-destruction/index", captured: "20141119165238", sha256: "c16de39e7b33d08692df0d93f0000d45075af1ae0e162d676af97313e417fd0d", wayback_url: "https://web.archive.org/web/20141119165238/http://rpgtoolkit.net/devlog/project/the-trio-of-destruction/"}
 ---
@@ -22,7 +22,7 @@ source_captures:
 there are no other members currently online
 [
 ![Khin](thumb/80/vault/images/3065_thumb.jpg)
-Role-Playing 2007 The Trio Of Destruction
+The Trio Of Destruction Role-Playing
 Three heroes; Ross, Serge, and Gnarf, better known as the Trio Of Destruction, shall embark on an adventure in a remote village of Western Skyra. Locations and characters are subparts of the original Heraldry universe. Let's join them on their epic quest for....epicdom.
 [![Khin](thumb/32/community/images/avatars/upload/157_1297345264.jpg)](member/khin/)
 Lead Developer
@@ -35,4 +35,4 @@ Unranked
 no progress data
 [![download](templates/gfx/games/download/dl.png)](download/3093/)
 26.1mb
-Viewed times **30,458**
+Viewed **30,458** times

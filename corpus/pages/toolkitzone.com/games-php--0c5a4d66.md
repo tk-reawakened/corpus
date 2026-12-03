@@ -16,8 +16,7 @@ f_description: "First sequel to WOR. This is about the story of Jason's life and
 f_led_by: "Jinw"
 f_rating: "14 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__news_2947", captured: "20060216044128", sha256: "3b78d702c6d3d1f467e1f11884f59101dafb992e34997091583b2f6e5a7950fe", wayback_url: "https://web.archive.org/web/20060216044128/http://www.toolkitzone.com:80/games.php?news=2947&PHPSESSID=34d9506eec020b99f6326bd2c7822fcb"}
 ---
@@ -28,7 +27,7 @@ February 2, 2006, 6:07 pm
 Development
 First sequel to WOR. This is about the story of Jason's life and how he fought against his toughest enemies, his betrayers that were once his friend, yet not knowing the future of his life.
 **War of Rage**
-by Jinw **January 28, 2006**
+**January 28, 2006** by Jinw
 January 28 2006, 9:57 pm
 I'm working hard on boards, but very little programming due to UltimaWizard working on many different pictures. Also, I'm working on the mining skill, and it is very hard to incorporate.
 No comments.

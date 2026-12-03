@@ -20,8 +20,8 @@ pages_present: []
 pages_total: null
 posts_per_page: null
 complete: null
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/rpgtoolkit.com/cgi-bin/acforum.cgi__forum_1000_mode_1_msg_497", captured: "20031014172006", sha256: "61d917082dcf49e47b75179b68bf1a4dd590073019ebe5d80c5bdc2a72236508", wayback_url: "https://web.archive.org/web/20031014172006/http://www.rpgtoolkit.com/cgi-bin/acforum.cgi?forum=1000&mode=1&msg=497"}
@@ -98,7 +98,7 @@ ____________________________________________
 **Actually, I have a question for you! (more)**
 
 You like A Perfect Circle, (The band, not the shape :P)
-**Öÿê®h** [![](http://www.cywh.com/sites/Oyerth/images/gbbann.jpg)](http://www.cywh.com/disc.php?forum=24)
+**Öÿê®†h** [![](http://www.cywh.com/sites/Oyerth/images/gbbann.jpg)](http://www.cywh.com/disc.php?forum=24)
 
 ### kaptan · 2003-10-02 28:00 · #A1000-500
 

@@ -20,8 +20,8 @@ pages_present: []
 pages_total: null
 posts_per_page: null
 complete: null
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/mysticsoftware.net/darkage.mysticsoftware.net/viewmessage.php__id_1210_comefrom_-9", captured: "20050325212546", sha256: "fa9f8c3d59a50be7c39738f41aa15c1d9c920775fd1a9f4aa80d2191d63cdd84", wayback_url: "https://web.archive.org/web/20050325212546/http://darkage.mysticsoftware.net/viewmessage.php?id=1210&comefrom=-9"}
@@ -41,7 +41,8 @@ source_captures:
   - {path: "wayback/mysticsoftware.net/darkage.mysticsoftware.net/viewmessage.php__id_1267_comefrom_-9", captured: "20050330112146", sha256: "b4fb83065fe1bd02f41a658aef1d93c78384d3c44774a636d242c0fd747a03f2", wayback_url: "https://web.archive.org/web/20050330112146/http://darkage.mysticsoftware.net/viewmessage.php?id=1267&comefrom=-9"}
   - {path: "wayback/mysticsoftware.net/darkage.mysticsoftware.net/viewmessage.php__id_1277_comefrom_-9", captured: "20050330120751", sha256: "2ebdd6f63cdee1756c0cfd220b1434ed0648d88e33548aff72c3ceb033d25bf6", wayback_url: "https://web.archive.org/web/20050330120751/http://darkage.mysticsoftware.net/viewmessage.php?id=1277&comefrom=-9"}
   - {path: "wayback/mysticsoftware.net/darkage.mysticsoftware.net/viewmessage.php__id_1284_comefrom_-9", captured: "20050330125838", sha256: "ef3637b7543bdbe12abb3d415435a0437a1a01d4787592a11309a487bc8e30ed", wayback_url: "https://web.archive.org/web/20050330125838/http://darkage.mysticsoftware.net/viewmessage.php?id=1284&comefrom=-9"}
-links: []
+links:
+  - {url: "http://darkage.mysticsoftware.net/images/heh.jpg", status: "never-captured", local: null}
 ---
 
 # Dark Age Message Board, 2004-10
@@ -50,55 +51,65 @@ links: []
 
 **You son of a...**
 
-*(no text captured)*
+...bird, Mortis. And that's what I need DAX, the smart money says there's more info in that.
+Anyway, you disgust me, Xorlak. A month and no screenshot #5, you'll pay for this. Pay I tell you... pay!!!!
+muahhahahhahahahaha
+:P
 
 ### Mark of the Dragon · 2004-10-02 13:29 · #M-1213
 
 **Hahaha!**
 
-*(no text captured)*
+That was good, man!
+Oh, and as of now in the DA Poll, Bush still has Zero votes! TAKE THAT YOU STUPID MONKEY!
 
 ### Xorlak · 2004-10-02 17:52 · #M-1216
 
 **Mwa ha ha!**
 
-*(no text captured)*
+![](http://darkage.mysticsoftware.net/images/heh.jpg)
+Heh...
 
 ### Mark of the Dragon · 2004-10-03 03:29 · #M-1219
 
 **Oh, you son of a~~~!**
 
-*(no text captured)*
+I swear man, if you have screenshots, you should give them to us...GIVE THEM TO US, I SAY!
 
 ### Xorlak · 2004-10-03 14:00 · #M-1220
 
 **Hmmm...**
 
-*(no text captured)*
+Nah, maybe later...
 
 ### Vince · 2004-10-03 14:34 · #M-1221
 
 **Xorlak... You... Blargh!**
 
-*(no text captured)*
+I come back every month to check the updates, and what to I find? Nothing! Absoloutely NOTHING! Pffft... I bet you already have Dark Age EX already finished, but want to make us wait. You have made me cry, Xorlak... ='(
 
 ### (unknown) · 2004-10-04 06:01 · #M-1229
 
 **Xorlax has your brother been active in the in TK community lately**
 
-Ah... -- Xorlak Well.. -- Anonymous Okay, I'll let him know. -nt- -- Xorlak No -nt -- KSNiloc
+I've been out of the community for a while and just got back in a little bit ago, and relized I still have all the DBZ tiles I did for him when we were gonna redo his DBZ game.  So I was just wondering if he ever got back into TK cause I got a lot of tiles with no home :(
+Thanks,
+Data 1
 
 ### Xorlak · 2004-10-04 06:01 · #M-1233
 
 **Ah...**
 
-Well.. -- Anonymous Okay, I'll let him know. -nt- -- Xorlak
+No, I'm sorry to say he dropped out of game making a year or so ago.  A shame, since I actually had a battle system halfway done for him, too...
 
 ### (unknown) · 2004-10-05 01:34 · #M-1236
 
 **Well..**
 
-Okay, I'll let him know. -nt- -- Xorlak
+Well when you see him next let em know I got all the characters done, never got all there animations done, but I got all them redrawn, and if he wants a picture or anything of um I'll be happy to send em to him.
+Actualy I'm contemplating just finishing the animations for all the characters and then offering them up as a downloadable tile set of DBZ characters. ?
+Sincerely,
+Data *1*
 
 ### Xorlak · 2004-10-06 05:38 · #M-1238
 
@@ -110,40 +121,44 @@ Okay, I'll let him know. -nt- -- Xorlak
 
 **Crap...**
 
-*(no text captured)*
+ALRIGHT, WHO VOTED FOR BUSH!?!?
 
 ### (unknown) · 2004-10-17 19:09 · #M-1243
 
 **Me! :P....**
 
-*(no text captured)*
+Wait I'm not even in the US.
 
 ### Dude Man · 2004-10-22 02:26 · #M-1252
 
 **Hmm....**
 
-*(no text captured)*
+Aren't site updates, supost to UPDATE the site, instead of haveing NOTHING!
+Frankly you should have put up and new DAX screenshot!
 
 ### Xorlak · 2004-10-22 22:26 · #M-1261
 
 **Hmmm...**
 
-*(no text captured)*
+Is it really that perplexing that the most prolific TK game maker has the occasional busy month, and is unable to post screenshots?
+Really people, if you don't behave I won't put anything up next month either!  So there!  (Heh...)
 
 ### (unknown) · 2004-10-24 02:33 · #M-1267
 
 **Hmmm...**
 
-*(no text captured)*
+Arghhhhhhh...
 
 ### Dude Man · 2004-10-25 23:06 · #M-1277
 
 **Hmmmm...**
 
-*(no text captured)*
+I think he's bluffing...
+I mean..
+No, it's not perplexing that the most prolific TK game maker has the occasional busy month, and is unable to post screenshots!
 
 ### Cesque · 2004-10-26 14:23 · #M-1284
 
 **Hmmm...**
 
-*(no text captured)*
+Nevermind, I just felt like saying "hmmm..."

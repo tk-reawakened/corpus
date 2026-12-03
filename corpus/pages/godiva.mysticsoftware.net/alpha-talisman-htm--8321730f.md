@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/godiva.mysticsoftware.net/alpha/talisman.htm", captured: "20020502004445", sha256: "94a9025495225efdd5384126d821ad661ab7c3afaa976b9ab328e485eb94224c", wayback_url: "https://web.archive.org/web/20020502004445/http://godiva.mysticsoftware.net/alpha/talisman.htm"}
 ---

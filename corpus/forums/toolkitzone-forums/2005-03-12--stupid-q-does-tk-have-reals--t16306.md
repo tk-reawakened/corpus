@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=16306"
 written: "2005-03-12T23:53:00"
 last_post: "2005-03-19T21:20:00"
 date_confidence: "exact"
-captured: ["20050317184331", "20050326002651"]
+captured: ["20050317182257", "20050317184331", "20050326002651"]
 author: "Dredogol"
 repliers: ["Serge", "Colin", "HamsterBob", "Xavier", "joao_foscarini", "Janus", "Pests", "Akura_TheDragonBlader", "Dont_Think_So"]
 authors: ["Dredogol", "Serge", "Colin", "HamsterBob", "Xavier", "joao_foscarini", "Janus", "Pests", "Akura_TheDragonBlader", "Dont_Think_So"]
@@ -20,13 +20,14 @@ pages_present: [1, 3]
 pages_total: 3
 posts_per_page: 15
 complete: false
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps:
   - {page: 2, start: 16, end: 30, url: "http://toolkitzone.com/forums/viewtopic.php?t=16306&start=15", reason: "never-captured"}
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_179713_amp_", captured: "20050317184331", sha256: "14e8f5db3f88567110479c856a434766c485391e2442e74741e09efe69ca04ed", wayback_url: "https://web.archive.org/web/20050317184331/http://www.toolkitzone.com:80/forums/viewtopic.php?p=179713&amp"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_182795_amp_", captured: "20050326002651", sha256: "7ddd3efdf80c0b29e44c893190a8360702ed03fc7303a466a6ad522b7dcd3faf", wayback_url: "https://web.archive.org/web/20050326002651/http://toolkitzone.com/forums/viewtopic.php?p=182795&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_16306_amp_", captured: "20050317182257", sha256: "0b400977e9e38cbb3044bb92c11824305adf03db881074161af93ebfd1682356", wayback_url: "https://web.archive.org/web/20050317182257/http://www.toolkitzone.com/forums/viewtopic.php?t=16306&amp="}
 links: []
 ---
 

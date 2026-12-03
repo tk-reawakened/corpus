@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/reviews/mysticages_hyren.htm", captured: "20020818190026", sha256: "e334f42ae36bc10a23655303eb58a26943fa8f7b95722ca6ba208acb0106a239", wayback_url: "https://web.archive.org/web/20020818190026/http://www.mysticsoftware.net/reviews/mysticages_hyren.htm"}
 ---
@@ -32,6 +32,7 @@ source_captures:
 ![](../images/top-ne.gif)
 ![](../images/top-w.gif)
 Plug-ins
+- Savage
 ![](../images/top-e.gif)
 ![](../images/top-sw.gif)
 ![](../images/top-s.gif)
@@ -41,7 +42,8 @@ Plug-ins
 ![](../images/top-ne.gif)
 ![](../images/top-w.gif)
 **Mystic Ages**
-Reviewer: Hyren Game Author: Chris K.
+Reviewer: Hyren
+Game Author: Chris K.
 **Story 1/10**
 I'm a little lost here. The light gets morphed or something?
 **Graphics 4/10**

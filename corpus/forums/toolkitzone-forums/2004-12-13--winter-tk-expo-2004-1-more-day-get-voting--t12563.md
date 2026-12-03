@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12563"
 written: "2004-12-13T18:27:00"
 last_post: "2004-12-13T21:42:00"
 date_confidence: "exact"
-captured: ["20041228072545"]
+captured: ["20041228072545", "20050107060743"]
 author: "Chaos"
 repliers: ["Serge"]
 authors: ["Chaos", "Serge"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_139124_amp_", captured: "20041228072545", sha256: "8a1a42d8bf0a958bcff7bdf0d801ebdb508279588c19d6f50514518af9108276", wayback_url: "https://web.archive.org/web/20041228072545/http://www.toolkitzone.com/forums/viewtopic.php?p=139124&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12563_amp_", captured: "20050107060743", sha256: "7ea6306efeeded9a3e1228c61eba38028a136cc3ba9f1d4187262f8a0cf46b25", wayback_url: "https://web.archive.org/web/20050107060743/http://www.toolkitzone.com/forums/viewtopic.php?t=12563&amp="}
 links:
   - {url: "http://thanian-nation.com/expo/viewforum.php?f=43&sid=157d168b8e9e8356efdeb20fc51a7c43", status: "external", local: null}
 ---

@@ -13,19 +13,19 @@ repliers: []
 authors: []
 comments_present: 0
 f_about: "they"
-f_language: "out"
+f_language: "rpgtoolkit"
 f_platform: "together"
 f_type: "support"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/member/marz/mindmap/index", captured: "20150429152841", sha256: "8bd2cd34e94e42d5a3513028a2bb88ccdb6a9fdadb454b267f7c6b38053f413b", wayback_url: "https://web.archive.org/web/20150429152841/http://rpgtoolkit.net/member/marz/mindmap/"}
 ---
 
 # Soapdish / Lotusware & k-hos
 
-Official Reviewer 2004 Marz
+Marz
+Official Reviewer
 seafroggys
-bit
 cmake
 cuthalion
 same
@@ -34,7 +34,6 @@ http
 command
 question
 still
-far
 form
 programming
 basically
@@ -45,13 +44,10 @@ https
 tried
 custom
 especially
-any
 mind
 running
 able
-lua
 worked
-tk4
 problems
 fine
 happened
@@ -62,15 +58,11 @@ rpgtk4
 access
 times
 however
-how
-sdl
-who
 animations
 remember
 white
 understanding
 scripts
-try
 development
 done
 around
@@ -81,10 +73,8 @@ library
 updates
 active
 more
-ive
 playing
 items
-etc
 would
 motivation
 file
@@ -101,7 +91,6 @@ namespace
 together
 rewrite
 where
-set
 going
 implies
 several
@@ -134,26 +123,20 @@ issues
 download
 default
 list
-say
 yeah
 point
-two
-run
 each
 files
 visual
 last
-own
 something
 windows
 administrator
 absolute
 world
-out
 rpgtoolkit
 didnt
 works
-got
 against
 under
 been
@@ -171,14 +154,11 @@ update
 even
 making
 users
-one
 clio
 enough
-off
 these
 know
 style
-hpp
 other
 here
 before
@@ -195,14 +175,12 @@ rpgcode
 people
 program
 github
-see
 classes
 asimir
 because
 moment
 graphics
 already
-new
 easy
 keep
 converting
@@ -212,20 +190,16 @@ else
 bigger
 include
 being
-ios
 mariobadr
-com
 tile
 allow
 means
 transparency
 formats
-way
 extension
 personally
 multiple
 scoping
-did
 struct
 cross
 real
@@ -233,7 +207,6 @@ trying
 cursor
 stuff
 doing
-ill
 systems
 thought
 such
@@ -241,7 +214,6 @@ build
 platforms
 great
 needs
-tk3
 give
 without
 sure

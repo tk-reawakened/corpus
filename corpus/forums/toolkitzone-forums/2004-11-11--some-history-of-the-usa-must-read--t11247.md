@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11247"
 written: "2004-11-11T16:24:00"
 last_post: "2004-11-25T00:54:00"
 date_confidence: "exact"
-captured: ["20050112161931"]
+captured: ["20050112161931", "20050122095422"]
 author: "Haraldur"
 repliers: ["Willy Wonka", "Ersuis", "Dark Paladin", "Randy", "ForeverNoobish", "Slasher"]
 authors: ["Haraldur", "Willy Wonka", "Ersuis", "Dark Paladin", "Randy", "ForeverNoobish", "Slasher"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_129771_amp_", captured: "20050112161931", sha256: "0e3934b3a68edbdcd89b52be0e74be3a08e29b1a4a16524d5cfa941cc0828c71", wayback_url: "https://web.archive.org/web/20050112161931/http://www.toolkitzone.com/forums/viewtopic.php?p=129771&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11247_amp_", captured: "20050122095422", sha256: "2e9b7f886d2f962b54662b8923571d13dd1bc562f6c3091da14826bb3f1404f9", wayback_url: "https://web.archive.org/web/20050122095422/http://www.toolkitzone.com/forums/viewtopic.php?t=11247&amp="}
 links:
   - {url: "http://img27.exs.cx/img27/1026/american_05.jpg", status: "external", local: null}
   - {url: "http://www.brainyencyclopedia.com/encyclopedia/w/wi/willy_wonka.html", status: "external", local: null}

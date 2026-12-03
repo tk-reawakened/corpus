@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=27483"
 written: "2006-02-16T03:11:00"
 last_post: "2006-02-18T23:37:00"
 date_confidence: "exact"
-captured: ["20060305160210"]
+captured: ["20060305155131", "20060305160210"]
 author: "Dont_Think_So"
 repliers: ["vrn790", "Delano"]
 authors: ["Dont_Think_So", "vrn790", "Delano"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "utf-8"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_299655_amp_3Bsid_41a8f0424612fd95602078968b75364d", captured: "20060305160210", sha256: "042c314c7615fbe9969194a64b5d8e937812613fce06af0f0d3f11900348f9ea", wayback_url: "https://web.archive.org/web/20060305160210/http://toolkitzone.com/forums/viewtopic.php?p=299655&amp%3Bsid=41a8f0424612fd95602078968b75364d"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_27483_amp_3Bsid_41a8f0424612fd95602078968b75364d", captured: "20060305155131", sha256: "fbe090d82ade3f3eeebe8b423421c0f9de55981a783e72b2e2f4639fbd87b93d", wayback_url: "https://web.archive.org/web/20060305155131/http://toolkitzone.com/forums/viewtopic.php?t=27483&amp%3Bsid=41a8f0424612fd95602078968b75364d"}
 links: []
 ---
 

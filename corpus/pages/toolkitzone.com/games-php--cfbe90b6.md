@@ -14,12 +14,10 @@ authors: ["Khin"]
 comments_present: 0
 f_description: "The first from the the four-volume HERALDRY series. The game promises to raise the standards of RPG TOOLKIT games--graphically, and gameplay-wise. You play the role of Freija Moonault, a highschool kickout and daughter of the great Moonault carthographers. As Freija, your goal is to rediscover the world and disprove of the historical lies that your government has fed to the people."
 f_led_by: "Khin"
-f_other_members: ", , ashe Frei angelis"
 f_rating: "197 votes cast"
 f_status: "Demo"
-f_toolkit_version: "3.x"
 f_website: "Pigments Arts Company"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__gpage_522", captured: "20060615175515", sha256: "20556345a33d785efbf153534a9532f49333256724971e191dd583007ec66f2e", wayback_url: "https://web.archive.org/web/20060615175515/http://www.toolkitzone.com/games.php?gpage=522"}
 ---
@@ -30,23 +28,36 @@ June 15, 2006, 1:47 pm
 Demo
 The first from the the four-volume HERALDRY series. The game promises to raise the standards of RPG TOOLKIT games--graphically, and gameplay-wise. You play the role of Freija Moonault, a highschool kickout and daughter of the great Moonault carthographers. As Freija, your goal is to rediscover the world and disprove of the historical lies that your government has fed to the people.
 **Heraldry: Freija**
-by Khin **Heraldry Tarot Cards**
+**Heraldry Tarot Cards** by Khin
 April 26 2005, 12:02 am
 *Heraldry Tarot Cards*
 - **Setting up**
 - 3 major flipped up
 - 5 minor flipped down
 - Players agree on the starting point
-- Draw 1 card from your respective decks and follow the elemental circle (wand->sword->coin->cup->wand) **Who goes first**
-- -used for offense and defense -can only be used in conjunction with the major arcana -only one minor arcana can be used per turn, unless a modifier card is applied -minor arcana cards can only be captured by certain spells -minor arcana cards do not proceed to the graveyard when defeated. they remain in the battle ground -minor card effects last for 3 offensive turns **Minor Arcana**
-- -the users of minor arcana cards -each implies a specific modification to a minor arcana's usage -when defeated, major arcana cards proceed to the graveyard -major arcana cards determine the victor and the loser -normally, only one major arcana can be used per turn, unless of course modified **Major Arcana**
+- **Who goes first**
+Draw 1 card from your respective decks and follow the elemental circle (wand->sword->coin->cup->wand)
+- **Minor Arcana**
+-used for offense and defense
+-can only be used in conjunction with the major arcana
+-only one minor arcana can be used per turn, unless a modifier card is applied
+-minor arcana cards can only be captured by certain spells
+-minor arcana cards do not proceed to the graveyard when defeated. they remain in the battle ground
+-minor card effects last for 3 offensive turns
+- **Major Arcana**
+-the users of minor arcana cards
+-each implies a specific modification to a minor arcana's usage
+-when defeated, major arcana cards proceed to the graveyard
+-major arcana cards determine the victor and the loser
+-normally, only one major arcana can be used per turn, unless of course modified
 - **Gameplay**
 - First player will make a turn
 - to make a turn, offensive player declares a major card of choice, plus the minor card for action (normal attack or magic). the player then waits for the defense.
 - Defensive player will declare major card of choice, plus minor card for action (normal attack or magic).
 - Normal attacks can only be countered with normal attacks, magic can only be countered with magic.
 - Normal attacks are calculated by cards' properties.
-- In calculating, elemental circle is followed. in case the elements are unrelated or the same, follow the card damage. ex. 1 of cups > 10 of wands, 10 of wands > 2 of wands, 7 of coins > 4 of wand.
+- In calculating, elemental circle is followed. in case the elements are unrelated or the same, follow the card damage.
+ex. 1 of cups > 10 of wands, 10 of wands > 2 of wands, 7 of coins > 4 of wand.
 - Regardless of who wins or losses in an encounter must suffer the appropriate damage dealt.
 - Defeated major cards will go to the graveyard. defeated minor cards remain on the battle ground.
 - Magic actions do not follow the elemental circle.
@@ -337,7 +348,7 @@ April 26 2005, 12:02 am
 - world-> offense: does 10 earth damage
 - 6 of coins
 - normal: does 6 earth damage
-- special: all-> offense/defense: "SHARING" user inflicts additional damage equal to 50% damage the user s ustained
+- special: all-> offense/defense: "SHARING" user inflicts additional damage equal to 50% damage the user sustained
 - tower-> offense: does 12 earth damage
 - world-> offense: does 11 earth damage
 - 7 of coins
@@ -391,5 +402,6 @@ Special cards are major arcanas that can attack even without minor cards.
 April 26 2005, 12:41 am
 VERY NICE!! I want to play it now, even though my parents are against tarots...
 July 28 2005, 8:51 pm
-This tarot game sounds really cool!! Are you going to realease a demo of it, because I really want to try it?!? Pls pls pls pls pls.......
+This tarot game sounds really cool!!
+Are you going to realease a demo of it, because I really want to try it?!? Pls pls pls pls pls.......
 [![Options Menu Complete](games/phpThumb.php?src=../mygames/images/69/3500.jpg&w=175)](games.php?image=3500)

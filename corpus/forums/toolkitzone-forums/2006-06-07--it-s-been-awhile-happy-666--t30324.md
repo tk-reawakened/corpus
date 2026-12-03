@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=30324"
 written: "2006-06-07T01:30:00"
 last_post: "2006-06-10T17:35:00"
 date_confidence: "exact"
-captured: ["20060612035231"]
+captured: ["20060612034926", "20060612035231", "20060612035748"]
 author: "DBZ FAN Y2K"
 repliers: ["Gnarf", "zyrshnikashnu", "Hubert Cumberdale", "Hamster", "Darwin", "Marc", "Ryukenshen", "comfox", "Falcon", "Spyder", "Trent"]
 authors: ["DBZ FAN Y2K", "Gnarf", "zyrshnikashnu", "Hubert Cumberdale", "Hamster", "Darwin", "Marc", "Ryukenshen", "comfox", "Falcon", "Spyder", "Trent"]
@@ -20,11 +20,13 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_326334", captured: "20060612035231", sha256: "0175fa8f3c919a7907c334177d70021a3fdb57f83224e9c13d8f6c04f7b40f1e", wayback_url: "https://web.archive.org/web/20060612035231/http://www.toolkitzone.com/forums/viewtopic.php?p=326334"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_29992_view_previous", captured: "20060612034926", sha256: "169c6534af4626fe7b82c500621a1438f3e4c9e40df71d07dcd786534c1b97a1", wayback_url: "https://web.archive.org/web/20060612034926/http://www.toolkitzone.com/forums/viewtopic.php?t=29992&view=previous"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_30324", captured: "20060612035748", sha256: "9c4035ac5ad96afa3976bbf35360f88eb81aa26f74fdb8cc8f3b7b17bfd982cf", wayback_url: "https://web.archive.org/web/20060612035748/http://www.toolkitzone.com/forums/viewtopic.php?t=30324"}
 links:
   - {url: "http://upload.wikimedia.org/wikipedia/en/2/20/World_champion_MR_SATAN.jpg", status: "external", local: null}
 ---

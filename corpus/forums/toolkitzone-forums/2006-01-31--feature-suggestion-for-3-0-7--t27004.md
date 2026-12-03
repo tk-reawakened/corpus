@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=27004"
 written: "2006-01-31T15:27:00"
 last_post: "2006-02-03T01:10:00"
 date_confidence: "exact"
-captured: ["20060213005152", "20060218141654", "20060307080926", "20060307080932", "20060307081130", "20060307081202", "20060307081222", "20060307081234", "20060314170311", "20060319160332", "20060321164240", "20060328095705", "20060328095735", "20060328095909", "20060328095915"]
+captured: ["20060213004323", "20060213005152", "20060218141654", "20060307080926", "20060307080932", "20060307081130", "20060307081202", "20060307081222", "20060307081234", "20060307081657", "20060307081827", "20060314170311", "20060319160332", "20060321164240", "20060328095705", "20060328095735", "20060328095909", "20060328095915"]
 author: "legomaster88"
 repliers: ["OBCT", "zyrshnikashnu", "Caliber Mengsk", "Delano", "????"]
 authors: ["legomaster88", "OBCT", "zyrshnikashnu", "Caliber Mengsk", "Delano", "????"]
@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_294001_amp_3Bsid_145d30fa7364ec118304dc2cafd51cde", captured: "20060307081130", sha256: "f3ac34daf79be0f2de6f016c54372ac818bbe44eb8447930b974be7edab28cd8", wayback_url: "https://web.archive.org/web/20060307081130/http://toolkitzone.com/forums/viewtopic.php?p=294001&amp%3Bsid=145d30fa7364ec118304dc2cafd51cde"}
@@ -39,6 +39,9 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_294536_amp_3Bsid_145d30fa7364ec118304dc2cafd51cde", captured: "20060307081234", sha256: "37f3439986c27e82f48a599f951a26bdac1c03e4d2884c3c011d81dd21bc94a1", wayback_url: "https://web.archive.org/web/20060307081234/http://toolkitzone.com/forums/viewtopic.php?p=294536&amp%3Bsid=145d30fa7364ec118304dc2cafd51cde"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_294608", captured: "20060314170311", sha256: "cd729cc64c86d1de5bcb089c57dec11fedbe9988daf1a269237d1439183528dc", wayback_url: "https://web.archive.org/web/20060314170311/http://toolkitzone.com/forums/viewtopic.php?p=294608"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_294608_amp_3Bsid_38d34c840d73288ce99285f434a20868", captured: "20060213005152", sha256: "5cae25a3820662ed4a77994c934b898140090b1aefc60d0cc46973437cf48b67", wayback_url: "https://web.archive.org/web/20060213005152/http://toolkitzone.com/forums/viewtopic.php?p=294608&amp%3Bsid=38d34c840d73288ce99285f434a20868"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_27004_amp_3Bsid_125a611e962141c45299d3c172df313f", captured: "20060213004323", sha256: "942457a75f0fee07844147926f6269f4f824e863dd727004cf5e8381e77d87c4", wayback_url: "https://web.archive.org/web/20060213004323/http://toolkitzone.com/forums/viewtopic.php?t=27004&amp%3Bsid=125a611e962141c45299d3c172df313f"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_27004_amp_3Bview_next_amp_3Bsid_145d30fa7364ec118304dc2cafd51cde", captured: "20060307081657", sha256: "0bc29d2cda6006239eff465710ef69cb0500e792c2da46d13f6f23a50bdac9db", wayback_url: "https://web.archive.org/web/20060307081657/http://toolkitzone.com/forums/viewtopic.php?t=27004&amp%3Bview=next&amp%3Bsid=145d30fa7364ec118304dc2cafd51cde"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_27004_amp_3Bview_previous_amp_3Bsid_145d30fa7364ec118304dc2cafd51cde", captured: "20060307081827", sha256: "eebe4ffabc4751473246a59c3c755988f98c0527f9ed14fea7f9d47a561d4298", wayback_url: "https://web.archive.org/web/20060307081827/http://toolkitzone.com/forums/viewtopic.php?t=27004&amp%3Bview=previous&amp%3Bsid=145d30fa7364ec118304dc2cafd51cde"}
 links:
   - {url: "http://www.toolkitzone.com/stuff/files/924/Example_CLM.PNG", status: "captured", local: "wayback/toolkitzone.com/stuff/files/924/Example_CLM.PNG"}
   - {url: "http://www.toolkitzone.com/stuff/files/924/Example_CLM2.PNG", status: "captured", local: "wayback/toolkitzone.com/stuff/files/924/Example_CLM2.PNG"}
@@ -53,6 +56,7 @@ What if, for us coders that like to make 10+ page codes, in the next update in t
 **Code:**
 
 ```
+
 :mwin                                                  |This is the edge of the typing area
 
 mwin("Battle!")                                        |

@@ -2,7 +2,7 @@
 kind: page
 id: "big-poppa.mysticsoftware.net/big-poppa.mysticsoftware.net/games.htm"
 site: "big-poppa.mysticsoftware.net"
-title: "GAMES"
+title: "Here is some info..."
 original_url: "http://big-poppa.mysticsoftware.net/games.htm"
 written: null
 date_confidence: "unknown"
@@ -12,16 +12,16 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/big-poppa.mysticsoftware.net/games.htm", captured: "20020628132816", sha256: "d9cdfca548ca475380752e608cb4e6e304d9398689ed333985c8b37f7a224686", wayback_url: "https://web.archive.org/web/20020628132816/http://big-poppa.mysticsoftware.net/games.htm"}
 ---
 
-# GAMES
+# Here is some info...
 
-At the moment I have one game in development, which is . I'm not going to give a release date, so I can avoid disappointment if there are any delays. All I'm saying is wait at least a couple of months, and I hope you won't be disappointed! *PIRATES*
+At the moment I have one game in development, which is *PIRATES*. I'm not going to give a release date, so I can avoid disappointment if there are any delays. All I'm saying is wait at least a couple of months, and I hope you won't be disappointed!
 Here is some info...
-You play Reefer , a young swashbuckler, who is sick of hearing great stories about battles and treasure. He wants to be part of the action instead of a spectator. He wants the glory of battle, or sinking a ship, and of finding jewels the size of his fist!
+You play Reefer, a young swashbuckler, who is sick of hearing great stories about battles and treasure. He wants to be part of the action instead of a spectator. He wants the glory of battle, or sinking a ship, and of finding jewels the size of his fist!
 Features in the game will include...
 - 100% original graphics
 - A great soundtrack which will add to the atmosphere

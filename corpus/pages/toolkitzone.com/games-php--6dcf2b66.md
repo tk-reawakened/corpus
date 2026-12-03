@@ -16,8 +16,7 @@ f_description: "Game that takes place in the 21st century, in a world of gangste
 f_led_by: "Bad Kids"
 f_rating: "8 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_5141_bm_true", captured: "20060623064624", sha256: "a336787c121dfc401d8e7328ef9fab40ddcd8715c3333771546bd05175435a36", wayback_url: "https://web.archive.org/web/20060623064624/http://www.toolkitzone.com/games.php?image=5141&bm=true"}
 ---
@@ -28,7 +27,6 @@ May 23, 2006, 10:32 pm
 Design
 Game that takes place in the 21st century, in a world of gangsters and drugs. You explore many lands with characters, and meet others. The game will include many features such as bribing cops, and stealing stuff from stores.
 **Bad Kids**
-> Characters and Profiles [Sprites Gallery](games.php?mode=images&view=3&game=584)
 December 9 2005, 9:08 pm
 Just some playable characters and their profiles.
 No votes cast

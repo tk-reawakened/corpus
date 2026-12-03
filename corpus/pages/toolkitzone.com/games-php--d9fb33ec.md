@@ -16,9 +16,8 @@ f_description: "Jellyphant's first proper game. Based in a medieval period. A sa
 f_led_by: "Night_Elf"
 f_rating: "2 votes cast"
 f_status: "Development"
-f_toolkit_version: "2.x"
 f_website: "Jellyphant"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__post_167", captured: "20051227121840", sha256: "0ae72c31a4793ccb32b8735a1e95d549ab79c72467f29c807f539aec60cb55e9", wayback_url: "https://web.archive.org/web/20051227121840/http://www.toolkitzone.com:80/games.php?post=167&PHPSESSID=eaa9c9280dabed579d7cb6e60f0d2acb"}
 ---

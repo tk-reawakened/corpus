@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12651"
 written: "2004-12-15T08:26:00"
 last_post: "2004-12-16T04:23:00"
 date_confidence: "exact"
-captured: ["20041228072537"]
+captured: ["20041228072537", "20050107060900"]
 author: "Montai"
 repliers: ["Levi", "matt72186", "khin"]
 authors: ["Montai", "Levi", "matt72186", "khin"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_140075_amp_", captured: "20041228072537", sha256: "27fd2e798511859db3d131f2a0aa0e00b6723a6533704df039f7b36af401440f", wayback_url: "https://web.archive.org/web/20041228072537/http://www.toolkitzone.com/forums/viewtopic.php?p=140075&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12651_amp_", captured: "20050107060900", sha256: "624d89566ca033f5a6ec2551a6bf8df4c3333fbd1f0137a1865e5127c7658758", wayback_url: "https://web.archive.org/web/20050107060900/http://www.toolkitzone.com/forums/viewtopic.php?t=12651&amp="}
 links:
   - {url: "http://msdn.microsoft.com/library/en-us/script56/html/vtoriVBScript.asp", status: "external", local: null}
   - {url: "http://www.w3schools.com/vbscript/default.asp", status: "external", local: null}
@@ -53,6 +54,7 @@ For example:
 **Code:**
 
 ```
+
 Method CheckA()
 
 {
@@ -73,6 +75,7 @@ can look like this in another language
 **Code:**
 
 ```
+
 SUB CHECKA
 
         IF A = 1
@@ -91,6 +94,7 @@ or like this
 **Code:**
 
 ```
+
 namespace Example
 
 {

@@ -17,8 +17,7 @@ f_led_by: "weirdo"
 f_other_members: "acelove25"
 f_rating: "4 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_6819", captured: "20060713052922", sha256: "9071260d7d4ba6e975e5c782c03a4c383e42f770c6753b4cd057f67dccf6ed63", wayback_url: "https://web.archive.org/web/20060713052922/http://toolkitzone.com/games.php?image=6819"}
 ---

@@ -3,7 +3,7 @@ kind: forum-thread
 id: "toolkitzone-forums/10573"
 site: "toolkitzone.com"
 board: "toolkitzone.com forums (phpBB2)"
-forum: "Cubic"
+forum: "OT Republic embassy"
 skin: "phpbb2"
 thread_id: "10573"
 title: "Donkey, donkey, donkey, donkey, MUFFIN! MUFFIN!"
@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=10573"
 written: "2004-10-24T03:39:00"
 last_post: "2004-10-28T20:39:00"
 date_confidence: "exact"
-captured: ["20041226085625"]
+captured: ["20041226085625", "20041228174931"]
 author: "Randy"
 repliers: ["sivart", "ForeverNoobish", "blackpanther6389", "Dark Paladin", "Gnarf", "R043482"]
 authors: ["Randy", "sivart", "ForeverNoobish", "blackpanther6389", "Dark Paladin", "Gnarf", "R043482"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_118412_amp_", captured: "20041226085625", sha256: "616729704c6fb6288ecaac5f8bd6e439bf6747fd48564eecad49724eba30fbf1", wayback_url: "https://web.archive.org/web/20041226085625/http://www.toolkitzone.com/forums/viewtopic.php?p=118412&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_10573_amp_", captured: "20041228174931", sha256: "0f805512b3b0abb1417f454b5c0229c5d78122be9f2e66723fd36937c22a960c", wayback_url: "https://web.archive.org/web/20041228174931/http://www.toolkitzone.com/forums/viewtopic.php?t=10573&amp="}
 links:
   - {url: "http://www.cert.dfn.de/infoserv/dib/c3_animation.gif", status: "external", local: null}
 ---

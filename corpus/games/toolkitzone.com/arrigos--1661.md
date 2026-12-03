@@ -12,14 +12,14 @@ author: "Pezzer"
 repliers: []
 authors: ["Pezzer"]
 comments_present: 0
-f_description: "In world where the cold is your killer, and your enemy knows it. You must battle to save your civilisation from falling to an evil God, as you the prophesy must choose different fates for the people you love and cherish. Battle your way to reach your destiny of epic proportion. Featuring an fully original MP3 score; Arrigos - Fear just got colder"
+f_about: "No information added."
+f_description: "In world where the cold is your killer, and your enemy knows it. You must battle to save your civilisation from falling to an evil God, as you the prophesy must choose different fates for the people you love and cherish. Battle your way to reach your destiny of epic proportion. Featuring an fully original MP3 score; Arrigos - Fear just got colder…"
 f_led_by: "Pezzer"
 f_other_members: "OBCT"
 f_rating: "1 vote cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
 f_website: "InDreams Studios"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__game_1661", captured: "20060216025032", sha256: "f4adcd89196cb2334915d50b9eff218c3a60692c28429c97b2d6caf00e8deb3b", wayback_url: "https://web.archive.org/web/20060216025032/http://www.toolkitzone.com:80/games.php?game=1661&PHPSESSID=34d9506eec020b99f6326bd2c7822fcb"}
   - {path: "wayback/toolkitzone.com/games.php__mode_news_game_1661", captured: "20060319234713", sha256: "78e7b19aad0cf980b0bd756fc1c2323e5bf4ae2f20fb253cb464ef10b7b16753", wayback_url: "https://web.archive.org/web/20060319234713/http://www.toolkitzone.com:80/games.php?mode=news&game=1661&PHPSESSID=08324c50999ce563216639a359033ab8"}
@@ -32,13 +32,12 @@ source_captures:
 
 # Arrigos
 
-In world where the cold is your killer, and your enemy knows it. You must battle to save your civilisation from falling to an evil God, as you the prophesy must choose different fates for the people you love and cherish. Battle your way to reach your destiny of epic proportion. Featuring an fully original MP3 score; Arrigos - *Fear just got colder*
+In world where the cold is your killer, and your enemy knows it. You must battle to save your civilisation from falling to an evil God, as you the prophesy must choose different fates for the people you love and cherish. Battle your way to reach your destiny of epic proportion. Featuring an fully original MP3 score; Arrigos - *Fear just got colder*…
 **Arrigos**
 January 16 2006, 5:24 pm
-I decided to add a few more in-game images and another song to the profile. Progress on Arrigos is slow yet stable, I haven't had much time lately to work on it due to recent events. OBCT has made great progress on the menu sysetm, I hope to see more... **[ ] [more](games.php?news=2893)**
-**Latest File**
+I decided to add a few more in-game images and another song to the profile. Progress on Arrigos is slow yet stable, I haven't had much time lately to work on it due to recent events. OBCT has made great progress on the menu sysetm, I hope to see more... **[ [more](games.php?news=2893)]**
 January 16 2006, 5:15 pm
-this is the main battle theme of Arrigos, however there will be several different battle themes used during the game to add flavour.... **[ ] [more](games.php?file=355)**
+this is the main battle theme of Arrigos, however there will be several different battle themes used during the game to add flavour.... **[ [more](games.php?file=355)]**
 [![Menu System](games/phpThumb.php?src=../mygames/images/1661/5406.gif&w=110)](games.php?image=5406)
 [![Marial - Hometown](games/phpThumb.php?src=../mygames/images/1661/5405.gif&w=110)](games.php?image=5405)
 [![Titlescreen](games/phpThumb.php?src=../mygames/images/1661/5090.gif&w=110)](games.php?image=5090)
@@ -46,3 +45,20 @@ January 16, 2006
 January 16, 2006
 December 2, 2005
 [![Marial - Hometown](games/phpThumb.php?src=../mygames/images/1661/5405.gif&w=175)](games.php?image=5405)
+
+## News
+
+**News Items** (2)
+I decided to add a few more in-game images and another song to the profile. Progress on Arrigos is slow yet stable, I haven't had much time lately to work on it due to recent events. OBCT has made great progress on the menu sysetm, I hope to see more...
+December 2 2005, 1:04 pm
+I thought it was about time to create a profile to try and game more interest to the game since the expo has started. Feel free to look around, ask questions and comment....
+
+## Media
+
+Found a media item for this game? Then click [here](games.php?mode=media&view=report&game=1661) and tell us about it!
+
+## Feedback
+
+**Provide Feedback - Error(s) Encountered**
+You must login to provide feedback.
+Please wait while you are taken back to the feedback page...

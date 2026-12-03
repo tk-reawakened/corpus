@@ -17,8 +17,7 @@ f_led_by: "TK Game Boy"
 f_other_members: "Blob Dude"
 f_rating: "3 votes cast"
 f_status: "Completed"
-f_toolkit_version: "2.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__post_320", captured: "20051212100032", sha256: "529a06592267b10c7eeffdf94e96f7236c50177399f50b28ce6a17d8d31d33c1", wayback_url: "https://web.archive.org/web/20051212100032/http://www.toolkitzone.com:80/games.php?post=320&PHPSESSID=1f724a9e51cac5d156e0681f10a5493e"}
 ---
@@ -35,5 +34,6 @@ great game but a bit confusing with controls and it does tend to get boring but 
 1 Reply
 **TK Game Boy**
 July 24 2005, 4:15 pm
-Thanks man. First compliment I gotten since. OI! Im working on a sequel that will improve in a million things. Just hope ppl are still interested in the concept.
+Thanks man. First compliment I gotten since.
+OI! Im working on a sequel that will improve in a million things. Just hope ppl are still interested in the concept.
 [![Screen 03](games/phpThumb.php?src=../mygames/images/849/2038.gif&w=175)](games.php?image=2038)

@@ -16,8 +16,7 @@ f_description: "Only made this as experience for future projects."
 f_led_by: "kirky365"
 f_rating: "0 votes cast"
 f_status: "Completed"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__file_455_view_cadd", captured: "20060612061624", sha256: "5718428fdf5c2fbf76d7c26827993eccf60d2162142bba6c19eae033010b75b4", wayback_url: "https://web.archive.org/web/20060612061624/http://www.toolkitzone.com/games.php?file=455&view=cadd"}
 ---
@@ -29,4 +28,5 @@ Completed
 Only made this as experience for future projects.
 **Final Fantasy VII remake**
 **Add Feedback - Error(s) Encountered**
-You must login to add a comment. Please wait while you are taken back to the file...
+You must login to add a comment.
+Please wait while you are taken back to the file...

@@ -3,7 +3,7 @@ kind: forum-thread
 id: "toolkitzone-forums/2355"
 site: "toolkitzone.com"
 board: "toolkitzone.com forums (phpBB2)"
-forum: "general"
+forum: "support &amp; discussion"
 skin: "phpbb2"
 thread_id: "2355"
 title: "Resource List"
@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=2355"
 written: "2004-04-21T01:38:00"
 last_post: "2004-12-19T02:30:00"
 date_confidence: "exact"
-captured: ["20040710212200", "20050109194200"]
+captured: ["20040710212200", "20050109194200", "20050129185452"]
 author: "gcn_zelda"
 repliers: ["Nih", "neiltaco", "l3lue", "Gnarf", "TheBrainchild", "Caliber Mengsk", "Ross L.", "matt72186", "sivart", "Koh Wei Zane"]
 authors: ["gcn_zelda", "Nih", "neiltaco", "l3lue", "Gnarf", "TheBrainchild", "Caliber Mengsk", "Ross L.", "matt72186", "sivart", "Koh Wei Zane"]
@@ -20,13 +20,14 @@ pages_present: [1]
 pages_total: 2
 posts_per_page: 15
 complete: false
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps:
   - {page: 2, start: 16, end: 30, url: "http://toolkitzone.com/forums/viewtopic.php?t=2355&start=15", reason: "never-captured"}
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_119188_amp_", captured: "20050109194200", sha256: "9e32ef015de6c6c191c9c235078e2501935b854d9d159f804b8d9ab51567b3f2", wayback_url: "https://web.archive.org/web/20050109194200/http://www.toolkitzone.com/forums/viewtopic.php?p=119188&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_31073_amp_", captured: "20040710212200", sha256: "a680415db919ec220d5808b2164e231fb846b1b9a364c4169307671a74865f1c", wayback_url: "https://web.archive.org/web/20040710212200/http://toolkitzone.com/forums/viewtopic.php?p=31073&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_2355_amp_", captured: "20050129185452", sha256: "0e395480d615b5634fc5c35f300cabcb413d9a3eb249a8f1ea228b57098964ca", wayback_url: "https://web.archive.org/web/20050129185452/http://www.toolkitzone.com/forums/viewtopic.php?t=2355&amp="}
 links:
   - {url: "http://abyss.sourceforge.net/", status: "external", local: null}
   - {url: "http://armory.nicewarrior.org/projects/cygmp/", status: "external", local: null}

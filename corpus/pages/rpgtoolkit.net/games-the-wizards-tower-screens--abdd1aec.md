@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/games/the-wizards-tower/screens/index", captured: "20141203164302", sha256: "c593a0d9f65659eb0e1f67760ba153d9e064aa37fdfaff10855de5e8a566972c", wayback_url: "https://web.archive.org/web/20141203164302/http://rpgtoolkit.net/games/the-wizards-tower/screens/"}
 ---

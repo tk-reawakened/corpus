@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_327373_amp_3Bsid_4a6f1d5a00106d33697c82f76115a18b", captured: "20060627020818", sha256: "216c43eafd9f9374e41f31c83991ad312e8c867826e3ff7acc4fa04febc85b78", wayback_url: "https://web.archive.org/web/20060627020818/http://toolkitzone.com/forums/viewtopic.php?p=327373&amp%3Bsid=4a6f1d5a00106d33697c82f76115a18b"}
@@ -37,6 +37,7 @@ ok, here is the shop method:
 **Code:**
 
 ```
+
 method shop(item1$, item2$, item3$, item4$, item5$, item6$)
 
 {
@@ -363,6 +364,7 @@ here is the armor shop program:
 **Code:**
 
 ```
+
 include("shopmethod.prg")
 
 shop("bronze platebody", "steel platebody", "gold platebody", "", "", "")
@@ -391,6 +393,7 @@ ok, i fixed it. but now, when i select bronze platebody on the cursor map, every
 **Code:**
 
 ```
+
 method shop(item1$, item2$, item3$, item4$, item5$, item6$)
 
 {
@@ -771,6 +774,7 @@ and here is the code for the armor shop:
 **Code:**
 
 ```
+
 include("shopmethod.prg")
 
 shop("bronze platebody.itm", "steel platebody.itm", "gold platebody.itm", "", "", "")
@@ -787,6 +791,7 @@ Here's what your code looks like fully indented.
 **Code:**
 
 ```
+
 switch (res!)
 
          {

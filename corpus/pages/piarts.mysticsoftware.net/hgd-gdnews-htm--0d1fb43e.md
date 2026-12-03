@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/piarts.mysticsoftware.net/HGD/GDNews.htm", captured: "20050318000656", sha256: "5e0315798a319a981c0941b1fddfda02eab0e270affef539d975d495362d4cc6", wayback_url: "https://web.archive.org/web/20050318000656/http://piarts.mysticsoftware.net/HGD/GDNews.htm"}
 ---
@@ -34,8 +34,11 @@ March 14(3:36AM)
 November 9(10:00AM)
 - Spawning Monsters
 - News has broken out that monsters started spawning at random areas and at a terrible unrest. Not one week pass that there's no village being plundered and mercilessly destroyed. Although they are not known to attack fortresses. Chances are they only take advantage of smaller communities, mostly of 10 people maximum. Due to their experience in pillageing they have acquired numerous treasures. Although they specifically have no use for them, they still take the items and keep them.
-Treasure Hunting October 26(10:03 AM)
-- The first item is the Wisdom Ore. This artifact grants the Hunter instant completion of any research. Even if the research is newly proposed, when a Wisdom Ore is used, it is completed instantly. Normally, Items are open for hunting only one at a time....but as it seems, the races have not yet progressed to move on all land types...so there will be 4 Wisdom Ores!
+Treasure Hunting
+October 26(10:03 AM)
+- The first item is the Wisdom Ore.
+This artifact grants the Hunter instant completion of any research. Even if the research is newly proposed, when a Wisdom Ore is used, it is completed instantly.
+Normally, Items are open for hunting only one at a time....but as it seems, the races have not yet progressed to move on all land types...so there will be 4 Wisdom Ores!
 - Hints
 - Item1: "Wild hearts run free..."
 - Item2: "To the ends of the earth!...err land..."

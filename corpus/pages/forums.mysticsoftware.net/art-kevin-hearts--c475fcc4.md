@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/kevin_hearts"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Kevin Hearts"
 original_url: "http://forums.mysticsoftware.net/art/kevin_hearts"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/kevin_hearts", captured: "20220123124827", sha256: "eff4f28d1790ac580e5a4e18c3604329cd0b677faba2ae6fa485cb9814616878", wayback_url: "https://web.archive.org/web/20220123124827/http://forums.mysticsoftware.net/art/kevin_hearts"}
 ---
 
-# - Menu ☰
+# Kevin Hearts
 
-Kevin Hearts
 [![](/i/standard/kevin_hearts.png)](/art/kevin_hearts?size=big)
-| [Big Version](/art/kevin_hearts?size=big) [Download Hi-Res](/i/full/kevin_hearts.png)
-Kevin Hearts
+[Big Version](/art/kevin_hearts?size=big) | [Download Hi-Res](/i/full/kevin_hearts.png)
 Drawn **January 18th, 2020**
 Commission for DragonizedHope!
 [url=https://art.by.virmir.com/art/kevin_hearts][img]https://art.by.virmir.com/i/thumb/kevin_hearts.png[/img][/url]

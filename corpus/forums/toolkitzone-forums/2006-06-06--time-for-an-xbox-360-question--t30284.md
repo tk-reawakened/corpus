@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=30284"
 written: "2006-06-06T00:17:00"
 last_post: "2006-06-14T20:33:00"
 date_confidence: "exact"
-captured: ["20060627062735"]
+captured: ["20060612051500", "20060612051529", "20060627062735"]
 author: "Cuzit"
 repliers: ["zzz", "Spyder", "Moonews", "eternal gladiator", "Symphonia", "greybara"]
 authors: ["Cuzit", "zzz", "Spyder", "Moonews", "eternal gladiator", "Symphonia", "greybara"]
@@ -20,12 +20,14 @@ pages_present: [1]
 pages_total: 2
 posts_per_page: 15
 complete: false
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps:
   - {page: 2, start: 16, end: 30, url: "http://toolkitzone.com/forums/viewtopic.php?t=30284&start=15", reason: "never-captured"}
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_327381_amp_3Bsid_a1a05948c06fffdb9634aaf9bfbd77e0", captured: "20060627062735", sha256: "1a71806e30b8e47f3c16f3893c0608bcd834466b694e61728ae69367a1ff739d", wayback_url: "https://web.archive.org/web/20060627062735/http://toolkitzone.com/forums/viewtopic.php?p=327381&amp%3Bsid=a1a05948c06fffdb9634aaf9bfbd77e0"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_30284", captured: "20060612051529", sha256: "6a521c41c718259e493e1eb7dbb12b287767961669004777f4e8ca6eb963401e", wayback_url: "https://web.archive.org/web/20060612051529/http://www.toolkitzone.com/forums/viewtopic.php?t=30284"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_30409_view_next", captured: "20060612051500", sha256: "e8c66f906a8c2b40470058d37033fd00cdfe33ee5968ceb76d22d9b203064094", wayback_url: "https://web.archive.org/web/20060612051500/http://www.toolkitzone.com/forums/viewtopic.php?t=30409&view=next"}
 links:
   - {url: "http://www.xbox.com/en-US/games/backwardcompatibilitygameslist.htm", status: "external", local: null}
   - {url: "http://www.xbox.com/en-US/games/backwardcompatibilitysupportissues.htm", status: "external", local: null}

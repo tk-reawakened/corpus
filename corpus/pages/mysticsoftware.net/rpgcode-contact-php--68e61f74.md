@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/rpgcode_contact.php", captured: "20040504022210", sha256: "9f91f82ae6da916608a2963ede401893f89409f0974fe9e54aaf88278f872314", wayback_url: "https://web.archive.org/web/20040504022210/http://mysticsoftware.net/rpgcode_contact.php"}
 ---
@@ -21,9 +21,11 @@ source_captures:
 
 Mystic Software }.net{
 RPG Code Contacts
-Having trouble with your code? Send it to me and I'll take a look at it. **Xorlak:**(redacted: email)
+**Xorlak:** (redacted: email)
+Having trouble with your code? Send it to me and I'll take a look at it.
 ***Other experienced coders:***
-**KSNiloc:**(redacted: email)
-**Mark of the Dragon:**(redacted: email)
-Not the official forum for this site, but I answer a lot of Toolkit related questions here. [Dark Age Message Board](http://darkage.mysticsoftware.net/message.php)
+**KSNiloc:** (redacted: email)
+**Mark of the Dragon:** (redacted: email)
+Great places to go to ask questions and see the examples of others.
+Not the official forum for this site, but I answer a lot of Toolkit related questions here.
 Want to help out? If you're an RPG Coder and want to answer programming questions, send me your email address and I'll put it up!

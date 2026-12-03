@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/furreted"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Furreted"
 original_url: "http://forums.mysticsoftware.net/art/furreted"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/furreted", captured: "20211205165203", sha256: "132bf94207c57a7a8eeaa2dc302c4d98a0efad545d95fb5798c00fe107c04274", wayback_url: "https://web.archive.org/web/20211205165203/http://forums.mysticsoftware.net/art/furreted"}
 ---
 
-# - Menu ☰
+# Furreted
 
-Furreted
 [![](/i/standard/furreted.png)](/art/furreted?size=big)
-| [Big Version](/art/furreted?size=big) [Download Hi-Res](/i/full/furreted.png)
-Furreted
+[Big Version](/art/furreted?size=big) | [Download Hi-Res](/i/full/furreted.png)
 Drawn **September 28th, 2020**
 It's been a long day.
 [url=https://art.by.virmir.com/art/furreted][img]https://art.by.virmir.com/i/thumb/furreted.png[/img][/url]

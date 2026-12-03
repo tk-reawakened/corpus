@@ -2,7 +2,7 @@
 kind: page
 id: "mysticsoftware.net/mysticsoftware.net/code.php?mode=1&preference=1&type=plugins"
 site: "mysticsoftware.net"
-title: "Mystic Software"
+title: "Plugins"
 original_url: "http://www.mysticsoftware.net/code.php?mode=1&type=plugins&preference=1"
 written: null
 date_confidence: "unknown"
@@ -12,14 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/code.php__mode_1_type_plugins_preference_1", captured: "20040809015558", sha256: "70b7bcab38499f68eb36a64bab7a38f7d2afdf19c4ac25cc559499386cf1ee39", wayback_url: "https://web.archive.org/web/20040809015558/http://www.mysticsoftware.net/code.php?mode=1&type=plugins&preference=1"}
 ---
 
-# Mystic Software
+# Plugins
 
-Plugins
 > ![](images/smallgold.gif) [Adv RPGCode Plugin](code.php?mode=2&type=plugins&sort=0&id=110)
 > ![](images/smallsilver.gif) [Dan's Misc Plugin](code.php?mode=2&type=plugins&sort=0&id=111)
 > ![](images/smallbronze.gif) [Dan's TBox](code.php?mode=2&type=plugins&sort=0&id=112)

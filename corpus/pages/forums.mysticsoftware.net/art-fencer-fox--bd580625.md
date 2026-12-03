@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/fencer_fox"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Fencer Fox"
 original_url: "http://forums.mysticsoftware.net/art/fencer_fox"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/fencer_fox", captured: "20210922073441", sha256: "c34fda02e42c77ed71fb2b63dabaaa8761ccd2d11c486261b2b299651c8f122c", wayback_url: "https://web.archive.org/web/20210922073441/http://forums.mysticsoftware.net/art/fencer_fox"}
 ---
 
-# - Menu ☰
+# Fencer Fox
 
-Fencer Fox
 [![](/i/standard/fencer_fox.png)](/art/fencer_fox?size=big)
-| [Big Version](/art/fencer_fox?size=big) [Download Hi-Res](/i/full/fencer_fox.png)
-Fencer Fox
+[Big Version](/art/fencer_fox?size=big) | [Download Hi-Res](/i/full/fencer_fox.png)
 Drawn **March 17th, 2013**
 Doodle for Generic Meatbag #14!
 [url=https://art.by.virmir.com/art/fencer_fox][img]https://art.by.virmir.com/i/thumb/fencer_fox.png[/img][/url]

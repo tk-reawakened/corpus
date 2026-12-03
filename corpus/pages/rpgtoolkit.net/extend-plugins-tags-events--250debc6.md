@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 duplicate_of: "rpgtoolkit.net/rpgtoolkit.net/extend/plugins/tags/data/"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/extend/plugins/tags/events/index", captured: "20150708035026", sha256: "904346249884abdf6775c685746d9269f4588921fbc11ed4d435eadee93fe1a0", wayback_url: "https://web.archive.org/web/20150708035026/http://rpgtoolkit.net/extend/plugins/tags/events/"}
 ---

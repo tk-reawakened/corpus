@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 f_description: "Download"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/rpgstudio.mysticsoftware.net/makers.htm", captured: "20050212133027", sha256: "dcfb9b661e2ab9ed9ff56114c2fd841ae8ac9b718a8e44bad507d279a112482e", wayback_url: "https://web.archive.org/web/20050212133027/http://rpgstudio.mysticsoftware.net/makers.htm"}
 ---

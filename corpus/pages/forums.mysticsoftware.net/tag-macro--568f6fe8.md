@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/tag/macro"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Tag: macro"
 original_url: "http://forums.mysticsoftware.net/tag/macro"
 written: null
 date_confidence: "unknown"
@@ -12,15 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/tag/macro", captured: "20220812112103", sha256: "aecba7baf6b592cf0cf8435f2cc1e6bbf2f43a96c0de5f7acc620e18c185c979", wayback_url: "https://web.archive.org/web/20220812112103/http://forums.mysticsoftware.net/tag/macro"}
 ---
 
-# - Menu ☰
+# Tag: macro
 
-Tag: macro
-Page: 1 2
 [![](/i/thumb/flight_lessons.png)](/art/flight_lessons)
 [![](/i/thumb/rain_burn,_page_46.png)](/art/rain_burn%2C_page_46)
 [![](/i/thumb/size_test.png)](/art/size_test)
@@ -50,4 +48,3 @@ Page: 1 2
 [![](/i/thumb/new_management.png)](/art/new_management)
 [![](/i/thumb/tourism_disaster.png)](/art/tourism_disaster)
 [![](/i/thumb/typical_day_at_the_park.png)](/art/typical_day_at_the_park)
-Page: 1 2

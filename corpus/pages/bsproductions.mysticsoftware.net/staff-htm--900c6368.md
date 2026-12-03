@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 f_name: "Position"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/bsproductions.mysticsoftware.net/staff.htm", captured: "20031225210910", sha256: "2fe80fa239e38637043e66fe19fd7c49814bea6a9d7a745c489e54a06386b4af", wayback_url: "https://web.archive.org/web/20031225210910/http://bsproductions.mysticsoftware.net/staff.htm"}
   - {path: "wayback/mysticsoftware.net/bsproductions.mysticsoftware.net/staff.htm-2c1efe", captured: "20031225210910", sha256: "2fe80fa239e38637043e66fe19fd7c49814bea6a9d7a745c489e54a06386b4af", wayback_url: "https://web.archive.org/web/20031225210910/http://bsproductions.mysticsoftware.net/staff.htm"}
@@ -45,7 +45,6 @@ Webmaster
 Marcus Lewton
 (redacted: email)
 Reviews
-MrX
 (redacted: email)
 Reviews/Music
 Ersuis

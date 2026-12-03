@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=7273"
 written: "2004-08-16T16:08:00"
 last_post: "2004-08-19T00:02:00"
 date_confidence: "exact"
-captured: ["20040917185018"]
+captured: ["20040917185018", "20040919000055"]
 author: "Kahn"
 repliers: ["Nih", "CyberWolf", "Ross L."]
 authors: ["Kahn", "Nih", "CyberWolf", "Ross L."]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_76570_amp_", captured: "20040917185018", sha256: "fe0bf3799822049003b37b282c2bd407a3293696654444740244c953f6bd7f4a", wayback_url: "https://web.archive.org/web/20040917185018/http://www.toolkitzone.com/forums/viewtopic.php?p=76570&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_7273_amp_", captured: "20040919000055", sha256: "41c8a470b317c228040285c938237e743e3ef5898894b457a1bb5be07bce564f", wayback_url: "https://web.archive.org/web/20040919000055/http://www.toolkitzone.com/forums/viewtopic.php?t=7273&amp="}
 links:
   - {url: "http://img48.exs.cx/img48/8619/kokocompanybanner.png", status: "external", local: null}
   - {url: "http://nih.geahost.com/cthouse.bmp", status: "external", local: null}

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12331"
 written: "2004-12-08T21:41:00"
 last_post: "2004-12-17T02:12:00"
 date_confidence: "exact"
-captured: ["20041227215206"]
+captured: ["20041227215206", "20050106135515"]
 author: "serpentine lord"
 repliers: ["pixelated", "sivart", "Bad Kids", "Caliber Mengsk", "matt72186"]
 authors: ["serpentine lord", "pixelated", "sivart", "Bad Kids", "Caliber Mengsk", "matt72186"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_138324_amp_", captured: "20041227215206", sha256: "c6c22341170f4829e936ae92e37a7774dff006a358abf2da07d249a55d73566f", wayback_url: "https://web.archive.org/web/20041227215206/http://www.toolkitzone.com/forums/viewtopic.php?p=138324&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12331_amp_", captured: "20050106135515", sha256: "1f03a8243abcf6ea61d7150f53fd84fb196bac3eb8c534e027b73cdc2385586b", wayback_url: "https://web.archive.org/web/20050106135515/http://www.toolkitzone.com/forums/viewtopic.php?t=12331&amp="}
 links:
   - {url: "http://cobalt.mirc.gatech.edu/~david/firefly/index.php", status: "external", local: null}
   - {url: "http://www.wyvernfang.com,", status: "external", local: null}

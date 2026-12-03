@@ -7,15 +7,16 @@ original_url: "http://www.toolkitzone.com/fileman.php?id=10&file=572"
 written: null
 date_confidence: "unknown"
 updated: null
-captured: ["20041106041222", "20041106082024", "20060304162046"]
+captured: ["20041106041222", "20041106082024", "20041106123722", "20060304162046"]
 author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/fileman.php__id_10_file_572", captured: "20041106041222", sha256: "a59a15b438e92b58e1ee67d91a5848b4cf279f7f80aeb7fefeb030d32038c204", wayback_url: "https://web.archive.org/web/20041106041222/http://www.toolkitzone.com/fileman.php?id=10&file=572"}
   - {path: "wayback/toolkitzone.com/fileman.php__id_5_file_572", captured: "20041106082024", sha256: "c9b93537f5a4c8d0eeeed693319387b00a31f168b6df560e580856d8c3a600a0", wayback_url: "https://web.archive.org/web/20041106082024/http://www.toolkitzone.com/fileman.php?id=5&file=572"}
+  - {path: "wayback/toolkitzone.com/fileman.php__id_7_file_572", captured: "20041106123722", sha256: "ecc3785cdcbc47100c8f563062191a712a5f542ca12a0530d46cbaf23e840b58", wayback_url: "https://web.archive.org/web/20041106123722/http://www.toolkitzone.com/fileman.php?id=7&file=572"}
   - {path: "wayback/toolkitzone.com/fileman.php__id_3_file_572", captured: "20060304162046", sha256: "413cd4ac1ee6bd033279e25c4b100af779f20700682d908ff4d6624bbaa0eb3b", wayback_url: "https://web.archive.org/web/20060304162046/http://www.toolkitzone.com/fileman.php?id=3&file=572"}
 ---
 
@@ -53,7 +54,8 @@ in the bold font is how to initialize the special move, if you want it to be mor
 #mwin("doeesn't that sound good?")
 #mwin("please press 1- for no and 2- for yes)
 #wait(b$)
-#if(b$==1) { #mwin(ok fine have it your way)
+#if(b$==1)
+#mwin(ok fine have it your way)
 #wait(A$)
 **#specialmove! =2**
 #if(b$==2)
@@ -71,8 +73,11 @@ Variables should be used to intiate a fight, like with the #if statement. Like s
 #wait(A$)
 #mwin( "1 for yes and 2 for no")
 #mwin(B$)
-#if(B$==1) { #fight(5, FIRE.BKG)
-#end() } #if(B$==2)
+#if(B$==1)
+#fight(5, FIRE.BKG)
+#end()
+#if(B$==2)
 #mwin("you chicken")
-#wait(A$) #end() }
+#wait(A$)
+#end()
 You could do loops, but It wouldn't be necessary at this point. All you would have to do is put a #while() and a #Fbranch.

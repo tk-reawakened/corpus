@@ -20,8 +20,8 @@ pages_present: []
 pages_total: null
 posts_per_page: null
 complete: null
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/mysticsoftware.net/darkage.mysticsoftware.net/viewmessage.php__id_1002_comefrom_-7", captured: "20050325023600", sha256: "c407c720fb7250b2204ebaf44051c6b30e65f83060e432dbfa6b80346a74f4a5", wayback_url: "https://web.archive.org/web/20050325023600/http://darkage.mysticsoftware.net/viewmessage.php?id=1002&comefrom=-7"}
@@ -37,22 +37,24 @@ links: []
 
 **Grr...**
 
-*(no text captured)*
+Couldn't you have at leasn't showed the Mortis fight?
+=)
 
 ### Cesque · 2004-08-02 11:19 · #M-1008
 
 **hey...**
 
-*(no text captured)*
+Exactly what I thought :)
+Or screenshot 5, if Mortis fight is not screenshot 5.
 
 ### Xorlak · 2004-08-02 11:54 · #M-1013
 
 **Maybe later...**
 
-*(no text captured)*
+You guys aren't ready for it yet (heh...)
 
 ### Cesque · 2004-08-02 13:25 · #M-1014
 
 **I am ready... :)**
 
-*(no text captured)*
+I have been mentally prepparing myself whole sunday.

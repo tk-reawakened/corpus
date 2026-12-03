@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/twilighting"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Twilighting"
 original_url: "http://forums.mysticsoftware.net/art/twilighting"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/twilighting", captured: "20220518123532", sha256: "c1da6b2361bbc3a905d04f27fc5c3c822501f859aef301ace927e34aa288615f", wayback_url: "https://web.archive.org/web/20220518123532/http://forums.mysticsoftware.net/art/twilighting"}
 ---
 
-# - Menu ☰
+# Twilighting
 
-Twilighting
 [![](/i/standard/twilighting.png)](/art/twilighting?size=big)
-| [Big Version](/art/twilighting?size=big) [Download Hi-Res](/i/full/twilighting.png)
-Twilighting
+[Big Version](/art/twilighting?size=big) | [Download Hi-Res](/i/full/twilighting.png)
 Drawn **January 20th, 2020**
 You know how it goes.
 [url=https://art.by.virmir.com/art/twilighting][img]https://art.by.virmir.com/i/thumb/twilighting.png[/img][/url]

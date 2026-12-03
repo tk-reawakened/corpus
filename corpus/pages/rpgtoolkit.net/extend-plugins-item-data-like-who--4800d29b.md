@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 duplicate_of: "rpgtoolkit.net/rpgtoolkit.net/extend/plugins/item-data/like/"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/extend/plugins/item-data/like/who/index", captured: "20120520133716", sha256: "5b084ccee5daef8ffaecaec234e215799f772eb653bd4ade617170dc36db9f77", wayback_url: "https://web.archive.org/web/20120520133716/http://rpgtoolkit.net/extend/plugins/item-data/like/who/"}
 ---
@@ -23,10 +23,10 @@ source_captures:
 [![Sander](thumb/80/community/images/avatars/upload/96506290248037ab904588.png)](member/sander/)
 Released
 **May 8th, 2006**
-Viewed times **1,551**
-Downloaded times **1102**
-Developed by Sander
+Viewed **1,551** times
+Downloaded **1102** times
 Item Data
+Developed by Sander
 **Gain access to all the item data that was previously unavailable.**
 1. About
 2. Reference

@@ -16,7 +16,7 @@ f_interests: "Why do you want to know?"
 f_joined: "March 11, 2004"
 f_location: "(redacted: location)"
 f_username: "Alex"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/blog.php__mode_view_entry_4129", captured: "20060819121658", sha256: "37c70d1812ed354cb294d9584766ea0f8a24478346260c1d322248b15212b1fd", wayback_url: "https://web.archive.org/web/20060819121658/http://www.toolkitzone.com:80/blog.php?mode=view&entry=4129&PHPSESSID=8768a3474e66e57af2b69ef7011a336a"}
 ---
@@ -42,11 +42,17 @@ On Spring Break (last week), I went to my church building with my friend to get 
 March 26 2006, 10:21 pm
 that dorm room looks like a cell. scary =)
 March 26 2006, 10:35 pm
-You took three photos of the dead rat? You're obsessed.
+You took three photos of the dead rat?
+You're obsessed.
 March 27 2006, 9:17 am
-"Me holding the dead rat." ...once again man battle against the odds and kills a....rat. Weirdo. "that dorm room looks like a cell" It would certainly explain a few things ;).
+"Me holding the dead rat."
+...once again man battle against the odds and kills a....rat.
+Weirdo.
+"that dorm room looks like a cell"
+It would certainly explain a few things ;).
 March 28 2006, 3:15 pm
 Hey bro, the dorm room picture looks like you are an evil person in a jail cell. :P
 ![](forums/images/avatars/201440582844dc026216966.png)
+Jun 17, 2006
 Apr 28, 2006
 Apr 6, 2006

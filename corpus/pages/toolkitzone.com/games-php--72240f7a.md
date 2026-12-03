@@ -12,9 +12,9 @@ author: "Ander's Journey by UltimaWizard"
 repliers: []
 authors: ["Ander's Journey by UltimaWizard"]
 comments_present: 0
-f_status: "All Design Development Demo Full Game Completed"
+f_status: "AllDesignDevelopmentDemoFull GameCompleted"
 f_username: "Ander's Journey by UltimaWizard"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__user_5726", captured: "20051221191132", sha256: "5cbcff46342cdb4b05a93787f9b3731e447b79717ebb6b50c1dbc89f119a1565", wayback_url: "https://web.archive.org/web/20051221191132/http://www.toolkitzone.com/games.php?user=5726"}
 ---
@@ -23,28 +23,28 @@ source_captures:
 
 **GAME**
 [![A Map](games/phpThumb.php?src=../mygames/images/84/3034.jpg&w=176&bw=2&bg=000000)](games.php?game=84)
-The red prof.blob has gone slightly insane and has made plans to create a super blob. The orange prof. blob finds out about this and, as you are the closest person to him at the time, asks you to go and destroy the plans before they are put to use!... [The Blobs: Annihilation](games.php?game=84)
+The red prof.blob has gone slightly insane and has made plans to create a super blob. The orange prof. blob finds out about this and, as you are the closest person to him at the time, asks you to go and destroy the plans before they are put to use!... **[ [more](games.php?game=84)]**
 **IMAGE**
 [![Andromeda Sky - Angel Tears](games/phpThumb.php?src=../mygames/images/404/2132.png&w=176&bw=2&bg=000000)](games.php?image=2132)
-This is a shot of the new battle system for Angel Tears. Unfortunately, this is just a mock up, the real system isn't quite ready yet, however you should get an idea of what it's going to be like. The enemy stats box which you can see there change... [Battle System Shot 1](games.php?image=2132)
 Andromeda Sky - Angel Tears
+This is a shot of the new battle system for Angel Tears. Unfortunately, this is just a mock up, the real system isn't quite ready yet, however you should get an idea of what it's going to be like. The enemy stats box which you can see there change... **[ [more](games.php?image=2132)]**
 **FILE**
 [![Menu - Shop](games/phpThumb.php?src=../mygames/images/706/1704.png&w=176&bw=2&bg=000000)](games.php?file=78)
-Here is the demo of Mortalis. It includes about an hour of gameplay, the custom battle system (made in flash) and menu system, original graphics, ripped music, and flash cinema. All that good stuff.... [Mortalis Demo](games.php?file=78)
 Mortalis
+Here is the demo of Mortalis. It includes about an hour of gameplay, the custom battle system (made in flash) and menu system, original graphics, ripped music, and flash cinema. All that good stuff.... **[ [more](games.php?file=78)]**
 **SEARCH > USERNAME**
 **filters**
-All Design Development Demo Full Game Completed
-All 1.x 2.x 3.x
+AllDesignDevelopmentDemoFull GameCompleted
+All1.x2.x3.x
 last update
-All This Week Last Week This Month Last Month
+AllThis WeekLast WeekThis MonthLast Month
 min. rating
-All 4.5 4 3.5 3 2.5 2 1.5
+All4.543.532.521.5
 **extras**
 sort by
-Last Update Rating Name
+Last UpdateRatingName
 results per page
-5 10 15 20
+5101520
 December 1, 2005, 12:05 am
 status: development - toolkit: 3.x - images: 8 - pages: 11 - news: 17 - files: 3
 A loner, Ander, just arrived from a hunting trip in the nearby woods, has his village murdered. On his quest for survival and redemption, he uncovers a myth beyond belief, and a power beyond imagination.

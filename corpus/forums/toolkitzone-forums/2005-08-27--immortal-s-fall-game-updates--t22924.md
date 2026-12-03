@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=22924"
 written: "2005-08-27T08:42:00"
 last_post: "2005-08-27T15:38:00"
 date_confidence: "exact"
-captured: ["20051101031801"]
+captured: ["20051101031801", "20051108165647"]
 author: "Dana Tagalon Harris"
 repliers: ["Tooks", "ashe", "Tao-Kun"]
 authors: ["Dana Tagalon Harris", "Tooks", "ashe", "Tao-Kun"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_250934_amp_3Bsid_7c95990c6f37ba05cb8f6df4fafb4745", captured: "20051101031801", sha256: "10bde65bf824cbe1b47595279932795dc675d463cda19c9df623d26b9b80dca0", wayback_url: "https://web.archive.org/web/20051101031801/http://www.toolkitzone.com/forums/viewtopic.php?p=250934&amp%3Bsid=7c95990c6f37ba05cb8f6df4fafb4745"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_22924_amp_3Bsid_7c95990c6f37ba05cb8f6df4fafb4745", captured: "20051108165647", sha256: "08da21ed3a206d3dfbce8f898cefbd9627b1b7da92a1598ccd058e7f88167258", wayback_url: "https://web.archive.org/web/20051108165647/http://www.toolkitzone.com/forums/viewtopic.php?t=22924&amp%3Bsid=7c95990c6f37ba05cb8f6df4fafb4745"}
 links: []
 ---
 

@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/thelastdream.mysticsoftware.net/tldmagic.htm", captured: "20020606145648", sha256: "4ce3659b070b8fd19d00559ed8ca4c3c84cd35d464e1e9770ecb06476f0efc6c", wayback_url: "https://web.archive.org/web/20020606145648/http://thelastdream.mysticsoftware.net/tldmagic.htm"}
 ---

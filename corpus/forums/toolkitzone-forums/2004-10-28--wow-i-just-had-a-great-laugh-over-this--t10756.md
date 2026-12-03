@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=10756"
 written: "2004-10-28T21:27:00"
 last_post: "2004-10-31T03:06:00"
 date_confidence: "exact"
-captured: ["20050109194212"]
+captured: ["20050109194212", "20050121203755"]
 author: "Moonews"
 repliers: ["mr picso", "Ages of the Dark", "Buzzkill2000"]
 authors: ["Moonews", "mr picso", "Ages of the Dark", "Buzzkill2000"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_119426_amp_", captured: "20050109194212", sha256: "2dfef4e8302f24b02dbf8da787a52d52a17e50b6028e5d46d0bd74ab49297f83", wayback_url: "https://web.archive.org/web/20050109194212/http://www.toolkitzone.com/forums/viewtopic.php?p=119426&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_10756_amp_", captured: "20050121203755", sha256: "ecaf988d06719bd19100eee18c1b765ea37803d7d8ef8a27df08ba69fc5ecb95", wayback_url: "https://web.archive.org/web/20050121203755/http://www.toolkitzone.com/forums/viewtopic.php?t=10756&amp="}
 links:
   - {url: "http://www.capalert.com/capreports/", status: "external", local: null}
   - {url: "http://www.thewavemag.com/pagegen.php?pagename=article&articleid=22182", status: "external", local: null}

@@ -3,7 +3,7 @@ kind: forum-thread
 id: "toolkitzone-forums/17309"
 site: "toolkitzone.com"
 board: "toolkitzone.com forums (phpBB2)"
-forum: "sprites"
+forum: "Sprites"
 skin: "phpbb2"
 thread_id: "17309"
 title: "Fast way to erase?"
@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=17309"
 written: "2005-04-03T20:04:00"
 last_post: "2005-04-04T16:20:00"
 date_confidence: "exact"
-captured: ["20050406051051", "20051031001055", "20051107040144", "20051112081510", "20051112091546", "20051112093941"]
+captured: ["20050406051051", "20051029121038", "20051031001055", "20051107040144", "20051112081510", "20051112091546", "20051112093941"]
 author: "Hero of Winds"
 repliers: ["The Envy", "OBCT"]
 authors: ["Hero of Winds", "The Envy", "OBCT"]
@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_189887_amp_3Bsid_673da8786cca5c27d64895df9a6b2ac2", captured: "20051031001055", sha256: "384840894ca1158d9162bd033e9ed9b477bae713fbf55fe2e2ead7f72033b2bc", wayback_url: "https://web.archive.org/web/20051031001055/http://www.toolkitzone.com/forums/viewtopic.php?p=189887&amp%3Bsid=673da8786cca5c27d64895df9a6b2ac2"}
@@ -30,6 +30,7 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_189911_amp_3Bsid_673da8786cca5c27d64895df9a6b2ac2", captured: "20051112093941", sha256: "0c4b9ca09ad7c6c013a290d85e8fd49c0736788f1b1e56cf56673adafcd19fbc", wayback_url: "https://web.archive.org/web/20051112093941/http://www.toolkitzone.com/forums/viewtopic.php?p=189911&amp%3Bsid=673da8786cca5c27d64895df9a6b2ac2"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_190214", captured: "20051112091546", sha256: "588946facf5bd55ffc66325297bad6066edc17d612a81e2bcc22eca14a7dd799", wayback_url: "https://web.archive.org/web/20051112091546/http://www.toolkitzone.com/forums/viewtopic.php?p=190214"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_190214_amp_", captured: "20050406051051", sha256: "c28493694ffa52a14bd00a21487a5415220e8dd33463522de75bd423ae0669ec", wayback_url: "https://web.archive.org/web/20050406051051/http://www.toolkitzone.com/forums/viewtopic.php?p=190214&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_17309_amp_3Bview_next_amp_3Bsid_673da8786cca5c27d64895df9a6b2ac2", captured: "20051029121038", sha256: "44d78081d0e700e8f9f2df18d2665369905758908ffa20ba994db12e05a3daf8", wayback_url: "https://web.archive.org/web/20051029121038/http://www.toolkitzone.com/forums/viewtopic.php?t=17309&amp%3Bview=next&amp%3Bsid=673da8786cca5c27d64895df9a6b2ac2"}
 links: []
 ---
 

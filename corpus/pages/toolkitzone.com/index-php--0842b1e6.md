@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/index.php__id_5", captured: "20040515123940", sha256: "9424fa1dd57bef5baa4143584074cc5f7aa4ed53f47da6f80525c51595f7efae", wayback_url: "https://web.archive.org/web/20040515123940/http://toolkitzone.com/index.php?id=5"}
 ---
@@ -23,7 +23,7 @@ Archives of articles, interviews, reviews and other pieces of writing featured o
 **sub-zones**
 Other articles relating to game creation or rpg toolkit related topics.
 Articles addressing a wide range of issues not just confined to game creation.
-(7 files @ 576.3 kb) **[reviews](index.php?id=52)**
+**[reviews](index.php?id=52)** (7 files @ 576.3 kb)
 Check out our thoughts on the latest games to be produced by the community.
 We take a look at forthcoming games which are much anticipated by us at Toolkit Zone.
 Read what the big guns have to say about their sites, projects and the Toolkit community.

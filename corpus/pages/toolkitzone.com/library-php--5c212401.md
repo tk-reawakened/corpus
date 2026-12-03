@@ -15,7 +15,7 @@ comments_present: 0
 duplicate_of: "toolkitzone.com/toolkitzone.com/library.php?mode=browse&page=1&sec=25"
 path: "Library > Creativity"
 f_about: "The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects."
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/library.php__mode_browse_sec_25", captured: "20060612021016", sha256: "9c51d9ec4efb7213261405e12e6f7e72ddac42005c510fbe16f60cab3241a988", wayback_url: "https://web.archive.org/web/20060612021016/http://www.toolkitzone.com/library.php?mode=browse&sec=25"}
 ---
@@ -24,11 +24,11 @@ source_captures:
 
 **Library > Creativity**
 **Sub-Categories**
-(19) **Documents**
+**Documents** (19)
 results per page
-5 10 20 30 40 50
+51020304050
 sort by
-author date added title type
+authordate addedtitletype
 Library > Creativity > Khin's Desk
 March 30 2005, 7:11 am
 Khin takes you through the design process of a board for his highly anticipated game Heraldy: Freija, from the actual drawing to implementing it in the board editor.
@@ -47,8 +47,8 @@ Khin takes a break from the sprite tutorial to go back to his Turbo C++ developm
 The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects.
 **Single Keyword**
 **Search In**
-keywords author
+keywordsauthor
 **Results per Page**
-5 10 20 30 40 50
+51020304050
 **Sort By**
-author date added title type
+authordate addedtitletype

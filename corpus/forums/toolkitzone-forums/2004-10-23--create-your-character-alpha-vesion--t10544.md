@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=10544"
 written: "2004-10-23T09:40:00"
 last_post: "2004-12-17T14:11:00"
 date_confidence: "exact"
-captured: ["20050318123718", "20050321160914", "20050321161104", "20050321161215", "20050321161250", "20050321161549", "20050321161807", "20050321161834", "20050321162124", "20050321231327", "20050322145626", "20050322145642", "20050322145843", "20050322145916", "20050322150723", "20050322150758"]
+captured: ["20050121203614", "20050318123718", "20050321160914", "20050321161104", "20050321161215", "20050321161250", "20050321161549", "20050321161807", "20050321161834", "20050321162124", "20050321231327", "20050322145626", "20050322145642", "20050322145843", "20050322145916", "20050322150723", "20050322150758"]
 author: "khin"
 repliers: ["Ross L.", "eternal gladiator", "Ishimilli", "Sevat Syvalluis", "machsprinter", "zzz", "sephiroth_girl", "Archai"]
 authors: ["khin", "Ross L.", "eternal gladiator", "Ishimilli", "Sevat Syvalluis", "machsprinter", "zzz", "sephiroth_girl", "Archai"]
@@ -20,8 +20,8 @@ pages_present: [1, 2]
 pages_total: 2
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_115709_amp_", captured: "20050321161834", sha256: "b7edea7b4316209f8ca2904902e0bbd55f0b7b6f0b53daf04b4fccd33742b397", wayback_url: "https://web.archive.org/web/20050321161834/http://www.toolkitzone.com/forums/viewtopic.php?p=115709&amp="}
@@ -40,6 +40,7 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_139085_amp_", captured: "20050322145642", sha256: "2fc57c9e0ba4cc353a9ddd68141a83c774aacd6352f1b0c08f6bc9a5101a4f0f", wayback_url: "https://web.archive.org/web/20050322145642/http://www.toolkitzone.com/forums/viewtopic.php?p=139085&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_141066", captured: "20050322145843", sha256: "ea0d1a12cd10ca9177adc02ab8293bd9b72a80c9fa1981697d9a6224c58b9b7c", wayback_url: "https://web.archive.org/web/20050322145843/http://www.toolkitzone.com/forums/viewtopic.php?p=141066"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_141066_amp_", captured: "20050318123718", sha256: "950e2272db99bac09ca2d04b47bd5805ea7448dd0a19c4766c4f0c03a1b49fd6", wayback_url: "https://web.archive.org/web/20050318123718/http://www.toolkitzone.com/forums/viewtopic.php?p=141066&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_10544_amp_", captured: "20050121203614", sha256: "130432e501f2594516d33dff3a81a50668fee045715f4d5aa97b5e833c118d85", wayback_url: "https://web.archive.org/web/20050121203614/http://www.toolkitzone.com/forums/viewtopic.php?t=10544&amp="}
 links:
   - {url: "http://www.geocities.com/piartsco/SpriteMaker.zip", status: "external", local: null}
 ---

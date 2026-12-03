@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=23795"
 written: "2005-09-25T00:48:00"
 last_post: "2005-09-26T04:41:00"
 date_confidence: "exact"
-captured: ["20060111130521"]
+captured: ["20060111095244", "20060111130521"]
 author: "Dark Spawn"
 repliers: ["hunterish", "I_Cant_Believe_Its_Me", "p90m16mp5a4", "TKFanBoy", "UltimaWizard"]
 authors: ["Dark Spawn", "hunterish", "I_Cant_Believe_Its_Me", "p90m16mp5a4", "TKFanBoy", "UltimaWizard"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_260264_amp_3Bsid_f2c01a272b36fe85bb1c4aa1247f23ae", captured: "20060111130521", sha256: "4bb73b23e18ea82294794460ac50a24de9ee859dbd66f6f9c764b846f68a8336", wayback_url: "https://web.archive.org/web/20060111130521/http://www.toolkitzone.com/forums/viewtopic.php?p=260264&amp%3Bsid=f2c01a272b36fe85bb1c4aa1247f23ae"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_23795_amp_3Bsid_f2c01a272b36fe85bb1c4aa1247f23ae", captured: "20060111095244", sha256: "bef177451051e0257fc9637e13d3b0763251c04b6627b8875f1974079032e228", wayback_url: "https://web.archive.org/web/20060111095244/http://www.toolkitzone.com/forums/viewtopic.php?t=23795&amp%3Bsid=f2c01a272b36fe85bb1c4aa1247f23ae"}
 links: []
 ---
 

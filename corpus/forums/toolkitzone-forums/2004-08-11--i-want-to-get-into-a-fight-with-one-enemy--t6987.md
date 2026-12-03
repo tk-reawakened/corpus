@@ -3,7 +3,7 @@ kind: forum-thread
 id: "toolkitzone-forums/6987"
 site: "toolkitzone.com"
 board: "toolkitzone.com forums (phpBB2)"
-forum: "rpg code"
+forum: "general help"
 skin: "phpbb2"
 thread_id: "6987"
 title: "I want to get into a fight with ONE enemy"
@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=6987"
 written: "2004-08-11T01:18:00"
 last_post: "2004-08-23T16:54:00"
 date_confidence: "exact"
-captured: ["20040818050402", "20040824064918", "20040925162200"]
+captured: ["20040818050402", "20040824064918", "20040831163750", "20040925162200"]
 author: "zeno"
 repliers: ["MrB", "KSNiloc", "Gnarf", "Dont_Think_So", "bushido_EX", "Mark_of_the_Dragon", "trunksbrief39"]
 authors: ["zeno", "MrB", "KSNiloc", "Gnarf", "Dont_Think_So", "bushido_EX", "Mark_of_the_Dragon", "trunksbrief39"]
@@ -20,13 +20,14 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_73033_amp_", captured: "20040818050402", sha256: "b1bb71f5a1b41ec88cc295a9e623a623434c5b7c6627c28109c94df1a9071438", wayback_url: "https://web.archive.org/web/20040818050402/http://www.toolkitzone.com/forums/viewtopic.php?p=73033&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_73063_amp_", captured: "20040824064918", sha256: "c7baeff69a089d2b4b22b9b963f33fa903274c735128fb7aee998945a2ba433e", wayback_url: "https://web.archive.org/web/20040824064918/http://www.toolkitzone.com/forums/viewtopic.php?p=73063&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_76011_amp_", captured: "20040925162200", sha256: "3f12ba9b1e7cac1949cfe20a102aca3df2f22e98322a24b6bc0be45715bf2931", wayback_url: "https://web.archive.org/web/20040925162200/http://www.toolkitzone.com/forums/viewtopic.php?p=76011&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_6987_amp_", captured: "20040831163750", sha256: "92112f589c684fa0e4c465c03af84aeacfbdc93644c208577f98199d2ddf1b0f", wayback_url: "https://web.archive.org/web/20040831163750/http://www.toolkitzone.com/forums/viewtopic.php?t=6987&amp="}
 links:
   - {url: "http://s4.invisionfree.com/Art_Contests/index.php?act=idx", status: "external", local: null}
   - {url: "http://www.geocities.com/midget4d2/home.html", status: "external", local: null}

@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_75018_amp_", captured: "20040923105748", sha256: "9ed36b663793186a2cb32ed6098772d916badd451f6a6732bab9bcc3e2c13cf0", wayback_url: "https://web.archive.org/web/20040923105748/http://www.toolkitzone.com/forums/viewtopic.php?p=75018&amp="}
@@ -65,8 +65,8 @@ links:
 ### Spyder · 2004-08-10 01:39 · #B72468
 
 this may be old news to some of you, but here goes...
-Following a technical discussion held in Tokyo earlier this week, Sony has confirmed that, as suspected, PS3 discs will take advantage of Blu-Ray technology. Blu-Ray discs have a storage capacity five times greater than that of standard DVDs, so games and high-definition movies would normally have 27 GB to play with. And thats just a single layered disc.
-However, Sony has confirmed that PS3 will use its own standard of Blu-Ray discs, which are read-only and have a slightly reduced capacity of 23 GB. But that's no great loss. This system can also maintain full support for standard DVDs. That means that old fashioned DVD movies should run fine, and the option for PS2 backwards-compatibility can be kept open.
+Following a technical discussion held in Tokyo earlier this week, Sony has confirmed that, as suspected, PS3 discs will take advantage of Blu-Ray technology. Blu-Ray discs have a storage capacity five times greater than that of standard DVDs, so games and high-definition movies would normally have 27 GB to play with. And that’s just a single layered disc.
+However, Sony has confirmed that PS3 will use its own standard of Blu-Ray discs, which are read-only and have a slightly reduced capacity of 23 GB. But that's no great loss. This system can also maintain full support for standard DVDs. That means that ‘old fashioned’ DVD movies should run fine, and the option for PS2 backwards-compatibility can be kept open.
 The first Blu-Ray video players are intended for release before March 2005, and once this technology has been launched Sony will proceed to confirm further PS3 technical specifications.
 _________________
 [![](http://mysticsoftware.net/images/mscomm_02.png)](http://mysticsoftware.net)

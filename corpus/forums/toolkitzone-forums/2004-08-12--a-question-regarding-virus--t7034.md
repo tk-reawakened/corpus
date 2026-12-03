@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=7034"
 written: "2004-08-12T02:36:00"
 last_post: "2004-08-12T03:08:00"
 date_confidence: "exact"
-captured: ["20040915043042"]
+captured: ["20040915043042", "20040917184622"]
 author: "sivart"
 repliers: ["Spyder", "Nih", "Dont_Think_So"]
 authors: ["sivart", "Spyder", "Nih", "Dont_Think_So"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_73716_amp_", captured: "20040915043042", sha256: "09e3bfe7a884bb2bef5455bc9e47b037cdf550e12a18c2233511da1fe2d5dc8a", wayback_url: "https://web.archive.org/web/20040915043042/http://www.toolkitzone.com/forums/viewtopic.php?p=73716&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_7034_amp_", captured: "20040917184622", sha256: "bc02b9fd9f9ce393b92e698f30664b1735dda71216bcfbf86a098e82ac2eb133", wayback_url: "https://web.archive.org/web/20040917184622/http://www.toolkitzone.com/forums/viewtopic.php?t=7034&amp="}
 links:
   - {url: "http://cywh.com/ot", status: "external", local: null}
   - {url: "http://godivaalpha.com", status: "external", local: null}

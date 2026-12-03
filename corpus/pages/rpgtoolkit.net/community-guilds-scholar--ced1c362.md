@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 duplicate_of: "rpgtoolkit.net/rpgtoolkit.net/community/guilds/artist/"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/community/guilds/scholar/index", captured: "20110504062956", sha256: "bf1f32e4b7233a8da2de6452b600d3663ee812e705481de3dc0433bbd12773a3", wayback_url: "https://web.archive.org/web/20110504062956/http://rpgtoolkit.net/community/guilds/scholar/"}
 ---

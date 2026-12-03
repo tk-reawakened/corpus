@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_76792_amp_", captured: "20040925162156", sha256: "36ac30816e92a33a5b20b838e25323b75a0895cf95502596f1210e22b7d3bc3a", wayback_url: "https://web.archive.org/web/20040925162156/http://www.toolkitzone.com/forums/viewtopic.php?p=76792&amp="}
@@ -66,6 +66,7 @@ it SHOULD be..
 **Code:**
 
 ```
+
 Global tempath as String
 ```
 

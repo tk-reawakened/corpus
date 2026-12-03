@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/magical_curus?size=big"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Magical Curus"
 original_url: "http://forums.mysticsoftware.net/art/magical_curus?size=big"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/magical_curus__size_big", captured: "20211205172119", sha256: "69abca31460929342672c18688829825d69f0c85ba548cb6767f3cfa040b33b7", wayback_url: "https://web.archive.org/web/20211205172119/http://forums.mysticsoftware.net/art/magical_curus?size=big"}
 ---
 
-# - Menu ☰
+# Magical Curus
 
-Magical Curus
 [![](/i/big/magical_curus.png)](/art/magical_curus)
-| [Small Version](/art/magical_curus) [Download Hi-Res](/i/full/magical_curus.png)
-Magical Curus
+[Small Version](/art/magical_curus) | [Download Hi-Res](/i/full/magical_curus.png)
 Drawn **June 24th, 2017**
 Commission for Curus!
 [url=https://art.by.virmir.com/art/magical_curus][img]https://art.by.virmir.com/i/thumb/magical_curus.png[/img][/url]

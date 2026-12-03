@@ -12,13 +12,13 @@ author: "ADOGD"
 repliers: []
 authors: ["ADOGD"]
 comments_present: 0
+f_about: "No information added."
 f_description: "GameFAQS.com, The place of the NGG boards. The battle of our time is about to begin. Choose your side carefully. The age of unbaised gamers is over. A new breed, the TROLL, has arrived. What does this mean? More Info and Trailer possible as early as Sunday..."
 f_led_by: "ADOGD"
 f_rating: "0 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
 f_website: "NGG"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__mode_about_game_1946", captured: "20060528231552", sha256: "6f4228fb53825b952552feb2ce88b51a1f8ab68827b3184f82347d142de627fd", wayback_url: "https://web.archive.org/web/20060528231552/http://www.toolkitzone.com:80/games.php?mode=about&game=1946&PHPSESSID=3a8228a49817b9a1c23ba87f60366d8d"}
   - {path: "wayback/toolkitzone.com/games.php__mode_media_game_1946", captured: "20060528231607", sha256: "88a374b69bdb243415434a301da865e7a3f2d8106774fb71d440a46bb00bd653", wayback_url: "https://web.archive.org/web/20060528231607/http://www.toolkitzone.com:80/games.php?mode=media&game=1946&PHPSESSID=3a8228a49817b9a1c23ba87f60366d8d"}
@@ -33,12 +33,4 @@ source_captures:
 
 GameFAQS.com, The place of the NGG boards. The battle of our time is about to begin. Choose your side carefully. The age of unbaised gamers is over. A new breed, the TROLL, has arrived. What does this mean? **More Info and Trailer possible as early as Sunday...**
 **NGG (working title)**
-Found a media item for this game? Then click and tell us about it! [here](games.php?mode=media&view=report&game=1946)
-**Review Media**
-0 items
-**Preview Media**
-0 items
-**Interview Media**
-0 items
-**Other Media**
-0 items
+Found a media item for this game? Then click [here](games.php?mode=media&view=report&game=1946) and tell us about it!

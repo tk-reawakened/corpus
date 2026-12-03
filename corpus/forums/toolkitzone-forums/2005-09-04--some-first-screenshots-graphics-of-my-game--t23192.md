@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=23192"
 written: "2005-09-04T19:49:00"
 last_post: "2005-09-12T03:24:00"
 date_confidence: "exact"
-captured: ["20051112100409", "20051231090841"]
+captured: ["20051030231805", "20051112100409", "20051231090841"]
 author: "Mr.Troublesome"
 repliers: ["darth duck", "dark", "Doc_Wellsy", "JaK", "Tao-Kun", "Asimir", "cloud_strife100", "Caliber Mengsk", "venstor", "Symphonia"]
 authors: ["Mr.Troublesome", "darth duck", "dark", "Doc_Wellsy", "JaK", "Tao-Kun", "Asimir", "cloud_strife100", "Caliber Mengsk", "venstor", "Symphonia"]
@@ -20,12 +20,13 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_255545_amp_3Bsid_7c95990c6f37ba05cb8f6df4fafb4745", captured: "20051112100409", sha256: "102d0ad3c6790bac14a812266b8e46a34f07c76048fbb4ee4003cd5062193aa4", wayback_url: "https://web.archive.org/web/20051112100409/http://www.toolkitzone.com/forums/viewtopic.php?p=255545&amp%3Bsid=7c95990c6f37ba05cb8f6df4fafb4745"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_255754_amp_3Bsid_cadc1889559506c3f0ac14ae5f04bbf5", captured: "20051231090841", sha256: "dc35bb1451111b4a56ccf35c5e01b4b5f5550ed6cf97a2ebe2fd9bc96b8dbd72", wayback_url: "https://web.archive.org/web/20051231090841/http://www.toolkitzone.com/forums/viewtopic.php?p=255754&amp%3Bsid=cadc1889559506c3f0ac14ae5f04bbf5"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_23192_amp_3Bsid_7c95990c6f37ba05cb8f6df4fafb4745", captured: "20051030231805", sha256: "39a5acd097c63ebf3a0b5945723a83be3726e16f0487c448135a0e5b8a34e0c1", wayback_url: "https://web.archive.org/web/20051030231805/http://www.toolkitzone.com/forums/viewtopic.php?t=23192&amp%3Bsid=7c95990c6f37ba05cb8f6df4fafb4745"}
 links:
   - {url: "http://www.toolkitzone.com/games.php?image=4304", status: "never-captured", local: null}
   - {url: "http://www.toolkitzone.com/games.php?image=4305", status: "never-captured", local: null}

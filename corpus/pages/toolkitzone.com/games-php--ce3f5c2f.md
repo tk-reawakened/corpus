@@ -12,9 +12,9 @@ author: "Mazes by ddl2829"
 repliers: []
 authors: ["Mazes by ddl2829"]
 comments_present: 0
-f_status: "All Design Development Demo Full Game Completed"
+f_status: "AllDesignDevelopmentDemoFull GameCompleted"
 f_username: "Mazes by ddl2829"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__user_6678", captured: "20051212184358", sha256: "04207d2f6621e118a734ee07e57a07a697ca37f7802f838a4304a33ad1c847af", wayback_url: "https://web.archive.org/web/20051212184358/http://www.toolkitzone.com/games.php?user=6678"}
 ---
@@ -23,28 +23,28 @@ source_captures:
 
 **GAME**
 [![Farmhouse Foyer](games/phpThumb.php?src=../mygames/images/58/4397.gif&w=176&bw=2&bg=000000)](games.php?game=58)
-A young woman awakens in the untamed forest world of Kalahan, unsure of her origin or purpose. Along with a band of fast friends, she'll embark on a mission of self-discovery, and indeed, discover the very nature of the cosmos.... [Illicit Soul](games.php?game=58)
+A young woman awakens in the untamed forest world of Kalahan, unsure of her origin or purpose. Along with a band of fast friends, she'll embark on a mission of self-discovery, and indeed, discover the very nature of the cosmos.... **[ [more](games.php?game=58)]**
 **IMAGE**
 [![Heraldry: Freija](games/phpThumb.php?src=../mygames/images/69/2593.jpg&w=176&bw=2&bg=000000)](games.php?image=2593)
-A simple snapshot of Aryx Garden.... [Aryx Garden snapshot](games.php?image=2593)
 Heraldry: Freija
+A simple snapshot of Aryx Garden.... **[ [more](games.php?image=2593)]**
 **FILE**
 [![Skyra Downtown](games/phpThumb.php?src=../mygames/images/69/287.jpg&w=176&bw=2&bg=000000)](games.php?file=196)
-We called this a mini-demo because it's a minor upgrade from the first demo. Aside from the fully updated graphics, time system, minigame, and npcs, there's nothing else still. No storyline revealed; no menu system; no battle system; no treasures; no... [Heraldry:Freija mini Demo](games.php?file=196)
 Heraldry: Freija
+We called this a mini-demo because it's a minor upgrade from the first demo. Aside from the fully updated graphics, time system, minigame, and npcs, there's nothing else still. No storyline revealed; no menu system; no battle system; no treasures; no... **[ [more](games.php?file=196)]**
 **SEARCH > USERNAME**
 **filters**
-All Design Development Demo Full Game Completed
-All 1.x 2.x 3.x
+AllDesignDevelopmentDemoFull GameCompleted
+All1.x2.x3.x
 last update
-All This Week Last Week This Month Last Month
+AllThis WeekLast WeekThis MonthLast Month
 min. rating
-All 4.5 4 3.5 3 2.5 2 1.5
+All4.543.532.521.5
 **extras**
 sort by
-Last Update Rating Name
+Last UpdateRatingName
 results per page
-5 10 15 20
+5101520
 November 5, 2005, 8:09 pm
 status: demo - toolkit: 3.x - images: 3 - pages: 0 - news: 2 - files: 1
 Just a small game, that is just mazes. there are easy ones. hard ones. and very hard ones (like invisible walls)

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=25936"
 written: "2005-12-21T00:10:00"
 last_post: "2006-01-27T02:16:00"
 date_confidence: "exact"
-captured: ["20060213004839", "20060224203032", "20060306003915", "20060306003931", "20060306003947", "20060306004020", "20060306004031", "20060306004059", "20060307230939", "20060307231027", "20060307231131", "20060307231240", "20060307231302", "20060307231512", "20060307231604", "20060307231638", "20060307231656", "20060307231735", "20060307231812", "20060307231906", "20060307232013", "20060307232101", "20060323161721", "20060325155537", "20060326011740"]
+captured: ["20060213003908", "20060213004839", "20060213010216", "20060213010229", "20060224203032", "20060306003915", "20060306003931", "20060306003947", "20060306004020", "20060306004031", "20060306004059", "20060306004513", "20060306004631", "20060306004650", "20060307230939", "20060307231027", "20060307231131", "20060307231240", "20060307231302", "20060307231512", "20060307231604", "20060307231638", "20060307231656", "20060307231735", "20060307231812", "20060307231906", "20060307232013", "20060307232101", "20060307234829", "20060323161721", "20060325155537", "20060326011740"]
 author: "Akira"
 repliers: ["Hamster", "Colin", "Xavier", "Chuck Norris", "Grey_Havoc", "kahless", "spoopryme", "phantom_x1986", "Whist", "csir", "decker666"]
 authors: ["Akira", "Hamster", "Colin", "Xavier", "Chuck Norris", "Grey_Havoc", "kahless", "spoopryme", "phantom_x1986", "Whist", "csir", "decker666"]
@@ -20,8 +20,8 @@ pages_present: [1, 2]
 pages_total: 2
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_281071", captured: "20060325155537", sha256: "1cda9053eeecb9cee3b401a1104fee6c175d50928858c35c68c4214f34b28080", wayback_url: "https://web.archive.org/web/20060325155537/http://toolkitzone.com/forums/viewtopic.php?p=281071"}
@@ -49,6 +49,13 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_292564_amp_3Bsid_ba1c796b1d406e59ed0ced30a734c94e", captured: "20060306004059", sha256: "f7027992c6087f5355066c39e6f08204efa295540df46726ab0d168b867c4619", wayback_url: "https://web.archive.org/web/20060306004059/http://toolkitzone.com/forums/viewtopic.php?p=292564&amp%3Bsid=ba1c796b1d406e59ed0ced30a734c94e"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_292726", captured: "20060224203032", sha256: "260f07104c89060667e29db44d86708560dc88614cc7a6bede54a34eaed7e573", wayback_url: "https://web.archive.org/web/20060224203032/http://toolkitzone.com/forums/viewtopic.php?p=292726"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_292726_amp_3Bsid_125a611e962141c45299d3c172df313f", captured: "20060213004839", sha256: "befd107e077de94b766e2d46d58be200833f93c5a7acea83a0108a822af52f15", wayback_url: "https://web.archive.org/web/20060213004839/http://toolkitzone.com/forums/viewtopic.php?p=292726&amp%3Bsid=125a611e962141c45299d3c172df313f"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_25936_amp_3Bpostdays_0_amp_3Bpostorder_asc_amp_3Bstart_0_amp_3Bsid_ba1c796b1d406e59ed0ced30a734c94e", captured: "20060306004650", sha256: "38211515c9b7bf4276b6bd762054a24d119ef9f1a1ea71d2f5ed8748202958e6", wayback_url: "https://web.archive.org/web/20060306004650/http://toolkitzone.com/forums/viewtopic.php?t=25936&amp%3Bpostdays=0&amp%3Bpostorder=asc&amp%3Bstart=0&amp%3Bsid=ba1c796b1d406e59ed0ced30a734c94e"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_25936_amp_3Bpostdays_0_amp_3Bpostorder_asc_amp_3Bstart_15_amp_3Bsid_123867908072cafaa36f760c4d34cfec", captured: "20060307234829", sha256: "edc5fcae9d22c092356a5a8356a96500def620a5c1a6211b17265c5004c2597f", wayback_url: "https://web.archive.org/web/20060307234829/http://toolkitzone.com/forums/viewtopic.php?t=25936&amp%3Bpostdays=0&amp%3Bpostorder=asc&amp%3Bstart=15&amp%3Bsid=123867908072cafaa36f760c4d34cfec"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_25936_amp_3Bsid_125a611e962141c45299d3c172df313f", captured: "20060213003908", sha256: "95e31c632411e58117a498cd797e872e60f0da8b2056afd31f3db785987f4929", wayback_url: "https://web.archive.org/web/20060213003908/http://toolkitzone.com/forums/viewtopic.php?t=25936&amp%3Bsid=125a611e962141c45299d3c172df313f"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_25936_amp_3Bstart_0_amp_3Bsid_125a611e962141c45299d3c172df313f", captured: "20060213010216", sha256: "8b133d80014f37faf22540440cdf7886bc808e512ff032171c7f691f7d55b30a", wayback_url: "https://web.archive.org/web/20060213010216/http://toolkitzone.com/forums/viewtopic.php?t=25936&amp%3Bstart=0&amp%3Bsid=125a611e962141c45299d3c172df313f"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_25936_amp_3Bstart_15_amp_3Bsid_125a611e962141c45299d3c172df313f", captured: "20060213010229", sha256: "66b81bb541c5f88a342078ee035dbc564dd27fa362fb39dbf974fde112b4c0be", wayback_url: "https://web.archive.org/web/20060213010229/http://toolkitzone.com/forums/viewtopic.php?t=25936&amp%3Bstart=15&amp%3Bsid=125a611e962141c45299d3c172df313f"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_25936_amp_3Bview_next_amp_3Bsid_ba1c796b1d406e59ed0ced30a734c94e", captured: "20060306004513", sha256: "9237522c9984e3f1e2665fdcb2534629c4cee88eea7493095756b70ba4f87b43", wayback_url: "https://web.archive.org/web/20060306004513/http://toolkitzone.com/forums/viewtopic.php?t=25936&amp%3Bview=next&amp%3Bsid=ba1c796b1d406e59ed0ced30a734c94e"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_25936_amp_3Bview_previous_amp_3Bsid_ba1c796b1d406e59ed0ced30a734c94e", captured: "20060306004631", sha256: "e31068d01c6518a369e46e7348fd1f95b282656f4709367ed2eaddd175a4dd06", wayback_url: "https://web.archive.org/web/20060306004631/http://toolkitzone.com/forums/viewtopic.php?t=25936&amp%3Bview=previous&amp%3Bsid=ba1c796b1d406e59ed0ced30a734c94e"}
 links: []
 ---
 
@@ -91,7 +98,7 @@ Why not offer a bare essentials version that can be used to make optimimal prefo
 
 You know what I've seen on this forum? Complete idiots pretending they're being rational, professional, and insightful when in fact they are complete idiots. Take your "special move problems", for example. Most "problems" I answer are just cases of complete idiots and the special move "problems" are no exception; generally people fail to realise that the three conditions are ORed not ANDed. They would know this, of course, if they bothered to read the text.
 TK3 isn't so rife with problems as complete idiots such as yourself would have us believe. Any problems that are left have no known solution or are unreported Complete idiots have a tendency to think the developers ignore their problems. That's why they're complete idiots.
-Removing features that you  a complete idiot  deem to be superfluous is not going to increase the stability, speed, and usefulness of the Toolkit, contrary to what you might think. I've seen this type of nonsense so many times that you're going to have to forgive the bluntness.
+Removing features that you — a complete idiot — deem to be superfluous is not going to increase the stability, speed, and usefulness of the Toolkit, contrary to what you might think. I've seen this type of nonsense so many times that you're going to have to forgive the bluntness.
 
 ### Akira · 2005-12-21 08:33 · #B281183
 

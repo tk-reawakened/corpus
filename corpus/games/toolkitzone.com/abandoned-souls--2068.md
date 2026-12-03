@@ -16,9 +16,8 @@ f_description: "this is a story about a .... no.... this is a..... well.... actu
 f_led_by: "Malegnis"
 f_rating: "1 vote cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
 f_website: "Wicked Sins Softworks"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__game_2068", captured: "20060618162151", sha256: "76afb256102cdeb68a1f0529d456d172977f520a7ff9a84b2289f4969a0fde03", wayback_url: "https://web.archive.org/web/20060618162151/http://toolkitzone.com:80/games.php?game=2068&PHPSESSID=a5996ddd47bca94f0e992b7a2d4d2503"}
 ---

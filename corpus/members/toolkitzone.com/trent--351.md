@@ -18,7 +18,7 @@ f_last_visit: "February 16th 2007"
 f_location: "(redacted: location)"
 f_rank: "Member"
 f_username: "Trent"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/community.php__user_351", captured: "20070228095735", sha256: "09cb1e1e0dd6c306854acaad249011a39b51d6e8a5aee40b2dc74f7749c0f829", wayback_url: "https://web.archive.org/web/20070228095735/http://www.toolkitzone.com/community.php?user=351"}
 ---
@@ -26,13 +26,6 @@ source_captures:
 # Trent
 
 ![Avatar](forum/images/avatars/191157489143bbb37c2b0c5.jpg)
-**Awards:**
 Total of 16 places and 41 users.
-**E-Mail:**
-**AIM:**
-**YIM:**
-**MSN:**
-(redacted: email)
 ![Box](templates/default/images/icons/more.gif) **Awards (1)**
-My Awards
 Runner-Up

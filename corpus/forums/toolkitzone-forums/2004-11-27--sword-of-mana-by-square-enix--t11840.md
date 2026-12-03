@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11840"
 written: "2004-11-27T21:33:00"
 last_post: "2004-11-30T22:57:00"
 date_confidence: "exact"
-captured: ["20050113181730"]
+captured: ["20050113181730", "20050124025319"]
 author: "Empirial Dragon"
 repliers: ["Spyder", "EB", "Nick", "gcn_zelda", "Whist", "tacofernandez", "Randy", "Slasher", "zzz"]
 authors: ["Empirial Dragon", "Spyder", "EB", "Nick", "gcn_zelda", "Whist", "tacofernandez", "Randy", "Slasher", "zzz"]
@@ -20,12 +20,13 @@ pages_present: [1]
 pages_total: 2
 posts_per_page: 15
 complete: false
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps:
   - {page: 2, start: 16, end: 30, url: "http://toolkitzone.com/forums/viewtopic.php?t=11840&start=15", reason: "never-captured"}
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_132278_amp_", captured: "20050113181730", sha256: "de17fe6a99833480ce5bab529eeb14fe6d3adefcc8dccc53e15c66d9344c62e3", wayback_url: "https://web.archive.org/web/20050113181730/http://www.toolkitzone.com/forums/viewtopic.php?p=132278&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11840_amp_", captured: "20050124025319", sha256: "41c58974059b7bcd18e527c004b76fd5dfc0b17b042241de962a8b13a5f3f0ac", wayback_url: "https://web.archive.org/web/20050124025319/http://www.toolkitzone.com/forums/viewtopic.php?t=11840&amp="}
 links:
   - {url: "http://www.square-enix-usa.com/games/SOM/", status: "external", local: null}
 ---

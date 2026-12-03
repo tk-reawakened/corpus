@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11592"
 written: "2004-11-21T02:11:00"
 last_post: "2004-11-29T14:29:00"
 date_confidence: "exact"
-captured: ["20050112162123"]
+captured: ["20050112162123", "20050122223239"]
 author: "word32"
 repliers: ["tacofernandez", "Richard Cypher", "Alex0Xander", "nascarjake"]
 authors: ["word32", "tacofernandez", "Richard Cypher", "Alex0Xander", "nascarjake"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_131557_amp_", captured: "20050112162123", sha256: "68f5c80d9fa890edce6443373252e94279a1acedf3d73057e070cbdf7bdc4380", wayback_url: "https://web.archive.org/web/20050112162123/http://www.toolkitzone.com/forums/viewtopic.php?p=131557&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11592_amp_", captured: "20050122223239", sha256: "d28d43bf3874eefebd57a873e24247ec5e84dfeba5780d474fef8ecb62aebbc1", wayback_url: "https://web.archive.org/web/20050122223239/http://www.toolkitzone.com/forums/viewtopic.php?t=11592&amp="}
 links: []
 ---
 

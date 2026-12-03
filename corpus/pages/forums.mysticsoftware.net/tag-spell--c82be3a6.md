@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/tag/spell"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Tag: spell"
 original_url: "http://forums.mysticsoftware.net/tag/spell"
 written: null
 date_confidence: "unknown"
@@ -12,15 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/tag/spell", captured: "20220812112659", sha256: "f085e4c5b50cd1b63cfea0d802ad7d09f90da9b905bc890c76b6813e268d41ce", wayback_url: "https://web.archive.org/web/20220812112659/http://forums.mysticsoftware.net/tag/spell"}
 ---
 
-# - Menu ☰
+# Tag: spell
 
-Tag: spell
-Page: 1 2
 [![](/i/thumb/summon_milk.png)](/art/summon_milk)
 [![](/i/thumb/epidemic,_page_26.png)](/art/epidemic%2C_page_26)
 [![](/i/thumb/epidemic,_page_25.png)](/art/epidemic%2C_page_25)
@@ -50,4 +48,3 @@ Page: 1 2
 [![](/i/thumb/break_time.png)](/art/break_time)
 [![](/i/thumb/new_scroll.png)](/art/new_scroll)
 [![](/i/thumb/ice_blade_murder.png)](/art/ice_blade_murder)
-Page: 1 2

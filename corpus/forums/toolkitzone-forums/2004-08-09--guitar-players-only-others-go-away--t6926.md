@@ -20,8 +20,8 @@ pages_present: [1, 2]
 pages_total: 2
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_73014_amp_", captured: "20040818045831", sha256: "987ccaf3e4e07b624dfa71e8cd7fcbf73598a4f1142be658e51dfce9051716b9", wayback_url: "https://web.archive.org/web/20040818045831/http://www.toolkitzone.com/forums/viewtopic.php?p=73014&amp="}
@@ -127,7 +127,7 @@ It's not right.
 
 I picked both, but I really do not use them too much. I guess I use a lot of Blues scales in my leades, but I mainly stick to chord rotation with classical fills. I'm a softy.
 _________________
-It's a chance to strike back at the critical brotherhood and give each his comeuppance for evaluative sins of the past - Judith
+“It's a chance to strike back at the critical brotherhood and give each his comeuppance for evaluative sins of the past” - Judith
 
 ### deathsquad · 2004-08-12 02:26 · #B73714
 
@@ -210,7 +210,7 @@ Beta: Legend of the Lost Legend
 
 My fingers are totally impervious to cuts. Guitar strings own.
 _________________
-It's a chance to strike back at the critical brotherhood and give each his comeuppance for evaluative sins of the past - Judith
+“It's a chance to strike back at the critical brotherhood and give each his comeuppance for evaluative sins of the past” - Judith
 
 ### Ross L. · 2004-08-13 19:59 · #B74818
 

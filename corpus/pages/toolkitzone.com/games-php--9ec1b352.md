@@ -16,8 +16,7 @@ f_description: "Many years ago, a probe was sent from Earth into space full of i
 f_led_by: "Blob Dude"
 f_rating: "4 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_3347", captured: "20060215114341", sha256: "4f06f4b11055cddd41c77e15aa3c1f618e9ffa3dd1100d0376a374ff8d5f7850", wayback_url: "https://web.archive.org/web/20060215114341/http://www.toolkitzone.com/games.php?image=3347"}
 ---
@@ -34,7 +33,8 @@ For those that can't tell (or haven't noticed!) here is a comparison of the old 
 June 20 2005, 11:49 pm
 The new ones definetley look better! :D
 June 22 2005, 7:46 pm
-Yeah. I agree. Say, what did you use to make these, Blob Dude? P.S. This is Aminaga on MS, if you don't remember. Still need to change my name. =P
+Yeah. I agree. Say, what did you use to make these, Blob Dude?
+P.S. This is Aminaga on MS, if you don't remember. Still need to change my name. =P
 June 23 2005, 6:55 am
 I'm making most of the graphics this time in PSP. :)
 June 23 2005, 1:36 pm

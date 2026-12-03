@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/zeok.mysticsoftware.net/index", captured: "20021012040101", sha256: "82d0786b65ba1d6cd0b4c9947dc6bac7b4e79946bb6858229571e3166fd77dbf", wayback_url: "https://web.archive.org/web/20021012040101/http://zeok.mysticsoftware.net/"}
   - {path: "wayback/mysticsoftware.net/zeok.mysticsoftware.net/index-b70d6e", captured: "20021012040101", sha256: "82d0786b65ba1d6cd0b4c9947dc6bac7b4e79946bb6858229571e3166fd77dbf", wayback_url: "https://web.archive.org/web/20021012040101/http://zeok.mysticsoftware.net/"}

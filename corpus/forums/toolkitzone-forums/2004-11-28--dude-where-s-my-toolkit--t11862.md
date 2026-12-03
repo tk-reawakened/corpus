@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11862"
 written: "2004-11-28T14:56:00"
 last_post: "2004-11-29T02:58:00"
 date_confidence: "exact"
-captured: ["20041226222933"]
+captured: ["20041226222933", "20050102201032"]
 author: "iago"
 repliers: ["Spyder", "joao_foscarini", "NoOsEnCe"]
 authors: ["iago", "Spyder", "joao_foscarini", "NoOsEnCe"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_131246_amp_", captured: "20041226222933", sha256: "c4ad5c39f3db6e1bdab7732f34f40127e5f43ee6c62bbb643b394cae334f6c68", wayback_url: "https://web.archive.org/web/20041226222933/http://www.toolkitzone.com/forums/viewtopic.php?p=131246&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11862_amp_", captured: "20050102201032", sha256: "aae397f3a18f041518eeafa920732889aa99fb6d70020cb7545ff92fd80bef95", wayback_url: "https://web.archive.org/web/20050102201032/http://www.toolkitzone.com/forums/viewtopic.php?t=11862&amp="}
 links:
   - {url: "http://www.winzip.com", status: "external", local: null}
 ---

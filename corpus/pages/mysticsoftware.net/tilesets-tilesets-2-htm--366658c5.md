@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 f_title: "Artist/Ripper:"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/tilesets/tilesets_2.htm", captured: "20030315133805", sha256: "060c4f6cb6c38add9bbfaca2dcfc9efc6be9298e0306d139f31fa442d7889eb3", wayback_url: "https://web.archive.org/web/20030315133805/http://www.mysticsoftware.net/tilesets/tilesets_2.htm"}
 ---
@@ -56,13 +56,11 @@ EternalBlue
 42/?
 [Pokemon Set](no%20image/adam_pokemon-set.zip)
 Adam
-7/?
 [Dungeon Enemies](no%20image/zootso_dungeon%20enemies.zip)
 Zootso
 17/?
 [Gobbo Warrior](no%20image/zootso_gobbowarrior.zip)
 Zootso
-2/?
 !NOTICE!
 Do not steal files from this site. If you would like to put any of these tilesets on your own site, you must contact the artist/ripper of the sets beforehand. Do not link to the files located on the Mystic Software server unless given permission. You may not sell any game that uses any of the tiles unless given permission by the author. Ripped tiles are prohibbited in retail games.
 ![](../images/key.png)
@@ -71,4 +69,5 @@ Resource Section
 New Files
 Updated Files
 ![](../images/statistics.png)
+in 800x600x32 or higher resolution.
 Mystic Software (HTML) v2.0

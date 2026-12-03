@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/tag/explosion"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Tag: explosion"
 original_url: "http://forums.mysticsoftware.net/tag/explosion"
 written: null
 date_confidence: "unknown"
@@ -12,15 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/tag/explosion", captured: "20210615023331", sha256: "32ff212fb7bd2b563b240a2076f5c8adbac618c0db6feb31dee68ef0afebaea7", wayback_url: "https://web.archive.org/web/20210615023331/http://forums.mysticsoftware.net/tag/explosion"}
 ---
 
-# - Menu ☰
+# Tag: explosion
 
-Tag: explosion
-Page: 1
 [![](/i/thumb/bugspray,_page_10.png)](/art/bugspray%2C_page_10)
 [![](/i/thumb/bugspray,_page_3.png)](/art/bugspray%2C_page_3)
 [![](/i/thumb/charisma_sword,_page_7.png)](/art/charisma_sword%2C_page_7)
@@ -50,4 +48,3 @@ Page: 1
 [![](/i/thumb/merry_blasted_christmas.png)](/art/merry_blasted_christmas)
 [![](/i/thumb/retaliation.png)](/art/retaliation)
 [![](/i/thumb/jonas.png)](/art/jonas)
-Page: 1

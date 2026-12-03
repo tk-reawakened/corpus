@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12644"
 written: "2004-12-15T03:58:00"
 last_post: "2004-12-16T02:10:00"
 date_confidence: "exact"
-captured: ["20050119211915"]
+captured: ["20050119211915", "20050129185842"]
 author: "Koh Wei Zane"
 repliers: ["Bad Kids", "Colin", "seveneternal", "matt72186", "Xavier", "William", "Spyder", "rpgmaster24", "khin"]
 authors: ["Koh Wei Zane", "Bad Kids", "Colin", "seveneternal", "matt72186", "Xavier", "William", "Spyder", "rpgmaster24", "khin"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_140033_amp_", captured: "20050119211915", sha256: "42c38217bb5b919da5bbea2b61a66659a0ecbcf7f43cf250d1ddcfe9c16d40de", wayback_url: "https://web.archive.org/web/20050119211915/http://www.toolkitzone.com/forums/viewtopic.php?p=140033&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12644_amp_", captured: "20050129185842", sha256: "8e5d14a9876bf41b2ca6d21efde6198dea4b11ff6ec11ed4f23ee70160d1c9fe", wayback_url: "https://web.archive.org/web/20050129185842/http://www.toolkitzone.com/forums/viewtopic.php?t=12644&amp="}
 links:
   - {url: "http://www.tkezine.tk", status: "external", local: null}
 ---

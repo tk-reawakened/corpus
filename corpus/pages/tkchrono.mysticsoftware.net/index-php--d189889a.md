@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 duplicate_of: "tkchrono.mysticsoftware.net/tkchrono.mysticsoftware.net/"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/tkchrono.mysticsoftware.net/index.php", captured: "20041023071058", sha256: "ec3fb3590ca36e66e66c263c2738fb4c267e931346a05d1fdf5c25e3c983244a", wayback_url: "https://web.archive.org/web/20041023071058/http://tkchrono.mysticsoftware.net/index.php"}
   - {path: "wayback/mysticsoftware.net/tkchrono.mysticsoftware.net/index.php-7e2fe8", captured: "20041023071058", sha256: "ec3fb3590ca36e66e66c263c2738fb4c267e931346a05d1fdf5c25e3c983244a", wayback_url: "https://web.archive.org/web/20041023071058/http://tkchrono.mysticsoftware.net/index.php"}

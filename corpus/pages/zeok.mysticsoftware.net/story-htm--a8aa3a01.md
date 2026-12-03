@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/zeok.mysticsoftware.net/story.htm", captured: "20021012181900", sha256: "28a3fe9467874808ddc3bdc5513ae6c085faeac17a975411f35de8fc68e49c18", wayback_url: "https://web.archive.org/web/20021012181900/http://zeok.mysticsoftware.net/story.htm"}
   - {path: "wayback/mysticsoftware.net/zeok.mysticsoftware.net/story.htm-030b16", captured: "20021012181900", sha256: "28a3fe9467874808ddc3bdc5513ae6c085faeac17a975411f35de8fc68e49c18", wayback_url: "https://web.archive.org/web/20021012181900/http://zeok.mysticsoftware.net/story.htm"}
@@ -27,8 +27,9 @@ World governments squabble, the UN lies in dissarray. Militia groups have finall
 A Wasteland is born...
 With things on the verge of boiling over, someone, somewhere strikes a match. In a large region in the southern English countryside, missiles launched from northern African countries land squarely on the rolling hills. Radiation levels skyrocket and the world holds a hand to its collective mouth and utters "nuclear" in disbelief.
 A Pawn enters the game...
-Under pressure, UN santctioned scientists develop a device to cleanse the Wasteland of radioactive contamination. It is rushed from sterile laboratories and white collared scientists to the beaches of Britain, where NATO again stumbles as it fails the delivery to the local outpost. Splintered wasteland gangs steal and disassemble the device, and the drums of anarchy roar. ... Trying to avoide the hawk-eyed, liberal world media, a new brand of world protection, the IDI, dreams up a project for a small band of government-less mercs to quietly enter the Wasteland and recover the device. Money and desperation fuel this uneasy partnership...
-A Fate is preordained
+Under pressure, UN santctioned scientists develop a device to cleanse the Wasteland of radioactive contamination. It is rushed from sterile laboratories and white collared scientists to the beaches of Britain, where NATO again stumbles as it fails the delivery to the local outpost. Splintered wasteland gangs steal and disassemble the device, and the drums of anarchy roar.
+A Fate is preordained...
+Trying to avoide the hawk-eyed, liberal world media, a new brand of world protection, the IDI, dreams up a project for a small band of government-less mercs to quietly enter the Wasteland and recover the device. Money and desperation fuel this uneasy partnership...
 A Sky darkens....
 In Zeo-K you play the role of one unnamed, anonymous mercenery employed for a desperate government. But the sky has shifted, and the tides of power ebb with violent ferocity.. Can you triumph in a desolate Wasteland and uncover the dark secrets of its past?
 - An RPG Experience By MrGoldSoft -

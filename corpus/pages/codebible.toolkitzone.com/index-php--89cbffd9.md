@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 f_description: "Get the current game resolution (as set in the Main File Editor)."
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/codebible.toolkitzone.com/index.php__title_GetRes", captured: "20100621051455", sha256: "38d7fdee46d3ce7908fd9cb33480f099087d9e8a2a90d0a22af789ba2ad35dd2", wayback_url: "https://web.archive.org/web/20100621051455/http://codebible.toolkitzone.com/index.php?title=GetRes"}
 ---
@@ -21,7 +21,8 @@ source_captures:
 # No value is returned.
 
 GetRes
-Get the screen resolution. **getRes(** &x, &y **)**
+**getRes(**&x, &y**)**
+Get the screen resolution.
 Get the current game resolution (as set in the Main File Editor).
 Parameters
 The width in the x-direction.
@@ -36,4 +37,4 @@ wait();
 ```
 Known Issues
 *No known issues.*
-Retrieved from " " <http://codebible.toolkitzone.com/index.php?title=GetRes>
+Retrieved from " <http://codebible.toolkitzone.com/index.php?title=GetRes>"

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11581"
 written: "2004-11-20T20:12:00"
 last_post: "2004-11-21T19:01:00"
 date_confidence: "exact"
-captured: ["20041226222429"]
+captured: ["20041226222429", "20050102201240"]
 author: "Spyder"
 repliers: ["EB", "Randy"]
 authors: ["Spyder", "EB", "Randy"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_128026_amp_", captured: "20041226222429", sha256: "d58ff0e8f7bc6b4e3d0c607bc5c744ef1d9829575155a1c0d28fbdfd37f791a5", wayback_url: "https://web.archive.org/web/20041226222429/http://www.toolkitzone.com/forums/viewtopic.php?p=128026&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11581_amp_", captured: "20050102201240", sha256: "0e2a5f58671537e9ff7f3934b3c895848125c6725d71f909a6e4fdc70aa03ceb", wayback_url: "https://web.archive.org/web/20050102201240/http://www.toolkitzone.com:80/forums/viewtopic.php?t=11581&amp"}
 links:
   - {url: "http://www6.tomshardware.com/motherboard/20041119/index.html", status: "external", local: null}
 ---

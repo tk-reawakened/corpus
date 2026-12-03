@@ -16,8 +16,7 @@ f_description: "When an evil man named Dark Evil sends his minion out to destroy
 f_led_by: "Trent"
 f_rating: "23 votes cast"
 f_status: "Demo"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_125", captured: "20060323235311", sha256: "bbf7a83d7cfdbfc3ff0b66395183454844439b098cd470ff487b10c6ea336645", wayback_url: "https://web.archive.org/web/20060323235311/http://toolkitzone.com/games.php?image=125"}
 ---
@@ -32,9 +31,11 @@ May 12 2004, 3:45 pm
 I took a shot of Spring Mountain, and Yen's got his back to the camera. Silly me.
 ![Up the Mountain...](/mygames/images/91/125.png)
 March 15 2005, 8:27 pm
-COOL! A square mountain!
+COOL!
+A square mountain!
 May 30 2005, 6:58 am
-@ 1337: now that is just mean, funny, but mean :P anyway, its looking nice
+@ 1337: now that is just mean, funny, but mean :P
+anyway, its looking nice
 May 31 2005, 9:30 pm
 Thank you both for the comments.
 July 22 2005, 11:51 pm

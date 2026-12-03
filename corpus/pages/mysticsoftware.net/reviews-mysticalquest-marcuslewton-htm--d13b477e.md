@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/reviews/mysticalquest_marcuslewton.htm", captured: "20020818191038", sha256: "85e1d9a593faf6d04157453afdde4e15a695b304e160555b1a44ca734164783e", wayback_url: "https://web.archive.org/web/20020818191038/http://www.mysticsoftware.net/reviews/mysticalquest_marcuslewton.htm"}
 ---
@@ -32,6 +32,7 @@ source_captures:
 ![](../images/top-ne.gif)
 ![](../images/top-w.gif)
 Plug-ins
+- Savage
 ![](../images/top-e.gif)
 ![](../images/top-sw.gif)
 ![](../images/top-s.gif)
@@ -41,9 +42,11 @@ Plug-ins
 ![](../images/top-ne.gif)
 ![](../images/top-w.gif)
 **Mystical Quest**
-Reviewer: Marcus Lewton Game Author: Mike D.
+Reviewer: Marcus Lewton
+Game Author: Mike D.
 **Story, What's it all about? (7/10)**
-I have played and completed the game a total of three times and have to say the story isn't all that great, however it has that certain 'Hook' in it, which is only found in special games. It makes you want to see the game, well the demo through to the very end. The impression I got from the story was that two Kingdoms were working together nicely until one of the Kingdoms decides to get greedy and plans to crush the other Kingdom with a bunch of powerful killer machines, which are controlled by the children of your hometown. Your Quest is to stop this, before it's to late. That's basically the impression I got from the main plot.
+I have played and completed the game a total of three times and have to say the story isn't all that great, however it has that certain 'Hook' in it, which is only found in special games. It makes you want to see the game, well the demo through to the very end. The impression I got from the story was that two Kingdoms were working together nicely until one of the Kingdoms decides to get greedy and plans to crush the other Kingdom with a bunch of powerful killer machines, which are controlled by the children of your hometown. Your Quest is to stop this, before it's to late.
+That's basically the impression I got from the main plot.
 **Boards (6/10)**
 Well, unfortunately this is probably one of the flaws, which kind of let the game down. The boards are actually quite boring and all of the tiles are ripped from the RPG 95 collection (I think it's from that set) the boards do actually scroll very nicely, but the scenery just stays the same. However the game does use light effects and reflections very well probably this is one of the best features in the game and shows all of the other RPG toolkit games how light effects should be used. The game also contains a well-set out brilliant World map; this is a classic example of a carefully planned, well thought out map.
 **Graphics (6/10)**

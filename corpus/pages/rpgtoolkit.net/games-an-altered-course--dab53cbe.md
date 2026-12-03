@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/games/an-altered-course/index", captured: "20141011043300", sha256: "2d882c790c36d0c83ee2dd5a7adf8cfcd58becb0329f6655d99aa8c370784351", wayback_url: "https://web.archive.org/web/20141011043300/http://rpgtoolkit.net/games/an-altered-course/"}
   - {path: "wayback/rpgtoolkit.net/games/an-altered-course.pagefile", captured: "20150526193244", sha256: "be90a9dd6785ae309f86cdc56d422667d44e2eb44534d11bcfab28ea056eeb65", wayback_url: "https://web.archive.org/web/20150526193244/http://rpgtoolkit.net/games/an-altered-course/"}
@@ -23,18 +23,18 @@ source_captures:
 
 [![An Altered Course](vault/game/5582/header.jpg)](games/an-altered-course/)
 ![An Altered Course](vault/game/5582/title.png)
-2 says score
+score
+2 says
 graphics
 audio
-fun
 technical
 ![An Altered Course](thumb/274/150/vault/game/5582/summary.jpg)
 A puzzle RPG which, largely modeled after Golden Sun. Beginning with simple mazes, the puzzles slowly become more complex as the player encounters new types of terrain and uncovers new abilities.
 [![nyttimangus](thumb/32/community/images/avatars/upload/30002_1339987646.png)](member/nyttimangus/)
 Lead Developer
-Viewed times **2,815**
-Downloaded times **145**
-Reviewed by members **2**
+Viewed **2,815** times
+Downloaded **145** times
+Reviewed by **2** members
 Official
 No Review
 [![score](templates/gfx/games/scores/simple/3.5.png)](games/an-altered-course/says/)

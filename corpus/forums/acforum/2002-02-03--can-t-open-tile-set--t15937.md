@@ -20,8 +20,8 @@ pages_present: []
 pages_total: null
 posts_per_page: null
 complete: null
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/rpgtoolkit.com/cgi-bin/acforum.cgi__forum_1000_mode_1_msg_15937", captured: "20020209231859", sha256: "5a2745c8305a81f1dee6888c90a36f22aee0351338776d3fae6f9b8b90711e9e", wayback_url: "https://web.archive.org/web/20020209231859/http://rpgtoolkit.com/cgi-bin/acforum.cgi?forum=1000&mode=1&msg=15937"}
@@ -45,7 +45,7 @@ So what's the correct version of tile sets?
 **Yes it can...**
 
 Did you unzip the tile sets?
-**[Å±ømÌ© ¢ÕmþµÆr§ HõmÈþåGë](http://wind.prohosting.com/darq)**
+**[Å±ømÌ© ¢Õmþµ†Ær§ HõmÈþåGë](http://wind.prohosting.com/darq)**
 
 ### Vampz · 2002-02-04 14:26 · #A1000-15983
 

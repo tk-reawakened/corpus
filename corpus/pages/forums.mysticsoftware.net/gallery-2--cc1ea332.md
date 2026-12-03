@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/gallery/2"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Sketches/Rough Work"
 original_url: "http://forums.mysticsoftware.net/gallery/2"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,16 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/gallery/2", captured: "20210510184936", sha256: "fda6578541bbe5ed8db6be078a4ad9539cc9ff28d4e84bf7074b631c5b579f2d", wayback_url: "https://web.archive.org/web/20210510184936/http://forums.mysticsoftware.net/gallery/2"}
 ---
 
-# - Menu ☰
+# Sketches/Rough Work
 
-[Gallery Feed![](/images/feed-icon-14x14.png)](/feed/2)
+[Gallery Feed ![](/images/feed-icon-14x14.png)](/feed/2)
 Sketches/Rough Work
 Sketches!
-Page: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19
 [![](/i/thumb/lugia-dragonair-girl-ed_sketch.png)](/art/lugia-dragonair-girl-ed_sketch)
 [![](/i/thumb/always_tail.png)](/art/always_tail)
 [![](/i/thumb/dangerous_instrument_sketch.png)](/art/dangerous_instrument_sketch)
@@ -43,7 +42,6 @@ Page: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19
 [![](/i/thumb/morsel_sketch.png)](/art/morsel_sketch)
 [![](/i/thumb/big_feral_virmir_steps_on_car_sketch.png)](/art/big_feral_virmir_steps_on_car_sketch)
 [![](/i/thumb/two_chu_goop_sketch.png)](/art/two_chu_goop_sketch)
-Page: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19
 [![](/i/thumb/jinx_light.png)](/art/jinx_light)
 [![](/i/thumb/frog_holiday_attack.png)](/art/frog_holiday_attack)
 [![](/i/thumb/patashu.png)](/art/patashu)

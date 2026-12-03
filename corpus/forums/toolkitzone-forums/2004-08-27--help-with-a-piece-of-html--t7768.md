@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=7768"
 written: "2004-08-27T03:52:00"
 last_post: "2004-08-28T06:05:00"
 date_confidence: "exact"
-captured: ["20050120115849"]
+captured: ["20050120115849", "20050130235748"]
 author: "Gnarf"
 repliers: ["Colin", "Deathy", "Dark Paladin", "reignofmagic"]
 authors: ["Gnarf", "Colin", "Deathy", "Dark Paladin", "reignofmagic"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_83366_amp_", captured: "20050120115849", sha256: "d2c4bf6aab78bf08fac95ad4f3a867e28deb4850196f7040ffad062eaa69b961", wayback_url: "https://web.archive.org/web/20050120115849/http://www.toolkitzone.com/forums/viewtopic.php?p=83366&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_7768_amp_", captured: "20050130235748", sha256: "1f2a3ca391e7faa4c2bb098fc86beb12e3ec9a275989e7f81f128dccb8945ba6", wayback_url: "https://web.archive.org/web/20050130235748/http://www.toolkitzone.com/forums/viewtopic.php?t=7768&amp="}
 links:
   - {url: "http://www.w3schools.com", status: "external", local: null}
 ---
@@ -56,12 +57,14 @@ Well:
 **Code:**
 
 ```
+
 <marquee>Im Scrollin...</marquee>
 ```
 
 **Code:**
 
 ```
+
 <marquee direction="right">No!, Im scrollin backwarrds!</marquee>
 ```
 
@@ -76,6 +79,7 @@ Well basicly:
 **Code:**
 
 ```
+
 <marquee behavior="alternate" direction="right" loop="3" scrollamount="2" scrolldelay="86">Im a Word</marquee>
 ```
 
@@ -88,12 +92,18 @@ Well basicly:
 > **Code:**
 >
 > ```
+>
+>
+>
 > <marquee>Im Scrollin...</marquee>
 > ```
 >
 > **Code:**
 >
 > ```
+>
+>
+>
 > <marquee direction="right">No!, Im scrollin backwarrds!</marquee>
 > ```
 >
@@ -108,6 +118,12 @@ Well basicly:
 > **Code:**
 >
 > ```
+>
+>
+>
+>
+>
+>
 > <marquee behavior="alternate" direction="right" loop="3" scrollamount="2" scrolldelay="86">Im a Word</marquee>
 > ```
 >

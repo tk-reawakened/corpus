@@ -15,7 +15,7 @@ comments_present: 0
 f_author_source: "Capcom"
 f_name: "Quiz and Dragons Numbers"
 f_submitted_by: "TK Game Boy"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/fileman.php__id_7_file_883", captured: "20060222123357", sha256: "77e8275e38520fa1388728c6de4e732b24f3fab9caf60ff9a766531c6c9de12d", wayback_url: "https://web.archive.org/web/20060222123357/http://www.toolkitzone.com:80/fileman.php?id=7&file=883&PHPSESSID=0c1d1458440f4742ceb4b5507b65f487"}
   - {path: "wayback/toolkitzone.com/fileman.php__id_3_file_883", captured: "20060612015208", sha256: "c0686f2c16c0c6ab585d09ee4aeb27d7504d144bd2f48a43cff713bd1b6aa863", wayback_url: "https://web.archive.org/web/20060612015208/http://www.toolkitzone.com/fileman.php?id=3&file=883"}
@@ -25,4 +25,3 @@ source_captures:
 # Quiz and Dragons Numbers
 
 Rather odd set of voice clips consisting of the word "Question" and then different clips for each number. Not the most relevant set of sound effects ever, but if you're making a quiz game or mini-game - perfect! TKGB has also provided a little example program to play the relevant sound file after user input of a number.
-**Browse Sections**

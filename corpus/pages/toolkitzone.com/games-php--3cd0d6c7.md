@@ -16,8 +16,7 @@ f_description: "The universe was built upon 10 legendary emeralds. Whenever one 
 f_led_by: "Tag"
 f_rating: "11 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__news_3442", captured: "20060710221216", sha256: "287b33b98af8928f3420c655c8043aea185fde464523cb2667336cabfdf324bc", wayback_url: "https://web.archive.org/web/20060710221216/http://toolkitzone.com:80/games.php?news=3442&PHPSESSID=f932c2a26a4f955b1c9fb5b9ff61b11c"}
 ---
@@ -28,7 +27,7 @@ July 3, 2006, 12:50 pm
 Development
 The universe was built upon 10 legendary emeralds. Whenever one emerald was formed another was formed to act as a balance. Within the last 100 years though, a new emerald has been formed, a gem of Magic, and it has no counterpart. Hell has ensued. A Kraken Production
 **Emerald's Of Earth**
-by Tag **Production Name Choosen.**
+**Production Name Choosen.** by Tag
 June 14 2006, 4:13 pm
 Well I've choosen the production name for my games to be Kraken. Short, sweet, and can viciously tear you in two if you dislike it.
 No comments.

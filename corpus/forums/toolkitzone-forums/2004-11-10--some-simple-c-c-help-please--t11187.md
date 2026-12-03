@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11187"
 written: "2004-11-10T03:19:00"
 last_post: "2004-11-20T03:26:00"
 date_confidence: "exact"
-captured: ["20041226222827"]
+captured: ["20041226222827", "20041228175024"]
 author: "Grant"
 repliers: ["Colin", "Ersuis", "Levi", "khin", "marcos"]
 authors: ["Grant", "Colin", "Ersuis", "Levi", "khin", "marcos"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_127455_amp_", captured: "20041226222827", sha256: "2c3ef85fb5dd6435d9a376a8aec62adf6d96e2f70b8e3c1a52d9fa9e74de9342", wayback_url: "https://web.archive.org/web/20041226222827/http://www.toolkitzone.com:80/forums/viewtopic.php?p=127455&amp"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11187_amp_", captured: "20041228175024", sha256: "c17e4f70dc71d9e8b9f61aaf7b6edea27e3eeef9b1483e119c80cbe784b6ce78", wayback_url: "https://web.archive.org/web/20041228175024/http://www.toolkitzone.com/forums/viewtopic.php?t=11187&amp="}
 links: []
 ---
 
@@ -32,8 +33,8 @@ links: []
 
 ### Grant · 2004-11-10 03:19 · #B123302
 
-Among my many projects of learning Portuguese and Polish I have decided to try and learn C and C++. Ive tried before and every time I try I get a little further so I hope someone can help me now on this. I am looking for a command in C that is similar to the #branch command in the toolkit or the #run command. I think I realize because Ive been using Sphere lately (I know I know) that you have one main program and it latches off other files you created? I dont know well I am using Dev C++ and I have been having trouble with the For command. I figure it can be used in a similar fashion to #branch.
-What is wrong with this it wont run it says there are errors?
+Among my many projects of learning Portuguese and Polish I have decided to try and learn C and C++. I’ve tried before and every time I try I get a little further so I hope someone can help me now on this. I am looking for a command in C that is similar to the #branch command in the toolkit or the #run command. I think I realize because I’ve been using Sphere lately (I know I know) that you have one main program and it latches off other files you created? I don’t know well I am using Dev C++ and I have been having trouble with the For command. I figure it can be used in a similar fashion to #branch.
+What is wrong with this it won’t run it says there are errors?
 
 **Quote:**
 

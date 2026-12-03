@@ -16,8 +16,7 @@ f_description: "The Horse Smell got its name because I'm sure every horseperson 
 f_led_by: "Lisha"
 f_rating: "12 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__file_458_bm_true", captured: "20060614215034", sha256: "ad93222633c7e1ccb34a9a2b572dd8f6905436bd58dac36e574fc9eeec5cedac", wayback_url: "https://web.archive.org/web/20060614215034/http://www.toolkitzone.com/games.php?file=458&bm=true"}
 ---
@@ -30,9 +29,9 @@ The Horse Smell got its name because I'm sure every horseperson alive must love 
 **The Horse Smell**
 June 9 2006, 6:52 am
 A demo showing off the training system, navigation, and stall system. If you have already downloaded from the Expo, I suggest downloading this one too because I screwed up on the Expo demo so the training system couldn\'t be used.
-(12) **Download Tracker**
+**Download Tracker** (12)
 v = has voted on file | f = given project feedback | c = commented on file
-, , , , (v), (f), , , , (vc), (fc), [Avalon](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=349) [Dumbey](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=2364) [forensixman](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=9970) [Hikari](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=12300) [Icbim](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=3770) [jpsmtm](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=2476) [LonelyShaman](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=11496) [ray](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=10887) [sephy](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=4390) [slipknot42388](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=9204) [THeanimeguy](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=4201) [Xavier](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=6)
+[Avalon](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=349), [Dumbey](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=2364), [forensixman](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=9970), [Hikari](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=12300), [Icbim](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=3770) (v), [jpsmtm](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=2476) (f), [LonelyShaman](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=11496), [ray](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=10887), [sephy](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=4390), [slipknot42388](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=9204) (vc), [THeanimeguy](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=4201) (fc), [Xavier](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=6)
 June 9 2006, 2:46 pm
 That's why I couldn't work it.
 June 13 2006, 1:04 am

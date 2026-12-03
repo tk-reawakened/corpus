@@ -16,8 +16,7 @@ f_description: "The storyline for Crimson Star is currently being fleshed out. I
 f_led_by: "DrakeLord"
 f_rating: "1 vote cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_6121", captured: "20060619021424", sha256: "9ac2bcee77b34de7487e234329b9c2c69f1e4b19837966957c7d304dcd98daa5", wayback_url: "https://web.archive.org/web/20060619021424/http://www.toolkitzone.com/games.php?image=6121"}
 ---

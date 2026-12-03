@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/holiday_special,_page_42"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Holiday Special, page 42"
 original_url: "http://forums.mysticsoftware.net/art/holiday_special,_page_42"
 written: null
 date_confidence: "unknown"
@@ -12,15 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/holiday_special,_page_42", captured: "20210510192219", sha256: "20e855a324653a07aeebeea4af4a5b4bf0b956d42678aa8e18773205ef561333", wayback_url: "https://web.archive.org/web/20210510192219/http://forums.mysticsoftware.net/art/holiday_special,_page_42"}
 ---
 
-# - Menu ☰
+# Holiday Special, page 42
 
-Holiday Special, page 42
-Holiday Special, page 42
 Drawn **May 2nd, 2021**
 I'm sure she'll be fine.
 [url=https://art.by.virmir.com/art/holiday_special,_page_42][img]https://art.by.virmir.com/i/thumb/holiday_special,_page_42.png[/img][/url]

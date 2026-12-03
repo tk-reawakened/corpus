@@ -12,9 +12,9 @@ author: "boba by tc"
 repliers: []
 authors: ["boba by tc"]
 comments_present: 0
-f_status: "All Design Development Demo Full Game Completed"
+f_status: "AllDesignDevelopmentDemoFull GameCompleted"
 f_username: "boba by tc"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__user_4943", captured: "20051107034301", sha256: "dc6520aec5fe33fda1d09061f388a670bce77ea81e01cf22ddc6e51c0906abfe", wayback_url: "https://web.archive.org/web/20051107034301/http://www.toolkitzone.com/games.php?user=4943"}
 ---
@@ -23,28 +23,28 @@ source_captures:
 
 **GAME**
 [![Zhol Castle](games/phpThumb.php?src=../mygames/images/10/16.jpg&w=176&bw=2&bg=000000)](games.php?game=10)
-Dark Age 2 is a medieval fantasy role playing game filled with wizards, dragons, kings, castles, ogres, and the like. Unlike its predecessor, Dark Age 2 does not contain elements ripped from professional games, but rather is a completely original wor... [Dark Age 2](games.php?game=10)
+Dark Age 2 is a medieval fantasy role playing game filled with wizards, dragons, kings, castles, ogres, and the like. Unlike its predecessor, Dark Age 2 does not contain elements ripped from professional games, but rather is a completely original wor... **[ [more](games.php?game=10)]**
 **IMAGE**
 [![Heraldry: Freija](games/phpThumb.php?src=../mygames/images/69/1925.jpg&w=176&bw=2&bg=000000)](games.php?image=1925)
-Here's the main entrance to Aryx Academy. Although these are not the people who you'd actually meet there. I haven't made any student graphics yet so these will have to do for the sake of testing the feel of the area. Also, this has got to be the ... [Aryx Academy](games.php?image=1925)
 Heraldry: Freija
+Here's the main entrance to Aryx Academy. Although these are not the people who you'd actually meet there. I haven't made any student graphics yet so these will have to do for the sake of testing the feel of the area. Also, this has got to be the ... **[ [more](games.php?image=1925)]**
 **FILE**
 [![Battle System 1](games/phpThumb.php?src=../mygames/images/10/10.jpg&w=176&bw=2&bg=000000)](games.php?file=127)
-Dark Age 2 is a medieval fantasy role playing game filled with wizards, dragons, kings, castles, ogres, and the like. Unlike its predecessor, Dark Age 2 does not contain elements ripped from professional games, but rather is a completely original wor... [Dark Age 2](games.php?file=127)
 Dark Age 2
+Dark Age 2 is a medieval fantasy role playing game filled with wizards, dragons, kings, castles, ogres, and the like. Unlike its predecessor, Dark Age 2 does not contain elements ripped from professional games, but rather is a completely original wor... **[ [more](games.php?file=127)]**
 **SEARCH > USERNAME**
 **filters**
-All Design Development Demo Full Game Completed
-All 1.x 2.x 3.x
+AllDesignDevelopmentDemoFull GameCompleted
+All1.x2.x3.x
 last update
-All This Week Last Week This Month Last Month
+AllThis WeekLast WeekThis MonthLast Month
 min. rating
-All 4.5 4 3.5 3 2.5 2 1.5
+All4.543.532.521.5
 **extras**
 sort by
-Last Update Rating Name
+Last UpdateRatingName
 results per page
-5 10 15 20
+5101520
 October 31, 2005, 3:58 pm
 status: development - toolkit: 3.x - images: 5 - pages: 0 - news: 0 - files: 0
 just another trie to creat a new style

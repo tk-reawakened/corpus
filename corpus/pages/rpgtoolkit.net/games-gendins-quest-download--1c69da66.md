@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/games/gendins-quest/download/index", captured: "20130823171312", sha256: "7ac6a223d12084af3f64a378ad105298255c734e7de194e7f8b4e17a48ab3667", wayback_url: "https://web.archive.org/web/20130823171312/http://rpgtoolkit.net/games/gendins-quest/download/"}
 ---
@@ -21,8 +21,6 @@ source_captures:
 
 [![Gendin's Quest](vault/game/4272/header.jpg)](games/gendins-quest/)
 ![Gendin's Quest](vault/game/4272/title.png)
-[![download](templates/gfx/games/download/dl.png)](download/4272/)
-5mb
 Right-click the above button and "Save As..." to your computer.
 Recently downloaded by...
 [![MTXworld](thumb/40/community/images/avatars/upload/27687_1336203572.png)](member/mtxworld/)
@@ -35,5 +33,5 @@ Recently downloaded by...
 [![Sir Wilton](thumb/40/community/images/avatars/upload/431_1341804078.png)](member/sir-wilton/)
 [![Atticus](thumb/40/community/images/avatars/upload/29943_1336003814.gif)](member/atticus/)
 [![jerfos25](thumb/40/community/images/avatars/upload/29948_1336599711.jpg)](member/jerfos25/)
-Downloaded times **536**
+Downloaded **536** times
 The game uses the default TK2 menu and battle systems and is subsequently a little frustrating. But bare with it and you will find some rewards. It does have a few bugs which cropped up when a newer version of the TK came out. The bugs are mainly just cosmetic - the game works well enough.

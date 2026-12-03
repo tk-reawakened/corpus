@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=18546"
 written: "2005-05-02T12:29:00"
 last_post: "2005-05-02T12:29:00"
 date_confidence: "exact"
-captured: ["20060112133817"]
+captured: ["20060112121229", "20060112133817", "20060612043531", "20060612065119"]
 author: "Allan@Aljo"
 repliers: []
 authors: ["Allan@Aljo"]
@@ -20,11 +20,14 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_202614_amp_3Bsid_44c3971f221152c0fd4b3b8b39ccf396", captured: "20060112133817", sha256: "531d382b598b09ceccb6c789332ea79c6a21fc9da041bef90d760d664f1cc128", wayback_url: "https://web.archive.org/web/20060112133817/http://www.toolkitzone.com/forums/viewtopic.php?p=202614&amp%3Bsid=44c3971f221152c0fd4b3b8b39ccf396"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_18546", captured: "20060612043531", sha256: "33c31542602795f2d9f5b99ede2aa2f8542afd9eeb69bd77c10d9bd6fa1a5afa", wayback_url: "https://web.archive.org/web/20060612043531/http://www.toolkitzone.com/forums/viewtopic.php?t=18546"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_18546_amp_3Bsid_44c3971f221152c0fd4b3b8b39ccf396", captured: "20060112121229", sha256: "0b79417e461859ec9e0971fe9b2f422e159c6155939904f46957d36187e525df", wayback_url: "https://web.archive.org/web/20060112121229/http://www.toolkitzone.com/forums/viewtopic.php?t=18546&amp%3Bsid=44c3971f221152c0fd4b3b8b39ccf396"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_18551_view_previous", captured: "20060612065119", sha256: "27afd6c0f7a690b2a1188895cb5aadbf90c4cf3bf9caed07ef38fea128218f58", wayback_url: "https://web.archive.org/web/20060612065119/http://www.toolkitzone.com/forums/viewtopic.php?t=18551&view=previous"}
 links:
   - {url: "http://www.toolkitzone.com/site.php?mode=rules", status: "captured", local: "wayback/toolkitzone.com/site.php__mode_rules"}
 ---

@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/tag/dolphin"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Tag: dolphin"
 original_url: "http://forums.mysticsoftware.net/tag/dolphin"
 written: null
 date_confidence: "unknown"
@@ -12,15 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/tag/dolphin", captured: "20211205175627", sha256: "68b6d1a3d79b40c5391fea14d64f65e15406b43601342a0204af68d7a56af3ea", wayback_url: "https://web.archive.org/web/20211205175627/http://forums.mysticsoftware.net/tag/dolphin"}
 ---
 
-# - Menu ☰
+# Tag: dolphin
 
-Tag: dolphin
-Page: 1
 [![](/i/thumb/dolphin_solution,_page_16.png)](/art/dolphin_solution%2C_page_16)
 [![](/i/thumb/dolphin_solution,_page_15.png)](/art/dolphin_solution%2C_page_15)
 [![](/i/thumb/dolphin_solution,_page_14.png)](/art/dolphin_solution%2C_page_14)
@@ -44,4 +42,3 @@ Page: 1
 [![](/i/thumb/giant_toy_party.png)](/art/giant_toy_party)
 [![](/i/thumb/giant_toy_party_sketch.png)](/art/giant_toy_party_sketch)
 [![](/i/thumb/fish-tail_tiki_bar.png)](/art/fish-tail_tiki_bar)
-Page: 1

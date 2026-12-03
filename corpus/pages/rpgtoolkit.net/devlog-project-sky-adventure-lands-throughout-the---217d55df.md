@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/devlog/project/sky-adventure-lands-throughout-the-skies/index", captured: "20130924212552", sha256: "0057a8e9c6c64ce856595debf296ac9117f7d28e2780ea2fbd4add4b1d7e4513", wayback_url: "https://web.archive.org/web/20130924212552/http://rpgtoolkit.net/devlog/project/sky-adventure-lands-throughout-the-skies/"}
 ---
@@ -21,7 +21,7 @@ source_captures:
 
 [
 ![Lotus](thumb/80/vault/images/2517_thumb.jpg)
-Adventure 2010 Sky Adventure : Lands Throughout the Skies
+Sky Adventure : Lands Throughout the Skies Adventure
 The many cultures and inhabitants of the Islands in the Skies live in peace and harmony, thanks to the Four Winds moving in harmony, allowing for communication and travel between the Islands as well as rich and diverse forms of life... ...but this was not always how it was...
 [![Lotus](thumb/32/community/images/avatars/upload/16831567934d3083782e989.jpg)](member/lotus/)
 Lead Developer
@@ -44,4 +44,4 @@ no progress data
 [![k-hos](thumb/32/community/images/avatars/upload/13905_1314151171.png)](member/k-hos/)
 [![Khin](thumb/32/community/images/avatars/upload/157_1297345264.jpg)](member/khin/)
 [![Grindalf](thumb/32/community/images/avatars/upload/12284569474c555ef3c884d.gif)](member/grindalf/)
-Viewed times **7,905**
+Viewed **7,905** times

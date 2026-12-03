@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "utf-8"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_297337_amp_3Bsid_40935223b093a968c6e24c3a365290cb", captured: "20060307044116", sha256: "64d743f4aaad154bf3bfb41dfb9cfc094970822239a311af602734c27f68c177", wayback_url: "https://web.archive.org/web/20060307044116/http://toolkitzone.com/forums/viewtopic.php?p=297337&amp%3Bsid=40935223b093a968c6e24c3a365290cb"}

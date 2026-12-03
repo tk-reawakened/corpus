@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11090"
 written: "2004-11-07T07:40:00"
 last_post: "2004-11-25T00:37:00"
 date_confidence: "exact"
-captured: ["20050112161855"]
+captured: ["20050112161855", "20050122095155"]
 author: "rpgmaster24"
 repliers: ["Gnarf", "Guest", "reignofmagic", "Alex0Xander", "Dont_Think_So", "Akura_TheDragonBlader", "Knight", "unkown"]
 authors: ["rpgmaster24", "Gnarf", "Guest", "reignofmagic", "Alex0Xander", "Dont_Think_So", "Akura_TheDragonBlader", "Knight", "unkown"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_129763_amp_", captured: "20050112161855", sha256: "d3c84e5c147f64c3238a2e80df4fa42ea1597e0da82f2229522d03b07b79a32b", wayback_url: "https://web.archive.org/web/20050112161855/http://www.toolkitzone.com/forums/viewtopic.php?p=129763&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11090_amp_", captured: "20050122095155", sha256: "73cb449dcf1575f7e6a573ef462b766d16d877084b06a696908fa28e1c8d38da", wayback_url: "https://web.archive.org/web/20050122095155/http://www.toolkitzone.com/forums/viewtopic.php?t=11090&amp="}
 links: []
 ---
 

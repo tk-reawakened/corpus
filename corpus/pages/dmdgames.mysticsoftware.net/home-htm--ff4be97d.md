@@ -15,7 +15,7 @@ comments_present: 0
 duplicate_of: "dmdgames.mysticsoftware.net/dmdgames.mysticsoftware.net/"
 f_rank: "Manager"
 f_status: "Alive"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/dmdgames.mysticsoftware.net/Home.htm", captured: "20041112053401", sha256: "efb927229aaef1b5fb92fddfbe495afa357d818e6e142763bc2e75b19a662895", wayback_url: "https://web.archive.org/web/20041112053401/http://dmdgames.mysticsoftware.net/Home.htm"}
 ---

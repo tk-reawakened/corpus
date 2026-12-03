@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/member/khin/games", captured: "20141108230438", sha256: "5d1116cc8e7bfece867856fabb6daefd10b7e8f4bcb281f802d7f26b8edca5b7", wayback_url: "https://web.archive.org/web/20141108230438/http://rpgtoolkit.net/member/khin/games"}
 ---
@@ -20,14 +20,15 @@ source_captures:
 # Bubble Ghost / Grindalf
 
 [![Khin](thumb/80/community/images/avatars/upload/157_1297345264.jpg)](member/khin/)
-Artist Guild 2004 Khin
 Khin
+Artist Guild
 The Trio Of Destruction
+Khin
 Three heroes; Ross, Serge, and Gnarf, better known as the Trio Of Destruction, shall embark on an adventure in a remote village of Western Skyra.
 April 12th, 2007 · Role-Playing
 [![Khin](thumb/70/vault/images/1342_thumb.jpg)](/devlog/project/heraldry-freija/)
-» The first from the the four-volume HERALDRY series. The game promises to raise the standards of RPG TOOLKIT games--visually, and gameplay-wise. You play the role of [Heraldry: Freija](/devlog/project/heraldry-freija/)
+[Heraldry: Freija](/devlog/project/heraldry-freija/) » The first from the the four-volume HERALDRY series. The game promises to raise the standards of RPG TOOLKIT games--visually, and gameplay-wise. You play the role of
 79,748 views · 243 fans
 [![Khin](thumb/70/vault/images/3065_thumb.jpg)](/devlog/project/the-trio-of-destruction/)
-» Three heroes; Ross, Serge, and Gnarf, better known as the Trio Of Destruction, shall embark on an adventure in a remote village of Western Skyra. Locations and chara [The Trio Of Destruction](/devlog/project/the-trio-of-destruction/)
+[The Trio Of Destruction](/devlog/project/the-trio-of-destruction/) » Three heroes; Ross, Serge, and Gnarf, better known as the Trio Of Destruction, shall embark on an adventure in a remote village of Western Skyra. Locations and chara
 30,449 views · 13 fans

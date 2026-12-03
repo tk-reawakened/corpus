@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 f_about: "The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects."
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/library.php__user_1395", captured: "20060222004347", sha256: "af14f1e5081160f64344bbbed6566b878ab18c17cd3c76c81d4bce84daf939ba", wayback_url: "https://web.archive.org/web/20060222004347/http://www.toolkitzone.com/library.php?user=1395"}
 ---
@@ -38,8 +38,8 @@ A lot of us harbour dreams of getting into the gaming industry, and many see the
 The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects.
 **Single Keyword**
 **Search In**
-keywords author
+keywordsauthor
 **Results per Page**
-5 10 20 30 40 50
+51020304050
 **Sort By**
-author date added title type
+authordate addedtitletype

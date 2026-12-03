@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11977"
 written: "2004-12-01T02:40:00"
 last_post: "2004-12-01T03:32:00"
 date_confidence: "exact"
-captured: ["20050113181738"]
+captured: ["20050113181738", "20050124025642"]
 author: "Spyder"
 repliers: ["Slasher", "Ivan", "Nih", "Akura_TheDragonBlader"]
 authors: ["Spyder", "Slasher", "Ivan", "Nih", "Akura_TheDragonBlader"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_132624_amp_", captured: "20050113181738", sha256: "d848b76ff3944db2a6900a6c428dc1759c8855f4191adf1afcfa581525438668", wayback_url: "https://web.archive.org/web/20050113181738/http://www.toolkitzone.com/forums/viewtopic.php?p=132624&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11977_amp_", captured: "20050124025642", sha256: "ad55c9d8dbb9c3f4acebb96a0ca6f78d21f048f40a85a282284bac399a875952", wayback_url: "https://web.archive.org/web/20050124025642/http://www.toolkitzone.com/forums/viewtopic.php?t=11977&amp="}
 links:
   - {url: "http://www.gamespot.com/pc/action/tomclancysrainbowsix4/news_6114151.html", status: "external", local: null}
 ---

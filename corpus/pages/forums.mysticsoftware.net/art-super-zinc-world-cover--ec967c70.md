@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/super_zinc_world_cover"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Super Zinc World Cover"
 original_url: "http://forums.mysticsoftware.net/art/super_zinc_world_cover"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/super_zinc_world_cover", captured: "20210922072959", sha256: "ad8bf3b93f410516b7b0acad859c28a4577b8eef300e2f78fc0db1139c93119d", wayback_url: "https://web.archive.org/web/20210922072959/http://forums.mysticsoftware.net/art/super_zinc_world_cover"}
 ---
 
-# - Menu ☰
+# Super Zinc World Cover
 
-Super Zinc World Cover
 [![](/i/standard/super_zinc_world_cover.png)](/art/super_zinc_world_cover?size=big)
-| [Big Version](/art/super_zinc_world_cover?size=big) [Download Hi-Res](/i/full/super_zinc_world_cover.png)
-Super Zinc World Cover
+[Big Version](/art/super_zinc_world_cover?size=big) | [Download Hi-Res](/i/full/super_zinc_world_cover.png)
 Drawn **November 4th, 2018**
 Book cover commission for Zinc, who is writing a book which includes (non-Virmir-canon) Virmirs, but doesn't know the title yet so I just made one up.
 [url=https://art.by.virmir.com/art/super_zinc_world_cover][img]https://art.by.virmir.com/i/thumb/super_zinc_world_cover.png[/img][/url]

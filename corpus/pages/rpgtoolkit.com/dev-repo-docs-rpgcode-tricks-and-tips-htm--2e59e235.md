@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.com/dev_repo/docs/rpgcode_tricks_and_tips.htm", captured: "20010411054330", sha256: "a2c288575800a83fb943e3bae8cd99f107d93fddf94f65f71d04e52296ac3ad0", wayback_url: "https://web.archive.org/web/20010411054330/http://rpgtoolkit.com/dev_repo/docs/rpgcode_tricks_and_tips.htm"}
 ---

@@ -16,8 +16,7 @@ f_description: "An alliance, a space-race and the rise of the religious faction 
 f_led_by: "Avalon"
 f_rating: "3 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_6218", captured: "20060521162513", sha256: "c9dd26d1490bf42a821fde07e110c110c1359f7d8eb00ce31d4c86747febaf46", wayback_url: "https://web.archive.org/web/20060521162513/http://www.toolkitzone.com/games.php?image=6218"}
 ---

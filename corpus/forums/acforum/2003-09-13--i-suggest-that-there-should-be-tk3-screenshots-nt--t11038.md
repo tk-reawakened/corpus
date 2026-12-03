@@ -20,8 +20,8 @@ pages_present: []
 pages_total: null
 posts_per_page: null
 complete: null
-encoding: latin-1
-converter_version: "1"
+encoding: "utf-8"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/rpgtoolkit.com/cgi-bin/acforum.cgi__forum_1002_mode_1_msg_11038", captured: "20031027021639", sha256: "2ec70a5f6e8f1526610543643632299feb359d86b4cc3c3970741a8ae4af91b4", wayback_url: "https://web.archive.org/web/20031027021639/http://www.rpgtoolkit.com/cgi-bin/acforum.cgi?forum=1002&mode=1&msg=11038"}

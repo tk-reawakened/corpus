@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=19840"
 written: "2005-06-07T01:43:00"
 last_post: "2005-06-08T02:39:00"
 date_confidence: "exact"
-captured: ["20060114205204", "20060114205456", "20060114215037", "20060114215102", "20060114215129", "20060114215156", "20060114215220", "20060114215244", "20060114215308", "20060114215334", "20060114215357", "20060114215423", "20060114215447", "20060114215519", "20060114215547"]
+captured: ["20051018054846", "20051107045311", "20051107110446", "20060114205204", "20060114205456", "20060114215037", "20060114215102", "20060114215129", "20060114215156", "20060114215220", "20060114215244", "20060114215308", "20060114215334", "20060114215357", "20060114215423", "20060114215447", "20060114215519", "20060114215547", "20060115014315", "20060115040620", "20060115042500", "20060115042526", "20060115042556", "20060115042621"]
 author: "Khin"
 repliers: ["Dandy Masher", "Firestorm2005", "ViperCat", "Montai", "reignofmagic", "Ryukenshen", "Ross L.", "Devastation", "Moonews", "ever_dying", "Lightblade", "Delano", "Ivan", "seveneternal"]
 authors: ["Khin", "Dandy Masher", "Firestorm2005", "ViperCat", "Montai", "reignofmagic", "Ryukenshen", "Ross L.", "Devastation", "Moonews", "ever_dying", "Lightblade", "Delano", "Ivan", "seveneternal"]
@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 5
 posts_per_page: 15
 complete: false
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps:
   - {page: 2, start: 16, end: 30, url: "http://toolkitzone.com/forums/viewtopic.php?t=19840&start=15", reason: "never-captured"}
   - {page: 3, start: 31, end: 45, url: "http://toolkitzone.com/forums/viewtopic.php?t=19840&start=30", reason: "never-captured"}
@@ -43,6 +43,15 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_215933_amp_3Bsid_5ad2f1208eef1872cc7386c8aa29a4ef", captured: "20060114215447", sha256: "f1771670b2ea0f0b687e872a7794f9aa152820219f2b72d5a52ef92ede96421b", wayback_url: "https://web.archive.org/web/20060114215447/http://www.toolkitzone.com/forums/viewtopic.php?p=215933&amp%3Bsid=5ad2f1208eef1872cc7386c8aa29a4ef"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_215938_amp_3Bsid_5ad2f1208eef1872cc7386c8aa29a4ef", captured: "20060114215519", sha256: "a8fa3a7bb78039647e1bdf04a8e9b3d9807dd12cc81dfc3f5ef7ef310fa24326", wayback_url: "https://web.archive.org/web/20060114215519/http://www.toolkitzone.com/forums/viewtopic.php?p=215938&amp%3Bsid=5ad2f1208eef1872cc7386c8aa29a4ef"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_216064_amp_3Bsid_5ad2f1208eef1872cc7386c8aa29a4ef", captured: "20060114215547", sha256: "2161a1681ec550cfded186b3979716e5074b9c7314361f15e6d76db12bb32cd8", wayback_url: "https://web.archive.org/web/20060114215547/http://www.toolkitzone.com/forums/viewtopic.php?p=216064&amp%3Bsid=5ad2f1208eef1872cc7386c8aa29a4ef"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_19840_amp_3Bpostdays_0_amp_3Bpostorder_asc_amp_3Bstart_15_amp_3Bsid_5ad2f1208eef1872cc7386c8aa29a4ef", captured: "20060115042500", sha256: "e8ccd7cad51a27757890997fcb901e0900454b189fdfb68cba2b2b640895605a", wayback_url: "https://web.archive.org/web/20060115042500/http://www.toolkitzone.com/forums/viewtopic.php?t=19840&amp%3Bpostdays=0&amp%3Bpostorder=asc&amp%3Bstart=15&amp%3Bsid=5ad2f1208eef1872cc7386c8aa29a4ef"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_19840_amp_3Bpostdays_0_amp_3Bpostorder_asc_amp_3Bstart_30_amp_3Bsid_5ad2f1208eef1872cc7386c8aa29a4ef", captured: "20060115042526", sha256: "a2cdadafadfcc13e16abc12a7667417ed90c6495789af14e88e44a31a8f844d2", wayback_url: "https://web.archive.org/web/20060115042526/http://www.toolkitzone.com/forums/viewtopic.php?t=19840&amp%3Bpostdays=0&amp%3Bpostorder=asc&amp%3Bstart=30&amp%3Bsid=5ad2f1208eef1872cc7386c8aa29a4ef"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_19840_amp_3Bpostdays_0_amp_3Bpostorder_asc_amp_3Bstart_45_amp_3Bsid_5ad2f1208eef1872cc7386c8aa29a4ef", captured: "20060115042556", sha256: "62f113c4049cf193989661c18a9d3b8f7f2bdc11f7f16b6d5cc74a2a9bcd4073", wayback_url: "https://web.archive.org/web/20060115042556/http://www.toolkitzone.com/forums/viewtopic.php?t=19840&amp%3Bpostdays=0&amp%3Bpostorder=asc&amp%3Bstart=45&amp%3Bsid=5ad2f1208eef1872cc7386c8aa29a4ef"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_19840_amp_3Bpostdays_0_amp_3Bpostorder_asc_amp_3Bstart_60_amp_3Bsid_5ad2f1208eef1872cc7386c8aa29a4ef", captured: "20060115042621", sha256: "c3fb89e0ad464df082149c84222db58f4e3fea281d0c62333ba583b5c5afaddd", wayback_url: "https://web.archive.org/web/20060115042621/http://www.toolkitzone.com/forums/viewtopic.php?t=19840&amp%3Bpostdays=0&amp%3Bpostorder=asc&amp%3Bstart=60&amp%3Bsid=5ad2f1208eef1872cc7386c8aa29a4ef"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_19840_amp_3Bsid_7c95990c6f37ba05cb8f6df4fafb4745", captured: "20051018054846", sha256: "a3ba93b23d73457982e3eb6c7731f496b809e65f2d1b3554cf4f59cf8ada4af4", wayback_url: "https://web.archive.org/web/20051018054846/http://www.toolkitzone.com/forums/viewtopic.php?t=19840&amp%3Bsid=7c95990c6f37ba05cb8f6df4fafb4745"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_19840_amp_3Bstart_0_amp_3Bsid_7c95990c6f37ba05cb8f6df4fafb4745", captured: "20051107110446", sha256: "a547b75a6bee33401c66053ff56c99f1b9d4e068a21c59154c64bf11e5ddb2b6", wayback_url: "https://web.archive.org/web/20051107110446/http://www.toolkitzone.com/forums/viewtopic.php?t=19840&amp%3Bstart=0&amp%3Bsid=7c95990c6f37ba05cb8f6df4fafb4745"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_19840_amp_3Bstart_60_amp_3Bsid_7c95990c6f37ba05cb8f6df4fafb4745", captured: "20051107045311", sha256: "f260549958db4ec46cdc434c311c3688ee9d1d4079ff1affe91235bae4d3244e", wayback_url: "https://web.archive.org/web/20051107045311/http://www.toolkitzone.com/forums/viewtopic.php?t=19840&amp%3Bstart=60&amp%3Bsid=7c95990c6f37ba05cb8f6df4fafb4745"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_19840_amp_3Bview_next_amp_3Bsid_5ad2f1208eef1872cc7386c8aa29a4ef", captured: "20060115014315", sha256: "1ad24827813e066ff6bb2b6fcd88f2b58ef39a02773b475ea3721821a5172fce", wayback_url: "https://web.archive.org/web/20060115014315/http://www.toolkitzone.com/forums/viewtopic.php?t=19840&amp%3Bview=next&amp%3Bsid=5ad2f1208eef1872cc7386c8aa29a4ef"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_19840_amp_3Bview_previous_amp_3Bsid_5ad2f1208eef1872cc7386c8aa29a4ef", captured: "20060115040620", sha256: "2dbedab0f3b4361044817e9dc0921ed7da1a3ee4aa40b312b3c506265663ce6f", wayback_url: "https://web.archive.org/web/20060115040620/http://www.toolkitzone.com/forums/viewtopic.php?t=19840&amp%3Bview=previous&amp%3Bsid=5ad2f1208eef1872cc7386c8aa29a4ef"}
 links:
   - {url: "http://www.toolkitzone.com/games.php?image=286", status: "captured", local: "wayback/toolkitzone.com/games.php__image_286"}
   - {url: "http://www.toolkitzone.com/games.php?image=3113", status: "captured", local: "wayback/toolkitzone.com/games.php__image_3113"}

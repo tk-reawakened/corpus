@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=10485"
 written: "2004-10-22T02:37:00"
 last_post: "2004-11-05T06:04:00"
 date_confidence: "exact"
-captured: ["20041226085357"]
+captured: ["20041226085357", "20041228174538"]
 author: "Cyrus"
 repliers: ["Ross L.", "Dont_Think_So", "Mike", "Gnarf", "Buzzkill2000", "R043482", "Spyder", "Asimir", "Randy", "motar", "Linkin"]
 authors: ["Cyrus", "Ross L.", "Dont_Think_So", "Mike", "Gnarf", "Buzzkill2000", "R043482", "Spyder", "Asimir", "Randy", "motar", "Linkin"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_121547_amp_", captured: "20041226085357", sha256: "95c29376721322af59dce9d517745aa34b694231d8d99a057ab96fa50b5b4538", wayback_url: "https://web.archive.org/web/20041226085357/http://www.toolkitzone.com/forums/viewtopic.php?p=121547&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_10485_amp_", captured: "20041228174538", sha256: "bc29e3173bee0374c94ea801a559db98cda843d96c505d0d9ccf3f7c692b5bcd", wayback_url: "https://web.archive.org/web/20041228174538/http://www.toolkitzone.com/forums/viewtopic.php?t=10485&amp="}
 links:
   - {url: "http://www.tarnishedheart.com", status: "external", local: null}
 ---

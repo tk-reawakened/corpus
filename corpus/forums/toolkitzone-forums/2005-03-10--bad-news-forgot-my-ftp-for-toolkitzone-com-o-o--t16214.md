@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=16214"
 written: "2005-03-10T05:24:00"
 last_post: "2005-03-14T08:04:00"
 date_confidence: "exact"
-captured: ["20050317183307"]
+captured: ["20050317183307", "20050317184510"]
 author: "Dredogol"
 repliers: ["Xavier"]
 authors: ["Dredogol", "Xavier"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_178478_amp_", captured: "20050317183307", sha256: "a7d9b33faa7fe1e7570dd1b969c82acb53671387e1cc3313936b0bb1c85e94e3", wayback_url: "https://web.archive.org/web/20050317183307/http://www.toolkitzone.com/forums/viewtopic.php?p=178478&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_16214_amp_", captured: "20050317184510", sha256: "47fdf879b90d9ce41bef5ef1df1a6a10c1009f4eb92339f1466133900a9924b5", wayback_url: "https://web.archive.org/web/20050317184510/http://www.toolkitzone.com/forums/viewtopic.php?t=16214&amp="}
 links:
   - {url: "http://FTP.", status: "external", local: null}
 ---

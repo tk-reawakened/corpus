@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=10386"
 written: "2004-10-20T05:46:00"
 last_post: "2004-11-10T14:28:00"
 date_confidence: "exact"
-captured: ["20050110142934"]
+captured: ["20050110142934", "20050121023814"]
 author: "TK Game Boy"
 repliers: ["Hunter4hire", "eternal gladiator", "F UNIT", "Sevat Syvalluis", "matt72186"]
 authors: ["TK Game Boy", "Hunter4hire", "eternal gladiator", "F UNIT", "Sevat Syvalluis", "matt72186"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 30
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_123388_amp_", captured: "20050110142934", sha256: "0c85dd4ef309ba72eff3cb57f500f21847a22043e4b602eba84d9ad1d1520dcb", wayback_url: "https://web.archive.org/web/20050110142934/http://www.toolkitzone.com/forums/viewtopic.php?p=123388&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_10386_amp_", captured: "20050121023814", sha256: "5004ca730dfa04ab2efb33fcd1ea877af9f8b411d0e7705257a364fda8f6f384", wayback_url: "https://web.archive.org/web/20050121023814/http://www.toolkitzone.com/forums/viewtopic.php?t=10386&amp="}
 links:
   - {url: "http://img.photobucket.com/albums/v325/brent329/dazed027.gif", status: "external", local: null}
   - {url: "http://img.photobucket.com/albums/v325/brent329/eatdrink004.gif", status: "external", local: null}

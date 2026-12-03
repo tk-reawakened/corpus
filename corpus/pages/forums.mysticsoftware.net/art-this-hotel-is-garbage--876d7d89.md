@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/this_hotel_is_garbage"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "This Hotel is Garbage"
 original_url: "http://forums.mysticsoftware.net/art/this_hotel_is_garbage"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/this_hotel_is_garbage", captured: "20210510192114", sha256: "6f2df2ba3c2bf5a47b19d5eefd50b1c05882ec3f4eefaac54eb1dd62d06cd6d5", wayback_url: "https://web.archive.org/web/20210510192114/http://forums.mysticsoftware.net/art/this_hotel_is_garbage"}
 ---
 
-# - Menu ☰
+# This Hotel is Garbage
 
-This Hotel is Garbage
 [![](/i/standard/this_hotel_is_garbage.jpg)](/art/this_hotel_is_garbage?size=big)
-| [Big Version](/art/this_hotel_is_garbage?size=big) [Download Hi-Res](/i/full/this_hotel_is_garbage.jpg)
-This Hotel is Garbage
+[Big Version](/art/this_hotel_is_garbage?size=big) | [Download Hi-Res](/i/full/this_hotel_is_garbage.jpg)
 Drawn **September 16th, 2019**
 [url=https://art.by.virmir.com/art/this_hotel_is_garbage][img]https://art.by.virmir.com/i/thumb/this_hotel_is_garbage.jpg[/img][/url]
 <a href="https://art.by.virmir.com/art/this_hotel_is_garbage" target="_blank"><img src="https://art.by.virmir.com/i/thumb/this_hotel_is_garbage.jpg" border="0" title="This Hotel is Garbage" /></a>

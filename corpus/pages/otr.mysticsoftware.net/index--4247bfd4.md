@@ -12,15 +12,14 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/otr.mysticsoftware.net/__i_forum_action_view_id_1800", captured: "20070309053053", sha256: "4dcd5c917e61cab7312790aad529523bfa924edd0947420d7900bc8f74cd76c9", wayback_url: "https://web.archive.org/web/20070309053053/http://otr.mysticsoftware.net/?i=forum&action=view&id=1800"}
 ---
 
 # Roar -nt-
 
-Posted by on 2006-06-01 9:35:19pm [jello](?i=name_search&name=jello)
+Posted by [jello](?i=name_search&name=jello) on 2006-06-01 9:35:19pm
 thread tree:
-- - - **Roar -nt-** **jello** *2006-06-01 9:35:19pm*
+- **Roar -nt-** - **jello** - *2006-06-01 9:35:19pm*
 **Add a Reply:**
-( )

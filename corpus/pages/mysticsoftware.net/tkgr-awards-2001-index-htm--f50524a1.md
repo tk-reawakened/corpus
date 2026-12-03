@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/tkgr/awards/2001/index.htm", captured: "20041111022933", sha256: "f0e731d85f59d2bd86d7f2a9fb6b4c9e89715b37011ca269b8ee732bfcaab2a1", wayback_url: "https://web.archive.org/web/20041111022933/http://www.mysticsoftware.net/tkgr/awards/2001/index.htm"}
 ---
@@ -29,7 +29,7 @@ Don't except to have right now the list of the 7 winners...Here's a short introd
 > - THE STORY AWARD
 > - THE GAMEPLAY AWARD
 > - THE FUN AWARD
-> And the TOOLKIT GAME REVIEWS as well as the SPECIAL PUBLIC AWARD. ***SPECIAL PRIZE***
+> And the TOOLKIT GAME REVIEWS ***SPECIAL PRIZE*** as well as the SPECIAL PUBLIC AWARD.
 > At the beggining of each page will be listed some reasons for which I've chosen the game awarded.
-> Each game awarded will have a about its best category, with an in-depth review and new screenshots. **special coverage**
+> Each game awarded will have a **special coverage** about its best category, with an in-depth review and new screenshots.
 > Well, it's time to discover the winners !

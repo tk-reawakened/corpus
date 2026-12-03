@@ -12,13 +12,12 @@ author: "SuperIsoRPG"
 repliers: []
 authors: ["SuperIsoRPG"]
 comments_present: 0
-f_description: "\"In ancient times, they called today armageddon. The time has come\" The first chapter of the epic Lazarus Mist Trilogy. Developed by Red Tree Developers Published by SplitFussion"
+f_description: "\"In ancient times, they called today armageddon. The time has come\""
 f_led_by: "SuperIsoRPG"
 f_rating: "15 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
 f_website: "Red Tree Developers"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_5803", captured: "20060320162614", sha256: "3aa03dd9ea1cf79d2d743efca28ca280c5dfbddbbd24c0c8ef870b1d3cb086bf", wayback_url: "https://web.archive.org/web/20060320162614/http://toolkitzone.com/games.php?image=5803"}
 ---
@@ -27,7 +26,10 @@ source_captures:
 
 March 19, 2006, 8:05 am
 Development
-"In ancient times, they called today armageddon. The time has come" The first chapter of the epic Lazarus Mist Trilogy. Developed by Red Tree Developers Published by SplitFussion
+"In ancient times, they called today armageddon. The time has come"
+The first chapter of the epic Lazarus Mist Trilogy.
+Developed by Red Tree Developers
+Published by SplitFussion
 **Lazarus Mist : Frozen Sun**
 February 26 2006, 4:58 pm
 A big house from the first villiage. Might belong to the mayor. Dunno

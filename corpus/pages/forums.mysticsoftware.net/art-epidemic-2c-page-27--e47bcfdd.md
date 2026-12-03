@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/epidemic%2C_page_27"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Epidemic, page 27"
 original_url: "http://forums.mysticsoftware.net/art/epidemic%2C_page_27"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/epidemic%2C_page_27", captured: "20211024092130", sha256: "497fea92ae7c99b3366861c307aefdfce53b0a3abfa0c46cf81b8160f1c44c61", wayback_url: "https://web.archive.org/web/20211024092130/http://forums.mysticsoftware.net/art/epidemic%2C_page_27"}
 ---
 
-# - Menu ☰
+# Epidemic, page 27
 
-Epidemic, page 27
 [![](/i/standard/epidemic,_page_27.png)](/art/epidemic%2C_page_27?size=big)
-| [Big Version](/art/epidemic%2C_page_27?size=big) [Download Hi-Res](/i/full/epidemic,_page_27.png)
-Epidemic, page 27
+[Big Version](/art/epidemic%2C_page_27?size=big) | [Download Hi-Res](/i/full/epidemic,_page_27.png)
 Drawn **May 4th, 2020**
 Comes with the position.
 [url=https://art.by.virmir.com/art/epidemic,_page_27][img]https://art.by.virmir.com/i/thumb/epidemic,_page_27.png[/img][/url]

@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 duplicate_of: "rpgtoolkit.net/rpgtoolkit.net/community/guilds/artist/"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/community/social/everythingelse/index", captured: "20110504063015", sha256: "7db64ac2c0679a2c68678bc31b055e30d800b548afc3b608f1f8433046838880", wayback_url: "https://web.archive.org/web/20110504063015/http://rpgtoolkit.net/community/social/everythingelse/"}
 ---

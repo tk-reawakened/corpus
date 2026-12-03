@@ -14,7 +14,7 @@ authors: []
 comments_present: 0
 path: "Library > Art & Graphics"
 f_about: "The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects."
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/library.php__mode_browse_sec_21", captured: "20060612021122", sha256: "784e7b82e3589a5df91e4c050bec4212e3f8d59f2964ba0dbbf4d1d8557aab91", wayback_url: "https://web.archive.org/web/20060612021122/http://toolkitzone.com/library.php?mode=browse&sec=21"}
   - {path: "wayback/toolkitzone.com/library.php__mode_browse_sec_21-0fedd2", captured: "20060612021122", sha256: "784e7b82e3589a5df91e4c050bec4212e3f8d59f2964ba0dbbf4d1d8557aab91", wayback_url: "https://web.archive.org/web/20060612021122/http://www.toolkitzone.com/library.php?mode=browse&sec=21"}
@@ -24,11 +24,11 @@ source_captures:
 
 **Library > Art & Graphics**
 **Sub-Categories**
-(11) **Documents**
+**Documents** (11)
 results per page
-5 10 20 30 40 50
+51020304050
 sort by
-author date added title type
+authordate addedtitletype
 Library > Art & Graphics
 May 2 2006, 11:10 am
 Two things amaze with this tutorial. Firstly, TKGB goes 7,500 words without saying "Oi!". Secondly, it's a fascinating account of creating great graphics in the simplest of tools - MS Paint. A lengthy, but worthy, read with plenty of eye candy and explanations along the way. Great addition to the library.
@@ -47,8 +47,8 @@ The second edition of the now popular pixelling contest from way back in July. W
 The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects.
 **Single Keyword**
 **Search In**
-keywords author
+keywordsauthor
 **Results per Page**
-5 10 20 30 40 50
+51020304050
 **Sort By**
-author date added title type
+authordate addedtitletype

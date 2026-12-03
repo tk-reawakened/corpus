@@ -12,9 +12,9 @@ author: "Incredible Cock Fighter by TK Game Boy"
 repliers: []
 authors: ["Incredible Cock Fighter by TK Game Boy"]
 comments_present: 0
-f_status: "All Design Development Demo Full Game Completed"
+f_status: "AllDesignDevelopmentDemoFull GameCompleted"
 f_username: "Incredible Cock Fighter by TK Game Boy"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__user_304", captured: "20051105122958", sha256: "50c69aeb474d5c9c744cf6ec133e6412e7e064e35f6bb4f0e609cb43f0e88433", wayback_url: "https://web.archive.org/web/20051105122958/http://www.toolkitzone.com/games.php?user=304"}
 ---
@@ -23,28 +23,28 @@ source_captures:
 
 **GAME**
 [![Battle System](games/phpThumb.php?src=../mygames/images/1015/2525.jpg&w=176&bw=2&bg=000000)](games.php?game=1015)
-The full featured remake of the original Dark Age. Features a brand new battle and menu system, extra sidequests, many graphical improvements, and high quality MP3s by Rueben.... [Dark Age EX](games.php?game=1015)
+The full featured remake of the original Dark Age. Features a brand new battle and menu system, extra sidequests, many graphical improvements, and high quality MP3s by Rueben.... **[ [more](games.php?game=1015)]**
 **IMAGE**
 [![The Dragoon](games/phpThumb.php?src=../mygames/images/70/442.jpg&w=176&bw=2&bg=000000)](games.php?image=442)
-A screenshot of the beginning movie between a father and his son, Ervin, that takes place in one of Ervin's dreams.... [Beginning Dream](games.php?image=442)
 The Dragoon
+A screenshot of the beginning movie between a father and his son, Ervin, that takes place in one of Ervin's dreams.... **[ [more](games.php?image=442)]**
 **FILE**
 [![Fall!](games/phpThumb.php?src=../mygames/images/84/3031.jpg&w=176&bw=2&bg=000000)](games.php?file=217)
-The red professor blob has found a way to make an almost indestructable blob that could take control of the planet! It's up to you to hunt down the laboratory of the red prof.blob and destroy the blueprints for the creation of the super blob before i... [The Blobs: Annihilation](games.php?file=217)
 The Blobs: Annihilation
+The red professor blob has found a way to make an almost indestructable blob that could take control of the planet! It's up to you to hunt down the laboratory of the red prof.blob and destroy the blueprints for the creation of the super blob before i... **[ [more](games.php?file=217)]**
 **SEARCH > USERNAME**
 **filters**
-All Design Development Demo Full Game Completed
-All 1.x 2.x 3.x
+AllDesignDevelopmentDemoFull GameCompleted
+All1.x2.x3.x
 last update
-All This Week Last Week This Month Last Month
+AllThis WeekLast WeekThis MonthLast Month
 min. rating
-All 4.5 4 3.5 3 2.5 2 1.5
+All4.543.532.521.5
 **extras**
 sort by
-Last Update Rating Name
+Last UpdateRatingName
 results per page
-5 10 15 20
+5101520
 October 31, 2005, 7:16 pm
 status: development - toolkit: 3.x - images: 45 - pages: 1 - news: 12 - files: 0
 Taking the roll of a cocker, you must go around the world through Mexico, Phillipines, Russia, China, Tanzania, and more to fight the biggest and baddest roosts in the planet.

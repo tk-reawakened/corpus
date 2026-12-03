@@ -15,8 +15,7 @@ comments_present: 0
 f_author_source: "rpgmaster24"
 f_name: "The Legend of Zelda: FSA"
 f_submitted_by: "rpgmaster24"
-f_version: "1.0"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/fileman.php__id_3_file_1143", captured: "20060305014119", sha256: "d62703a0442e4874e0cc087ba678a7c1a1a48ece511679583f3a43241220ba28", wayback_url: "https://web.archive.org/web/20060305014119/http://www.toolkitzone.com:80/fileman.php?id=3&file=1143&PHPSESSID=79ba73a0799d4c1be6b0501c1d869e37"}
   - {path: "wayback/toolkitzone.com/fileman.php__id_5_file_1143", captured: "20060312100147", sha256: "32864aeec19c6b4d619fcca1928cff9dedd8e621ca22cc9e4d8d63bd09dc245b", wayback_url: "https://web.archive.org/web/20060312100147/http://www.toolkitzone.com:80/fileman.php?id=5&file=1143&PHPSESSID=79ba73a0799d4c1be6b0501c1d869e37"}
@@ -26,4 +25,3 @@ source_captures:
 # The Legend of Zelda: FSA
 
 I'd not heard the Four Swords midi's before, and to be honest there's nothing ground breaking in these 9 midis. The overworld theme is a remix of the classic tune. Some are a little darker and spookier than I would usually expect, but still fairly standard stuff.
-**Browse Sections**

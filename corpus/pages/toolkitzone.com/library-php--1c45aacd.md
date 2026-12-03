@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/library.php__mode_browse_sec_9", captured: "20041225132305", sha256: "47dfdbafa1bd5174c1f77705c6b81b9047927ed09558210d2b65190e5afd12a6", wayback_url: "https://web.archive.org/web/20041225132305/http://www.toolkitzone.com/library.php?mode=browse&sec=9"}
 ---
@@ -21,20 +21,20 @@ source_captures:
 
 **single keyword**
 **search in**
-keywords author
+keywordsauthor
 **results per page**
-5 10 20 30 40 50
+51020304050
 **sort by**
-author date added title type
+authordate addedtitletype
 **{Section Root}**
 **Featured Sub-Categories**
 7 documents
 Series of articles written by (redacted: name) explaining the various elements of creative writing. Cyrus himself is writing novels based on his Toolkit games.
-(7) **Documents**
+**Documents** (7)
 results per page
-5 10 20 30 40 50
+51020304050
 sort by
-author date added title type
+authordate addedtitletype
 Library > Literature > Creative Writing
 November 22 2004, 2:58 pm
 (redacted: name) looks at the importance of pace and timing in the latest installment of his creative writing series.

@@ -12,9 +12,9 @@ author: "Blood Ritual by AAV"
 repliers: []
 authors: ["Blood Ritual by AAV"]
 comments_present: 0
-f_status: "All Design Development Demo Full Game Completed"
+f_status: "AllDesignDevelopmentDemoFull GameCompleted"
 f_username: "Blood Ritual by AAV"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__user_6084", captured: "20051222164725", sha256: "85e55342ba091c1ae3d810ed2cfd6e2e39f8020496d97a4a2ff2293cc4228462", wayback_url: "https://web.archive.org/web/20051222164725/http://www.toolkitzone.com/games.php?user=6084"}
 ---
@@ -23,28 +23,28 @@ source_captures:
 
 **GAME**
 [![Menu System](games/phpThumb.php?src=../mygames/images/1015/2526.jpg&w=176&bw=2&bg=000000)](games.php?game=1015)
-The full featured remake of the original Dark Age. Features a brand new battle and menu system, extra sidequests, many graphical improvements, and high quality MP3s by Rueben.... [Dark Age EX](games.php?game=1015)
+The full featured remake of the original Dark Age. Features a brand new battle and menu system, extra sidequests, many graphical improvements, and high quality MP3s by Rueben.... **[ [more](games.php?game=1015)]**
 **IMAGE**
 [![Heraldry: Freija](games/phpThumb.php?src=../mygames/images/69/1538.jpg&w=176&bw=2&bg=000000)](games.php?image=1538)
-A small yet busy avenue leading to Aryx Academy. Took me 8 hours to finish...with a mouse... [Aryx Avenue](games.php?image=1538)
 Heraldry: Freija
+A small yet busy avenue leading to Aryx Academy. Took me 8 hours to finish...with a mouse... **[ [more](games.php?image=1538)]**
 **FILE**
 [![Title Screen](games/phpThumb.php?src=../mygames/images/84/104.jpg&w=176&bw=2&bg=000000)](games.php?file=217)
-The red professor blob has found a way to make an almost indestructable blob that could take control of the planet! It\'s up to you to hunt down the laboratory of the red prof.blob and destroy the blueprints for the creation of the super blob before ... [The Blobs: Annihilation](games.php?file=217)
 The Blobs: Annihilation
+The red professor blob has found a way to make an almost indestructable blob that could take control of the planet! It\'s up to you to hunt down the laboratory of the red prof.blob and destroy the blueprints for the creation of the super blob before ... **[ [more](games.php?file=217)]**
 **SEARCH > USERNAME**
 **filters**
-All Design Development Demo Full Game Completed
-All 1.x 2.x 3.x
+AllDesignDevelopmentDemoFull GameCompleted
+All1.x2.x3.x
 last update
-All This Week Last Week This Month Last Month
+AllThis WeekLast WeekThis MonthLast Month
 min. rating
-All 4.5 4 3.5 3 2.5 2 1.5
+All4.543.532.521.5
 **extras**
 sort by
-Last Update Rating Name
+Last UpdateRatingName
 results per page
-5 10 15 20
+5101520
 November 17, 2005, 2:50 pm
 status: design - toolkit: 3.x - images: 18 - pages: 6 - news: 17 - files: 0
 Reach out feel & See The Evil... A tradegy has befallen a man named "Ammott". He lost his Betrothed during the night. He now must embark on a journey to save his loved one from the grip of the undead. He swore he will seek out and stop them out, but before its too late... - Equip sub-weapons such as Bible's, Crosses, Holy Water and More to give you a new edge in battle! - Equip the souls of the past Vampire Hunters on your Sub-weapons to give them more of an edge.

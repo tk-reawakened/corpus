@@ -17,9 +17,8 @@ f_led_by: "MrB"
 f_other_members: "Devastation"
 f_rating: "38 votes cast"
 f_status: "Demo"
-f_toolkit_version: "3.x"
 f_website: "Starflare Productions"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_442", captured: "20060108073508", sha256: "8655ff974e522d7376165253041848b8b4eed285f32b75a2a1427190257c5954", wayback_url: "https://web.archive.org/web/20060108073508/http://www.toolkitzone.com/games.php?image=442"}
 ---
@@ -54,11 +53,15 @@ I recognize the sprites too. I know of an online game that has them, but theyre 
 February 11 2005, 9:07 pm
 crap just crap. It's got the corniest lines ever. Really, who want s to hear about some looser who's going to grow up to be a general. I on the other hand, would much rather see the son pull out a bowie knife and stab dear old dad in the heart 5 times. MUAHAHAHAHAH!
 February 20 2005, 12:09 pm
-Timothy, you spelt loser wrong. Nice pic! I love the shading and tint.
+Timothy, you spelt loser wrong.
+Nice pic! I love the shading and tint.
 May 29 2005, 10:47 am
-and again, i am here to comment on Dragoon WOW!! that looks amazing, so is that a cynamatic sort of thing? is it still?
+and again, i am here to comment on Dragoon
+WOW!! that looks amazing, so is that a cynamatic sort of thing? is it still?
 August 17 2005, 11:59 pm
-Timothy, please tell us... What kind of stupid story would that make for, eh?
+Timothy, please tell us...
+What kind of stupid story would that make for, eh?
 September 6 2005, 11:34 pm
-it would make for a very dark and demented story. Cecil B. Demented! lol i personally would like to see a game where the main charecter is a serial killer. as long as thats not what the game was about.
+it would make for a very dark and demented story.
+Cecil B. Demented! lol i personally would like to see a game where the main charecter is a serial killer. as long as thats not what the game was about.
 [![Battle System 1](games/phpThumb.php?src=../mygames/images/70/4579.gif&w=175)](games.php?image=4579)

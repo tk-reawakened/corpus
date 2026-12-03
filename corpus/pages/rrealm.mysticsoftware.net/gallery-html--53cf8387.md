@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/rrealm.mysticsoftware.net/gallery.html", captured: "20020702120839", sha256: "61160f091d280dae99fa583fc35774b4434935fea89f0d5ec0a0b577902e417b", wayback_url: "https://web.archive.org/web/20020702120839/http://rrealm.mysticsoftware.net/gallery.html"}
   - {path: "wayback/mysticsoftware.net/rrealm.mysticsoftware.net/gallery.html-a71c92", captured: "20020702120839", sha256: "61160f091d280dae99fa583fc35774b4434935fea89f0d5ec0a0b577902e417b", wayback_url: "https://web.archive.org/web/20020702120839/http://rrealm.mysticsoftware.net/gallery.html"}
@@ -27,4 +27,4 @@ I've posted some of my older works near the end. Come and laugh with me at my th
 Now, I'll get back to tile creation.... -_-
 **********
 **(c) 2002 Reverie Realm.**
-Web master: ~ ~E_t_e_r_n_a_l_l3lue
+Web master: ~E_t_e_r_n_a_l_l3lue~

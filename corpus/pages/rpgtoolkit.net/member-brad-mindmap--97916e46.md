@@ -14,8 +14,8 @@ authors: []
 comments_present: 0
 f_about: "start"
 f_language: "back"
-f_type: "own"
-converter_version: "1"
+f_type: "door"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/member/brad/mindmap/index", captured: "20150429151244", sha256: "6a93246d6c09ddb0a8fd8a0d08005c1205133ed64f20050f066446b0b583447b", wayback_url: "https://web.archive.org/web/20150429151244/http://rpgtoolkit.net/member/brad/mindmap/"}
 ---
@@ -24,7 +24,7 @@ source_captures:
 
 there are no other members currently online
 [![Brad](thumb/80/community/images/avatars/upload/1384_1378565691.jpg)](member/brad/)
-2004 Brad
+Brad
 praised
 style
 under
@@ -45,12 +45,9 @@ thrive
 they
 here
 place
-but
 totally
-one
 best
 always
-did
 part
 when
 almost
@@ -78,14 +75,11 @@ facing
 cool
 creating
 comes
-way
 grass
 high
-off
 sense
 help
 engine
-rpg
 write
 having
 welcome
@@ -103,13 +97,10 @@ learning
 releases
 ignored
 either
-got
-arm
 first
 starting
 swordmaster
 going
-say
 consider
 years
 aesthetic
@@ -118,17 +109,13 @@ yourself
 able
 usually
 thing
-com
-old
 hope
 finish
-far
 definitely
 face
 also
 topic
 small
-hat
 used
 experiment
 grindalf
@@ -147,20 +134,16 @@ expectations
 youll
 perhaps
 release
-bad
-job
 time
 sake
 physical
 find
 make
 ever
-own
 door
 feel
 still
 rather
-art
 future
 more
 come
@@ -176,15 +159,10 @@ tiles
 interesting
 fact
 ghost
-ill
 smaller
-key
-out
 http
 project
-etc
 closed
-man
 games
 three
 being
@@ -194,13 +172,10 @@ vulnerable
 after
 seems
 through
-led
-two
 powerhouse
 even
 need
 doing
-fun
 slowing
 quote
 actually
@@ -213,15 +188,12 @@ remember
 steel
 right
 never
-how
 character
 sounds
 simple
 down
 concept
-see
 items
-any
 been
 branch
 front
@@ -230,7 +202,6 @@ enough
 everyone
 enjoy
 classic
-run
 keep
 very
 start
@@ -250,7 +221,6 @@ people
 trunk
 trying
 betas
-new
 really
 development
 beer

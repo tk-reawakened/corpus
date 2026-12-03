@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/tk3.toolkitzone.com/weatherstripping.htm", captured: "20191030003457", sha256: "2554bbaeb3bee1428228228947748a1960f9afb1273597868737085e60395ad9", wayback_url: "https://web.archive.org/web/20191030003457/http://tk3.toolkitzone.com/weatherstripping.htm"}
 ---

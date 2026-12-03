@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 f_name: "(Required)"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/ls.mysticsoftware.net/archives/2006/03/every_year_seve.php", captured: "20070121005909", sha256: "6f1532ba51d9a2813e1d3d73bec72187938bb8e90f27d03d01686d7cf828bf00", wayback_url: "https://web.archive.org/web/20070121005909/http://ls.mysticsoftware.net/archives/2006/03/every_year_seve.php"}
 ---
@@ -21,7 +21,7 @@ source_captures:
 # Every year, 7 masters and 7 servants gather to....PARRTAAAY! (Or not...) - Fate/Stay Night 1
 
 March 2006 - 23:01
-Comments | | Posted in: , [0](http://ls.mysticsoftware.net/archives/2006/03/every_year_seve.php#comments) [Post a Comment](http://ls.mysticsoftware.net/archives/2006/03/every_year_seve.php#comments) [Anime](http://ls.mysticsoftware.net/archives/anime/) [Fate/Stay Night](http://ls.mysticsoftware.net/archives/anime/fatestay_night/)
+[0](http://ls.mysticsoftware.net/archives/2006/03/every_year_seve.php#comments) Comments | [Post a Comment](http://ls.mysticsoftware.net/archives/2006/03/every_year_seve.php#comments) | Posted in: [Anime](http://ls.mysticsoftware.net/archives/anime/), [Fate/Stay Night](http://ls.mysticsoftware.net/archives/anime/fatestay_night/)
 Gyahh! Gomen, I had meant to do this last night, but, I threw off my schedule. Well, my personal schedule at least. One of my lovely methods that help me to organize things is my note sheet. Sadly, or brilliantly, or pathetically, I print one up for each episode. I needlessly complicate simple tasks, just my nature. So, I have note sheets for each episode, and I made one up for Fate/Stay Night (F/SN) 1 last night, but I didn't write an entry. What's it matter, I'm writing it now, so without delay, I bring you the important blow-by-blow of F/SN 1.
 Disclaimer: Screenshots are not on the blow-by-blow, they are what they are.
 Yea, I differed in structure a bit, and I'll continue a little more.

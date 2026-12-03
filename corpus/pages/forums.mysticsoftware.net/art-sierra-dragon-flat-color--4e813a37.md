@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/sierra_dragon_flat_color"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Sierra Dragon (Flat Color)"
 original_url: "http://forums.mysticsoftware.net/art/sierra_dragon_flat_color"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/sierra_dragon_flat_color", captured: "20210615041844", sha256: "163fc047d45a2ffe0bf928dd892ce4d35e5d2a8d465a215e42113c052e7789b8", wayback_url: "https://web.archive.org/web/20210615041844/http://forums.mysticsoftware.net/art/sierra_dragon_flat_color"}
 ---
 
-# - Menu ☰
+# Sierra Dragon (Flat Color)
 
-Sierra Dragon (Flat Color)
 [![](/i/standard/sierra_dragon_flat_color.png)](/art/sierra_dragon_flat_color?size=big)
-| [Big Version](/art/sierra_dragon_flat_color?size=big) [Download Hi-Res](/i/full/sierra_dragon_flat_color.png)
-Sierra Dragon (Flat Color)
+[Big Version](/art/sierra_dragon_flat_color?size=big) | [Download Hi-Res](/i/full/sierra_dragon_flat_color.png)
 Drawn **February 5th, 2018**
 Flat color version for reference purposes.
 [url=https://art.by.virmir.com/art/sierra_dragon_flat_color][img]https://art.by.virmir.com/i/thumb/sierra_dragon_flat_color.png[/img][/url]

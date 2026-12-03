@@ -16,8 +16,7 @@ f_description: "A fantasy, combay orientated RPG where anybody can contribute co
 f_led_by: "Seafroggys"
 f_rating: "2 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_6638", captured: "20060621223208", sha256: "381974b4e1e3ad21ca094eb3140d327595260619058ecb313a2a2390a4ac9e5e", wayback_url: "https://web.archive.org/web/20060621223208/http://www.toolkitzone.com/games.php?image=6638"}
 ---

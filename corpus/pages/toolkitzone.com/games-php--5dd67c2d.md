@@ -12,9 +12,9 @@ author: "Ninja Wars by Ross L."
 repliers: []
 authors: ["Ninja Wars by Ross L."]
 comments_present: 0
-f_status: "All Design Development Demo Full Game Completed"
+f_status: "AllDesignDevelopmentDemoFull GameCompleted"
 f_username: "Ninja Wars by Ross L."
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__user_3208", captured: "20051030194452", sha256: "c25edc9ff16051938087f6a750425bc775925686783782b95e875b3fb172c984", wayback_url: "https://web.archive.org/web/20051030194452/http://www.toolkitzone.com/games.php?user=3208"}
 ---
@@ -23,28 +23,28 @@ source_captures:
 
 **GAME**
 [![More Battle Fun](games/phpThumb.php?src=../mygames/images/58/3842.jpg&w=176&bw=2&bg=000000)](games.php?game=58)
-A young woman awakens in the untamed forest world of Kalahan, unsure of her origin or purpose. Along with a band of fast friends, she'll embark on a mission of self-discovery, and indeed, discover the very nature of the cosmos.... [Illicit Soul](games.php?game=58)
+A young woman awakens in the untamed forest world of Kalahan, unsure of her origin or purpose. Along with a band of fast friends, she'll embark on a mission of self-discovery, and indeed, discover the very nature of the cosmos.... **[ [more](games.php?game=58)]**
 **IMAGE**
 [![Landra](games/phpThumb.php?src=../mygames/images/1161/2962.jpg&w=176&bw=2&bg=000000)](games.php?image=2962)
-This is a mockup board and is a work in progress of the first town.... [A mockup board](games.php?image=2962)
 Landra
+This is a mockup board and is a work in progress of the first town.... **[ [more](games.php?image=2962)]**
 **FILE**
 [![Title Page Screen Preview](games/phpThumb.php?src=../mygames/images/69/2386.jpg&w=176&bw=2&bg=000000)](games.php?file=196)
-We called this a mini-demo because it's a minor upgrade from the first demo. Aside from the fully updated graphics, time system, minigame, and npcs, there's nothing else still. No storyline revealed; no menu system; no battle system; no treasures; no... [Heraldry:Freija mini Demo](games.php?file=196)
 Heraldry: Freija
+We called this a mini-demo because it's a minor upgrade from the first demo. Aside from the fully updated graphics, time system, minigame, and npcs, there's nothing else still. No storyline revealed; no menu system; no battle system; no treasures; no... **[ [more](games.php?file=196)]**
 **SEARCH > USERNAME**
 **filters**
-All Design Development Demo Full Game Completed
-All 1.x 2.x 3.x
+AllDesignDevelopmentDemoFull GameCompleted
+All1.x2.x3.x
 last update
-All This Week Last Week This Month Last Month
+AllThis WeekLast WeekThis MonthLast Month
 min. rating
-All 4.5 4 3.5 3 2.5 2 1.5
+All4.543.532.521.5
 **extras**
 sort by
-Last Update Rating Name
+Last UpdateRatingName
 results per page
-5 10 15 20
+5101520
 August 9, 2005, 9:34 pm
 status: development - toolkit: 3.x - images: 2 - pages: 0 - news: 1 - files: 0
 Immerse yourself in a world of deceit, lies, and illusions. Welcome to the world of the ninjas, the lowest rankig class of the Japanese society. Often regarded as little more than scoundrels, these warriors are often called upon for some of the most difficult assignments imaginable. Come and experience what it means to be a real ninja.

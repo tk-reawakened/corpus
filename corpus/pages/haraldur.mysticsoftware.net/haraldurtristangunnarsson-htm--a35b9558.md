@@ -12,21 +12,21 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/haraldur.mysticsoftware.net/haraldurtristangunnarsson.htm", captured: "20040211114954", sha256: "ed9d994eff98dc98ef4891bbb6728cf88e32a5484010a22d8a59559e32a74ba5", wayback_url: "https://web.archive.org/web/20040211114954/http://haraldur.mysticsoftware.net/haraldurtristangunnarsson.htm"}
 ---
 
 # Haraldur Tristan Gunnarsson
 
-** Storyline:
+**
+Storyline:
 **RPGTolkit game:**
 **Name: Haraldur Tristan Gunnarsson:**
 **Start:**
 **Haraldur Tristan Gunnarsson presents:**
 **A Haraldur Tristan Gunnarsson production with RPGToolkit version 3:**
 [ Title moves to top of screen]
-New
 Load
 Help
 Exit

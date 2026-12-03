@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/charisma_sword%2C_page_7"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Charisma Sword, Page 7"
 original_url: "http://forums.mysticsoftware.net/art/charisma_sword%2C_page_7"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/charisma_sword%2C_page_7", captured: "20210725050818", sha256: "f3fc8d94981c57117d8f1926c4553b1c2b9b96d82b2e1e9cf1016399ee047354", wayback_url: "https://web.archive.org/web/20210725050818/http://forums.mysticsoftware.net/art/charisma_sword%2C_page_7"}
 ---
 
-# - Menu ☰
+# Charisma Sword, Page 7
 
-Charisma Sword, Page 7
 [![](/i/standard/charisma_sword,_page_7.png)](/art/charisma_sword%2C_page_7?size=big)
-| [Big Version](/art/charisma_sword%2C_page_7?size=big) [Download Hi-Res](/i/full/charisma_sword,_page_7.png)
-Charisma Sword, Page 7
+[Big Version](/art/charisma_sword%2C_page_7?size=big) | [Download Hi-Res](/i/full/charisma_sword,_page_7.png)
 Drawn **July 12th, 2020**
 Seems to work.
 [url=https://art.by.virmir.com/art/charisma_sword,_page_7][img]https://art.by.virmir.com/i/thumb/charisma_sword,_page_7.png[/img][/url]

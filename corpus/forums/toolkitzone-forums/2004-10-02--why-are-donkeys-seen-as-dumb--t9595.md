@@ -3,7 +3,7 @@ kind: forum-thread
 id: "toolkitzone-forums/9595"
 site: "toolkitzone.com"
 board: "toolkitzone.com forums (phpBB2)"
-forum: "Cubic"
+forum: "OT Republic embassy"
 skin: "phpbb2"
 thread_id: "9595"
 title: "Why Are Donkeys Seen As Dumb?"
@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=9595"
 written: "2004-10-02T03:18:00"
 last_post: "2004-10-02T23:05:00"
 date_confidence: "exact"
-captured: ["20041226085853"]
+captured: ["20041226085853", "20050108024916"]
 author: "the_slasher07"
 repliers: ["R043482", "seveneternal", "Asimir", "gcn_zelda"]
 authors: ["the_slasher07", "R043482", "seveneternal", "Asimir", "gcn_zelda"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_104042_amp_", captured: "20041226085853", sha256: "59eafbc36260cfa319f8aa22aaa417efc50c869896d7355ae06ef060ba3a9b6c", wayback_url: "https://web.archive.org/web/20041226085853/http://www.toolkitzone.com/forums/viewtopic.php?p=104042&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_9595_amp_", captured: "20050108024916", sha256: "c5656e03fb356c23d85ee19e7ea72d3907e6cba29c2750d066d9a2bf711e8591", wayback_url: "https://web.archive.org/web/20050108024916/http://www.toolkitzone.com/forums/viewtopic.php?t=9595&amp="}
 links: []
 ---
 

@@ -14,7 +14,7 @@ authors: ["sephy"]
 comments_present: 0
 f_joined: "October 13, 2004"
 f_username: "sephy"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/blog.php__mode_view_entry_4408", captured: "20060603052508", sha256: "c380cc493371eb8e0ba686b55cc7b02c87fd7559cb1234fb3dc4076b05fdddb6", wayback_url: "https://web.archive.org/web/20060603052508/http://www.toolkitzone.com:80/blog.php?mode=view&entry=4408&PHPSESSID=f89ff20e180721106a1015451ebeacab"}
 ---
@@ -24,14 +24,16 @@ source_captures:
 by sephy on May 20, 2006
 I am so bored with my life. There is no will to keep going. Nothing to spark my intrest. I need something to restart my life.
 May 20 2006, 9:23 pm
-kill yourself mo mo mo mo mo mo mo mo
-*mo **e*** **e** *mo **e*** **e** *mo **e*** **e** *mo **e*** **e** *mo **e*** **e** *mo **e*** **e** *mo **e*** **e** *mo **e*** **e**
+kill yourself
+***e**mo***e**mo***e**mo***e**mo***e**mo***e**mo***e**mo***e**mo***e**mo***e**mo***e**mo***e**mo***e**mo***e**mo***e**mo***e**mo
 May 20 2006, 9:39 pm
-Have you tried getting a GF? Hell, have you tried fucking Jerking off?! For some reason, some guy I know had sephy syndrome, did that, felt better. Go figure. I'd stick with: get a GF. Or hell, build somthing like a go-kart and race it around. Hit shit, get in the hospital, count your blessings.
+Have you tried getting a GF? Hell, have you tried fucking Jerking off?! For some reason, some guy I know had sephy syndrome, did that, felt better. Go figure.
+I'd stick with: get a GF. Or hell, build somthing like a go-kart and race it around. Hit shit, get in the hospital, count your blessings.
 May 20 2006, 9:55 pm
 read books
 May 20 2006, 10:01 pm
-Life ain't a game man, you can't just find some magic item and RESPAWN AND RESTART back to wherever the fuck you want. Besides, If could restart with your current knowledge, wouldn't it be kinda gross crawlin' out of your momma's crotch?
+Life ain't a game man, you can't just find some magic item and RESPAWN AND RESTART back to wherever the fuck you want.
+Besides, If could restart with your current knowledge, wouldn't it be kinda gross crawlin' out of your momma's crotch?
 May 20 2006, 10:11 pm
 if you arent finding any hobbies related to the computer that you enjoy, its simple, look elsewhere beyond the internet.
 May 20 2006, 10:40 pm

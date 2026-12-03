@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/extend/plugins/bitmap-fonts/index", captured: "20141119220640", sha256: "81e58d8e75579d0b7c7a9996555af6251d46c890f69c2afd1fcc106619db1958", wayback_url: "https://web.archive.org/web/20141119220640/http://rpgtoolkit.net/extend/plugins/bitmap-fonts/"}
 ---
@@ -23,10 +23,10 @@ Sin Eternal / Montai
 [![Khin](thumb/80/community/images/avatars/upload/157_1297345264.jpg)](member/khin/)
 Released
 **November 14th, 2010**
-Viewed times **821**
-Downloaded times **366**
-Developed by Khin
+Viewed **821** times
+Downloaded **366** times
 Bitmap Fonts
+Developed by Khin
 **Create and use stylised bitmap fonts to really give your game a distinct look.**
 1. About
 2. Reference

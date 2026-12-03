@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/reviews/reviews_2.htm", captured: "20030310041137", sha256: "5bac33d7d13f317bf75d1021ccb4c9aecb74e8da99c703aba36f55ff3f934478", wayback_url: "https://web.archive.org/web/20030310041137/http://www.mysticsoftware.net/reviews/reviews_2.htm"}
 ---
@@ -89,4 +89,5 @@ Resource Section
 New Files
 Updated Files
 ![](../images/statistics.png)
+in 800x600x32 or higher resolution.
 Mystic Software (HTML) v2.0

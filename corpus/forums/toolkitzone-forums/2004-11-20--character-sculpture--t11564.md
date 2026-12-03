@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11564"
 written: "2004-11-20T03:05:00"
 last_post: "2004-12-01T22:59:00"
 date_confidence: "exact"
-captured: ["20050113181802"]
+captured: ["20050113181802", "20050122223211"]
 author: "codenothing"
 repliers: ["sivart", "Gnarf", "zyrshnikashnu", "marcos", "ss4jr", "Indy", "Rabbi May Cry", "machsprinter", "angelis", "Delano", "zzz"]
 authors: ["codenothing", "sivart", "Gnarf", "zyrshnikashnu", "marcos", "ss4jr", "Indy", "Rabbi May Cry", "machsprinter", "angelis", "Delano", "zzz"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_133125_amp_", captured: "20050113181802", sha256: "d1b97cc951476bede7e59fa4413c2630a57bdc5ef17ba69cbf36652750b59fd2", wayback_url: "https://web.archive.org/web/20050113181802/http://www.toolkitzone.com/forums/viewtopic.php?p=133125&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11564_amp_", captured: "20050122223211", sha256: "749be764dc05427c7ac48b5b641412e6b2fc417132b4c52359b2fd6463c1aee6", wayback_url: "https://web.archive.org/web/20050122223211/http://www.toolkitzone.com/forums/viewtopic.php?t=11564&amp="}
 links:
   - {url: "http://www.geocities.com/codenothing/0-1.gif", status: "external", local: null}
   - {url: "http://www.geocities.com/codenothing/0-2.gif", status: "external", local: null}
@@ -72,7 +73,7 @@ Dude, that rocks! You hand-crafted a goblin! Shocked WOW, That looks Good.
 
 ### Indy · 2004-11-30 21:23 · #B132223
 
-That's awesome! I remember my first sculpture class...it went pretty badly. I didnt have any money to buy super sculpty so I was late turning in most of my assignments. I didnt know much about armatures either and mine turned out really bad. When I baked my sculpture it started cracking and everything
+That's awesome! I remember my first sculpture class...it went pretty badly. I didn’t have any money to buy super sculpty so I was late turning in most of my assignments. I didn’t know much about armatures either and mine turned out really bad. When I baked my sculpture it started cracking and everything…
 I did alright with clay though, since that was provided by the school. Smile
 
 ### Rabbi May Cry · 2004-11-30 22:01 · #B132245

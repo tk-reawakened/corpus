@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/wings,_page_8"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Wings, Page 8"
 original_url: "http://forums.mysticsoftware.net/art/wings,_page_8"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/wings,_page_8", captured: "20210922084333", sha256: "1fc50542c392e10896a5195dfd4e313dc537f35ed8f873605f822004699327bd", wayback_url: "https://web.archive.org/web/20210922084333/http://forums.mysticsoftware.net/art/wings,_page_8"}
 ---
 
-# - Menu ☰
+# Wings, Page 8
 
-Wings, Page 8
 [![](/i/standard/wings,_page_8.png)](/art/wings%2C_page_8?size=big)
-| [Big Version](/art/wings%2C_page_8?size=big) [Download Hi-Res](/i/full/wings,_page_8.png)
-Wings, Page 8
+[Big Version](/art/wings%2C_page_8?size=big) | [Download Hi-Res](/i/full/wings,_page_8.png)
 Drawn **December 30th, 2019**
 Okay, that's enough of that.
 [url=https://art.by.virmir.com/art/wings,_page_8][img]https://art.by.virmir.com/i/thumb/wings,_page_8.png[/img][/url]

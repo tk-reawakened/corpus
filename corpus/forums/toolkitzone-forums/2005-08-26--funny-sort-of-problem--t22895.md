@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=22895"
 written: "2005-08-26T17:43:00"
 last_post: "2005-09-06T19:32:00"
 date_confidence: "exact"
-captured: ["20051107115854"]
+captured: ["20051029102631", "20051107115854"]
 author: "J"
 repliers: ["Delano", "Tao-Kun", "p90m16mp5a4"]
 authors: ["J", "Delano", "Tao-Kun", "p90m16mp5a4"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_254698_amp_3Bsid_9d4e085ad8bac9cac2011b8a4ac71b2a", captured: "20051107115854", sha256: "77cda74440419bde5cf51b6c8c4e20c6c2289baac3c2c74dd22de95b5d5c6ebd", wayback_url: "https://web.archive.org/web/20051107115854/http://www.toolkitzone.com/forums/viewtopic.php?p=254698&amp%3Bsid=9d4e085ad8bac9cac2011b8a4ac71b2a"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_22895_amp_3Bsid_9d4e085ad8bac9cac2011b8a4ac71b2a", captured: "20051029102631", sha256: "8eb83cf73e5d85103c406040aba72cd0232e213da2068a5ddb3d6786549801f5", wayback_url: "https://web.archive.org/web/20051029102631/http://www.toolkitzone.com/forums/viewtopic.php?t=22895&amp%3Bsid=9d4e085ad8bac9cac2011b8a4ac71b2a"}
 links: []
 ---
 

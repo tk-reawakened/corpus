@@ -14,7 +14,7 @@ authors: []
 comments_present: 0
 path: "Library > Fiction"
 f_about: "The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects."
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/library.php__mode_browse_sec_42_page_3", captured: "20051228185230", sha256: "7ebd26992bd0f19bfb37c746f6ccfa6a88fd2d6a1ac8e40c49e6fb87b1fb130e", wayback_url: "https://web.archive.org/web/20051228185230/http://toolkitzone.com:80/library.php?mode=browse&sec=42&page=3&PHPSESSID=d41d80fa3f3a3bbcf8de2df172ec3afb"}
 ---
@@ -23,11 +23,11 @@ source_captures:
 
 **Library > Fiction**
 **Sub-Categories**
-(22) **Documents**
+**Documents** (22)
 results per page
-5 10 20 30 40 50
+51020304050
 sort by
-author date added title type
+authordate addedtitletype
 Library > Fiction > Short Story Contest: Summer 05
 August 11 2005, 6:59 am
 Second collection of three entries in our first ever short story contest, with todays tales coming from matt72186, UltimaWizard and RPGFan.
@@ -46,8 +46,8 @@ In the previous chapters, Frap and Tano find each other and head on over to the 
 The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects.
 **Single Keyword**
 **Search In**
-keywords author
+keywordsauthor
 **Results per Page**
-5 10 20 30 40 50
+51020304050
 **Sort By**
-author date added title type
+authordate addedtitletype

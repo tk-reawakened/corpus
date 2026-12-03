@@ -21,16 +21,12 @@ f_occupation: "Hahaha like i could get a job if i tried"
 f_rank: "Member"
 f_rankings: "No rankings."
 f_username: "da beast"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/community.php__user_4828", captured: "20070321154711", sha256: "934ea78472e2e10805255d7156037f5a3049adeac74331accb6ce75d0b41f78e", wayback_url: "https://web.archive.org/web/20070321154711/http://www.toolkitzone.com/community.php?user=4828"}
 ---
 
 # da beast
 
-**Sex:**
-Male
-**AIM:**
-**YIM:**
 Posted on Friday 6.58pm, April 8th, 2005
-You did a good job. Although it could have done with some polishing and some of the furniture had nothing under them. [more![More](templates/default/images/icons/more.gif)](files.php?file=188#c14441)
+You did a good job. Although it could have done with some polishing and some of the furniture had nothing under them. [more ![More](templates/default/images/icons/more.gif)](files.php?file=188#c14441)

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12359"
 written: "2004-12-09T05:11:00"
 last_post: "2004-12-15T04:20:00"
 date_confidence: "exact"
-captured: ["20050119211855", "20050318182925", "20050318182945", "20050318183025", "20050318183038", "20050318183045", "20050318183137", "20050318183145", "20050318183156", "20050318183221", "20050318183352", "20050322144801", "20050322144948", "20050322145128", "20050322145159", "20050322145747", "20050322145839", "20050322145919", "20050322150045", "20050322150053", "20050322150057", "20050322150124", "20050322150257", "20050322150418", "20050322150810", "20050322150847"]
+captured: ["20050119211855", "20050125194934", "20050318182925", "20050318182945", "20050318183025", "20050318183038", "20050318183045", "20050318183137", "20050318183145", "20050318183156", "20050318183221", "20050318183352", "20050322144801", "20050322144948", "20050322145128", "20050322145159", "20050322145747", "20050322145839", "20050322145919", "20050322150045", "20050322150053", "20050322150057", "20050322150124", "20050322150257", "20050322150418", "20050322150810", "20050322150847"]
 author: "khin"
 repliers: ["blackpanther6389", "machsprinter", "Ross L.", "stanleywuu"]
 authors: ["khin", "blackpanther6389", "machsprinter", "Ross L.", "stanleywuu"]
@@ -20,8 +20,8 @@ pages_present: [1, 2]
 pages_total: 2
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_136880_amp_", captured: "20050322145159", sha256: "af066bf5df8fd790a164f5b1f7d90c636430d1bb661ec2ecd3f29c1fb3d61a70", wayback_url: "https://web.archive.org/web/20050322145159/http://www.toolkitzone.com/forums/viewtopic.php?p=136880&amp="}
@@ -50,6 +50,7 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_139987_amp_", captured: "20050318182945", sha256: "30d29e9a261583b19fcb08a711275578da1ebfd3c28950c5472000c38063ac16", wayback_url: "https://web.archive.org/web/20050318182945/http://www.toolkitzone.com/forums/viewtopic.php?p=139987&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_139990", captured: "20050318183045", sha256: "355024f3202a1ea8013ad6608b6d692ee1c96942b518882b61825044af6497dc", wayback_url: "https://web.archive.org/web/20050318183045/http://www.toolkitzone.com/forums/viewtopic.php?p=139990"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_139990_amp_", captured: "20050119211855", sha256: "f2d8de641574672aef84d63bcd6cbac2517314668b00b036aee641928ae019d0", wayback_url: "https://web.archive.org/web/20050119211855/http://www.toolkitzone.com/forums/viewtopic.php?p=139990&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12359_amp_", captured: "20050125194934", sha256: "24f1a4f9450f2bdfb463be4ddfd21e32cb514f4ab58c9b60cf6529ff662cee02", wayback_url: "https://web.archive.org/web/20050125194934/http://www.toolkitzone.com/forums/viewtopic.php?t=12359&amp="}
 links:
   - {url: "http://www.icestormcity.com/piarts/heraldry/GD/BSSnap1.png", status: "external", local: null}
 ---

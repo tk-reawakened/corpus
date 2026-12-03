@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12439"
 written: "2004-12-11T04:44:00"
 last_post: "2004-12-15T15:33:00"
 date_confidence: "exact"
-captured: ["20041227215453", "20050119211805"]
+captured: ["20041227215453", "20050119211805", "20050128064905"]
 author: "nova11"
 repliers: ["Gnarf", "Bad Kids", "Horizon", "Koh Wei Zane", "marcos", "eternal gladiator", "Colin", "Dont_Think_So", "-[ Kryptonix ]-", "mr picso", "seveneternal", "Cesque", "Dan"]
 authors: ["nova11", "Gnarf", "Bad Kids", "Horizon", "Koh Wei Zane", "marcos", "eternal gladiator", "Colin", "Dont_Think_So", "-[ Kryptonix ]-", "mr picso", "seveneternal", "Cesque", "Dan"]
@@ -20,8 +20,8 @@ pages_present: [1, 2]
 pages_total: 5
 posts_per_page: 15
 complete: false
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps:
   - {page: 3, start: 31, end: 45, url: "http://toolkitzone.com/forums/viewtopic.php?t=12439&start=30", reason: "never-captured"}
   - {page: 4, start: 46, end: 60, url: "http://toolkitzone.com/forums/viewtopic.php?t=12439&start=45", reason: "never-captured"}
@@ -29,6 +29,7 @@ gaps:
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_138060", captured: "20041227215453", sha256: "974264e343516adc9ed70efc40b8f19c41b631bc90756f393fd7f42fcf60c12a", wayback_url: "https://web.archive.org/web/20041227215453/http://www.toolkitzone.com/forums/viewtopic.php?p=138060"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_139904_amp_", captured: "20050119211805", sha256: "6b08dfdada192db0f9519f1c23841e9fded06498a46156d6a917be1bf752dcd9", wayback_url: "https://web.archive.org/web/20050119211805/http://www.toolkitzone.com/forums/viewtopic.php?p=139904&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12439_amp_", captured: "20050128064905", sha256: "f63a89d840be201a8d5b41b2f4ce251cdf2bc48a7a4216e17a09233651d13be0", wayback_url: "https://web.archive.org/web/20050128064905/http://www.toolkitzone.com/forums/viewtopic.php?t=12439&amp="}
 links:
   - {url: "http://anarchytech.freeprohost.com/Anarchymambo/", status: "external", local: null}
   - {url: "http://img.photobucket.com/albums/v299/Nova11/1a2f36b0.png", status: "external", local: null}

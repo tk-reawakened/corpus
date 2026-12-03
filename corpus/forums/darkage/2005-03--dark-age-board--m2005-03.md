@@ -20,8 +20,8 @@ pages_present: []
 pages_total: null
 posts_per_page: null
 complete: null
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/mysticsoftware.net/darkage.mysticsoftware.net/viewmessage.php__id_1619", captured: "20050427195414", sha256: "386bed37505a58485c3f8198261e5d712d592b1e843d2570c8f0cf402a9b04aa", wayback_url: "https://web.archive.org/web/20050427195414/http://darkage.mysticsoftware.net/viewmessage.php?id=1619"}
@@ -77,7 +77,10 @@ source_captures:
   - {path: "wayback/mysticsoftware.net/darkage.mysticsoftware.net/viewmessage.php__id_1673", captured: "20050502130602", sha256: "ea8b377f9f3e58924ea83352b145c0f795685d98ed71151c63c1dae8c7f60415", wayback_url: "https://web.archive.org/web/20050502130602/http://darkage.mysticsoftware.net/viewmessage.php?id=1673"}
   - {path: "wayback/mysticsoftware.net/darkage.mysticsoftware.net/viewmessage.php__id_1675", captured: "20050502130618", sha256: "5340531dbf621621230139ddac372af81d8374d932a98c6f6494ec4245eb99a0", wayback_url: "https://web.archive.org/web/20050502130618/http://darkage.mysticsoftware.net/viewmessage.php?id=1675"}
   - {path: "wayback/mysticsoftware.net/darkage.mysticsoftware.net/viewmessage.php__id_1676", captured: "20050502225604", sha256: "d07bf5fb5f935edaecfac4dbf6a7cdbe4eb3e245f951f9ee6a332523d50113e7", wayback_url: "https://web.archive.org/web/20050502225604/http://darkage.mysticsoftware.net/viewmessage.php?id=1676"}
-links: []
+links:
+  - {url: "http://archive.org", status: "external", local: null}
+  - {url: "http://img108.exs.cx/img108/702/yearsago7as.jpg", status: "external", local: null}
+  - {url: "http://web.archive.org/web/*/http://www.angelfire.com/rpg2/darkage", status: "external", local: null}
 ---
 
 # Dark Age Message Board, 2005-03
@@ -86,25 +89,27 @@ links: []
 
 **Insanely difficult enemies are fine...**
 
-*(no text captured)*
+So long as they're actually difficult. To date, you've failed to meet to demands of the latter clause. ;)
+I'm looking forward to any actually challenging fights you may add to DAX.
 
 ### Xorlak · 2005-03-01 21:39 · #M-1620
 
 **Heh...**
 
-*(no text captured)*
+I'll see what I can do...
 
 ### Montai · 2005-03-03 00:52 · #M-1621
 
 **Make an....**
 
-*(no text captured)*
+Ozma type diffulty boss :D
 
 ### Cesque · 2005-03-04 12:08 · #M-1623
 
 **Bah!**
 
-*(no text captured)*
+I'm rather looking forward to tricky boss, which take more than lots of EXP and power to be beaten.
+Think: Ragnog in DA1. The idea was brilliant. :P
 
 ### KSNiloc · 2005-03-04 12:45 · #M-1624
 
@@ -116,43 +121,48 @@ links: []
 
 **What isn't with you?**
 
-*(no text captured)*
+Heh...
 
 ### Inuyasha · 2005-03-07 00:59 · #M-1626
 
 **Heh...**
 
-*(no text captured)*
+Thats the first time your subject wasnt "Heh..." so i did it for you. :P
 
 ### Cesque · 2005-03-07 10:55 · #M-1627
 
 **Bah!**
 
-*(no text captured)*
+Switch the topic name and post if this will make you feel better :P
+Topic: Heh...
+Post: What isn't with you?
+Xorlak apparently likes variety, you see.
 
 ### Inuyasha · 2005-03-07 21:05 · #M-1628
 
 **Blah!**
 
-*(no text captured)*
+Nah, still, i made a point.
 
 ### Inuyasha · 2005-03-07 21:05 · #M-1629
 
 **About the clay...**
 
-*(no text captured)*
+how do you make that? Blender?
+...
 
 ### KSNiloc · 2005-03-07 21:38 · #M-1630
 
 **See...**
 
-*(no text captured)*
+The thing about **clay animation** is that it's made using, you guessed it, **clay**.
 
 ### Cesque · 2005-03-08 13:16 · #M-1631
 
 **Yup :)**
 
-*(no text captured)*
+The dirty, sticky substance with which you can do things.
+Wonder if Xorlak ever played Neverhood :P It's a game with "graphics" entirely from clay (20 tons of clay or so were used for this).
 
 ### dreammakermaster · 2005-03-08 20:25 · #M-1632
 
@@ -170,79 +180,88 @@ links: []
 
 **Hmmm...**
 
-*(no text captured)*
+Haven't played it, but I think I remember hearing about something like that years ago.
 
 ### KSNiloc · 2005-03-14 20:22 · #M-1635
 
 **Fix flawed logic...**
 
-*(no text captured)*
+![Screenshot From Years Ago](http://img108.exs.cx/img108/702/yearsago7as.jpg)
+Last time I pointed this out was years ago, so I don't blame you if you forgot, hehe. Basically, I'm asking if you'd fix places in DA where it's possible to get stuck. Here are the two most prominent examples:
++ The Arena--if you aren't strong enough/run out of items, you're forever stuck
+And, much worse:
++ The Finale--if you save after beating Mortis (or the Doom Dragon), then you're forever stuck; there's no going back to the rest of the game (not good!)
+You've probably already attended to these, but I thought I'd bring them up just to be sure. :)
 
 ### Xorlak · 2005-03-14 22:20 · #M-1636
 
 **Yep**
 
-*(no text captured)*
+Both those cases and the pre-Mortis Sarry have been addressed (by simply not allowing the player to save).  Also, the Arena's not so simple this time around... (you'll see!)
+So, you save screenshots of your posts?  (Heh...)
 
 ### Thor · 2005-03-14 23:25 · #M-1637
 
 **Oh man, I haven't been to this site since Dark Age was finished**
 
-*(no text captured)*
+I remember never beating Mortis since I was grossly under leveled at the time and I never got to beat the game since my old PC fried. Wow, Dark Age II, huh?
+Guess I should go try beating Dark Age I first.
 
 ### KSNiloc · 2005-03-15 01:32 · #M-1638
 
 **Not quite...**
 
-*(no text captured)*
+I used archive.org to see if I had actually posted it before. The link to the topic was broken, so I just took a screenshot. ;)
 
 ### Cesque · 2005-03-15 13:34 · #M-1639
 
 **Heh...**
 
-*(no text captured)*
+You can also wait with beating of DA until Xorlak releases Dark Age EX.
 
 ### Xorlak · 2005-03-15 19:05 · #M-1640
 
 **Heh...**
 
-*(no text captured)*
+Yeah, been there before.  Fun site to play around with.
 
 ### dreammakermaster · 2005-03-15 20:32 · #M-1641
 
 **Good luck!**
 
-*(no text captured)*
+But I should just warn you the first Dark Age has enemies which are extreamly hard, and some are impossible to beat for some people.
+I wonder if this means back then, Xorlak was trying to make an unbeatable game? Hmmm...
 
 ### Xorlak · 2005-03-15 21:17 · #M-1642
 
 **First incarnation of the Dark Age site**
 
-*(no text captured)*
+Yeah, Colin had to go and remind me of [archive.org](http://archive.org), and I've been fiddling with it for the past half hour (heh...).  Though you folks might enjoy this:
+<http://web.archive.org/web/*/http://www.angelfire.com/rpg2/darkage>
 
 ### Xorlak · 2005-03-15 21:23 · #M-1643
 
 **Heh...**
 
-*(no text captured)*
+Yeah, you might be better off with the DA2 demo until the Dark Age remake is complete.  Welcome back!
 
 ### Cesque · 2005-03-16 10:06 · #M-1644
 
 **Fiddling on the roof...**
 
-*(no text captured)*
+Sounds familiar, hehehe.
 
 ### dreammakermaster · 2005-03-16 12:35 · #M-1645
 
 **Cool!**
 
-*(no text captured)*
+EDIT: Hey, I just noticed, Xorlak has Hotmail? Cool! I was wondering whether he does, or not!
 
 ### Xorlak · 2005-03-16 19:28 · #M-1646
 
 **Well...**
 
-*(no text captured)*
+I haven't used that address much since obtaining my (vastly superior, ad-free) MS address.  (Heh...)
 
 ### dreammakermaster · 2005-03-16 19:47 · #M-1647
 
@@ -254,7 +273,11 @@ links: []
 
 **Wrong!**
 
-*(no text captured)*
+At the end of each message you find
+---------
+MSN Hotmail
+//Ads go here*
+Also you get mailed junk to. BTW great screenshot. :)
 
 ### dreammakermaster · 2005-03-16 20:58 · #M-1649
 
@@ -266,97 +289,110 @@ links: []
 
 **I'm talking about the new DAX srenie ;) -nt-**
 
-*(no text captured)*
+Blah!
 
 ### Number Eight · 2005-03-19 23:22 · #M-1651
 
 **Oh yeah**
 
-*(no text captured)*
+I remember that banner!
 
 ### Number Eight · 2005-03-19 23:26 · #M-1652
 
 **unbeatable?**
 
-*(no text captured)*
+All you have to do to make an unbeatable game is to make one board, one character with one hp and one fp and a boss fight on that board that causes 1000 damage with every attack and has 9999 hp. Simple ;-)
 
 ### William · 2005-03-20 13:22 · #M-1653
 
 **Marovia Online Download**
 
-*(no text captured)*
+Download Marovia Online Here:
+http://www.rpgstudio.mysticsoftware.net/downloads.htm
+Check the website here:
+http://www.rpgstudio.mysticsoftware.net/index2.htm
+Dont forget to "Vote for my Game on the Start Page".
+Add me on MSN if you have any problems:
+(redacted: email)
 
 ### dreammakermaster · 2005-03-20 14:13 · #M-1654
 
 **TEH AWSUM!!11**
 
-*(no text captured)*
+Dude, that game looks so god sweet!
+How the hell did you make that?
 
 ### William · 2005-03-21 10:02 · #M-1655
 
 **heh..**
 
-*(no text captured)*
+I did it with my 4 years of experience on toolkit ;) and now I'm free like a bird.. I didn't see you play, did you?
 
 ### Number Eight · 2005-03-21 10:09 · #M-1656
 
 **Great looking game!**
 
-*(no text captured)*
+I'll try it out. :D
+BTW: William, I hope that password doesn't mean much to you, because the people can view it quite easily in one of the files...
+EDIT: Whenever I try to log on, it says the server is down :(
 
 ### Xorlak · 2005-03-21 11:59 · #M-1657
 
 **Looks good**
 
-*(no text captured)*
+(Gah! Those suspiciously familiar tiles again. Heh...)
+Konfuze, huh?  Looks interesting.  Not really an online game player myself, though.  (Modem, heh...)
 
 ### William · 2005-03-21 13:33 · #M-1658
 
 **Read..**
 
-*(no text captured)*
+for you who downloaded the client a few hours ago, the IP was wrong. The IP should be:
+marovia.no-ip.info
+And you change that if you open the start file and then press on configure IP. =)
+The account is not in use.
 
 ### dreammakermaster · 2005-03-21 15:16 · #M-1659
 
 **I'll get to it...**
 
-*(no text captured)*
+In fact, I think I might do that right now.
 
 ### William · 2005-03-21 16:51 · #M-1660
 
 **Yeah, go and play..**
 
-*(no text captured)*
+the server is up all day and night long = always ;)
 
 ### dreammakermaster · 2005-03-21 17:57 · #M-1661
 
 **I tried it out, and...**
 
-*(no text captured)*
+As soon as I run it, it keeps talking about missing files!
 
 ### Number Eight · 2005-03-21 20:01 · #M-1662
 
 **well**
 
-*(no text captured)*
+did you install the library?
 
 ### Number Eight · 2005-03-21 20:02 · #M-1663
 
 **Thanks**
 
-*(no text captured)*
+It works now, as you probably already know. :P
 
 ### dreammakermaster · 2005-03-21 20:42 · #M-1664
 
 **Ohhh...**
 
-*(no text captured)*
+I'll go do that right now.
 
 ### William · 2005-03-22 00:21 · #M-1665
 
 **library..**
 
-*(no text captured)*
+You need to download the library files from my website also, not just the game.
 
 ### william · 2005-03-22 00:21 · #M-1666
 
@@ -368,25 +404,28 @@ links: []
 
 **About this Message Board.**
 
-*(no text captured)*
+Hey Xorlak, can you tell me exactly how to make your own custom message board like this, like what programming you need to do to make it.
+I'm planning on checking out server.com, but first, I wan't to see if I can get or make ad-less boards like this.
+I really wan't to get new threaded forums some time without ads before I try out server.com.
 
 ### Cesque · 2005-03-23 06:03 · #M-1670
 
 **...php.**
 
-*(no text captured)*
+Yep. :P
 
 ### dreammakermaster · 2005-03-23 07:10 · #M-1672
 
 **Well duh, but...**
 
-*(no text captured)*
+I was wondering if he could give me an example.
 
 ### Xorlak · 2005-03-23 11:51 · #M-1673
 
 **Details**
 
-*(no text captured)*
+It's written in PHP using a MySQL database.  If you know a bit of programming (i.e. C++), PHP isn't hard to pick up.  If you don't, then it'll probably be a lot harder.
+I'd recommend getting a server.com board temporarily, then check out some PHP tutorials (just search google.com, they're all over) and see if it's right for you.
 
 ### dreammakermaster · 2005-03-23 16:11 · #M-1675
 
@@ -398,4 +437,4 @@ links: []
 
 **Yep.**
 
-*(no text captured)*
+That's what I'm doing.

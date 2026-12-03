@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "utf-8"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_294028_amp_3Bsid_9afb1aadacac22be95b0e992e62414a6", captured: "20060218205648", sha256: "66fd7c78f33c8b44b7963455abfe19869c10391ae71571b0e26a151a63a082c8", wayback_url: "https://web.archive.org/web/20060218205648/http://www.toolkitzone.com/forums/viewtopic.php?p=294028&amp%3Bsid=9afb1aadacac22be95b0e992e62414a6"}
@@ -37,6 +37,7 @@ I wrote a class which changes stats. For reference, here it is:
 **Code:**
 
 ```
+
 class tops()
 
 {

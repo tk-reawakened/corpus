@@ -3,7 +3,7 @@ kind: forum-thread
 id: "toolkitzone-forums/22766"
 site: "toolkitzone.com"
 board: "toolkitzone.com forums (phpBB2)"
-forum: "Code"
+forum: "Advanced Coding"
 skin: "phpbb2"
 thread_id: "22766"
 title: "Actual Time clock"
@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=22766"
 written: "2005-08-22T16:47:00"
 last_post: "2005-08-27T13:42:00"
 date_confidence: "exact"
-captured: ["20051231090005", "20051231090053", "20051231090118", "20051231090206"]
+captured: ["20051030231034", "20051231090005", "20051231090053", "20051231090118", "20051231090206"]
 author: "Dragen"
 repliers: ["????", "tc", "Tooks"]
 authors: ["Dragen", "????", "tc", "Tooks"]
@@ -20,14 +20,15 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "utf-8"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_250043_amp_3Bsid_54f143d4a787958f1053b56ec45da590", captured: "20051231090005", sha256: "f3bf2a1504f818ec7f67a6740f11a21e188ad99ddb8159e75db3e9fe38a1b41c", wayback_url: "https://web.archive.org/web/20051231090005/http://www.toolkitzone.com/forums/viewtopic.php?p=250043&amp%3Bsid=54f143d4a787958f1053b56ec45da590"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_250401_amp_3Bsid_54f143d4a787958f1053b56ec45da590", captured: "20051231090053", sha256: "e7155c2e37c03bf3b15e53dcdb08cd74e6ddfb2695a7abe7999a1bdc5a1b1b4a", wayback_url: "https://web.archive.org/web/20051231090053/http://www.toolkitzone.com/forums/viewtopic.php?p=250401&amp%3Bsid=54f143d4a787958f1053b56ec45da590"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_250422_amp_3Bsid_54f143d4a787958f1053b56ec45da590", captured: "20051231090118", sha256: "1cc2c97d6852be0f917dbdcd4ac837521c9f9c3348af44a13a03c75dea9db6d3", wayback_url: "https://web.archive.org/web/20051231090118/http://www.toolkitzone.com/forums/viewtopic.php?p=250422&amp%3Bsid=54f143d4a787958f1053b56ec45da590"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_250485_amp_3Bsid_54f143d4a787958f1053b56ec45da590", captured: "20051231090206", sha256: "3469597d6f1f785b86b6ab8b7e62ae955eb369b4fbe9fb2932608bafc9d090a1", wayback_url: "https://web.archive.org/web/20051231090206/http://www.toolkitzone.com/forums/viewtopic.php?p=250485&amp%3Bsid=54f143d4a787958f1053b56ec45da590"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_22766_amp_3Bsid_7cde889a94523dc3911efb6795047320", captured: "20051030231034", sha256: "a7b697d827d7c4ae0ab9b8026896abecac7f746955fe7d69f69ebcbfe3b65bbf", wayback_url: "https://web.archive.org/web/20051030231034/http://www.toolkitzone.com/forums/viewtopic.php?t=22766&amp%3Bsid=7cde889a94523dc3911efb6795047320"}
 links: []
 ---
 

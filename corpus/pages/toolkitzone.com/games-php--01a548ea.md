@@ -16,8 +16,7 @@ f_description: "A secret war is waged between Church and State, in a tale of con
 f_led_by: "7LegionArmy"
 f_rating: "28 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__news_3913", captured: "20061006033218", sha256: "061a525c0735dacd2592ca7e758017e5846ec9a89cee79ecd855084a416aa448", wayback_url: "https://web.archive.org/web/20061006033218/http://toolkitzone.com:80/games.php?news=3913&PHPSESSID=a820148b616163a5ea1de7ec3d784861"}
 ---
@@ -28,7 +27,7 @@ October 5, 2006, 9:45 pm
 Design
 A secret war is waged between Church and State, in a tale of conspiracy, lies, deception, betrayel and murder. A lost young man on a quest for vengance will uncover the truth.
 **The Lost Epic**
-by 7LegionArmy **Added New Graphics**
+**Added New Graphics** by 7LegionArmy
 October 4 2006, 4:30 am
 I just added some new graphics much more to come, lots of board design in the making, all that simple but fun art goodness you guys all love, enjoy.
 October 4 2006, 9:35 am

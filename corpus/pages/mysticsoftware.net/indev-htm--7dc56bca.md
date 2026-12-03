@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/indev.htm", captured: "20020604060241", sha256: "a50839d9b96c032a5014442bcc95930f3f00e9f3826a8c2dd8436972c4652457", wayback_url: "https://web.archive.org/web/20020604060241/http://mysticsoftware.net/indev.htm"}
 ---
@@ -34,11 +34,12 @@ source_captures:
 ![](images/Bullet7.gif) [In Development](indev.htm)
 ![](images/Bullet7.gif) [Library](library.htm)
 ![](images/Bullet7.gif) [Media](media.htm)
-![](images/Bullet7.gif)[ Forum
+![](images/Bullet7.gif) [Forum
 ![](images/Bullet7.gif) [Plug-ins](http://mrgoldsoft.mysticsoftware.net)
 ![](images/Bullet7.gif) [Tileset Archive](tilesets.htm)
 ![](images/Bullet7.gif) [Staff List](staff.htm)
-![](images/Bullet7.gif) - - - Savage -
+![](images/Bullet7.gif) Products
+- Savage
 ![](images/top-e.gif)
 ![](images/top-sw.gif)
 ![](images/top-s.gif)
@@ -46,37 +47,38 @@ source_captures:
 ![](images/top-nw.gif)
 ![](images/top-n.gif)
 ![](images/top-ne.gif)
-This is a list of games currently under development. Submit your game by emailing the name of the game, the creator, as well as the company name to . Dont forget your website address if you have one!![](images/indev.gif)
-Spyder
+![](images/indev.gif)
+This is a list of games currently under development.
+Submit your game by emailing the name of the game, the creator, as well as the company name to Spyder. Dont forget your website address if you have one!
 **Game**
 **Creator**
 Age Of Emperors: The Battle That Never Was
-(Gametech)Amey Chaugule
+Amey Chaugule (Gametech)
 Balance of Power
-(X-Team Productions)Bob726
+Bob726 (X-Team Productions)
 Ice-Nine
 The Brink: To the Ends of the Earth
-(Havard Games)Suitaman
+Suitaman (Havard Games)
 Corrupt Misfit
 MegaMelenico (DCo! Gaming Co.)
 Cosmos Origin
 GrandTrain (Holy Weapon Studios)
 Crystal of Souls
-(Crystal Productions)Disrupter
+Disrupter (Crystal Productions)
 Desperados
-(Bounty Hunter Software)Joystick
+Joystick (Bounty Hunter Software)
 Destiny
-(Patriks Game)Patrik Jacobsen
+Patrik Jacobsen(Patriks Game)
 Eternal Quest
 MicroMonkey Software
 Fantasy Fighters
-(Paladin Software)Brandon
+Brandon (Paladin Software)
 Final Power
-(Paul's Games)Paul
+Paul (Paul's Games)
 Forever Sober
-(Second Sun Soft.)DeadandHopeless
+DeadandHopeless (Second Sun Soft.)
 Gauntlet of Hovel
-(Pig Go Moo Games)Jacob Hampton
+Jacob Hampton (Pig Go Moo Games)
 Ghetto Warriors
 Colin
 Ersuis
@@ -84,15 +86,15 @@ Immortally
 IncomingQuestion
 Lands of War
 Legend of Zelda: Sage of Realms
-(C.A.S. Games)Wildfire King
+Wildfire King (C.A.S. Games)
 Life and Death
 David Palmer
 The Lunar Jewel
 SwiftDragon
 Magna Feild: The Demon Ambush
-(Omega-Ring)Loac Trape
+Loac Trape (Omega-Ring)
 Morden
-(The Beastiary)Beast
+Beast (The Beastiary)
 Myth
 Gameking Inc.
 Psycho Trio
@@ -100,7 +102,7 @@ Matt72186
 Realms of Magic
 Zepher (aka SSJGohan)
 Soldiers Of The Apocolypse
-(DreamSoft)Jesse Tremblay
+Jesse Tremblay (DreamSoft)
 Stones of Time
 Jason Downes
 The Stupidest Game Ever
@@ -113,7 +115,6 @@ Toms Happy Shine
 Zadakar
 AAA Software
 Zeo-K
-MrG
 ![](images/top-e.gif)
 ![](images/top-sw.gif)
 ![](images/top-s.gif)

@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/boating"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Boating"
 original_url: "http://forums.mysticsoftware.net/art/boating"
 written: null
 date_confidence: "unknown"
@@ -12,19 +12,17 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/boating", captured: "20211205180322", sha256: "9bea493aa8cd353ef79f0039ec2469dde6d9538f8091d6aca7ba7f5bd76ce1dd", wayback_url: "https://web.archive.org/web/20211205180322/http://forums.mysticsoftware.net/art/boating"}
 ---
 
-# - Menu ☰
+# Boating
 
-Boating
 [![](/i/standard/boating.png)](/art/boating?size=big)
-| [Big Version](/art/boating?size=big) [Download Hi-Res](/i/full/boating.png)
-Boating
+[Big Version](/art/boating?size=big) | [Download Hi-Res](/i/full/boating.png)
 Drawn **February 11th, 2013**
-Tyla always turns into the most fun things.![](http://art.by.virmir.com/images/gray_wink.gif)
+Tyla always turns into the most fun things. ![](http://art.by.virmir.com/images/gray_wink.gif)
 [url=https://art.by.virmir.com/art/boating][img]https://art.by.virmir.com/i/thumb/boating.png[/img][/url]
 <a href="https://art.by.virmir.com/art/boating" target="_blank"><img src="https://art.by.virmir.com/i/thumb/boating.png" border="0" title="Boating" /></a>
 [virart]boating.png[/virart]

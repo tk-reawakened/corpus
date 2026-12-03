@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/tag/chase"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Tag: chase"
 original_url: "http://forums.mysticsoftware.net/tag/chase"
 written: null
 date_confidence: "unknown"
@@ -12,15 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/tag/chase", captured: "20211205173738", sha256: "b35212001772c42690c34e3c9f1650e2d8dc6566de445c8e8843b6cbd23af282", wayback_url: "https://web.archive.org/web/20211205173738/http://forums.mysticsoftware.net/tag/chase"}
 ---
 
-# - Menu ☰
+# Tag: chase
 
-Tag: chase
-Page: 1 2
 [![](/i/thumb/duel,_page_10.png)](/art/duel%2C_page_10)
 [![](/i/thumb/duel,_page_9.png)](/art/duel%2C_page_9)
 [![](/i/thumb/duel,_page_8.png)](/art/duel%2C_page_8)
@@ -51,4 +49,3 @@ Page: 1 2
 [![](/i/thumb/negotiations.png)](/art/negotiations)
 [![](/i/thumb/negotiations_sketch.png)](/art/negotiations_sketch)
 [![](/i/thumb/dragon_problems,_page_17.png)](/art/dragon_problems%2C_page_17)
-Page: 1 2

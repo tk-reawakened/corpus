@@ -2,7 +2,7 @@
 kind: page
 id: "mysticsoftware.net/mysticsoftware.net/code.php?mode=1&preference=1&type=animations"
 site: "mysticsoftware.net"
-title: "Mystic Software"
+title: "Animations"
 original_url: "http://www.mysticsoftware.net/code.php?mode=1&type=animations&preference=1"
 written: null
 date_confidence: "unknown"
@@ -12,14 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/code.php__mode_1_type_animations_preference_1", captured: "20040809015638", sha256: "9a8cb3efabf0aa543c9d06d8a3f7b709cb15440ee23acd78b24a3daa52bd1d32", wayback_url: "https://web.archive.org/web/20040809015638/http://www.mysticsoftware.net/code.php?mode=1&type=animations&preference=1"}
 ---
 
-# Mystic Software
+# Animations
 
-Animations
 > ![](images/smallsilver.gif) [Fire Animations](code.php?mode=2&type=animations&sort=0&id=279)
 > ![](images/smallsilver.gif) [Ice Animations](code.php?mode=2&type=animations&sort=0&id=280)
 > ![](images/smallsilver.gif) [Bolt Animations](code.php?mode=2&type=animations&sort=0&id=281)

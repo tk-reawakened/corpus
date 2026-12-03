@@ -20,8 +20,8 @@ pages_present: []
 pages_total: null
 posts_per_page: null
 complete: false
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps:
   - {page: null, start: null, end: null, url: "http://rpgtoolkit.com/cgi-bin/acforum.cgi?forum=1000&mode=1&msg=15916", reason: "never-captured", note: "earlier post in this thread (msg 15916)"}
 source_captures:
@@ -37,4 +37,4 @@ links:
 
 ### Darq · 2002-02-03 26:17 · #A1000-15943
 
-**[Å±ømÌ© ¢ÕmþµÆr§ HõmÈþåGë](http://wind.prohosting.com/darq)**
+**[Å±ømÌ© ¢Õmþµ†Ær§ HõmÈþåGë](http://wind.prohosting.com/darq)**

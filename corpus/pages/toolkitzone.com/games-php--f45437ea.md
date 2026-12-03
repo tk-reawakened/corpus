@@ -16,8 +16,7 @@ f_description: "eternal sphere project"
 f_led_by: "EB"
 f_rating: "26 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_4221_view_cadd", captured: "20051228071541", sha256: "8e2c8580eea947f0e4e1f8da560e836982fae1f7b8e6fd2e1dc6dfb3bfdce76c", wayback_url: "https://web.archive.org/web/20051228071541/http://www.toolkitzone.com/games.php?image=4221&view=cadd"}
 ---
@@ -29,5 +28,6 @@ Development
 eternal sphere project
 **eternal sphere project**
 **Add Feedback - Error(s) Encountered**
-You must login to add a comment. Please wait while you are taken back to the image...
+You must login to add a comment.
+Please wait while you are taken back to the image...
 [![Another board.](games/phpThumb.php?src=../mygames/images/313/4220.PNG&w=175)](games.php?image=4220)

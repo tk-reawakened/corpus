@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11046"
 written: "2004-11-06T07:52:00"
 last_post: "2004-11-07T11:54:00"
 date_confidence: "exact"
-captured: ["20050110142826"]
+captured: ["20050110142826", "20050122095115"]
 author: "Slasher"
 repliers: ["Zepher", "kahless", "ForeverNoobish", "seveneternal", "QuickCat", "Angel of Death", "Seafroggys", "Colin", "Willy Wonka"]
 authors: ["Slasher", "Zepher", "kahless", "ForeverNoobish", "seveneternal", "QuickCat", "Angel of Death", "Seafroggys", "Colin", "Willy Wonka"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_122293_amp_", captured: "20050110142826", sha256: "96faf2b93c467e3897af615426056ca5e14d935d3872e4d1a1eec4d68be9b0d0", wayback_url: "https://web.archive.org/web/20050110142826/http://www.toolkitzone.com/forums/viewtopic.php?p=122293&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11046_amp_", captured: "20050122095115", sha256: "aa74867614ac123910f3bcbe41d08ce45de44996579cd2e82a45a805b46e7867", wayback_url: "https://web.archive.org/web/20050122095115/http://www.toolkitzone.com/forums/viewtopic.php?t=11046&amp="}
 links: []
 ---
 

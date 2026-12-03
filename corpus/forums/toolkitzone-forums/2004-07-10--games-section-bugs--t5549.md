@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=5549"
 written: "2004-07-10T20:34:00"
 last_post: "2004-07-13T23:04:00"
 date_confidence: "exact"
-captured: ["20050119211656"]
+captured: ["20050119211656", "20050130093625"]
 author: "Asimir"
 repliers: ["Xavier", "oblivious_casualty"]
 authors: ["Asimir", "Xavier", "oblivious_casualty"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_58544_amp_", captured: "20050119211656", sha256: "95a6f3c7d12add39dbb3c6c5734ed82e1f9913274afff3507076fec03545b901", wayback_url: "https://web.archive.org/web/20050119211656/http://www.toolkitzone.com/forums/viewtopic.php?p=58544&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_5549_amp_", captured: "20050130093625", sha256: "18becfd1e6735f6104186d30b9b5bf1dd25aca2ff5e1ff72c46dbf5fe2d3ac24", wayback_url: "https://web.archive.org/web/20050130093625/http://www.toolkitzone.com/forums/viewtopic.php?t=5549&amp="}
 links:
   - {url: "http://www.triplecentury.net/img/misc/editor.gif", status: "external", local: null}
 ---

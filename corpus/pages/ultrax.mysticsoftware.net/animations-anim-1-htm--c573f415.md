@@ -14,7 +14,7 @@ authors: []
 comments_present: 0
 f_size: "Image"
 f_title: "Artist/Ripper"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/ultrax.mysticsoftware.net/animations/anim_1.htm", captured: "20031223031536", sha256: "883ea044db120526a0e450a132f61aa0b766845d3cc3ffcc9e3f77d1219acec9", wayback_url: "https://web.archive.org/web/20031223031536/http://ultrax.mysticsoftware.net/animations/anim_1.htm"}
   - {path: "wayback/mysticsoftware.net/ultrax.mysticsoftware.net/animations/anim_1.htm-080258", captured: "20031223031536", sha256: "883ea044db120526a0e450a132f61aa0b766845d3cc3ffcc9e3f77d1219acec9", wayback_url: "https://web.archive.org/web/20031223031536/http://ultrax.mysticsoftware.net/animations/anim_1.htm"}
@@ -28,13 +28,13 @@ Library
 Page: (1)
 Artist/Ripper
 Image
-(6) [Fire Animations](fire.zip)
+[Fire Animations](fire.zip) (6)
 Spyder
 43kb
-(5) [Ice Animations](ice.zip)
+[Ice Animations](ice.zip) (5)
 Spyder
 47kb
-(5) [Bolt Animations](bolt.zip)
+[Bolt Animations](bolt.zip) (5)
 Spyder
 32kb
 [Fire Animations + Spells](spcfull-fire.zip)
@@ -47,10 +47,6 @@ Spyder
 Spyder
 34kb
 Summon 1
-MrX
 Summon 2
-MrX
 Summon 3
-MrX
 Summon 4
-MrX

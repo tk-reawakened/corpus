@@ -12,12 +12,11 @@ author: "Caliber Mengsk"
 repliers: []
 authors: ["Caliber Mengsk"]
 comments_present: 0
-f_description: "You can now have the FIRST TK Monochromatic game, MONO-MAX! .... No... He does not have medical problems silly... Mono-Max could simply be called Max, except the fact that he is Monochromatic. Hence MONO-MAX!!!!!!"
+f_description: "You can now have the FIRST TK Monochromatic game, MONO-MAX!"
 f_led_by: "Caliber Mengsk"
 f_rating: "26 votes cast"
 f_status: "Demo"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__gpage_472", captured: "20060306081540", sha256: "07c73ec4b7aea4112354191146d979f00da29ccbc19622ef56a7fffa6bf01933", wayback_url: "https://web.archive.org/web/20060306081540/http://www.toolkitzone.com:80/games.php?gpage=472&PHPSESSID=34d9506eec020b99f6326bd2c7822fcb"}
 ---
@@ -26,9 +25,10 @@ source_captures:
 
 March 3, 2006, 4:50 pm
 Demo
-You can now have the FIRST TK Monochromatic game, MONO-MAX! .... No... He does not have medical problems silly... Mono-Max could simply be called Max, except the fact that he is Monochromatic. Hence MONO-MAX!!!!!!
+You can now have the FIRST TK Monochromatic game, MONO-MAX!
+.... No... He does not have medical problems silly... Mono-Max could simply be called Max, except the fact that he is Monochromatic. Hence MONO-MAX!!!!!!
 **Mono-Max**
-by Caliber Mengsk **Buglist/Next Release**
+**Buglist/Next Release** by Caliber Mengsk
 September 9 2005, 11:29 am
 Known Bugs
 =====================================
@@ -45,8 +45,8 @@ More enemies [In the works]
 Music [In the works]
 Sound effects [In the works]
 Level up system [In the works]
-[In the works] Items
-[In the works] Magic
+Items [In the works]
+Magic [In the works]
 - - - - - - - - - Expected Date: Unknown- - - - - - - - -
 (due to needing TK 3.1.1 {aka 3.0.7} Will probably be out by the TK Winter Expo, but no promises.)
 No comments.

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=6262"
 written: "2004-07-25T09:53:00"
 last_post: "2004-07-25T09:53:00"
 date_confidence: "exact"
-captured: ["20050120115652"]
+captured: ["20050120115652", "20050130093706"]
 author: "Koh Wei Zane"
 repliers: []
 authors: ["Koh Wei Zane"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_64731_amp_", captured: "20050120115652", sha256: "a269ff32577b926521cec053d5b00b0a873a606110ed9a7f0bfaae7a063a127e", wayback_url: "https://web.archive.org/web/20050120115652/http://www.toolkitzone.com/forums/viewtopic.php?p=64731&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_6262_amp_", captured: "20050130093706", sha256: "19ba93c53cebfa3994baac6efe56af892872a150fb10f2a8d79ad96884a346f1", wayback_url: "https://web.archive.org/web/20050130093706/http://www.toolkitzone.com/forums/viewtopic.php?t=6262&amp="}
 links: []
 ---
 

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12301"
 written: "2004-12-08T02:04:00"
 last_post: "2004-12-17T18:13:00"
 date_confidence: "exact"
-captured: ["20050116235257"]
+captured: ["20050116235257", "20050125050751"]
 author: "khin"
 repliers: ["angelis", "Slasher", "zzz", "Alex0Xander"]
 authors: ["khin", "angelis", "Slasher", "zzz", "Alex0Xander"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_136906_amp_", captured: "20050116235257", sha256: "56d98f08427578524a35ffd7deab2159775e661bc9a4bbdcaf618c4a95d03366", wayback_url: "https://web.archive.org/web/20050116235257/http://www.toolkitzone.com/forums/viewtopic.php?p=136906&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12301_amp_", captured: "20050125050751", sha256: "5ec23d57455455aebef57483652e884cc2845c5ce1cb32ae033fe9ecfc716511", wayback_url: "https://web.archive.org/web/20050125050751/http://www.toolkitzone.com/forums/viewtopic.php?t=12301&amp="}
 links:
   - {url: "http://img63.exs.cx/img63/1907/khincopy3gf.gif", status: "external", local: null}
   - {url: "http://thanian-nation.com/expo/viewforum.php?f=24&sid=42bb1507cf75c2fb499b132fe0612c97", status: "external", local: null}

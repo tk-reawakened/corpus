@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 f_website: "Download Link"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.com/games.html", captured: "20010406185302", sha256: "8a07291eeac19f62bab51f5c4a84c28867fd603ebbbfc1e19d30b05d517fe1a1", wayback_url: "https://web.archive.org/web/20010406185302/http://rpgtoolkit.com/games.html"}
 ---
@@ -23,7 +23,7 @@ source_captures:
 [![Click here!](http://adfarm.mediaplex.com/ad/bn/711-600-1123-1?44941)](http://click.go2net.com/adclick?cid=0002cb1f0f5e301400000000&area=DIR.ISPTOOLS&site=VA&shape=banner&pass_random=44941)
 Home of the RPG Toolkit Development System for the Creation and Play of your own RPG Games
 **RPG Toolkit Demos**
-If you would like to have your game placed in this list or hosted on my site, email me (redacted: email)
+If you would like to have your game placed in this list or hosted on my site, email me at (redacted: email)
 ***File***
 ***Description/Size***
 Deceit and Conquest, Chapter 1 (62 MB)
@@ -46,9 +46,7 @@ Brandon Miller
 [thewasteland.zip](http:\\members.aol.com\thelocust42o\thewasteland.zip)
 The Wasteland
 Psycopathic
-???
 Psycopathic
-???
 [LunarQuestPart1.zip](http://www.rpgh.bizland.com/LunarQuestPart1.zip)
 Lunar Quest
 Martin
@@ -64,7 +62,6 @@ Spyder
 [cyberdemo2000.zip](http://www.angelfire.com/yt2/chrisniessl/cyberdemo2000.zip)
 Cyber Demo
 Chris Niessl-13
-???
 [ChronoFantasy.zip](http://www.angelfire.com/anime2/rodentland/ChronoFantasy.zip)
 Chrono Fantasy
 Rodent Ruler
@@ -74,7 +71,6 @@ Chris Reeves
 [lunar.zip](http://members.xoom.com/xtremelance/Games/lunar.zip)
 Lunar Dragon
 Lance
-???
 [AOJ.zip](http://localhost:1094/Homesteads/DownloadAttackonJunon/files/AOJ.zip)
 Attack on Junon
 Ryan Persaud

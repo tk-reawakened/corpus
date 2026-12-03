@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11360"
 written: "2004-11-14T20:27:00"
 last_post: "2004-11-30T02:42:00"
 date_confidence: "exact"
-captured: ["20050113181634"]
+captured: ["20050113181634", "20050122222819"]
 author: "Bad Kids"
 repliers: ["Alex0Xander", "ViperCat", "BadKids[Not loged in]", "Chamgorie Unlogged", "Serge", "pixelated"]
 authors: ["Bad Kids", "Alex0Xander", "ViperCat", "BadKids[Not loged in]", "Chamgorie Unlogged", "Serge", "pixelated"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_131917_amp_", captured: "20050113181634", sha256: "49e5c0cea56b2b3faa68a858c4700d01d0498796fcb1cad081aa6717363dfa2c", wayback_url: "https://web.archive.org/web/20050113181634/http://www.toolkitzone.com/forums/viewtopic.php?p=131917&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11360_amp_", captured: "20050122222819", sha256: "f102c0f6988929a67f81b6b4b78688aa5e8d9fad1cc43323fa8a2be20d79ae65", wayback_url: "https://web.archive.org/web/20050122222819/http://www.toolkitzone.com/forums/viewtopic.php?t=11360&amp="}
 links:
   - {url: "http://img55.exs.cx/img55/1573/BillyScetch001.png", status: "external", local: null}
   - {url: "http://www.toolkitzone.com/games.php?view=image&mode=view&game=584&image=1579", status: "never-captured", local: null}

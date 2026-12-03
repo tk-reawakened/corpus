@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=15419"
 written: "2005-02-19T02:57:00"
 last_post: "2005-03-28T05:01:00"
 date_confidence: "exact"
-captured: ["20050320051410", "20050326003111", "20050328001415", "20050328001417", "20050328001424", "20050328001428", "20050328001443", "20050328001833", "20050328001837", "20050328001850", "20050328001853", "20050328001857", "20050328001915", "20050329203153", "20050329203249", "20050329203630"]
+captured: ["20050320051410", "20050320051431", "20050326003111", "20050328001415", "20050328001417", "20050328001424", "20050328001428", "20050328001443", "20050328001833", "20050328001837", "20050328001850", "20050328001853", "20050328001857", "20050328001915", "20050329203153", "20050329203249", "20050329203630"]
 author: "ifreet"
 repliers: ["Slasher", "Pearljammin", "Z", "seveneternal", "Gnarf", "Ross L.", "Tetsuo", "Dominea", "angelis", "Dredogol"]
 authors: ["ifreet", "Slasher", "Pearljammin", "Z", "seveneternal", "Gnarf", "Ross L.", "Tetsuo", "Dominea", "angelis", "Dredogol"]
@@ -20,8 +20,8 @@ pages_present: [1, 3]
 pages_total: 3
 posts_per_page: 15
 complete: false
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps:
   - {page: 2, start: 16, end: 30, url: "http://toolkitzone.com/forums/viewtopic.php?t=15419&start=15", reason: "never-captured"}
 source_captures:
@@ -41,6 +41,7 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_182131_amp_", captured: "20050329203630", sha256: "8e57c0272f5cba442551179af7c6594f1736aa5775c659c89554223976a65624", wayback_url: "https://web.archive.org/web/20050329203630/http://www.toolkitzone.com/forums/viewtopic.php?p=182131&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_182132", captured: "20050329203153", sha256: "b0a8bcd190a22eaf738ca624511e586157dde1d7c32d8b4f1f67d97667ad1a90", wayback_url: "https://web.archive.org/web/20050329203153/http://www.toolkitzone.com/forums/viewtopic.php?p=182132"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_182132_amp_", captured: "20050320051410", sha256: "9863e4922ca2af2c51dd2c7e068ed5938406b4cd080419cb12d0b8174c534b00", wayback_url: "https://web.archive.org/web/20050320051410/http://www.toolkitzone.com/forums/viewtopic.php?p=182132&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_15419_amp_", captured: "20050320051431", sha256: "cdbc5a205fcce59035f03953504fa705adf8fa74330d6951275473dc39b3c56f", wayback_url: "https://web.archive.org/web/20050320051431/http://www.toolkitzone.com/forums/viewtopic.php?t=15419&amp="}
 links:
   - {url: "http://www.deviantart.com/deviation/16586669/", status: "external", local: null}
   - {url: "http://www.geocities.com/odin_midgard/Pic.jpg", status: "external", local: null}

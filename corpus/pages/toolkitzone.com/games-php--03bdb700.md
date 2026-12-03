@@ -16,8 +16,7 @@ f_description: "This is a game that will keep you on the edge of your seat.It is
 f_led_by: "Drixinity"
 f_rating: "0 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_6584", captured: "20060623034246", sha256: "814753e8bb766ba913b301a661bd5052e6008ca15e648cfada777e6eb822c7ff", wayback_url: "https://web.archive.org/web/20060623034246/http://www.toolkitzone.com/games.php?image=6584"}
 ---
@@ -47,7 +46,11 @@ How do you move the enemys down
 June 13 2006, 11:57 pm
 How do you move the enemys down
 June 13 2006, 11:58 pm
-Ripped tiles. Default bs. Too longa name. Rippped background. Enough said.
+Ripped tiles.
+Default bs.
+Too longa name.
+Rippped background.
+Enough said.
 June 14 2006, 2:19 am
 Hey...Drix...If I were you, and I'm not...but I wouldn't put a pic of the default BS when your using a ripped backgrounds and ripped tiles, unless there is something unique going on.....But thats just meeee.....! Talk to ya later D-C!
 [![Another fighting scene ruff](games/phpThumb.php?src=../mygames/images/2078/6587.JPG&w=175)](games.php?image=6587)

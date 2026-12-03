@@ -14,8 +14,8 @@ authors: ["Craig Reeves"]
 comments_present: 0
 f_author: "Craig Reeves"
 f_rating: "82/100 (1 review)"
-f_title: "(download patch ) Alcatraz here"
-converter_version: "1"
+f_title: "Alcatraz (download patch here)"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/markofdragon.mysticsoftware.net/games_html/a_1_games.htm", captured: "20031214195950", sha256: "ebbb4334ebac6908907e491ffd598c3a2755bc5b3a2c1a34504e0a0792ea3a00", wayback_url: "https://web.archive.org/web/20031214195950/http://markofdragon.mysticsoftware.net/games_html/a_1_games.htm"}
   - {path: "wayback/mysticsoftware.net/markofdragon.mysticsoftware.net/games_html/a_1_games.htm-d35441", captured: "20031214195950", sha256: "ebbb4334ebac6908907e491ffd598c3a2755bc5b3a2c1a34504e0a0792ea3a00", wayback_url: "https://web.archive.org/web/20031214195950/http://markofdragon.mysticsoftware.net/games_html/a_1_games.htm"}
@@ -23,7 +23,7 @@ source_captures:
 
 # Games
 
-(download patch ) [Alcatraz](http://www.mysticsoftware.net/games/AlcatrazDemo2.5.zip) [here](http://www.mysticsoftware.net/games/AlcDemo2.5patch.zip)
+[Alcatraz](http://www.mysticsoftware.net/games/AlcatrazDemo2.5.zip) (download patch [here](http://www.mysticsoftware.net/games/AlcDemo2.5patch.zip))
 Craig Reeves
 Company:
 Release:
@@ -40,3 +40,4 @@ Company:
 B.M. Productions
 Release:
 Demo 1 (6.01 MB)
+*Rating is based on public feedback and not the sole opinion of MS.

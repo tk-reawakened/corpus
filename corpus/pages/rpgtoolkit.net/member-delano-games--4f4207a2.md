@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/member/delano/games/index", captured: "20150429114225", sha256: "48c171bc6c067fbd85a2fab8492a22bc0eebebbc7e605f7a17ba970663b503ac", wayback_url: "https://web.archive.org/web/20150429114225/http://rpgtoolkit.net/member/delano/games/"}
 ---
@@ -20,4 +20,4 @@ source_captures:
 # Mars / Brad
 
 [![Delano](thumb/80/community/images/avatars/upload/40740951647012c860fa9d.png)](member/delano/)
-2004 Delano
+Delano

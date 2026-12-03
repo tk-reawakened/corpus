@@ -16,8 +16,7 @@ f_description: "just another trie to creat a new style"
 f_led_by: "tc"
 f_rating: "5 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_4599", captured: "20060318060500", sha256: "4e9311873afda115d1d33faceceaed82a8d7615200935ae76581e4d4a51ad71d", wayback_url: "https://web.archive.org/web/20060318060500/http://www.toolkitzone.com/games.php?image=4599"}
 ---

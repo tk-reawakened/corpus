@@ -16,8 +16,7 @@ f_description: "A young woman awakens in the untamed forest world of Kalahan, un
 f_led_by: "venstor"
 f_rating: "60 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_3865", captured: "20060329163349", sha256: "935e69c224f82ec9369481ee352a379aae9503d583aa57ba7026acb048e1366a", wayback_url: "https://web.archive.org/web/20060329163349/http://toolkitzone.com/games.php?image=3865"}
 ---
@@ -32,5 +31,7 @@ July 30 2005, 3:01 am
 Experimental Character Portraits with elemental backgrounds
 ![Battle Window](/mygames/images/58/3865.jpg)
 August 10 2005, 12:23 am
-Nice. I'm putting off drawing avatars because I have a hard time drawing my own characters... Pthhh. EDIT Now I know WHY I put off making avatars... I stink at it.
+Nice. I'm putting off drawing avatars because I have a hard time drawing my own characters... Pthhh.
+EDIT
+Now I know WHY I put off making avatars... I stink at it.
 [![Entinal Attack WIP](games/phpThumb.php?src=../mygames/images/58/5697.gif&w=175)](games.php?image=5697)

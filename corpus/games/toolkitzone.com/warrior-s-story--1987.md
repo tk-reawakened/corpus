@@ -12,12 +12,12 @@ author: "Angel-Of-Osmond"
 repliers: []
 authors: ["Angel-Of-Osmond"]
 comments_present: 0
+f_about: "No information added."
 f_description: "In a era where kingdoms rise and fall like ocean tides, one man will rise up whether he desires it or not."
 f_led_by: "Angel-Of-Osmond"
 f_rating: "1 vote cast"
 f_status: "Demo"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__mode_files_game_1987", captured: "20060612020327", sha256: "35e9db47427dd1b61cd26d535971e57216615788acacd0219395e296e402724a", wayback_url: "https://web.archive.org/web/20060612020327/http://toolkitzone.com/games.php?mode=files&game=1987"}
   - {path: "wayback/toolkitzone.com/games.php__mode_files_game_1987-aec779", captured: "20060612020327", sha256: "35e9db47427dd1b61cd26d535971e57216615788acacd0219395e296e402724a", wayback_url: "https://web.archive.org/web/20060612020327/http://www.toolkitzone.com/games.php?mode=files&game=1987"}
@@ -72,14 +72,10 @@ May 28, 2006
 May 27, 2006
 May 27, 2006
 May 25, 2006
-0 images
-No images in this gallery.
-2 images
 [![New Mwin Success](games/phpThumb.php?src=../mygames/images/1987/6452.png&w=110)](games.php?image=6452)
 [![New Mwin Attempt](games/phpThumb.php?src=../mygames/images/1987/6451.png&w=110)](games.php?image=6451)
 June 2, 2006
 June 2, 2006
-4 images
 [![Raigen](games/phpThumb.php?src=../mygames/images/1987/6385.jpg&w=110)](games.php?image=6385)
 [![Rickettz](games/phpThumb.php?src=../mygames/images/1987/6343.jpg&w=110)](games.php?image=6343)
 [![James](games/phpThumb.php?src=../mygames/images/1987/6342.jpg&w=110)](games.php?image=6342)
@@ -88,8 +84,63 @@ May 30, 2006
 May 27, 2006
 May 27, 2006
 May 27, 2006
-0 images
-No images in this gallery.
-0 images
-No images in this gallery.
 [![Rickettz](games/phpThumb.php?src=../mygames/images/1987/6343.jpg&w=175)](games.php?image=6343)
+
+## News
+
+**News Items** (6)
+June 4 2006, 1:42 pm
+I wanted to put my game in a full screen mode, but sadly, the default save will not work. I don't know if its just my computer, but I suppose it doesn't matter. When the final version is released, it will sadly be only in a window mode....
+June 1 2006, 5:07 pm
+No, I didn't find three quarters! My game is nearing completion! Though an actual time might be a bit much, I suspect it is now down to a matter of days. I plan to leave out a custom menu system for this one, but I do plan to implement it on my ne...
+May 30 2006, 10:12 pm
+I'm going to be sporting a spiffy custom messege window for the full version of my game. It seems like a rather nice alternative to making a custom menu, and besides, all the coding for the latter would make me pass out. Though, I may consider a me...
+May 30 2006, 11:32 am
+With my demo "done" and uploaded for play, I'm going to get back to work on the final version, fixing bugs along the way and rediong a board or two. Needless to say, I'm thinking of doing boards that dont scroll, as it seems to mess up the battle sy...
+May 16 2006, 1:53 pm
+My custom menu system is complete, so my battle system should be even easier to make, but I can't seem to sit down and do it. Must be the anticipation. I think I'll take a break and just work on the rest of my game. I'll save the development of a ...
+
+## News — page 2
+
+May 12 2006, 1:41 pm
+Yeah, I don't plan on making this game anywhere past 30 minutes in length. Thats good for me, because now I don't have to worry about the high expectatios of making the greatest and longest game ever. I've tried a few times with that in my system, ...
+
+## Media
+
+Found a media item for this game? Then click [here](games.php?mode=media&view=report&game=1987) and tell us about it!
+
+## Feedback
+
+**Feedback** (1)
+**TK Game Boy**
+June 1 2006, 12:38 am
+Very good. I like this demo. I'll give you to good, bad, and ugly about it.
+Good:
++The demo is very playable. It runs smooth.
++The programming is very nice though this is only basing on the Mwin which is a...
+
+## Overview
+
+I wanted to put my game in a full screen mode, but sadly, the default save will not work. I don't know if its just my computer, but I suppose it doesn't matter. When the final version is released, it will sadly be only in a window mode.... **[ [more](games.php?news=3369)]**
+June 5 2006, 6:42 pm
+[Warrior\'s Story Full Version](games.php?file=452) (Full Game) by Angel-Of-Osmond
+The final version is here, but to say the least, this is just getting my feet wet for the game I and my team of friends are working on.
+Added extras include...
+Added story line
+One extra main character
+
+## mode=images, view=0
+
+**In-Game Gallery** (7)
+[![Title Screen](games/phpThumb.php?src=../mygames/images/1987/6322.jpg&w=110)](games.php?image=6322)
+[![Soul Menu](games/phpThumb.php?src=../mygames/images/1987/6216.jpg&w=110)](games.php?image=6216)
+[![The Angel\'s Menu System](games/phpThumb.php?src=../mygames/images/1987/6206.jpg&w=110)](games.php?image=6206)
+May 13, 2006
+May 12, 2006
+
+## mode=files, view=1
+
+**Demo Folder** (1)
+May 30 2006, 1:11 am
+Okay, this should be simple. Just click on the link and click the download button. After that, a new screen comes up with text saying download the file now. Just click on that and you know the rest.
+I have played through myself, so ...

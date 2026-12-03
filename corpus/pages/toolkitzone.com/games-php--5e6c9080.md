@@ -14,11 +14,10 @@ authors: ["Pickleboy11"]
 comments_present: 0
 f_description: "A game where characters come together into one world and are forced to do an evil bidding."
 f_led_by: "Pickleboy11"
-f_other_members: ", , , , , , , Greg drcrazy4 Gem_S TK Game Boy Walker-san PickleboyII Seafroggys tc"
+f_other_members: "Greg, drcrazy4, Gem_S, TK Game Boy, Walker-san, PickleboyII, Seafroggys, tc"
 f_rating: "0 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__news_2982", captured: "20060325050157", sha256: "9332e845491321cc385da228dce259ed33a7c1ecba44c0dd87c2bddee5999eda", wayback_url: "https://web.archive.org/web/20060325050157/http://www.toolkitzone.com:80/games.php?news=2982&PHPSESSID=b425d785ec2d7108d407c1d97d428595"}
 ---
@@ -29,7 +28,7 @@ February 17, 2006, 8:16 am
 Design
 A game where characters come together into one world and are forced to do an evil bidding.
 **Brass Wing (DOTT)**
-by Pickleboy11 **The Characters**
+**The Characters** by Pickleboy11
 February 9 2006, 6:31 pm
 All sprites will stay the same, looks and size.
 No comments.

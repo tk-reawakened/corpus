@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 f_about: "The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects."
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/library.php__user_157", captured: "20060612043735", sha256: "106328593e68be4d05e911b6b76ea3841cb64f91c923902a2f4de60472ae5824", wayback_url: "https://web.archive.org/web/20060612043735/http://toolkitzone.com/library.php?user=157"}
 ---
@@ -53,8 +53,8 @@ Second part of Khin's Sprite Drawing Tutorial looks at making your character wal
 The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects.
 **Single Keyword**
 **Search In**
-keywords author
+keywordsauthor
 **Results per Page**
-5 10 20 30 40 50
+51020304050
 **Sort By**
-author date added title type
+authordate addedtitletype

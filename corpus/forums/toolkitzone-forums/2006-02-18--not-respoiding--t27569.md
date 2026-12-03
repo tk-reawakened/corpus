@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=27569"
 written: "2006-02-18T09:31:00"
 last_post: "2006-02-18T11:19:00"
 date_confidence: "exact"
-captured: ["20060305160046"]
+captured: ["20060305155239", "20060305160046"]
 author: "leonheart"
 repliers: ["nex666"]
 authors: ["leonheart", "nex666"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "utf-8"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_299443_amp_3Bsid_41a8f0424612fd95602078968b75364d", captured: "20060305160046", sha256: "ae185915040674afa713f52742e858ea0565b39e87c06c0c5b6de12dee8ba290", wayback_url: "https://web.archive.org/web/20060305160046/http://toolkitzone.com/forums/viewtopic.php?p=299443&amp%3Bsid=41a8f0424612fd95602078968b75364d"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_27569_amp_3Bsid_41a8f0424612fd95602078968b75364d", captured: "20060305155239", sha256: "5c28fa13842732f7eef121cb5603aafc9aeba16dce2c19e0768fb51796b9c499", wayback_url: "https://web.archive.org/web/20060305155239/http://toolkitzone.com/forums/viewtopic.php?t=27569&amp%3Bsid=41a8f0424612fd95602078968b75364d"}
 links: []
 ---
 

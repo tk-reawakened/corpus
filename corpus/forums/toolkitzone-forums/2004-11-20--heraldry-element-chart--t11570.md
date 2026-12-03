@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11570"
 written: "2004-11-20T09:01:00"
 last_post: "2005-03-18T19:22:00"
 date_confidence: "exact"
-captured: ["20050114191813", "20050318182941", "20050318183252", "20050318183257", "20050318183340", "20050318183356", "20050318183455", "20050318183503", "20050318183511", "20050318183516", "20050318183520", "20050321231109", "20050321231117", "20050321231132", "20050321231213", "20050321231334", "20050321231403", "20050321231414", "20050321231418", "20050321231530", "20050321231626", "20050321231703", "20050321231757", "20050321231821", "20050321231829", "20050321231917", "20050325113929", "20050325114107", "20050325114226", "20050325114315"]
+captured: ["20050114191813", "20050122223219", "20050318182941", "20050318183252", "20050318183257", "20050318183340", "20050318183356", "20050318183455", "20050318183503", "20050318183511", "20050318183516", "20050318183520", "20050321231109", "20050321231117", "20050321231132", "20050321231213", "20050321231334", "20050321231403", "20050321231414", "20050321231418", "20050321231530", "20050321231626", "20050321231703", "20050321231757", "20050321231821", "20050321231829", "20050321231917", "20050325113929", "20050325114107", "20050325114226", "20050325114315"]
 author: "khin"
 repliers: ["Ross L.", "Sevat Syvalluis", "Frei", "eternal gladiator", "machsprinter", "Plasmius"]
 authors: ["khin", "Ross L.", "Sevat Syvalluis", "Frei", "eternal gladiator", "machsprinter", "Plasmius"]
@@ -20,8 +20,8 @@ pages_present: [1, 2]
 pages_total: 2
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_127597_amp_", captured: "20050321231213", sha256: "0b162fb1b3cb05697b7f1c1f26326e94067adf087f716c6b513ec8e398cf9104", wayback_url: "https://web.archive.org/web/20050321231213/http://www.toolkitzone.com/forums/viewtopic.php?p=127597&amp="}
@@ -54,6 +54,7 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_133656_amp_", captured: "20050318183252", sha256: "6da028d29674eca9e3dbcf6e422d7b22e74402f2e9ddb586aaab69394eb9b71b", wayback_url: "https://web.archive.org/web/20050318183252/http://www.toolkitzone.com/forums/viewtopic.php?p=133656&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_133848", captured: "20050318183455", sha256: "51aed5c13e0b68c50ded0cd2273abf443c1c7af4c1504e149d01f49582872798", wayback_url: "https://web.archive.org/web/20050318183455/http://www.toolkitzone.com/forums/viewtopic.php?p=133848"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_133848_amp_", captured: "20050114191813", sha256: "a26792aa096d173c09299257da217b65794f1ad780e6f5a10a9da04d3e905144", wayback_url: "https://web.archive.org/web/20050114191813/http://www.toolkitzone.com/forums/viewtopic.php?p=133848&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11570_amp_", captured: "20050122223219", sha256: "10bdc7d983fad93bc6634db8a6ebe6ed9db310cb4f9bf3830f7eb9c9a6d2d2c4", wayback_url: "https://web.archive.org/web/20050122223219/http://www.toolkitzone.com/forums/viewtopic.php?t=11570&amp="}
 links:
   - {url: "http://www.geocities.com/piartsco/Heraldry_element_chart.jpg", status: "external", local: null}
 ---

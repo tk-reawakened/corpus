@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/godiva.mysticsoftware.net/alpha/story.htm", captured: "20020610090235", sha256: "16f5c8bb5f678a68e3fcd299b6bae77d947a22026904037ea47f9b823b42f572", wayback_url: "https://web.archive.org/web/20020610090235/http://godiva.mysticsoftware.net/alpha/story.htm"}
 ---

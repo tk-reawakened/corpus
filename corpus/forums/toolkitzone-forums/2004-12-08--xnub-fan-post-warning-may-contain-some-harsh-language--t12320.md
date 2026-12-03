@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12320"
 written: "2004-12-08T14:52:00"
 last_post: "2004-12-16T15:43:00"
 date_confidence: "exact"
-captured: ["20050119211523"]
+captured: ["20050119211523", "20050125194752"]
 author: "Sevat Syvalluis"
 repliers: ["Ross L.", "Randy"]
 authors: ["Sevat Syvalluis", "Ross L.", "Randy"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_139964_amp_", captured: "20050119211523", sha256: "e7e8b96031d8771ebd0e76d6ac3a8bd35eec1ad65d4556ea4417eafad492d6d5", wayback_url: "https://web.archive.org/web/20050119211523/http://www.toolkitzone.com/forums/viewtopic.php?p=139964&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12320_amp_", captured: "20050125194752", sha256: "cf0760d0edb568e681b4238cae001a61808d10b0e657d18667ba2a92db664cd9", wayback_url: "https://web.archive.org/web/20050125194752/http://www.toolkitzone.com/forums/viewtopic.php?t=12320&amp="}
 links:
   - {url: "http://www.chumwv.com/", status: "external", local: null}
   - {url: "http://www.god-machine.net", status: "external", local: null}

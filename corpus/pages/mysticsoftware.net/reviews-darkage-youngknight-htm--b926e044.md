@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/reviews/darkage_youngknight.htm", captured: "20020816124155", sha256: "ba38d5fbbe86b0d7f88cc5c65552e46c9c088941a99ea858c08471b71ffe9c50", wayback_url: "https://web.archive.org/web/20020816124155/http://www.mysticsoftware.net/reviews/darkage_youngknight.htm"}
 ---
@@ -32,6 +32,7 @@ source_captures:
 ![](../images/top-ne.gif)
 ![](../images/top-w.gif)
 Plug-ins
+- Savage
 ![](../images/top-e.gif)
 ![](../images/top-sw.gif)
 ![](../images/top-s.gif)
@@ -41,7 +42,8 @@ Plug-ins
 ![](../images/top-ne.gif)
 ![](../images/top-w.gif)
 **Dark Age**
-Reviewer: Young Knight Game Author: Xorlak
+Reviewer: Young Knight
+Game Author: Xorlak
 **Graphics: 19/20**
 I liked the tiles, but some looked a little different from others. I don't frown on this mixing, but at times, it took away from the gameplay. Other than that, there were some good battle backgrounds and well-drawn out boards. Also, when you use an elixir, the border lights up, which I think is pretty cool.
 **Sound: 20/20**

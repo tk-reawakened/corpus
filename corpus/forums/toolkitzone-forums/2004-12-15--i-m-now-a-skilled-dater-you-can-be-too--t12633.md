@@ -8,34 +8,133 @@ skin: "phpbb2"
 thread_id: "12633"
 title: "I'm now a skilled dater. You can be too!"
 original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12633"
-written: "2004-12-15T02:53:00"
+written: "2004-12-15T01:12:00"
 last_post: "2004-12-15T17:33:00"
 date_confidence: "exact"
-captured: ["20050119211922"]
-author: "nova11"
-repliers: ["Dark Paladin", "matt72186", "GibbZ", "Perdition", "blackpanther6389", "Cesque", "Horizon", "Spyder", "Ivan"]
-authors: ["nova11", "Dark Paladin", "matt72186", "GibbZ", "Perdition", "blackpanther6389", "Cesque", "Horizon", "Spyder", "Ivan"]
-posts_present: 15
-pages_present: [2]
+captured: ["20050119211922", "20050129185818"]
+author: "Master Tamer"
+repliers: ["sivart", "mr picso", "fireemblempridex", "Dont_Think_So", "Alex0Xander", "Eternal EoN", "Slasher", "seveneternal", "Ersuis", "Marc", "Perdition", "nova11", "Dark Paladin", "matt72186", "GibbZ", "blackpanther6389", "Cesque", "Horizon", "Spyder", "Ivan"]
+authors: ["Master Tamer", "sivart", "mr picso", "fireemblempridex", "Dont_Think_So", "Alex0Xander", "Eternal EoN", "Slasher", "seveneternal", "Ersuis", "Marc", "Perdition", "nova11", "Dark Paladin", "matt72186", "GibbZ", "blackpanther6389", "Cesque", "Horizon", "Spyder", "Ivan"]
+posts_present: 30
+pages_present: [1, 2]
 pages_total: 4
 posts_per_page: 15
 complete: false
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps:
-  - {page: 1, start: 1, end: 15, url: "http://toolkitzone.com/forums/viewtopic.php?t=12633", reason: "never-captured"}
   - {page: 3, start: 31, end: 45, url: "http://toolkitzone.com/forums/viewtopic.php?t=12633&start=30", reason: "never-captured"}
   - {page: 4, start: 46, end: 60, url: "http://toolkitzone.com/forums/viewtopic.php?t=12633&start=45", reason: "never-captured"}
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_140041_amp_", captured: "20050119211922", sha256: "eab1efd0cbbc5c2380e9652985b5d46e246adfc07536c3ba04d449eb27707f67", wayback_url: "https://web.archive.org/web/20050119211922/http://www.toolkitzone.com/forums/viewtopic.php?p=140041&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12633_amp_", captured: "20050129185818", sha256: "6a86ab8ae9f655f6a7dc9c4f17367a1b25ce9f1e7c1108cf2a47d5131b17a1d3", wayback_url: "https://web.archive.org/web/20050129185818/http://www.toolkitzone.com/forums/viewtopic.php?t=12633&amp="}
 links:
   - {url: "http://www.links2love.com", status: "external", local: null}
 ---
 
 # I'm now a skilled dater. You can be too!
 
-> [!missing] gap:1-15 · http://toolkitzone.com/forums/viewtopic.php?t=12633 · never-captured
-> Page 1 of 4 was not recovered.
+### Master Tamer · 2004-12-15 01:12 · #B139783
+
+[www.links2love.com](http://www.links2love.com)
+it's great site that teaches you all need to know! It tells you about Kissing terms, how to tell if she likes you, etc! For geek with little balls Wink
+Anyway, I saw some girl topics (Dark Pladin and spitfire), so I decided they needed this.
+
+### sivart · 2004-12-15 01:14 · #B139787
+
+LOL , dont you pickup on making out when it happens? Guess not now kids can use there computer to learn how to kiss
+
+### mr picso · 2004-12-15 01:20 · #B139789
+
+I haven't gone there, but I htink it's safe to say you shouldn't take advice from a website.
+Instead of reading "What women like" on some website, how about you talk you a girl and maybe... I don't know... learn from her what she likes.
+Just an idea.
+
+### Master Tamer · 2004-12-15 01:22 · #B139790
+
+**mr picso wrote:**
+
+> I haven't gone there, but I htink it's safe to say you shouldn't take advice from a website.
+> Instead of reading "What women like" on some website, how about you talk you a girl and maybe... I don't know... learn from her what she likes.
+> Just an idea.
+>
+
+Naw....The site teaches you about how to be a good lover and the steps, how to do things, etc that makes her like you.
+
+### sivart · 2004-12-15 01:27 · #B139793
+
+If she doesnt like you for who you are , don't waste your time. If it's 'The girl' your ''smarts'' can lead you from there.
+
+### fireemblempridex · 2004-12-15 01:46 · #B139816
+
+Woo hoo! Finally, now I know what women like. If I kiss them correctly, I can get a girlfriend!
+Thank you Master Tamer!
+
+### Dont_Think_So · 2004-12-15 01:47 · #B139818
+
+If I were a girl, I would find it insulting to see that you actually believe there is a certain 'recipe' to getting girls to like you.
+I am not, however, although I think the point still stands.
+
+### Master Tamer · 2004-12-15 01:49 · #B139819
+
+**fireemblempridex wrote:**
+
+> Woo hoo! Finally, now I know what women like. If I kiss them correctly, I can get a girlfriend!
+> Thank you Master Tamer!
+>
+
+I'm guessing this scarasm....
+
+### Alex0Xander · 2004-12-15 01:51 · #B139823
+
+**Master Tamer wrote:**
+
+> www.links2love.com
+> it's great site that teaches you all need to know! It tells you about Kissing terms, how to tell if she likes you, etc! For geek with little balls Wink
+> Anyway, I saw some girl topics (Dark Pladin and spitfire), so I decided they needed this.
+>
+
+=P I don't think he realizes that he called himself a "geek with small balls".
+I agree with Picso. Girls are not aliens or something we need to study from behind a bullet proof glass. Their humans, and once you little boys realize that, I think you may have an actual chance with a girl.
+
+### Eternal EoN · 2004-12-15 01:54 · #B139824
+
+MT, please get cancer. -_-
+If you have to go to a website to learn how to get girls, there's either something wrong with your character, or you're in the wrong place.
+
+### Slasher · 2004-12-15 02:11 · #B139862
+
+...Have you tested the methods on this website before you so boldly stated that you're a "skilled dater"?
+You know, the World really is falling into a depressing state when websites come out with tutorials on how to "make love" or something --- are we seriously that lazy to not go and experience the failure and success of that "first time for everything"?
+'Tis as if everything must be handed to us on a golden platter.
+
+### seveneternal · 2004-12-15 02:20 · #B139873
+
+Yeah, I also recommend the book "Girls for dummies".
+.......
+
+### Ersuis · 2004-12-15 02:45 · #B139903
+
+**Master Tamer wrote:**
+
+> Anyway, I saw some girl topics (Dark Pladin and spitfire), so I decided they needed this.
+>
+
+lol
+Some may not like you, MT, but I find you more than amusing enough. :)
+
+### Marc · 2004-12-15 02:46 · #B139905
+
+**Eternal EoN wrote:**
+
+> MT, please get cancer. -_-
+>
+
+Cancer is not quick enough. AIDs is more like it.
+
+### Perdition · 2004-12-15 02:51 · #B139914
+
+His own stupidity will end up killing him and it'll be much more amusing than aids or cancer ^^
 
 ### nova11 · 2004-12-15 02:53 · #B139917
 

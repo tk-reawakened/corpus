@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12227"
 written: "2004-12-06T14:32:00"
 last_post: "2004-12-07T01:04:00"
 date_confidence: "exact"
-captured: ["20041215093900", "20050115140758", "20050116084151", "20050116084307", "20050116084331", "20050116084339"]
+captured: ["20041215093900", "20050115140758", "20050116084151", "20050116084307", "20050116084331", "20050116084339", "20050125050532"]
 author: "TK Game Boy"
 repliers: ["Ivan", "machsprinter", "angelis"]
 authors: ["TK Game Boy", "Ivan", "machsprinter", "angelis"]
@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_135528_amp_", captured: "20050115140758", sha256: "51286ae7201435957337529133b39484c9f87c65bb7be1e78b9fd049304be773", wayback_url: "https://web.archive.org/web/20050115140758/http://www.toolkitzone.com/forums/viewtopic.php?p=135528&amp="}
@@ -30,6 +30,7 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_135671_amp_", captured: "20050116084339", sha256: "c7428b72e4e7c69f23b5f0dd9eca4c4fbadeef8597797a4b7d7a140ea0dbc043", wayback_url: "https://web.archive.org/web/20050116084339/http://www.toolkitzone.com/forums/viewtopic.php?p=135671&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_135771", captured: "20050116084151", sha256: "854bf27dbe69d3c42e725237072eaaf7f2a474220848e7474b03db6bac9bba8b", wayback_url: "https://web.archive.org/web/20050116084151/http://www.toolkitzone.com/forums/viewtopic.php?p=135771"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_135771_amp_", captured: "20041215093900", sha256: "a88d5a7c0938d26ebb364dbf98cc36d4166241059649df064d75f4ec2f95bbc2", wayback_url: "https://web.archive.org/web/20041215093900/http://www.toolkitzone.com/forums/viewtopic.php?p=135771&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12227_amp_", captured: "20050125050532", sha256: "26567bdf9e4d465a78b525a1c5debff78d436088a56eba3d223d3f54471ba65b", wayback_url: "https://web.archive.org/web/20050125050532/http://www.toolkitzone.com/forums/viewtopic.php?t=12227&amp="}
 links:
   - {url: "http://jupiter.walagata.com/w/tkgameboy/martin_01.gif", status: "external", local: null}
   - {url: "http://jupiter.walagata.com/w/tkgameboy/martin_02.gif", status: "external", local: null}

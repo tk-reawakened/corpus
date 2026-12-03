@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/submariner"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Submariner"
 original_url: "http://forums.mysticsoftware.net/art/submariner"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/submariner", captured: "20211024100600", sha256: "c532292218b5ba5cc0b35d6467394223624663c345e94b75eaf4d83c34cd4ca3", wayback_url: "https://web.archive.org/web/20211024100600/http://forums.mysticsoftware.net/art/submariner"}
 ---
 
-# - Menu ☰
+# Submariner
 
-Submariner
 [![](/i/standard/submariner.png)](/art/submariner?size=big)
-| [Big Version](/art/submariner?size=big) [Download Hi-Res](/i/full/submariner.png)
-Submariner
+[Big Version](/art/submariner?size=big) | [Download Hi-Res](/i/full/submariner.png)
 Drawn **June 25th, 2017**
 Commission for Plazmastorm!
 [url=https://art.by.virmir.com/art/submariner][img]https://art.by.virmir.com/i/thumb/submariner.png[/img][/url]

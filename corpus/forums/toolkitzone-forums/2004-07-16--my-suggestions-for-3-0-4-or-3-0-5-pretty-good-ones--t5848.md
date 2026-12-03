@@ -3,7 +3,7 @@ kind: forum-thread
 id: "toolkitzone-forums/5848"
 site: "toolkitzone.com"
 board: "toolkitzone.com forums (phpBB2)"
-forum: "suggestions &amp; bugs"
+forum: "toolkit 3.x"
 skin: "phpbb2"
 thread_id: "5848"
 title: "My Suggestions for 3.0.4 or 3.0.5,(Pretty good ones)"
@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=5848"
 written: "2004-07-16T20:37:00"
 last_post: "2004-08-28T01:50:00"
 date_confidence: "exact"
-captured: ["20040905121921", "20040928044234"]
+captured: ["20040905121921", "20040906182240", "20040928044234"]
 author: "ViperCat"
 repliers: ["KSNiloc", "joao_foscarini", "Akura_TheDragonBlader", "Occasionally_Correct", "seveneternal", "Rueben", "Nick", "Gurgan Dellik", "matt72186", "catwhowalksbyhimself", "Pests", "Linkin", "reignofmagic"]
 authors: ["ViperCat", "KSNiloc", "joao_foscarini", "Akura_TheDragonBlader", "Occasionally_Correct", "seveneternal", "Rueben", "Nick", "Gurgan Dellik", "matt72186", "catwhowalksbyhimself", "Pests", "Linkin", "reignofmagic"]
@@ -20,12 +20,13 @@ pages_present: [1, 2]
 pages_total: 2
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_64673_amp_", captured: "20040905121921", sha256: "90b846f3ea1afd931f0eb5fb211c22d68091c4d8c572d869491debd7828bbc8c", wayback_url: "https://web.archive.org/web/20040905121921/http://www.toolkitzone.com/forums/viewtopic.php?p=64673&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_77381_amp_", captured: "20040928044234", sha256: "29d958a19e52f33933f6b8e7597fe4aa71c139fadec36c652710a84346a2148c", wayback_url: "https://web.archive.org/web/20040928044234/http://www.toolkitzone.com/forums/viewtopic.php?p=77381&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_5848_amp_", captured: "20040906182240", sha256: "9e94fc95ef468996e4d716e81a32f0c383218946071cd02400c43fb188563803", wayback_url: "https://web.archive.org/web/20040906182240/http://www.toolkitzone.com/forums/viewtopic.php?t=5848&amp="}
 links:
   - {url: "http://darkage.mysticsoftware.net", status: "captured", local: "wayback/mysticsoftware.net/darkage.mysticsoftware.net/index-431440"}
   - {url: "http://mars.walagata.com/w/asimir/marc.GIF", status: "external", local: null}

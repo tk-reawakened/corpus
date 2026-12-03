@@ -16,9 +16,8 @@ f_description: "Jellyphant's first proper game. Based in a medieval period. A sa
 f_led_by: "Night_Elf"
 f_rating: "2 votes cast"
 f_status: "Development"
-f_toolkit_version: "2.x"
 f_website: "Jellyphant"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_2621", captured: "20051230124133", sha256: "edc2cddbafe73b3e08e7c46368f924f5f0c815053c69e38915d1561a6c38e07e", wayback_url: "https://web.archive.org/web/20051230124133/http://www.toolkitzone.com/games.php?image=2621"}
 ---
@@ -30,7 +29,8 @@ Development
 Jellyphant's first proper game. Based in a medieval period. A saboteur called Faller was sent into a rebellious faction and was betrayed, and forced to flee. He must return to the king, and kill the traitor.
 **The Rising**
 April 15 2005, 11:45 am
-This is a mock up of the battle system. I kept the mock-up simple, I shall be a little more adventureous with the actual system.
+This is a mock up of the battle system.
+I kept the mock-up simple, I shall be a little more adventureous with the actual system.
 ![Battle system](/mygames/images/211/2621.jpg)
 April 16 2005, 7:34 am
 i like the battle window sort of, its very unique its just your characters hp and smp looks kinda dull, i like the enemie(the blue thing) and the character gives out a unique cartoony look, good job

@@ -13,20 +13,20 @@ repliers: []
 authors: []
 comments_present: 0
 duplicate_of: "toolkitzone.com/toolkitzone.com/blog.php?a=comments&id=1032"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/blog.php__a_comments_id_149", captured: "20040911002723", sha256: "429288be590b76016b092c522ae3ada6e35436871e1e85f74c5bdf3645bb04e8", wayback_url: "https://web.archive.org/web/20040911002723/http://www.toolkitzone.com/blog.php?a=comments&id=149"}
 ---
 
 # number of recent entries
 
-5 10 20 30 40 50
+51020304050
 **results per page**
-5 10 20 30 40 50
+51020304050
 **characters shown**
-entire entry 100 200 300 400 500
+entire entry100200300400500
 blogs > recent entries
-(10) **recent entries**
+**recent entries** (10)
 10 September, 2004
 "Bah too bad the real world isn't like it is in Static Shock or Batman and Robin where the theives always get caught and prossicuted. Nope the real world is where they get caught and get away. I said this leading up to a story that happened at work today I was setting up an end cap full of merchandise today when I hear a "Pop!" then a "SQeeeeeesh!". I turn the corner to find 2 little kids spraying glow in the dark silly string all over the place. I tell em "you gonna have to pay for that.""...
 10 September, 2004

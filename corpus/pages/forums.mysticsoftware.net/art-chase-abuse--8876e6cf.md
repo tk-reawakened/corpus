@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/chase_abuse"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Chase Abuse"
 original_url: "http://forums.mysticsoftware.net/art/chase_abuse"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/chase_abuse", captured: "20210725055025", sha256: "c8416ef332a6b52735919b86f97cd6b850ca798dbe47ec249f1f7bb46ceda167", wayback_url: "https://web.archive.org/web/20210725055025/http://forums.mysticsoftware.net/art/chase_abuse"}
 ---
 
-# - Menu ☰
+# Chase Abuse
 
-Chase Abuse
 [![](/i/standard/chase_abuse.png)](/art/chase_abuse?size=big)
-| [Big Version](/art/chase_abuse?size=big) [Download Hi-Res](/i/full/chase_abuse.png)
-Chase Abuse
+[Big Version](/art/chase_abuse?size=big) | [Download Hi-Res](/i/full/chase_abuse.png)
 Drawn **November 20th, 2020**
 Lots of orange.
 [url=https://art.by.virmir.com/art/chase_abuse][img]https://art.by.virmir.com/i/thumb/chase_abuse.png[/img][/url]

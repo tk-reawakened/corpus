@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=5817"
 written: "2004-07-16T06:23:00"
 last_post: "2004-07-16T13:36:00"
 date_confidence: "exact"
-captured: ["20040920063115"]
+captured: ["20040920063115", "20040929152810"]
 author: ".hacker"
 repliers: ["seveneternal", "Z-rock", "joao_foscarini", "Whist"]
 authors: [".hacker", "seveneternal", "Z-rock", "joao_foscarini", "Whist"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_59963_amp_", captured: "20040920063115", sha256: "1ba4dcd764bd6bc19206410ae53a1902cbaddbd689dc275206bce62b2776667b", wayback_url: "https://web.archive.org/web/20040920063115/http://www.toolkitzone.com/forums/viewtopic.php?p=59963&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_5817_amp_", captured: "20040929152810", sha256: "bf2c45a95b6b2769ca6c00645291cf81be53a08eb4ed9282cab751d4ada92f4c", wayback_url: "https://web.archive.org/web/20040929152810/http://www.toolkitzone.com/forums/viewtopic.php?t=5817&amp="}
 links:
   - {url: "http://dontemailmeanycrap.com/avatar.gif", status: "external", local: null}
   - {url: "http://gigex.com/gp/frame.asp?id=2008&cid=5&PackageId=0054000025&source=00001&css=default&AV=0&UA=0&AX=XX&SU=&FF=0&Ads_On=1&Retail_On=1&WA=1&PH=&PW=", status: "external", local: null}

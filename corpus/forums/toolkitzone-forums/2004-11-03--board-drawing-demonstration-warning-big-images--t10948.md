@@ -8,26 +8,31 @@ skin: "phpbb2"
 thread_id: "10948"
 title: "Board Drawing Demonstration(Warning:big images)"
 original_url: "http://toolkitzone.com/forums/viewtopic.php?t=10948"
-written: "2004-11-03T21:56:00"
+written: "2004-11-03T04:43:00"
 last_post: "2004-12-19T12:30:00"
 date_confidence: "exact"
-captured: ["20050117154931"]
-author: "machsprinter"
-repliers: ["codenothing", "eternal gladiator", "khin", "JuanK_CorP", "DarkwinterDreams", "zyrshnikashnu", "mr picso"]
-authors: ["machsprinter", "codenothing", "eternal gladiator", "khin", "JuanK_CorP", "DarkwinterDreams", "zyrshnikashnu", "mr picso"]
-posts_present: 10
-pages_present: [2]
+captured: ["20050117154931", "20050121203925"]
+author: "khin"
+repliers: ["mr picso", "Ross L.", "Perdition", "tacofernandez", "Delano", "machsprinter", "Slasher", "blackpanther6389", "seveneternal", "Cesque", "nico", "codenothing", "eternal gladiator", "JuanK_CorP", "DarkwinterDreams", "zyrshnikashnu"]
+authors: ["khin", "mr picso", "Ross L.", "Perdition", "tacofernandez", "Delano", "machsprinter", "Slasher", "blackpanther6389", "seveneternal", "Cesque", "nico", "codenothing", "eternal gladiator", "JuanK_CorP", "DarkwinterDreams", "zyrshnikashnu"]
+posts_present: 25
+pages_present: [1, 2]
 pages_total: 2
 posts_per_page: 15
-complete: false
-encoding: latin-1
-converter_version: "1"
-gaps:
-  - {page: 1, start: 1, end: 15, url: "http://toolkitzone.com/forums/viewtopic.php?t=10948", reason: "never-captured"}
+complete: true
+encoding: "windows-1252"
+converter_version: "2"
+gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_137315_amp_", captured: "20050117154931", sha256: "1bc4fe87833396896f8a6c634a44142823d18886b518c473162ee8e0eb771840", wayback_url: "https://web.archive.org/web/20050117154931/http://www.toolkitzone.com/forums/viewtopic.php?p=137315&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_10948_amp_", captured: "20050121203925", sha256: "6b9e6667ad1e84c9ea67e4ad3f1567ccbdafa6a9a596189e7d8237aa16c53ff9", wayback_url: "https://web.archive.org/web/20050121203925/http://www.toolkitzone.com/forums/viewtopic.php?t=10948&amp="}
 links:
   - {url: "http://thanian-nation.com/dwd/site/img/khindwd.jpg", status: "external", local: null}
+  - {url: "http://www.icestormcity.com/piarts/heraldry/avesnap1.gif", status: "external", local: null}
+  - {url: "http://www.icestormcity.com/piarts/heraldry/avesnap2.gif", status: "external", local: null}
+  - {url: "http://www.icestormcity.com/piarts/heraldry/avesnap3.gif", status: "external", local: null}
+  - {url: "http://www.icestormcity.com/piarts/heraldry/avesnap4.gif", status: "external", local: null}
+  - {url: "http://www.icestormcity.com/piarts/heraldry/avesnap5.gif", status: "external", local: null}
   - {url: "http://www.mysticsoftware.net/piarts/parksnap1.gif", status: "never-captured", local: null}
   - {url: "http://www.mysticsoftware.net/piarts/parksnap2.gif", status: "never-captured", local: null}
   - {url: "http://www.mysticsoftware.net/piarts/parksnap3.gif", status: "never-captured", local: null}
@@ -38,8 +43,96 @@ links:
 
 # Board Drawing Demonstration(Warning:big images)
 
-> [!missing] gap:1-15 · http://toolkitzone.com/forums/viewtopic.php?t=10948 · never-captured
-> Page 1 of 2 was not recovered.
+### khin · 2004-11-03 04:43 · #B120681
+
+Hi. If you're wondering how i do my boards, i'll show them to you in a step-by-step sort of way:
+Step 1: Layout the board first. Using thick-lined pencil tool i draw outlines of how i want things to look. THere is however, one thing that i violate in my board-making--it's the perspective, or the vanishing points. To do this properly, one should plot a grid of sorts to determine the vanishing point of the scene and to establish the correct symmetry in the image. I don't do that, that's why the backgrounds in H:F are somewhat distorted.
+I don't use straight lines either. I draw them all in freehand. This is the effect i want to get anyway.
+![](http://www.icestormcity.com/piarts/heraldry/avesnap1.gif)
+Step 2:Refine the outlines by building up cognitive structures. You can see already that there will be houses, a footbridge, two levels of roadway, etc.
+![](http://www.icestormcity.com/piarts/heraldry/avesnap2.gif)
+Step 3: More details. Go into every structure and detail them. The level of detail depends on your imagination and perseverance
+![](http://www.icestormcity.com/piarts/heraldry/avesnap3.gif)
+Step 4:Lay down colors. Basic colors, that is. Mix and match until you are satisfied.
+![](http://www.icestormcity.com/piarts/heraldry/avesnap4.gif)
+Step 5:Shade it. Keep in mind the source of light! Add some finishing touches...it'll be done in no time.
+![](http://www.icestormcity.com/piarts/heraldry/avesnap5.gif)
+
+### mr picso · 2004-11-03 05:09 · #B120695
+
+Wow, that's awesome... I had never seen any of your boards before.
+two thumbs up!
+
+### Ross L. · 2004-11-03 06:47 · #B120736
+
+Awesome Khin. Now I can start making my boards! ^^ BTW my friend thought this board was a cartoon version of the entrance to Costa Del Sol in FF7. Coincidence? Razz
+
+### mr picso · 2004-11-03 06:54 · #B120739
+
+**Ross L. wrote:**
+
+> Awesome Khin. Now I can start making my boards! ^^ BTW my friend thought this board was a cartoon version of the entrance to Costa Del Sol in FF7. Coincidence? :P
+>
+
+Wow, now that you point that out, it really does look like that...
+Yeah, uh... that's all I had to add to the topic.
+
+### khin · 2004-11-03 07:08 · #B120743
+
+haha, tnx.
+In al honesty, i have not played FF7 through and through.
+I only got to the part where you get to meet Aeris, then been chased by some guys.
+So i'll say coincidence Wink
+
+### Perdition · 2004-11-03 07:23 · #B120747
+
+Shocked Wow, that's awesome.
+How long did that take you to make?
+
+### tacofernandez · 2004-11-03 08:17 · #B120751
+
+Very informative. I'll have to try something like this.
+
+### Delano · 2004-11-03 11:00 · #B120763
+
+Wow! It's great to see a board come to life like that. Do you draw and colour on a single layer or do you separate the outlines from the colour and shadows?
+Also, in this extended board, the bridge looks better with the righthand side in view!
+
+### machsprinter · 2004-11-03 13:35 · #B120784
+
+yea, that's pretty awesomesauce...however, probably VERY time consumnig to hand draw individually every board for the game.
+
+### Ross L. · 2004-11-03 13:40 · #B120785
+
+**machsprinter wrote:**
+
+> yea, that's pretty awesomesauce...however, probably VERY time consumnig to hand draw individually every board for the game.
+>
+
+Well this board took Khin 8 hours to make because he broke his pen tablet. Razz Khin must I send you a new one everytime you break one? Wink I wish I had that kind of money to do that....
+
+### Slasher · 2004-11-03 18:11 · #B120857
+
+I'm awe-struck. Incredibly good board.
+
+### blackpanther6389 · 2004-11-03 18:31 · #B120859
+
+Thats really tight but what I want to know is how you integrate that into your game cause the solid tiles and stuff only go by blocks. What do you use.
+
+### seveneternal · 2004-11-03 21:19 · #B120923
+
+It's good, but seems very time consuming.
+I think I'll stick to pixeling for making games.
+.......
+
+### Cesque · 2004-11-03 21:25 · #B120931
+
+Works pretty nice as a tutorial to pixelate something, but with trational hand art I've never used the technique of first making basic concept, then adding details, etc...
+I usually simply begin drawings things in their complete form from start, if it looks bad then I begin another sketch etc...
+
+### nico · 2004-11-03 21:53 · #B120944
+
+VERY NICE!!!!!!
 
 ### machsprinter · 2004-11-03 21:56 · #B120946
 

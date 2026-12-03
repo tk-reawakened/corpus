@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/chase_harpy"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Chase Harpy"
 original_url: "http://forums.mysticsoftware.net/art/chase_harpy"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/chase_harpy", captured: "20210725065456", sha256: "81933f5b5ea34a109f51182bc81323634f299fa3fbe4ce36b4016e8099d56eda", wayback_url: "https://web.archive.org/web/20210725065456/http://forums.mysticsoftware.net/art/chase_harpy"}
 ---
 
-# - Menu ☰
+# Chase Harpy
 
-Chase Harpy
 [![](/i/standard/chase_harpy.png)](/art/chase_harpy?size=big)
-| [Big Version](/art/chase_harpy?size=big) [Download Hi-Res](/i/full/chase_harpy.png)
-Chase Harpy
+[Big Version](/art/chase_harpy?size=big) | [Download Hi-Res](/i/full/chase_harpy.png)
 Drawn **June 8th, 2020**
 I don't even trust regular vixen Chase.
 [url=https://art.by.virmir.com/art/chase_harpy][img]https://art.by.virmir.com/i/thumb/chase_harpy.png[/img][/url]

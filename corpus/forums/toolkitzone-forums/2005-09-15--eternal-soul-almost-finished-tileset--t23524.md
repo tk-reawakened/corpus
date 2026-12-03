@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=23524"
 written: "2005-09-15T01:35:00"
 last_post: "2005-09-19T22:15:00"
 date_confidence: "exact"
-captured: ["20051231090934"]
+captured: ["20051030005818", "20051231090934"]
 author: "JuanK_CorP"
 repliers: ["new game maker", "Z", "Moo Of Doom", "I_Cant_Believe_Its_Me", "venstor"]
 authors: ["JuanK_CorP", "new game maker", "Z", "Moo Of Doom", "I_Cant_Believe_Its_Me", "venstor"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "utf-8"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_258657_amp_3Bsid_5a93ef6313f249674b6b63f9f54d07f2", captured: "20051231090934", sha256: "e4fd74cf8280041a35ba63fcd07eb01427be724be9cd8abf1af9dd4733b310b3", wayback_url: "https://web.archive.org/web/20051231090934/http://www.toolkitzone.com/forums/viewtopic.php?p=258657&amp%3Bsid=5a93ef6313f249674b6b63f9f54d07f2"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_23524_amp_3Bsid_1c851afe37ccbb9fb1374d4ef5cd908a", captured: "20051030005818", sha256: "783b8da631a0dbc19718fed37703c8d19b2d7eb321c0f4af0b9942b238ac7d88", wayback_url: "https://web.archive.org/web/20051030005818/http://www.toolkitzone.com/forums/viewtopic.php?t=23524&amp%3Bsid=1c851afe37ccbb9fb1374d4ef5cd908a"}
 links:
   - {url: "http://www.toolkitzone.com/mygames/images/422/4440.png", status: "never-captured", local: null}
 ---

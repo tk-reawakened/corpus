@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=30181"
 written: "2006-06-01T18:20:00"
 last_post: "2006-06-17T13:07:00"
 date_confidence: "exact"
-captured: ["20060628084444"]
+captured: ["20060628081621", "20060628084444"]
 author: "Xavier"
 repliers: ["Ryukenshen", "Khin", "Icbim", "UltimaWizard", "slipknot42388"]
 authors: ["Xavier", "Ryukenshen", "Khin", "Icbim", "UltimaWizard", "slipknot42388"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_327229_amp_3Bsid_3c64fbe8d7edab80a780b70e61bbd064", captured: "20060628084444", sha256: "84ce70e89f2eeeedc46edce0f3ecb2a43d9a9eefb3f9c01736dcc0eebef8e9e3", wayback_url: "https://web.archive.org/web/20060628084444/http://toolkitzone.com/forums/viewtopic.php?p=327229&amp%3Bsid=3c64fbe8d7edab80a780b70e61bbd064"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_30181_amp_3Bsid_3c64fbe8d7edab80a780b70e61bbd064", captured: "20060628081621", sha256: "613444a664df20e6a47ff633e407d3bf11991015c71e934764c78b8b92962ab3", wayback_url: "https://web.archive.org/web/20060628081621/http://toolkitzone.com/forums/viewtopic.php?t=30181&amp%3Bsid=3c64fbe8d7edab80a780b70e61bbd064"}
 links:
   - {url: "http://expo.indreams-studios.com/", status: "external", local: null}
   - {url: "http://expo.indreams-studios.com/?p=3", status: "external", local: null}

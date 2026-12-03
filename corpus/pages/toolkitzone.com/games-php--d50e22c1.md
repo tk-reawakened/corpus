@@ -17,8 +17,7 @@ f_led_by: "corim123"
 f_other_members: "drcrazy4"
 f_rating: "11 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__file_269", captured: "20051018044951", sha256: "4fc81a7f1e0b9da817233a4983c1afcf79e4fd316a82ec512d48b478d1288dd4", wayback_url: "https://web.archive.org/web/20051018044951/http://www.toolkitzone.com:80/games.php?file=269&PHPSESSID=f94a958cb47362e9983916984c751696"}
 ---
@@ -32,10 +31,11 @@ The sacred Jewel was the source of wealth and food for Kiya , now it has been to
 August 3 2005, 2:12 pm
 test version 2 see news for more details
 1 vote cast
-(8) **Download Tracker**
+**Download Tracker** (8)
 v = has voted on file | f = given project feedback | c = commented on file
 August 1 2005, 7:21 am
-lol 25MB...no way i'm gonna downlaod that. i still have a download limit you know :P
+lol 25MB...no way i'm gonna downlaod that.
+i still have a download limit you know :P
 August 2 2005, 4:49 am
 you really shouldn't use the custom tiles you know. And you should make the mwin font size smaller! And dont use the default character. I understand your a new b but so am i and i can do hundreds of different things on TK. I'm currently working on a menu
 August 2 2005, 5:16 pm

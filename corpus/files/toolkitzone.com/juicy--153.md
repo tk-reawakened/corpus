@@ -12,14 +12,11 @@ author: "Xavier"
 repliers: []
 authors: ["Xavier"]
 comments_present: 0
-f_author_source: "MrG"
 f_description: "The usual high standard from MrG as he introduced a great set of new features for RPG Code such as mouse functions and tile manipulation."
-f_downloads: "460"
 f_name: "Juicy"
 f_size: "124.0 kb"
 f_submitted_by: "Xavier"
-f_version: "1.0"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/fileman.php__id_3_file_153", captured: "20041029233809", sha256: "a298499ad9353e28a948b9a5b422a17903b1077ec3c13b1768c9a95303938405", wayback_url: "https://web.archive.org/web/20041029233809/http://www.toolkitzone.com/fileman.php?id=3&file=153"}
   - {path: "wayback/toolkitzone.com/fileman.php__id_5_file_153", captured: "20041104193540", sha256: "3fea80475a73d192d7fd1ce98f31e8fd33a0faa8ee225318e8e7b7f1c6245513", wayback_url: "https://web.archive.org/web/20041104193540/http://www.toolkitzone.com/fileman.php?id=5&file=153"}

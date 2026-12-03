@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 duplicate_of: "rpgtoolkit.net/rpgtoolkit.net/software/faq/tags/3d/"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/software/faq/tags/graphics/index", captured: "20111005010905", sha256: "838359fe3e69331a329b6bc46274a0341984987583fade3b0fd73d582b70ab79", wayback_url: "https://web.archive.org/web/20111005010905/http://rpgtoolkit.net/software/faq/tags/graphics/"}
 ---

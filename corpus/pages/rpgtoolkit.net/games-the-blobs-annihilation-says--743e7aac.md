@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/games/the-blobs-annihilation/says/index", captured: "20150429113954", sha256: "d7ea36ef02e6b39c4786e7e797612a7cb13a31d559641c5cab9d13f039a62e49", wayback_url: "https://web.archive.org/web/20150429113954/http://rpgtoolkit.net/games/the-blobs-annihilation/says/"}
 ---

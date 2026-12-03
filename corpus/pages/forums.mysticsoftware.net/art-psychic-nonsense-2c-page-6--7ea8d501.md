@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/psychic_nonsense%2C_page_6"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Psychic Nonsense, page 6"
 original_url: "http://forums.mysticsoftware.net/art/psychic_nonsense%2C_page_6"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/psychic_nonsense%2C_page_6", captured: "20211024095551", sha256: "36ed3d9e9d7277c64b9c9b82edb7db4d9e1a8982747abcdbc8383426c3b0646c", wayback_url: "https://web.archive.org/web/20211024095551/http://forums.mysticsoftware.net/art/psychic_nonsense%2C_page_6"}
 ---
 
-# - Menu ☰
+# Psychic Nonsense, page 6
 
-Psychic Nonsense, page 6
 [![](/i/standard/psychic_nonsense,_page_6.png)](/art/psychic_nonsense%2C_page_6?size=big)
-| [Big Version](/art/psychic_nonsense%2C_page_6?size=big) [Download Hi-Res](/i/full/psychic_nonsense,_page_6.png)
-Psychic Nonsense, page 6
+[Big Version](/art/psychic_nonsense%2C_page_6?size=big) | [Download Hi-Res](/i/full/psychic_nonsense,_page_6.png)
 Drawn **April 13th, 2019**
 Fairly certain that wasn't edible.
 [url=https://art.by.virmir.com/art/psychic_nonsense,_page_6][img]https://art.by.virmir.com/i/thumb/psychic_nonsense,_page_6.png[/img][/url]

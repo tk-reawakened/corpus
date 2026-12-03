@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/games/dark-age/says/4874/index", captured: "20130524005656", sha256: "06a07ea42737252138c687089da7075fdce89f2b563ce742d20f97995091dc34", wayback_url: "https://web.archive.org/web/20130524005656/http://rpgtoolkit.net/games/dark-age/says/4874/"}
 ---

@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/charisma_sword%2C_page_3"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Charisma Sword, Page 3"
 original_url: "http://forums.mysticsoftware.net/art/charisma_sword%2C_page_3"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/charisma_sword%2C_page_3", captured: "20210725065156", sha256: "4e1a2f1f6bd53cb02ae334a98a3f994dc966be3988d56ce0f4637b034598f669", wayback_url: "https://web.archive.org/web/20210725065156/http://forums.mysticsoftware.net/art/charisma_sword%2C_page_3"}
 ---
 
-# - Menu ☰
+# Charisma Sword, Page 3
 
-Charisma Sword, Page 3
 [![](/i/standard/charisma_sword,_page_3.png)](/art/charisma_sword%2C_page_3?size=big)
-| [Big Version](/art/charisma_sword%2C_page_3?size=big) [Download Hi-Res](/i/full/charisma_sword,_page_3.png)
-Charisma Sword, Page 3
+[Big Version](/art/charisma_sword%2C_page_3?size=big) | [Download Hi-Res](/i/full/charisma_sword,_page_3.png)
 Drawn **June 28th, 2020**
 Involuntary posing is always a pain.
 [url=https://art.by.virmir.com/art/charisma_sword,_page_3][img]https://art.by.virmir.com/i/thumb/charisma_sword,_page_3.png[/img][/url]

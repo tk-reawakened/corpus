@@ -15,8 +15,7 @@ comments_present: 0
 f_led_by: "DarkPanda"
 f_rating: "1 vote cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__game_1592", captured: "20051230120709", sha256: "08e76cf59c15f1da4eaf22696349ef5f127b1405fdf41f1d814646d26528b4e5", wayback_url: "https://web.archive.org/web/20051230120709/http://www.toolkitzone.com:80/games.php?game=1592&PHPSESSID=328b6c599c17160b9b068773ce673eb5"}
 ---

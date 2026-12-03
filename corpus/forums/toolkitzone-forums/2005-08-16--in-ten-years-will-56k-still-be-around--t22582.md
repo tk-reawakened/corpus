@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=22582"
 written: "2005-08-16T19:19:00"
 last_post: "2005-08-17T16:14:00"
 date_confidence: "exact"
-captured: ["20060113042711", "20060113042736", "20060113042800", "20060113042919", "20060113042945"]
+captured: ["20051018083711", "20051031065636", "20060113042711", "20060113042736", "20060113042800", "20060113042919", "20060113042945", "20060113093205"]
 author: "p90m16mp5a4"
 repliers: ["bracken", "Ersuis", "zzz", "Spyder", "Ivan", "TK Apprentice", "Talyn"]
 authors: ["p90m16mp5a4", "bracken", "Ersuis", "zzz", "Spyder", "Ivan", "TK Apprentice", "Talyn"]
@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 3
 posts_per_page: 15
 complete: false
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps:
   - {page: 2, start: 16, end: 30, url: "http://toolkitzone.com/forums/viewtopic.php?t=22582&start=15", reason: "never-captured"}
   - {page: 3, start: 31, end: 45, url: "http://toolkitzone.com/forums/viewtopic.php?t=22582&start=30", reason: "never-captured"}
@@ -31,6 +31,9 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_246743_amp_3Bsid_a14e40ce90a403cf01db9be2bc7236f3", captured: "20060113042800", sha256: "e9b82051545e81f6f62e4ccd9f594ba904c3cbc1418ac1e88b8502e44aa16fbd", wayback_url: "https://web.archive.org/web/20060113042800/http://www.toolkitzone.com/forums/viewtopic.php?p=246743&amp%3Bsid=a14e40ce90a403cf01db9be2bc7236f3"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_246821_amp_3Bsid_a14e40ce90a403cf01db9be2bc7236f3", captured: "20060113042919", sha256: "5227a43390ab196551f056cc3551fba15625c91af82d5030c9349c8e7915deb1", wayback_url: "https://web.archive.org/web/20060113042919/http://www.toolkitzone.com/forums/viewtopic.php?p=246821&amp%3Bsid=a14e40ce90a403cf01db9be2bc7236f3"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_246978_amp_3Bsid_a14e40ce90a403cf01db9be2bc7236f3", captured: "20060113042945", sha256: "a9730dc016cb37d5e25e78d211bf1842a1560542c90c2f16ab1179da1ddd77cb", wayback_url: "https://web.archive.org/web/20060113042945/http://www.toolkitzone.com/forums/viewtopic.php?p=246978&amp%3Bsid=a14e40ce90a403cf01db9be2bc7236f3"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_22582_amp_3Bpostdays_0_amp_3Bpostorder_asc_amp_3Bstart_15_amp_3Bsid_a14e40ce90a403cf01db9be2bc7236f3", captured: "20060113093205", sha256: "7940a3a485d6037806defe9ddee5d2aa4a570bc6236183a71e117d78ecfab83f", wayback_url: "https://web.archive.org/web/20060113093205/http://www.toolkitzone.com/forums/viewtopic.php?t=22582&amp%3Bpostdays=0&amp%3Bpostorder=asc&amp%3Bstart=15&amp%3Bsid=a14e40ce90a403cf01db9be2bc7236f3"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_22582_amp_3Bsid_9c68ee882dba0dafb2b2867966d123c7", captured: "20051031065636", sha256: "97f5b2c1267e14022eef2729ffa10a868b81d86cbb7e65fa839fc9e629d59a9c", wayback_url: "https://web.archive.org/web/20051031065636/http://www.toolkitzone.com/forums/viewtopic.php?t=22582&amp%3Bsid=9c68ee882dba0dafb2b2867966d123c7"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_22582_amp_3Bstart_0_amp_3Bsid_9c68ee882dba0dafb2b2867966d123c7", captured: "20051018083711", sha256: "5ae9017ff84e7b7d8e903ee81eeddd7abaec434fcd4c396d9a7187cbbfcc0d79", wayback_url: "https://web.archive.org/web/20051018083711/http://www.toolkitzone.com/forums/viewtopic.php?t=22582&amp%3Bstart=0&amp%3Bsid=9c68ee882dba0dafb2b2867966d123c7"}
 links:
   - {url: "http://en.wikipedia.org/wiki/Broadband_over_Power_Lines", status: "external", local: null}
   - {url: "http://www.business2.com/b2/web/articles/0,17863,1093558-1,00.html", status: "external", local: null}

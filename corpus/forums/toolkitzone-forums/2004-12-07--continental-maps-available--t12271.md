@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12271"
 written: "2004-12-07T06:29:00"
 last_post: "2004-12-08T02:24:00"
 date_confidence: "exact"
-captured: ["20050116235048"]
+captured: ["20050116235048", "20050125050703"]
 author: "khin"
 repliers: ["Ross L.", "blackpanther6389", "machsprinter", "eternal gladiator"]
 authors: ["khin", "Ross L.", "blackpanther6389", "machsprinter", "eternal gladiator"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_136331_amp_", captured: "20050116235048", sha256: "c7e39ed915a74985a653a2eac7961d1576adc82b77f2b79e0d8d57f00adb1112", wayback_url: "https://web.archive.org/web/20050116235048/http://www.toolkitzone.com/forums/viewtopic.php?p=136331&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12271_amp_", captured: "20050125050703", sha256: "97c67d7a99751aa983df234f87db11cd78185642864a9052f0658bf7efaa7003", wayback_url: "https://web.archive.org/web/20050125050703/http://www.toolkitzone.com/forums/viewtopic.php?t=12271&amp="}
 links:
   - {url: "http://www.icestormcity.com/piarts/heraldry/GD/base_MiragVorSath.jpg", status: "external", local: null}
   - {url: "http://www.icestormcity.com/piarts/heraldry/GD/base_Mythril.jpg", status: "external", local: null}

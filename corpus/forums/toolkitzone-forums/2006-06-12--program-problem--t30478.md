@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=30478"
 written: "2006-06-12T09:41:00"
 last_post: "2006-06-12T15:19:00"
 date_confidence: "exact"
-captured: ["20060628062251"]
+captured: ["20060628061841", "20060628062251"]
 author: "metalboss"
 repliers: ["Mick", "Icbim"]
 authors: ["metalboss", "Mick", "Icbim"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_326821_amp_3Bsid_7d08da24988c57a13ad3b528728759c8", captured: "20060628062251", sha256: "7adf169f9660fb6117d610a560c23eeea94a48dc09856b80a359e1976ea6a338", wayback_url: "https://web.archive.org/web/20060628062251/http://toolkitzone.com/forums/viewtopic.php?p=326821&amp%3Bsid=7d08da24988c57a13ad3b528728759c8"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_30478_amp_3Bsid_7d08da24988c57a13ad3b528728759c8", captured: "20060628061841", sha256: "c62330a0b2e79a91b7ff5e666fed65ab23708e096d05fa124021508531af8440", wayback_url: "https://web.archive.org/web/20060628061841/http://toolkitzone.com/forums/viewtopic.php?t=30478&amp%3Bsid=7d08da24988c57a13ad3b528728759c8"}
 links:
   - {url: "http://tk3.toolkitzone.com/help/?page=18.2#con.operators", status: "captured", local: "wayback/toolkitzone.com/tk3.toolkitzone.com/help__page_18.2"}
 ---

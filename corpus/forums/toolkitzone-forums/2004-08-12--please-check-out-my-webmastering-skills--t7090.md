@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=7090"
 written: "2004-08-12T22:36:00"
 last_post: "2004-08-13T11:27:00"
 date_confidence: "exact"
-captured: ["20040915043534"]
+captured: ["20040915043534", "20040919000003"]
 author: "spitfire"
 repliers: ["Woozy", "KSNiloc", "Asimir", "silent'-darkforce", "zzz", "Kyra"]
 authors: ["spitfire", "Woozy", "KSNiloc", "Asimir", "silent'-darkforce", "zzz", "Kyra"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_74287_amp_", captured: "20040915043534", sha256: "ac3e54b3583e45b79017770176d231319bbeb156ffb4009433c3ce388ccd45db", wayback_url: "https://web.archive.org/web/20040915043534/http://www.toolkitzone.com/forums/viewtopic.php?p=74287&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_7090_amp_", captured: "20040919000003", sha256: "ab611dc6332db403dbc60757e8d1651d1aeb09764f0a82b6bd950bc8886836b0", wayback_url: "https://web.archive.org/web/20040919000003/http://www.toolkitzone.com/forums/viewtopic.php?t=7090&amp="}
 links:
   - {url: "http://img33.exs.cx/img33/9931/aod.png", status: "external", local: null}
   - {url: "http://img55.exs.cx/img55/5484/Swordoffate.gif", status: "external", local: null}

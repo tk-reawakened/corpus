@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/dolphin_solution%2C_page_4"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Dolphin Solution, page 4"
 original_url: "http://forums.mysticsoftware.net/art/dolphin_solution%2C_page_4"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/dolphin_solution%2C_page_4", captured: "20211024100457", sha256: "f837283f232cdf3f15d9426f8f5513805f939e5548050a040da8dbf855b7ee04", wayback_url: "https://web.archive.org/web/20211024100457/http://forums.mysticsoftware.net/art/dolphin_solution%2C_page_4"}
 ---
 
-# - Menu ☰
+# Dolphin Solution, page 4
 
-Dolphin Solution, page 4
 [![](/i/standard/dolphin_solution,_page_4.png)](/art/dolphin_solution%2C_page_4?size=big)
-| [Big Version](/art/dolphin_solution%2C_page_4?size=big) [Download Hi-Res](/i/full/dolphin_solution,_page_4.png)
-Dolphin Solution, page 4
+[Big Version](/art/dolphin_solution%2C_page_4?size=big) | [Download Hi-Res](/i/full/dolphin_solution,_page_4.png)
 Drawn **June 21st, 2021**
 Well, that's a pain.
 [url=https://art.by.virmir.com/art/dolphin_solution,_page_4][img]https://art.by.virmir.com/i/thumb/dolphin_solution,_page_4.png[/img][/url]

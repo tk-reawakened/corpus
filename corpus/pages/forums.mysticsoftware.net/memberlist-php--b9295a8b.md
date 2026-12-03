@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/memberlist.php__mode_viewprofile_u_99", captured: "20071110002449", sha256: "76af7e7442ea35c74447a87d585015bd3434d7554effb2dd7e8fc6c34133aeaf", wayback_url: "https://web.archive.org/web/20071110002449/http://forums.mysticsoftware.net/memberlist.php?mode=viewprofile&u=99"}
 ---
@@ -22,9 +22,10 @@ source_captures:
 Viewing profile - Haraldur
 **Haraldur**
 **Tue Nov 18, 2003 8:41 pm**
-Administrators Global moderators Registered users
+AdministratorsGlobal moderatorsRegistered users
 **Southampton, England**
 **<http://haraldur.mysticsoftware.net>**
-[http://haraldur.mysticsoftware.net](http://haraldur.mysticsoftware.net) My E-Mail address is \[EMAIL=(redacted: email)\](redacted: email)\[/EMAIL\]![Image](http://haraldur.mysticsoftware.net/logo2.jpg)
+<a href='http://haraldur.mysticsoftware.net' target='_blank'>![Image](http://haraldur.mysticsoftware.net/logo2.jpg)</a>
+My E-Mail address is \[EMAIL=(redacted: email)\](redacted: email)\[/EMAIL\]
 ![Image](http://haraldur.mysticsoftware.net/tongue.gif)
 ![Image](http://technocracy.ca/modules/PNphpBB2/files/networkofeuropeantechnocrats7.png)

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12031"
 written: "2004-12-01T22:43:00"
 last_post: "2004-12-02T21:43:00"
 date_confidence: "exact"
-captured: ["20050114191817"]
+captured: ["20050114191817", "20050124155215"]
 author: "Master Drigger"
 repliers: ["rpgmaster24", "eternal gladiator", "Rabbi May Cry"]
 authors: ["Master Drigger", "rpgmaster24", "eternal gladiator", "Rabbi May Cry"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_133717_amp_", captured: "20050114191817", sha256: "48d8ac9b44a03d5fd6237243b06074ebffb2b328d411e90a52e6252dd2e043b4", wayback_url: "https://web.archive.org/web/20050114191817/http://www.toolkitzone.com/forums/viewtopic.php?p=133717&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12031_amp_", captured: "20050124155215", sha256: "6cac8f852806f9c1dfb2e62f44822ae1c0f4e2f221c3689eabeb0fba26dd9e21", wayback_url: "https://web.archive.org/web/20050124155215/http://www.toolkitzone.com/forums/viewtopic.php?t=12031&amp="}
 links: []
 ---
 

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=30474"
 written: "2006-06-12T04:28:00"
 last_post: "2006-06-16T21:32:00"
 date_confidence: "exact"
-captured: ["20060628083855"]
+captured: ["20060628082437", "20060628083855"]
 author: "slipknot42388"
 repliers: ["MasterMonsterHunter"]
 authors: ["slipknot42388", "MasterMonsterHunter"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_326750_amp_3Bsid_3c64fbe8d7edab80a780b70e61bbd064", captured: "20060628083855", sha256: "bb5f8b5f11afad8adddc03a399ccb0513e06a289c17164ac6f5af4fdeef51480", wayback_url: "https://web.archive.org/web/20060628083855/http://toolkitzone.com/forums/viewtopic.php?p=326750&amp%3Bsid=3c64fbe8d7edab80a780b70e61bbd064"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_30474_amp_3Bsid_3c64fbe8d7edab80a780b70e61bbd064", captured: "20060628082437", sha256: "7f48ff1dce6be4084e724997e5aafd373798b416066f7b48ec9ce5fd7cca3663", wayback_url: "https://web.archive.org/web/20060628082437/http://toolkitzone.com/forums/viewtopic.php?t=30474&amp%3Bsid=3c64fbe8d7edab80a780b70e61bbd064"}
 links: []
 ---
 

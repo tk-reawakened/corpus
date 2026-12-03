@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/professional_dragon"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Professional Dragon"
 original_url: "http://forums.mysticsoftware.net/art/professional_dragon"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/professional_dragon", captured: "20210922074025", sha256: "2cd9bba5603a9c990b6fc4d5002fc335d2ee3311132fc1a919e52bf9453c8845", wayback_url: "https://web.archive.org/web/20210922074025/http://forums.mysticsoftware.net/art/professional_dragon"}
 ---
 
-# - Menu ☰
+# Professional Dragon
 
-Professional Dragon
 [![](/i/standard/professional_dragon.png)](/art/professional_dragon?size=big)
-| [Big Version](/art/professional_dragon?size=big) [Download Hi-Res](/i/full/professional_dragon.png)
-Professional Dragon
+[Big Version](/art/professional_dragon?size=big) | [Download Hi-Res](/i/full/professional_dragon.png)
 Drawn **November 30th, 2020**
 Gumdrop is a professional.
 [url=https://art.by.virmir.com/art/professional_dragon][img]https://art.by.virmir.com/i/thumb/professional_dragon.png[/img][/url]

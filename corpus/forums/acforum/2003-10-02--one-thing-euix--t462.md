@@ -20,8 +20,8 @@ pages_present: []
 pages_total: null
 posts_per_page: null
 complete: null
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/rpgtoolkit.com/cgi-bin/acforum.cgi__forum_1000_mode_1_msg_462", captured: "20031006062832", sha256: "2fc36f0bc5639f36f43fec3fc3527741393ba1d114bd237146ee5868e66db1ef", wayback_url: "https://web.archive.org/web/20031006062832/http://www.rpgtoolkit.com/cgi-bin/acforum.cgi?forum=1000&mode=1&msg=462"}
@@ -184,7 +184,7 @@ If you want to resume my work (stalk the forums for some news every hour), then 
 
 **Visual**
 Nuff said :P
-**Öÿê®h** [![](http://www.cywh.com/sites/Oyerth/images/gbbann.jpg)](http://www.cywh.com/disc.php?forum=24)
+**Öÿê®†h** [![](http://www.cywh.com/sites/Oyerth/images/gbbann.jpg)](http://www.cywh.com/disc.php?forum=24)
 
 ### euix- · 2003-10-02 24:59 · #A1000-481
 

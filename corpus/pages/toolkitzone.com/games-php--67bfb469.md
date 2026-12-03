@@ -12,13 +12,12 @@ author: "drcrazy4"
 repliers: []
 authors: ["drcrazy4"]
 comments_present: 0
-f_description: "Elixir of Life has been restarted and will be BIGGER and BETTER than ever. It will be action packed and full of gameplay. Boards: 1 Mwin done"
+f_description: "Elixir of Life has been restarted and will be BIGGER and BETTER than ever. It will be action packed and full of gameplay."
 f_led_by: "drcrazy4"
 f_rating: "4 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
 f_website: "Elixir of Life"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_6057", captured: "20060509044839", sha256: "83d2111cfc432a270426ff0fb5ad893ad09c554cd40ec884130ca6f388366c42", wayback_url: "https://web.archive.org/web/20060509044839/http://www.toolkitzone.com/games.php?image=6057"}
 ---
@@ -27,7 +26,9 @@ source_captures:
 
 May 6, 2006, 6:04 am
 Development
-Elixir of Life has been restarted and will be BIGGER and BETTER than ever. It will be action packed and full of gameplay. Boards: 1 Mwin done
+Elixir of Life has been restarted and will be BIGGER and BETTER than ever. It will be action packed and full of gameplay.
+Boards: 1
+Mwin done
 **Elixir of life**
 April 19 2006, 10:08 am
 I hope you like the new title screen. thecodemaster made this one so he deserves all the credit for it.

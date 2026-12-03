@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=10749"
 written: "2004-10-28T16:42:00"
 last_post: "2004-12-05T20:00:00"
 date_confidence: "exact"
-captured: ["20050115140450"]
+captured: ["20050115140450", "20050121203747"]
 author: "Knght of hope"
 repliers: ["Nick", "RetroGamer", "ASDF", "rpgmaster24", "RDX(not logged)", "Caliber Mengsk", "Mystinar"]
 authors: ["Knght of hope", "Nick", "RetroGamer", "ASDF", "rpgmaster24", "RDX(not logged)", "Caliber Mengsk", "Mystinar"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_135160_amp_", captured: "20050115140450", sha256: "a87eaa8b5ad7eb76ea950d0ff3e73e1b6338b98ca2d55b58ca39fc36a0e36102", wayback_url: "https://web.archive.org/web/20050115140450/http://www.toolkitzone.com/forums/viewtopic.php?p=135160&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_10749_amp_", captured: "20050121203747", sha256: "5473efac708a2bafa884a105de1846707bac86cfc8be0be58a65d97a7b5d8aed", wayback_url: "https://web.archive.org/web/20050121203747/http://www.toolkitzone.com/forums/viewtopic.php?t=10749&amp="}
 links:
   - {url: "http://www.toolkitzone.com", status: "captured", local: "wayback/toolkitzone.com/index"}
   - {url: "http://www.toolkitzone.com,", status: "external", local: null}

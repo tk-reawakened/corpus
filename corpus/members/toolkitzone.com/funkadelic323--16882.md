@@ -21,7 +21,7 @@ f_occupation: "Guitarist"
 f_rank: "Member"
 f_rankings: "No rankings."
 f_username: "funkadelic323"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/community.php__user_16882", captured: "20070525214559", sha256: "9dcada56e342179adbf6cf6adb5eab24e6b1576b36c6e09f2208ee4b01091cd8", wayback_url: "https://web.archive.org/web/20070525214559/http://www.toolkitzone.com/community.php?user=16882"}
 ---
@@ -29,9 +29,6 @@ source_captures:
 # funkadelic323
 
 ![Avatar](forum/images/avatars/12529492194653a3c5d0b30.jpg)
-**Sex:**
-Male
-**About Me:**
 Well, I'm Brett. 'nuff said...
 Posted on Wednesday 3.32am, May 23rd, 2007
-Who's Online: , , , , , , [Acra](community.php?user=5400) [Night_Elf](community.php?user=69) [rpg gamer 17](community.php?user=12066) [Sander](community.php?user=64) [Seafroggys](community.php?user=141) [Slasher](community.php?user=3969) [SonodroidStar](community.php?user=5479)
+Who's Online: [Acra](community.php?user=5400), [Night_Elf](community.php?user=69), [rpg gamer 17](community.php?user=12066), [Sander](community.php?user=64), [Seafroggys](community.php?user=141), [Slasher](community.php?user=3969), [SonodroidStar](community.php?user=5479)

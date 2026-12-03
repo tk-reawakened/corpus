@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 f_size: "Stars:"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/rpgstudio.mysticsoftware.net/program.htm", captured: "20040711085349", sha256: "a715e30db4f6316711a8d3c8491ea0c381e70265c175abff2216d1e71f20e4ca", wayback_url: "https://web.archive.org/web/20040711085349/http://www.rpgstudio.mysticsoftware.net/program.htm"}
   - {path: "wayback/mysticsoftware.net/www.rpgstudio.mysticsoftware.net/program.htm", captured: "20040711085349", sha256: "a715e30db4f6316711a8d3c8491ea0c381e70265c175abff2216d1e71f20e4ca", wayback_url: "https://web.archive.org/web/20040711085349/http://www.rpgstudio.mysticsoftware.net/program.htm"}

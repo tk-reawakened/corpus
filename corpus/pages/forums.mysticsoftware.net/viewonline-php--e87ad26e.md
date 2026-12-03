@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/viewonline.php", captured: "20071110002930", sha256: "36b40d445810598eef47e3824c62d25e26266fb1d80e3ce1951434a9ee546af8", wayback_url: "https://web.archive.org/web/20071110002930/http://forums.mysticsoftware.net/viewonline.php"}
 ---
@@ -25,7 +25,7 @@ Last visit was: Sat Nov 10, 2007 12:29 am
 It is currently Sat Nov 10, 2007 12:29 am
 All times are UTC
 There is 1 registered user and 0 hidden users online
-There is 1 guest user online [ ] [Display guests](./viewonline.php?sg=1)
+There is 1 guest user online [ [Display guests](./viewonline.php?sg=1) ]
 **Alexa [Bot]**
 Sat Nov 10, 2007 12:29 am
 All times are UTC

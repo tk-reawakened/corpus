@@ -12,8 +12,8 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-duplicate_of: "rpgtoolkit.net/rpgtoolkit.net/extend/other/tags/engine/"
-converter_version: "1"
+duplicate_of: "rpgtoolkit.net/rpgtoolkit.net/devlog/directory/active/"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/extend/plugins/tags/date/index", captured: "20150708035238", sha256: "acfee9bc848228fc239ed95799ea18825c99611ac12d435c4c2f36897b1606c3", wayback_url: "https://web.archive.org/web/20150708035238/http://rpgtoolkit.net/extend/plugins/tags/date/"}
 ---

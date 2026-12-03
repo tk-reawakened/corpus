@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12470"
 written: "2004-12-11T20:35:00"
 last_post: "2004-12-11T22:27:00"
 date_confidence: "exact"
-captured: ["20041227215326"]
+captured: ["20041227215326", "20050106135026"]
 author: "st_jimmy"
 repliers: ["Bad Kids", "p90m16mp5a4"]
 authors: ["st_jimmy", "Bad Kids", "p90m16mp5a4"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_138170_amp_", captured: "20041227215326", sha256: "a2987633ad818572af496eb9abcc69c7c10fc37cfc71920fe82d486c4843457d", wayback_url: "https://web.archive.org/web/20041227215326/http://www.toolkitzone.com/forums/viewtopic.php?p=138170&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12470_amp_", captured: "20050106135026", sha256: "024000d7e2886d13e9255aac6a2acae0d7456a9ccebf5d92c4455f856d70bb14", wayback_url: "https://web.archive.org/web/20050106135026/http://www.toolkitzone.com/forums/viewtopic.php?t=12470&amp="}
 links: []
 ---
 
@@ -60,6 +61,7 @@ for the other guy put
 **Code:**
 
 ```
+
 If(man! = 1)
 
 {
@@ -78,6 +80,7 @@ Sure I'll help ya, no prob!
 **Code:**
 
 ```
+
 *St jimmy talks to a NPC in his board
 
 #MWin("ST_jimmy: Hi, what is your name?")
@@ -119,6 +122,7 @@ Sure I'll help ya, no prob!
 #keyNPC!==1
 
 }
+
 ```
 
 This is the most unconfusing way of writing it, if you want me to write a program with alot phrases let me know ^^

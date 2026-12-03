@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=24185"
 written: "2005-10-09T16:21:00"
 last_post: "2005-10-10T02:33:00"
 date_confidence: "exact"
-captured: ["20060112035708"]
+captured: ["20060112011152", "20060112035708"]
 author: "Seyek"
 repliers: ["Z"]
 authors: ["Seyek", "Z"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "utf-8"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_263662_amp_3Bsid_676513d1a6980aeb9bf37b2b4364333e", captured: "20060112035708", sha256: "10054eb25522ad97e700bca05898d8f3668ffc08599c29be6f672dd06669fc81", wayback_url: "https://web.archive.org/web/20060112035708/http://www.toolkitzone.com/forums/viewtopic.php?p=263662&amp%3Bsid=676513d1a6980aeb9bf37b2b4364333e"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_24185_amp_3Bsid_676513d1a6980aeb9bf37b2b4364333e", captured: "20060112011152", sha256: "cdbc5368621e6b255d3dd0eeb575aaadcadc59ef22b62854f6d64edd85202b16", wayback_url: "https://web.archive.org/web/20060112011152/http://www.toolkitzone.com/forums/viewtopic.php?t=24185&amp%3Bsid=676513d1a6980aeb9bf37b2b4364333e"}
 links: []
 ---
 

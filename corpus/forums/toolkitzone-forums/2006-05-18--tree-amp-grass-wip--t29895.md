@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=29895"
 written: "2006-05-18T07:02:00"
 last_post: "2006-05-19T20:43:00"
 date_confidence: "exact"
-captured: ["20060612042335", "20060612042437"]
+captured: ["20060612020555", "20060612042335", "20060612042437"]
 author: "*insert name here*"
 repliers: ["drcrazy4", "Raven Ryan"]
 authors: ["*insert name here*", "drcrazy4", "Raven Ryan"]
@@ -20,12 +20,13 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_321460", captured: "20060612042437", sha256: "9ed95906e1b81e703d7d96ade248e2cf3dbc192757660c2ce44bcda13aae8a34", wayback_url: "https://web.archive.org/web/20060612042437/http://www.toolkitzone.com/forums/viewtopic.php?p=321460"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_321625", captured: "20060612042335", sha256: "e1f7e3530d2137ea608850e46d0195d755b470936125cc53e0ee8920006db7f9", wayback_url: "https://web.archive.org/web/20060612042335/http://www.toolkitzone.com/forums/viewtopic.php?p=321625"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_29829_view_next", captured: "20060612020555", sha256: "59ba3652ec9f4d8c4c82ade1df280a18532a833806a36d4282ad1ac0e2acf34c", wayback_url: "https://web.archive.org/web/20060612020555/http://www.toolkitzone.com/forums/viewtopic.php?t=29829&view=next"}
 links:
   - {url: "http://toolkitzone.com/stuff/files/8328/Tree.PNG", status: "never-captured", local: null}
   - {url: "http://www.expo.indreams-studios.com", status: "external", local: null}

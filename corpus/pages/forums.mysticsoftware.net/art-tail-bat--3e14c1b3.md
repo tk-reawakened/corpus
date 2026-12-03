@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/tail-bat"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Tail-Bat"
 original_url: "http://forums.mysticsoftware.net/art/tail-bat"
 written: null
 date_confidence: "unknown"
@@ -12,19 +12,17 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/tail-bat", captured: "20211024095735", sha256: "b8df95ba8f7d1c4928fa9ed7905a443245e4a5f4ac2b866d364e8957bcb96457", wayback_url: "https://web.archive.org/web/20211024095735/http://forums.mysticsoftware.net/art/tail-bat"}
 ---
 
-# - Menu ☰
+# Tail-Bat
 
-Tail-Bat
 [![](/i/standard/tail-bat.png)](/art/tail-bat?size=big)
-| [Big Version](/art/tail-bat?size=big) [Download Hi-Res](/i/full/tail-bat.png)
-Tail-Bat
+[Big Version](/art/tail-bat?size=big) | [Download Hi-Res](/i/full/tail-bat.png)
 Drawn **September 2nd, 2012**
-Doodle for BlueDragon62/Kouryuu.![](http://art.by.virmir.com/images/gray_happy.gif)
+Doodle for BlueDragon62/Kouryuu. ![](http://art.by.virmir.com/images/gray_happy.gif)
 [url=https://art.by.virmir.com/art/tail-bat][img]https://art.by.virmir.com/i/thumb/tail-bat.png[/img][/url]
 <a href="https://art.by.virmir.com/art/tail-bat" target="_blank"><img src="https://art.by.virmir.com/i/thumb/tail-bat.png" border="0" title="Tail-Bat" /></a>
 [virart]tail-bat.png[/virart]

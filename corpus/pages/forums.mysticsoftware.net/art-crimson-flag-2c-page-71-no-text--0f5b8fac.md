@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/crimson_flag%2C_page_71_-_no_text"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Crimson Flag, page 71 - No Text"
 original_url: "http://forums.mysticsoftware.net/art/crimson_flag%2C_page_71_-_no_text"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/crimson_flag%2C_page_71_-_no_text", captured: "20210922092244", sha256: "0661decd073494be9cf528ac1cab31d15e8dcac1d0dd310edae715934b535f9a", wayback_url: "https://web.archive.org/web/20210922092244/http://forums.mysticsoftware.net/art/crimson_flag%2C_page_71_-_no_text"}
 ---
 
-# - Menu ☰
+# Crimson Flag, page 71 - No Text
 
-Crimson Flag, page 71 - No Text
 [![](/i/standard/crimson_flag,_page_71_-_no_text.png)](/art/crimson_flag%2C_page_71_-_no_text?size=big)
-| [Big Version](/art/crimson_flag%2C_page_71_-_no_text?size=big) [Download Hi-Res](/i/full/crimson_flag,_page_71_-_no_text.png)
-Crimson Flag, page 71 - No Text
+[Big Version](/art/crimson_flag%2C_page_71_-_no_text?size=big) | [Download Hi-Res](/i/full/crimson_flag,_page_71_-_no_text.png)
 Drawn **May 13th, 2018**
 [url=https://art.by.virmir.com/art/crimson_flag,_page_71_-_no_text][img]https://art.by.virmir.com/i/thumb/crimson_flag,_page_71_-_no_text.png[/img][/url]
 <a href="https://art.by.virmir.com/art/crimson_flag,_page_71_-_no_text" target="_blank"><img src="https://art.by.virmir.com/i/thumb/crimson_flag,_page_71_-_no_text.png" border="0" title="Crimson Flag, page 71 - No Text" /></a>

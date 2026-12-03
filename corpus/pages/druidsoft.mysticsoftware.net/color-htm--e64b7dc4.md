@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/druidsoft.mysticsoftware.net/color.htm", captured: "20031219225429", sha256: "663722e791505925fec038548eba0d3aed5a2c246af3fe79b2b119a36aa30270", wayback_url: "https://web.archive.org/web/20031219225429/http://druidsoft.mysticsoftware.net/color.htm"}
 ---

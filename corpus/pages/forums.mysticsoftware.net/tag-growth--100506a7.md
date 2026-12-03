@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/tag/growth"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Tag: growth"
 original_url: "http://forums.mysticsoftware.net/tag/growth"
 written: null
 date_confidence: "unknown"
@@ -12,15 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/tag/growth", captured: "20211205171450", sha256: "9bfbecf39fb4e27dc84cb44fcc8afac5ec3d1fba9a38207d2d400252b717bf9c", wayback_url: "https://web.archive.org/web/20211205171450/http://forums.mysticsoftware.net/tag/growth"}
 ---
 
-# - Menu ☰
+# Tag: growth
 
-Tag: growth
-Page: 1 2 3 4
 [![](/i/thumb/dolphin_solution,_page_4.png)](/art/dolphin_solution%2C_page_4)
 [![](/i/thumb/full_incense.png)](/art/full_incense)
 [![](/i/thumb/wake_up,_part_2.png)](/art/wake_up%2C_part_2)
@@ -53,4 +51,3 @@ Page: 1 2 3 4
 [![](/i/thumb/psychic_nonsense,_page_8.png)](/art/psychic_nonsense%2C_page_8)
 [![](/i/thumb/psychic_nonsense,_page_7.png)](/art/psychic_nonsense%2C_page_7)
 [![](/i/thumb/psychic_nonsense,_page_6.png)](/art/psychic_nonsense%2C_page_6)
-Page: 1 2 3 4

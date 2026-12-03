@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11177"
 written: "2004-11-09T22:10:00"
 last_post: "2004-11-13T19:37:00"
 date_confidence: "exact"
-captured: ["20050110143105"]
+captured: ["20050110143105", "20050122095300"]
 author: "rpgmaster24"
 repliers: ["Rueben", "nova11"]
 authors: ["rpgmaster24", "Rueben", "nova11"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_124795_amp_", captured: "20050110143105", sha256: "543b9a1333a2b2e542b16b3400506edc82a507eeb15ecd9099c1d01a37106a52", wayback_url: "https://web.archive.org/web/20050110143105/http://www.toolkitzone.com/forums/viewtopic.php?p=124795&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11177_amp_", captured: "20050122095300", sha256: "260f1fb4ba71b4cfab6be6de8b1ff4247cdaf144729d0c9ba458aab19b154465", wayback_url: "https://web.archive.org/web/20050122095300/http://www.toolkitzone.com/forums/viewtopic.php?t=11177&amp="}
 links:
   - {url: "http://www.toolkitzone.com/fileman.php?id=3&file=894", status: "captured", local: "wayback/toolkitzone.com/fileman.php__id_3_file_894"}
 ---

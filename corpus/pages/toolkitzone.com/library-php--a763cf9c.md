@@ -14,7 +14,7 @@ authors: []
 comments_present: 0
 path: "Library > Toolkit Zone"
 f_about: "The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects."
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/library.php__mode_browse_sec_5_page_8", captured: "20060612052912", sha256: "1ea2eb662b832b4c7db4b0cfe01bcc71767ef9ebf9b90aad4092412722a35e6f", wayback_url: "https://web.archive.org/web/20060612052912/http://toolkitzone.com/library.php?mode=browse&sec=5&page=8"}
   - {path: "wayback/toolkitzone.com/library.php__mode_browse_sec_5_page_8-02a757", captured: "20060612052912", sha256: "1ea2eb662b832b4c7db4b0cfe01bcc71767ef9ebf9b90aad4092412722a35e6f", wayback_url: "https://web.archive.org/web/20060612052912/http://www.toolkitzone.com/library.php?mode=browse&sec=5&page=8"}
@@ -26,11 +26,11 @@ source_captures:
 **Featured Sub-Categories**
 45 documents
 Official news for the site, archive since version 5.5 (September 1st, 2004).
-(45) **Documents**
+**Documents** (45)
 results per page
-5 10 20 30 40 50
+51020304050
 sort by
-author date added title type
+authordate addedtitletype
 Library > Toolkit Zone > News
 September 20 2004, 11:06 am
 Host of changes made to the site including new frontpage poll support.
@@ -49,8 +49,8 @@ Forum maintenence scheduled.
 The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects.
 **Single Keyword**
 **Search In**
-keywords author
+keywordsauthor
 **Results per Page**
-5 10 20 30 40 50
+51020304050
 **Sort By**
-author date added title type
+authordate addedtitletype

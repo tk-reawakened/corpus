@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/adventurer_vixen_chase"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Adventurer Vixen Chase"
 original_url: "http://forums.mysticsoftware.net/art/adventurer_vixen_chase"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/adventurer_vixen_chase", captured: "20211205165629", sha256: "6d7b1653037572aca282eca031a5a4672916e36e5a49f14d74c2d952c2f41384", wayback_url: "https://web.archive.org/web/20211205165629/http://forums.mysticsoftware.net/art/adventurer_vixen_chase"}
 ---
 
-# - Menu ☰
+# Adventurer Vixen Chase
 
-Adventurer Vixen Chase
 [![](/i/standard/adventurer_vixen_chase.png)](/art/adventurer_vixen_chase?size=big)
-| [Big Version](/art/adventurer_vixen_chase?size=big) [Download Hi-Res](/i/full/adventurer_vixen_chase.png)
-Adventurer Vixen Chase
+[Big Version](/art/adventurer_vixen_chase?size=big) | [Download Hi-Res](/i/full/adventurer_vixen_chase.png)
 Drawn **June 22nd, 2017**
 Commission for Chase!
 [url=https://art.by.virmir.com/art/adventurer_vixen_chase][img]https://art.by.virmir.com/i/thumb/adventurer_vixen_chase.png[/img][/url]

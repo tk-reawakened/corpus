@@ -16,8 +16,7 @@ f_description: "This is my first game, and for a first attempt, I really don't t
 f_led_by: "Ryukenshen"
 f_rating: "2 votes cast"
 f_status: "Design"
-f_toolkit_version: "2.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__game_1127", captured: "20060108155746", sha256: "ea5c84e0e1de676ebca87431cbb9943052a2a53203819265ec28d5a990b442d1", wayback_url: "https://web.archive.org/web/20060108155746/http://www.toolkitzone.com:80/games.php?game=1127&PHPSESSID=8c7ee41dc7f1e89b977dd70d4175adc0"}
 ---

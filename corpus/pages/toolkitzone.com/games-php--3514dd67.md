@@ -12,12 +12,11 @@ author: "Cameron01061990"
 repliers: []
 authors: ["Cameron01061990"]
 comments_present: 0
-f_description: "pre·mo·ni·tion n. A presentiment of the future; a foreboding. A warning in advance; a forewarning. What would you do if you could save the world?"
+f_description: "pre·mo·ni·tion"
 f_led_by: "Cameron01061990"
 f_rating: "0 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_6514_bm_true", captured: "20060614232921", sha256: "94b17e1f319368fabc69cf8feafad04322c90965a0fd1622f27bf78eafbce997", wayback_url: "https://web.archive.org/web/20060614232921/http://www.toolkitzone.com/games.php?image=6514&bm=true"}
 ---
@@ -26,7 +25,11 @@ source_captures:
 
 June 9, 2006, 3:58 pm
 Development
-pre·mo·ni·tion n. A presentiment of the future; a foreboding. A warning in advance; a forewarning. What would you do if you could save the world?
+pre·mo·ni·tion
+n.
+A presentiment of the future; a foreboding.
+A warning in advance; a forewarning.
+What would you do if you could save the world?
 **Premonitions**
 June 9 2006, 3:58 pm
 island

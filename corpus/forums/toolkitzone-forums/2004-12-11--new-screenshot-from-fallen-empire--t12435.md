@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12435"
 written: "2004-12-11T02:30:00"
 last_post: "2004-12-11T18:49:00"
 date_confidence: "exact"
-captured: ["20050117155313"]
+captured: ["20050117155313", "20050128064844"]
 author: "Ranien"
 repliers: ["stanleywuu", "TheBrainchild", "Mystinar", "Guest"]
 authors: ["Ranien", "stanleywuu", "TheBrainchild", "Mystinar", "Guest"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_138062_amp_", captured: "20050117155313", sha256: "80eac79df23172386c8cfe86284e78bff802ac6041f1d07fda8a0b2a4a7a271f", wayback_url: "https://web.archive.org/web/20050117155313/http://www.toolkitzone.com/forums/viewtopic.php?p=138062&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12435_amp_", captured: "20050128064844", sha256: "76942e1ce3720c373b6f95b7fe1a896f2b01b35cec88cf0fba70555b10b477f6", wayback_url: "https://web.archive.org/web/20050128064844/http://www.toolkitzone.com/forums/viewtopic.php?t=12435&amp="}
 links:
   - {url: "http://www.toolkitzone.com/games.php?view=image&mode=view&game=722&image=1726", status: "never-captured", local: null}
 ---

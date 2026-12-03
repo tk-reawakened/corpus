@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=23351"
 written: "2005-09-09T11:15:00"
 last_post: "2005-10-03T19:46:00"
 date_confidence: "exact"
-captured: ["20051112100433"]
+captured: ["20051107051331", "20051112100433"]
 author: "corim123"
 repliers: ["Tao-Kun", "Colin", "Shapechanger", "CG-I", "p90m16mp5a4", "Caliber Mengsk", "Mr Picso"]
 authors: ["corim123", "Tao-Kun", "Colin", "Shapechanger", "CG-I", "p90m16mp5a4", "Caliber Mengsk", "Mr Picso"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_256011_amp_3Bsid_3fbefe8bbeb7e326407723096016219a", captured: "20051112100433", sha256: "d60c847a63cd7dd9e9d2e1438ffaab6deadb5c3e4e7c870ec7d57c45edc00c02", wayback_url: "https://web.archive.org/web/20051112100433/http://www.toolkitzone.com/forums/viewtopic.php?p=256011&amp%3Bsid=3fbefe8bbeb7e326407723096016219a"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_23351_amp_3Bsid_3fbefe8bbeb7e326407723096016219a", captured: "20051107051331", sha256: "b5d7993e89caf1b0add8db99f129b21ee6fe549b389465853d8c090ec5f7ff7e", wayback_url: "https://web.archive.org/web/20051107051331/http://www.toolkitzone.com/forums/viewtopic.php?t=23351&amp%3Bsid=3fbefe8bbeb7e326407723096016219a"}
 links:
   - {url: "http://tk3.toolkitzone.com/help/?page=19#itemcount", status: "captured", local: "wayback/toolkitzone.com/tk3.toolkitzone.com/help__page_19"}
 ---

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=16480"
 written: "2005-03-17T01:05:00"
 last_post: "2005-03-17T16:14:00"
 date_confidence: "exact"
-captured: ["20050317205522"]
+captured: ["20050317205522", "20050318013259"]
 author: "ViperCat"
 repliers: ["Serge", "Ersuis", "seveneternal", "Ivan", "Brad", "Dominea", "Mike", "Buzzkill2000", "R043482", "TK Game Boy"]
 authors: ["ViperCat", "Serge", "Ersuis", "seveneternal", "Ivan", "Brad", "Dominea", "Mike", "Buzzkill2000", "R043482", "TK Game Boy"]
@@ -20,12 +20,13 @@ pages_present: [1]
 pages_total: 2
 posts_per_page: 15
 complete: false
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps:
   - {page: 2, start: 16, end: 30, url: "http://toolkitzone.com/forums/viewtopic.php?t=16480&start=15", reason: "never-captured"}
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_181695_amp_", captured: "20050317205522", sha256: "cb50c15ee7d48490a8af89d1d84154e3eb6cfa82b4bcef71ca51826f78ca148d", wayback_url: "https://web.archive.org/web/20050317205522/http://www.toolkitzone.com/forums/viewtopic.php?p=181695&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_16480_amp_", captured: "20050318013259", sha256: "687dd28b4e75c6bdf1f76d3a9097d6fdf896a15a58e518b4e2abeaaaca88ba8d", wayback_url: "https://web.archive.org/web/20050318013259/http://www.toolkitzone.com/forums/viewtopic.php?t=16480&amp="}
 links: []
 ---
 

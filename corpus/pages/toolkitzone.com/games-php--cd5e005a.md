@@ -16,8 +16,7 @@ f_description: "Guard your 'Invokist' to stop the evil that sprang up 630 years 
 f_led_by: "legomaster88"
 f_rating: "0 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_6707", captured: "20060709185024", sha256: "7bc84228afe198a53e357d070971a0fa648dd0787dd0f85a9abcb9fb9b585b0e", wayback_url: "https://web.archive.org/web/20060709185024/http://www.toolkitzone.com/games.php?image=6707"}
 ---

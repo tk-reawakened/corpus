@@ -12,16 +12,14 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-f_name: "Zok"
-converter_version: "1"
+f_name: "Height"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/thelastdream.mysticsoftware.net/tldcharacterszok.htm", captured: "20020707110118", sha256: "c13a370df7bd7d3bca3a1efadd67180aa026c50cdb9539c8009f84c72b841a84", wayback_url: "https://web.archive.org/web/20020707110118/http://thelastdream.mysticsoftware.net/tldcharacterszok.htm"}
 ---
 
 # The LastDream: Zok
 
-Zok
-Red
 Ice Blue
 Zok is a rare animal/person, he is a bird that talks.
 Unknown what his age is, he seems to know alot of information

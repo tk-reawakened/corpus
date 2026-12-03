@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/reviews/reviews_3.htm", captured: "20030310042455", sha256: "046220dee99ee54626e93c5e3821e527e723ef30c095434fb83ee3a78a89f020", wayback_url: "https://web.archive.org/web/20030310042455/http://www.mysticsoftware.net/reviews/reviews_3.htm"}
 ---
@@ -33,7 +33,6 @@ Shining Darkness
 YoungKnight
 76/100 76%
 Shining Darkness
-MrX
 46/100 46%
 SkateWorld
 Marcus Lewton
@@ -68,4 +67,5 @@ Resource Section
 New Files
 Updated Files
 ![](../images/statistics.png)
+in 800x600x32 or higher resolution.
 Mystic Software (HTML) v2.0

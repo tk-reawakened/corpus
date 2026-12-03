@@ -14,7 +14,7 @@ authors: ["Contact Information"]
 comments_present: 0
 f_username: "Contact Information"
 f_website: "Join Date"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/new.mysticsoftware.net/include.php__file_userlist.php", captured: "20040218013912", sha256: "bd32524399e4bf4c636efecc36dd2d3fce78410bf1ad0000f42dc5210ff64716", wayback_url: "https://web.archive.org/web/20040218013912/http://new.mysticsoftware.net/include.php?file=userlist.php"}
 ---

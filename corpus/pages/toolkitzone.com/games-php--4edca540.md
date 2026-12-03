@@ -12,12 +12,11 @@ author: "Caliber Mengsk"
 repliers: []
 authors: ["Caliber Mengsk"]
 comments_present: 0
-f_description: "A secondary project for me, Caliber Mengsk. Just Monochromatic stuff gets annoying after a little while, and I need something to do."
+f_description: "A secondary project for me, Caliber Mengsk."
 f_led_by: "Caliber Mengsk"
 f_rating: "4 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__gpage_734", captured: "20060306211626", sha256: "a42f0e6cfb6322436ec552f77855daf899b41020251c3312436f06e9c2bf7171", wayback_url: "https://web.archive.org/web/20060306211626/http://www.toolkitzone.com:80/games.php?gpage=734&PHPSESSID=34d9506eec020b99f6326bd2c7822fcb"}
 ---
@@ -26,9 +25,10 @@ source_captures:
 
 March 6, 2006, 12:13 pm
 Development
-A secondary project for me, Caliber Mengsk. Just Monochromatic stuff gets annoying after a little while, and I need something to do.
+A secondary project for me, Caliber Mengsk.
+Just Monochromatic stuff gets annoying after a little while, and I need something to do.
 **Project Techy**
-by Caliber Mengsk **What Project Techy is About.**
+**What Project Techy is About.** by Caliber Mengsk
 November 17 2005, 2:51 pm
 Project techy to put it simply is more when I am bored project.
 When working on Mono-Max, it can get a little boring codeing and doing graphics for the same system after a few days/weeks/months, so I made this project to do in my "Off Time" of Mono-Max.

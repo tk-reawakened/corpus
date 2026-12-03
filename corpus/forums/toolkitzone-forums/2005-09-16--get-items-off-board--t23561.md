@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=23561"
 written: "2005-09-16T14:23:00"
 last_post: "2005-09-19T14:10:00"
 date_confidence: "exact"
-captured: ["20060112140722"]
+captured: ["20060112121554", "20060112140722"]
 author: "kyle_cliffe"
 repliers: ["Phalanxia", "Scott92002000", "ahriman"]
 authors: ["kyle_cliffe", "Phalanxia", "Scott92002000", "ahriman"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "utf-8"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_258513_amp_3Bsid_44c3971f221152c0fd4b3b8b39ccf396", captured: "20060112140722", sha256: "bef8c0ece2b4744eddeaca4ad27cd8e123088fe35dc33060e2fe24b28cf94d07", wayback_url: "https://web.archive.org/web/20060112140722/http://www.toolkitzone.com/forums/viewtopic.php?p=258513&amp%3Bsid=44c3971f221152c0fd4b3b8b39ccf396"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_23561_amp_3Bsid_44c3971f221152c0fd4b3b8b39ccf396", captured: "20060112121554", sha256: "00e46eba1ce4576ccc3ab0d8a95dde4763724564ed499174a9e3ae2689f28ffd", wayback_url: "https://web.archive.org/web/20060112121554/http://www.toolkitzone.com/forums/viewtopic.php?t=23561&amp%3Bsid=44c3971f221152c0fd4b3b8b39ccf396"}
 links: []
 ---
 

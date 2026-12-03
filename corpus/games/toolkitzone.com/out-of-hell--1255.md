@@ -12,13 +12,13 @@ author: "tc"
 repliers: []
 authors: ["tc"]
 comments_present: 0
+f_about: "No information added."
 f_description: "this is going to be my first seriuos game. it is for a site a friend of myn is going to make. well you are a man named robin(my friend) he just got out of hell and to keep him out of hell you must do good deeds, how many depends on what kind of good deeds you do. i going to make a costum bs for it(i never done it so i must see if i can do it, else a need a programer for it)."
 f_led_by: "tc"
 f_rating: "0 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
 f_website: "this is the test site( dutch)"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__game_1255", captured: "20060304144451", sha256: "f5f97d8026edbb9da87efe7504acf6a06a2c705a6d77f071ce9baf7fee7820ea", wayback_url: "https://web.archive.org/web/20060304144451/http://www.toolkitzone.com:80/games.php?game=1255&PHPSESSID=b425d785ec2d7108d407c1d97d428595"}
   - {path: "wayback/toolkitzone.com/games.php__mode_images_game_1255", captured: "20060315033851", sha256: "12d16b349a98c1e0d7aa51bd50ea83b0e6e0b19cc6d9a8ce57085a0d9546ac4a", wayback_url: "https://web.archive.org/web/20060315033851/http://www.toolkitzone.com:80/games.php?mode=images&game=1255&PHPSESSID=b425d785ec2d7108d407c1d97d428595"}
@@ -37,13 +37,5 @@ source_captures:
 
 this is going to be my first seriuos game. it is for a site a friend of myn is going to make. well you are a man named robin(my friend) he just got out of hell and to keep him out of hell you must do good deeds, how many depends on what kind of good deeds you do. i going to make a costum bs for it(i never done it so i must see if i can do it, else a need a programer for it).
 **out of hell**
-Found a media item for this game? Then click and tell us about it! [here](games.php?mode=media&view=report&game=1255)
-**Review Media**
-0 items
-**Preview Media**
-0 items
-**Interview Media**
-0 items
-**Other Media**
-0 items
+Found a media item for this game? Then click [here](games.php?mode=media&view=report&game=1255) and tell us about it!
 [![not finishid](games/phpThumb.php?src=../mygames/images/1255/4314.PNG&w=175)](games.php?image=4314)

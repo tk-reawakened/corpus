@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/holiday_special,_page_62"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Holiday Special, page 62"
 original_url: "http://forums.mysticsoftware.net/art/holiday_special,_page_62"
 written: null
 date_confidence: "unknown"
@@ -12,15 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/holiday_special,_page_62", captured: "20210725053914", sha256: "f40a07bf9a205dab1e997401d301b8fcce4eb0475bad40f6d2ae37b799224675", wayback_url: "https://web.archive.org/web/20210725053914/http://forums.mysticsoftware.net/art/holiday_special,_page_62"}
 ---
 
-# - Menu ☰
+# Holiday Special, page 62
 
-Holiday Special, page 62
-Holiday Special, page 62
 Drawn **July 11th, 2021**
 That was easy.
 [url=https://art.by.virmir.com/art/holiday_special,_page_62][img]https://art.by.virmir.com/i/thumb/holiday_special,_page_62.png[/img][/url]

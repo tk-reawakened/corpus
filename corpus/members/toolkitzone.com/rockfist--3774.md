@@ -20,7 +20,7 @@ f_occupation: "Jesus Freak"
 f_rank: "Member"
 f_rankings: "No rankings."
 f_username: "Rockfist"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/community.php__user_3774", captured: "20070317063748", sha256: "1498002379f42f039277cca1157df2e8fc8d698ef4807d31adbfc611329feb36", wayback_url: "https://web.archive.org/web/20070317063748/http://toolkitzone.com/community.php?user=3774"}
 ---
@@ -29,11 +29,11 @@ source_captures:
 
 ![Avatar](forum/images/avatars/17853268641a6b169e3324.png)
 Posted on Friday 2.42pm, December 24th, 2004
-Lose the buttons. Maybe even put an image on the front. It's too plain. [more![More](templates/default/images/icons/more.gif)](games.php?image=1738#c24789)
+Lose the buttons. Maybe even put an image on the front. It's too plain. [more ![More](templates/default/images/icons/more.gif)](games.php?image=1738#c24789)
 Posted on Tuesday 2.45am, December 7th, 2004
-Nice item shop system. The merchant in corner looks kinda weird, but other than that awesome. [more![More](templates/default/images/icons/more.gif)](games.php?image=1704#c25744)
+Nice item shop system. The merchant in corner looks kinda weird, but other than that awesome. [more ![More](templates/default/images/icons/more.gif)](games.php?image=1704#c25744)
 Posted on Friday 4.40am, November 26th, 2004
-My Thanksgiving has been awesome. I'm really thankful for the pecan pie and pumkin pie. *YUM* [more![More](templates/default/images/icons/more.gif)](community.php?blog=1768#c2835)
+My Thanksgiving has been awesome. I'm really thankful for the pecan pie and pumkin pie. *YUM* [more ![More](templates/default/images/icons/more.gif)](community.php?blog=1768#c2835)
 Posted on Friday 4.38am, November 26th, 2004
 Posted on Friday 4.37am, November 26th, 2004
-I like butterscotch, and banana stuff does usually taste wierd. [more![More](templates/default/images/icons/more.gif)](community.php?blog=1775#c3020)
+I like butterscotch, and banana stuff does usually taste wierd. [more ![More](templates/default/images/icons/more.gif)](community.php?blog=1775#c3020)

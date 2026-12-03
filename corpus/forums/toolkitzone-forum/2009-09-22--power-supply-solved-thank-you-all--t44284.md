@@ -20,8 +20,8 @@ pages_present: []
 pages_total: null
 posts_per_page: null
 complete: null
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forum/viewtopic.php__p_482459_highlight_Mechron_5B_5D", captured: "20100102030157", sha256: "fd3a8ac26c796303ebcc319b771c0436e5bdc762a638cc6f30e0c80d12f1b5da", wayback_url: "https://web.archive.org/web/20100102030157/http://toolkitzone.com/forum/viewtopic.php?p=482459&highlight=Mechron%5B%5D"}

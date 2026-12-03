@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/reviews/schoolsout_hyren.htm", captured: "20021105194307", sha256: "c9b0b7e391648875fcb1a9d44401ac6e4265c0091672c59a71a5259a8850f573", wayback_url: "https://web.archive.org/web/20021105194307/http://www.mysticsoftware.net/reviews/schoolsout_hyren.htm"}
 ---
@@ -32,6 +32,7 @@ source_captures:
 ![](../images/top-ne.gif)
 ![](../images/top-w.gif)
 Plug-ins
+- Savage
 ![](../images/top-e.gif)
 ![](../images/top-sw.gif)
 ![](../images/top-s.gif)
@@ -41,7 +42,8 @@ Plug-ins
 ![](../images/top-ne.gif)
 ![](../images/top-w.gif)
 **Schools Out**
-Reviewer: Hyren Game Author: Phred
+Reviewer: Hyren
+Game Author: Phred
 **Story 4/10**
 From what I could tell, you start out as Super Randy and then have to go save the school. But you can't because when you try to leave, you get stuck on the stairs!
 **Graphics 3/10**

@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/staff.htm", captured: "20020803202250", sha256: "e56585bfd01263de4a262e70476c893722cc9b7c0f5c032575acbf5a36603e19", wayback_url: "https://web.archive.org/web/20020803202250/http://www.mysticsoftware.net/staff.htm"}
   - {path: "wayback/mysticsoftware.net/staff.htm-9409d4", captured: "20020803202250", sha256: "e56585bfd01263de4a262e70476c893722cc9b7c0f5c032575acbf5a36603e19", wayback_url: "https://web.archive.org/web/20020803202250/http://www.mysticsoftware.net/staff.htm"}
@@ -35,11 +35,12 @@ source_captures:
 ![](images/Bullet7.gif) [In Development](indev.htm)
 ![](images/Bullet7.gif) [Library](library.htm)
 ![](images/Bullet7.gif) [Media](media.htm)
-![](images/Bullet7.gif)[ Forum
+![](images/Bullet7.gif) [Forum
 ![](images/Bullet7.gif) [Plug-ins](http://mrgoldsoft.mysticsoftware.net)
 ![](images/Bullet7.gif) [Tileset Archive](tilesets.htm)
 ![](images/Bullet7.gif) [Staff List](staff.htm)
-![](images/Bullet7.gif) - - - Savage -
+![](images/Bullet7.gif) Products
+- Savage
 ![](images/top-e.gif)
 ![](images/top-sw.gif)
 ![](images/top-s.gif)
@@ -53,7 +54,6 @@ source_captures:
 Spyder
 (redacted: email)
 MS Owner/ Webmaster
-MrX
 (redacted: email)
 Reviewer/ Graphics/ Music
 Ersuis
@@ -74,7 +74,6 @@ Music/ Graphics
 SSJGohan
 (redacted: email)
 Reviewer
-MrG
 (redacted: email)
 Michael J. Hill
 (redacted: email)

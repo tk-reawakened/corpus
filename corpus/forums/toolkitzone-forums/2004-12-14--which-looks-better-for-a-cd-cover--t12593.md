@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12593"
 written: "2004-12-14T15:35:00"
 last_post: "2004-12-17T05:54:00"
 date_confidence: "exact"
-captured: ["20050119034320"]
+captured: ["20050119034320", "20050129185721"]
 author: "Sevat Syvalluis"
 repliers: ["sivart", "Levi", "mr picso", "tacofernandez", "Slasher", "Koh Wei Zane"]
 authors: ["Sevat Syvalluis", "sivart", "Levi", "mr picso", "tacofernandez", "Slasher", "Koh Wei Zane"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_139625_amp_", captured: "20050119034320", sha256: "bd255642b30083df157948058a75ba688bcb2f625f52fdb54c29fec2f8238e3d", wayback_url: "https://web.archive.org/web/20050119034320/http://www.toolkitzone.com/forums/viewtopic.php?p=139625&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12593_amp_", captured: "20050129185721", sha256: "3b4ad0ad2706e59ec53e6efd90ad91f37770b9c12e493568d2de262200c1c0e4", wayback_url: "https://web.archive.org/web/20050129185721/http://www.toolkitzone.com/forums/viewtopic.php?t=12593&amp="}
 links:
   - {url: "http://webpages.charter.net/silentfx/Matt/Crossxnub%20copy.jpg", status: "external", local: null}
   - {url: "http://webpages.charter.net/silentfx/Matt/Crossxnubv2%20copy.jpg", status: "external", local: null}

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=23144"
 written: "2005-09-02T20:03:00"
 last_post: "2005-09-05T02:07:00"
 date_confidence: "exact"
-captured: ["20051018073658", "20051212082539", "20051212121345", "20051231090519"]
+captured: ["20051018073658", "20051030005616", "20051112102852", "20051212082539", "20051212121345", "20051212154259", "20051212163401", "20051231090519", "20060108122016"]
 author: "Ivan"
 repliers: ["Notsosuperhero", "zyrshnikashnu", "matt72186", "Ersuis", "Caliber Mengsk", "Colin", "Levi"]
 authors: ["Ivan", "Notsosuperhero", "zyrshnikashnu", "matt72186", "Ersuis", "Caliber Mengsk", "Colin", "Levi"]
@@ -20,14 +20,19 @@ pages_present: [1, 2]
 pages_total: 2
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_253362_amp_3Bsid_33bea5d49a0e638c09ab1ccaf10afe57", captured: "20051231090519", sha256: "bc3f07ab1d4287d341d891a3dc5eb798d52000a95bcec62acee017671e1815f8", wayback_url: "https://web.archive.org/web/20051231090519/http://www.toolkitzone.com/forums/viewtopic.php?p=253362&amp%3Bsid=33bea5d49a0e638c09ab1ccaf10afe57"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_253991_amp_3Bsid_67fbfedcb5c0afe4c7f0bb511657fd69", captured: "20051212121345", sha256: "ee77ab4fb58c54f34d233235522fdfc8c689f85ba7cdcafbeed93c05e3c5e9f7", wayback_url: "https://web.archive.org/web/20051212121345/http://www.toolkitzone.com/forums/viewtopic.php?p=253991&amp%3Bsid=67fbfedcb5c0afe4c7f0bb511657fd69"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_254103", captured: "20051212082539", sha256: "06251c2260b5a506556f1322f534b77f16ffd306682722c459e37c012c6b28a0", wayback_url: "https://web.archive.org/web/20051212082539/http://www.toolkitzone.com/forums/viewtopic.php?p=254103"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_254103_amp_3Bsid_9cb115aff7d3b8ba5814f106b2283f26", captured: "20051018073658", sha256: "f1b513d7d4a72e3546d687a5341a70a3be87053234dafd9ff5f80e10fc17b4b3", wayback_url: "https://web.archive.org/web/20051018073658/http://www.toolkitzone.com/forums/viewtopic.php?p=254103&amp%3Bsid=9cb115aff7d3b8ba5814f106b2283f26"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_23144_amp_3Bpostdays_0_amp_3Bpostorder_asc_amp_3Bstart_0_amp_3Bsid_67fbfedcb5c0afe4c7f0bb511657fd69", captured: "20051212163401", sha256: "3caff9c0bdf4c5c35fcf08ca495aa144c1343a660c74c41c7654754be9fd4b8b", wayback_url: "https://web.archive.org/web/20051212163401/http://www.toolkitzone.com/forums/viewtopic.php?t=23144&amp%3Bpostdays=0&amp%3Bpostorder=asc&amp%3Bstart=0&amp%3Bsid=67fbfedcb5c0afe4c7f0bb511657fd69"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_23144_amp_3Bsid_9cb115aff7d3b8ba5814f106b2283f26", captured: "20051030005616", sha256: "44976b18284feed2250b2c5288b177f40628529903d4d8b57fb301da4f2631f3", wayback_url: "https://web.archive.org/web/20051030005616/http://www.toolkitzone.com/forums/viewtopic.php?t=23144&amp%3Bsid=9cb115aff7d3b8ba5814f106b2283f26"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_23144_amp_3Bstart_0_amp_3Bsid_9cb115aff7d3b8ba5814f106b2283f26", captured: "20051112102852", sha256: "67dd5e4efd99d6d32460c791547016751638d67695a27124bd51efa80bfafe15", wayback_url: "https://web.archive.org/web/20051112102852/http://www.toolkitzone.com/forums/viewtopic.php?t=23144&amp%3Bstart=0&amp%3Bsid=9cb115aff7d3b8ba5814f106b2283f26"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_23144_amp_3Bview_next_amp_3Bsid_67fbfedcb5c0afe4c7f0bb511657fd69", captured: "20051212154259", sha256: "8d318b667643197bf002b17555597560645d809999d96a18f6844004d7e7ca9b", wayback_url: "https://web.archive.org/web/20051212154259/http://www.toolkitzone.com/forums/viewtopic.php?t=23144&amp%3Bview=next&amp%3Bsid=67fbfedcb5c0afe4c7f0bb511657fd69"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_23144_amp_3Bview_previous_amp_3Bsid_67fbfedcb5c0afe4c7f0bb511657fd69", captured: "20060108122016", sha256: "b8fe42d62fc50cc92ba9d446f667cabde4cd295950ed59cc18c5d67b4cf47cf6", wayback_url: "https://web.archive.org/web/20060108122016/http://www.toolkitzone.com/forums/viewtopic.php?t=23144&amp%3Bview=previous&amp%3Bsid=67fbfedcb5c0afe4c7f0bb511657fd69"}
 links:
   - {url: "http://prdownloads.sourceforge.net/fbide/FBC_0.14_FBIde_0.4.2.exe", status: "external", local: null}
   - {url: "http://wxbasic.sourceforge.net/", status: "external", local: null}

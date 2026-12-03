@@ -12,13 +12,13 @@ author: "Hamster"
 repliers: []
 authors: ["Hamster"]
 comments_present: 0
-f_description: "Unofficial Blobs game by Hamster. Plot: A larger, Truck Sized Warp Portal is invented which revolutionizes trade on the blobs planet. but the Red Blobs try to take the system over and control trade in a plot to take over the world."
+f_about: "No information added."
+f_description: "Unofficial Blobs game by Hamster."
 f_led_by: "Hamster"
 f_other_members: "Blob Dude"
 f_rating: "3 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__game_1378", captured: "20051230080443", sha256: "f26b1fb88122afc6bb6d4a3869b664a3d7451a85231a48149b79bf8c6ed4cec1", wayback_url: "https://web.archive.org/web/20051230080443/http://www.toolkitzone.com/games.php?game=1378"}
   - {path: "wayback/toolkitzone.com/games.php__mode_files_game_1378", captured: "20060215184431", sha256: "00a327cdf18c774c11df4d950bd0fd81042222216ec08f92780f3d74ddfc355a", wayback_url: "https://web.archive.org/web/20060215184431/http://www.toolkitzone.com:80/games.php?mode=files&game=1378&PHPSESSID=3934c52890fe880668895e691c734b1e"}
@@ -35,7 +35,8 @@ source_captures:
 
 # The Blobs: Road To Nowhere
 
-Unofficial Blobs game by Hamster. Plot: A larger, Truck Sized Warp Portal is invented which revolutionizes trade on the blobs planet. but the Red Blobs try to take the system over and control trade in a plot to take over the world.
+Unofficial Blobs game by Hamster.
+Plot: A larger, Truck Sized Warp Portal is invented which revolutionizes trade on the blobs planet. but the Red Blobs try to take the system over and control trade in a plot to take over the world.
 **The Blobs: Road To Nowhere**
 7 images
 [![Housing Development](games/phpThumb.php?src=../mygames/images/1378/5485.PNG&w=110)](games.php?image=5485)
@@ -46,14 +47,12 @@ January 28, 2006
 January 28, 2006
 January 22, 2006
 January 21, 2006
-3 images
 [![Train Locomotive & Cars](games/phpThumb.php?src=../mygames/images/1378/5486.PNG&w=110)](games.php?image=5486)
 [![White Ninja Blob Moon Base](games/phpThumb.php?src=../mygames/images/1378/4342.PNG&w=110)](games.php?image=4342)
 [![Random Building](games/phpThumb.php?src=../mygames/images/1378/4341.PNG&w=110)](games.php?image=4341)
 January 28, 2006
 September 7, 2005
 September 7, 2005
-2 images
 [![Menu Radio](games/phpThumb.php?src=../mygames/images/1378/4577.PNG&w=110)](games.php?image=4577)
 [![Menu Clock](games/phpThumb.php?src=../mygames/images/1378/4576.PNG&w=110)](games.php?image=4576)
 September 26, 2005
@@ -67,11 +66,32 @@ September 4, 2005
 September 4, 2005
 September 4, 2005
 September 1, 2005
-2 images
 [![Train Locomotive](games/phpThumb.php?src=../mygames/images/1378/5442.PNG&w=110)](games.php?image=5442)
 [![Highway Concept](games/phpThumb.php?src=../mygames/images/1378/5186.PNG&w=110)](games.php?image=5186)
 January 21, 2006
 December 18, 2005
-0 images
-No images in this gallery.
 [![Housing Development](games/phpThumb.php?src=../mygames/images/1378/5485.PNG&w=175)](games.php?image=5485)
+
+## News
+
+**News Items** (18)
+January 28 2006, 7:57 pm
+Okay, ive got some boards in the works, and other stuff is gonna get done soon.Not much news, just letting yall know im getting stuff done...
+January 22 2006, 7:51 pm
+Well, i finished a new board, and im shading that train you see on the images. I'll have that done soon. ...
+January 17 2006, 1:01 am
+Well, Ive accomplished 2 things today in my spare time. I did backgrounds for a board that has a skyline view. Its a east-west road along a hill thats not noticible right off. A bit of eye candy. I cant wait to get back to my laptop to start work on ...
+January 12 2006, 9:25 am
+well, ive not had time to work on this thing. But expect to see more in the coming weeks. just havent had time. but that will change soon.
+Anyways, Ive figured that maybe the whole 3d drawn car levels isnt such a nice idea. But im sti...
+December 29 2005, 11:12 pm
+okay, i finished the inside of some buildings, and ive got some more sprites out of the way. I hope to have at least dozen seperate characters, and im getting there, which i didnt think would ever happen. Nice thing about blobs is because they are we...
+
+## Media
+
+Found a media item for this game? Then click [here](games.php?mode=media&view=report&game=1378) and tell us about it!
+
+## Overview
+
+okay, i finished the inside of some buildings, and ive got some more sprites out of the way. I hope to have at least dozen seperate characters, and im getting there, which i didnt think would ever happen. Nice thing about blobs is because they are we... **[ [more](games.php?news=2835)]**
+December 3, 2005

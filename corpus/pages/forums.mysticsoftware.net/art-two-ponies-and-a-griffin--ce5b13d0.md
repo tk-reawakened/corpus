@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/two_ponies_and_a_griffin"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Two Ponies and a Griffin"
 original_url: "http://forums.mysticsoftware.net/art/two_ponies_and_a_griffin"
 written: null
 date_confidence: "unknown"
@@ -12,19 +12,19 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/two_ponies_and_a_griffin", captured: "20220518140629", sha256: "463f0900e7923a72a9a959f93bb66401ec495fb403412b32f0522b31f9a9fa33", wayback_url: "https://web.archive.org/web/20220518140629/http://forums.mysticsoftware.net/art/two_ponies_and_a_griffin"}
 ---
 
-# - Menu ☰
+# Two Ponies and a Griffin
 
-Two Ponies and a Griffin
 [![](/i/standard/two_ponies_and_a_griffin.png)](/art/two_ponies_and_a_griffin?size=big)
-| [Big Version](/art/two_ponies_and_a_griffin?size=big) [Download Hi-Res](/i/full/two_ponies_and_a_griffin.png)
-Two Ponies and a Griffin
+[Big Version](/art/two_ponies_and_a_griffin?size=big) | [Download Hi-Res](/i/full/two_ponies_and_a_griffin.png)
 Drawn **July 3rd, 2017**
-Featuring: Destiny -- deserves it Pontos -- is griffin-curious
+Featuring:
+Destiny -- deserves it
+Pontos -- is griffin-curious
 [url=https://art.by.virmir.com/art/two_ponies_and_a_griffin][img]https://art.by.virmir.com/i/thumb/two_ponies_and_a_griffin.png[/img][/url]
 <a href="https://art.by.virmir.com/art/two_ponies_and_a_griffin" target="_blank"><img src="https://art.by.virmir.com/i/thumb/two_ponies_and_a_griffin.png" border="0" title="Two Ponies and a Griffin" /></a>
 [virart]two_ponies_and_a_griffin.png[/virart]

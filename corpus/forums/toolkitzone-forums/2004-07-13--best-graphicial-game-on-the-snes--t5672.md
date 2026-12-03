@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=5672"
 written: "2004-07-13T16:49:00"
 last_post: "2004-07-14T16:49:00"
 date_confidence: "exact"
-captured: ["20040920063005"]
+captured: ["20040920063005", "20040929152759"]
 author: "J_Dogg"
 repliers: ["Cesque", "Marz", "MrB", "Montai", "seveneternal", "Rueben", "Zeaquada", "Nick", "tacofernandez", "EB", "Gnarf", "R043482", "-*khaos*-", "Link182"]
 authors: ["J_Dogg", "Cesque", "Marz", "MrB", "Montai", "seveneternal", "Rueben", "Zeaquada", "Nick", "tacofernandez", "EB", "Gnarf", "R043482", "-*khaos*-", "Link182"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_58838_amp_", captured: "20040920063005", sha256: "2973c24e2f2275cf5732144d323054994d2b0197f1668e9991e7423acde87a01", wayback_url: "https://web.archive.org/web/20040920063005/http://www.toolkitzone.com/forums/viewtopic.php?p=58838&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_5672_amp_", captured: "20040929152759", sha256: "771f077f665ebdffc4bad2088d54417b25914b98a1931275e41503696a2c0cad", wayback_url: "https://web.archive.org/web/20040929152759/http://www.toolkitzone.com/forums/viewtopic.php?t=5672&amp="}
 links:
   - {url: "http://82.38.29.203/bnr_calling.png", status: "external", local: null}
   - {url: "http://82.38.29.203/bnr_hellsing.jpg", status: "external", local: null}

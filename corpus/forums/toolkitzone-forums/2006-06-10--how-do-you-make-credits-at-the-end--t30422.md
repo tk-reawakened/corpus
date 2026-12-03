@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=30422"
 written: "2006-06-10T17:30:00"
 last_post: "2006-06-11T20:50:00"
 date_confidence: "exact"
-captured: ["20060612042539"]
+captured: ["20060612042539", "20060612043425"]
 author: "munkeeboi"
 repliers: ["DrakeLord", "ddl2829", "THeanimeguy", "Malegnis"]
 authors: ["munkeeboi", "DrakeLord", "ddl2829", "THeanimeguy", "Malegnis"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_326639", captured: "20060612042539", sha256: "b020114e250bdc4ecba8b2e8ffcf3fd060c904f49e72510c302ef53ed99ae182", wayback_url: "https://web.archive.org/web/20060612042539/http://www.toolkitzone.com/forums/viewtopic.php?p=326639"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_30422", captured: "20060612043425", sha256: "82e15bdcd5dbfa74cebe628d249b119bda091a7d7e9729eccaed4af8204881d6", wayback_url: "https://web.archive.org/web/20060612043425/http://www.toolkitzone.com/forums/viewtopic.php?t=30422"}
 links: []
 ---
 
@@ -123,6 +124,7 @@ fine... here:
 **Code:**
 
 ```
+
 cnv! = createcanvas(640,480)
 
 y! = 480
@@ -175,6 +177,7 @@ Note: My second idea DOES work, and it is kind of cool because it's less work, j
 **Code:**
 
 ```
+
 viewbrd("BOARD WITH SCROLLING.brd")
 
 putplayer("PLAYER HANDLE", 1, 1, 1)
@@ -217,6 +220,9 @@ damn, how did you know!?
 > **Code:**
 >
 > ```
+>
+>
+>
 > cnv! = createcanvas(640,480)
 >
 >

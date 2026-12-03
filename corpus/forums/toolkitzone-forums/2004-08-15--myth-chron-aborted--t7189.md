@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=7189"
 written: "2004-08-15T02:27:00"
 last_post: "2004-08-15T11:12:00"
 date_confidence: "exact"
-captured: ["20040915043524"]
+captured: ["20040915043524", "20040919000104"]
 author: "ViperCat"
 repliers: ["Marc", "Gnarf", "seveneternal", "Nick", "Cesque", "-*khaos*-", "Ross L."]
 authors: ["ViperCat", "Marc", "Gnarf", "seveneternal", "Nick", "Cesque", "-*khaos*-", "Ross L."]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_75797_amp_", captured: "20040915043524", sha256: "952c9256b588bf0e61c7a966e0fb8adc9eb82f62633a0c1487a3e34d2625acf5", wayback_url: "https://web.archive.org/web/20040915043524/http://www.toolkitzone.com/forums/viewtopic.php?p=75797&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_7189_amp_", captured: "20040919000104", sha256: "05c5e0ec01aa0b34e97f627ec47d3706f5a2f9e8363ad3703cb3e3b9dc2bf722", wayback_url: "https://web.archive.org/web/20040919000104/http://www.toolkitzone.com/forums/viewtopic.php?t=7189&amp="}
 links:
   - {url: "http://cesque.mysticsoftware.net", status: "captured", local: "wayback/mysticsoftware.net/cesque.mysticsoftware.net/index-8f86c8"}
   - {url: "http://free.hostdepartment.com/t/tk_cafe/", status: "external", local: null}

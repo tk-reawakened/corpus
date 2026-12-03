@@ -15,8 +15,7 @@ comments_present: 0
 f_author_source: "Cedrick Bryan Sagum"
 f_name: "CBS V: Enemy AI"
 f_submitted_by: "Cedrick Bryan Sagum"
-f_version: "1.0"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/fileman.php__id_3_file_1069", captured: "20060213104031", sha256: "0770fee072019d5663f99d33d1d975810cb3815efc6928f5913953b5b4aad6e2", wayback_url: "https://web.archive.org/web/20060213104031/http://www.toolkitzone.com/fileman.php?id=3&file=1069"}
   - {path: "wayback/toolkitzone.com/fileman.php__id_5_file_1069", captured: "20060222123706", sha256: "3ec31866d45789940131e936c37803e7e948fe5e65c4308fd7a1c575b3778bcf", wayback_url: "https://web.archive.org/web/20060222123706/http://www.toolkitzone.com:80/fileman.php?id=5&file=1069&PHPSESSID=9e94a0bfd739af13980670d1e820a329"}
@@ -26,4 +25,3 @@ source_captures:
 # CBS V: Enemy AI
 
 The fifth installment of the ever insightful CBS series. This tutorial is about enemy artificial intelligence.
-**Browse Sections**

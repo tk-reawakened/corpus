@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=29616"
 written: "2006-05-05T22:39:00"
 last_post: "2006-05-07T23:58:00"
 date_confidence: "exact"
-captured: ["20060612044348"]
+captured: ["20060612044006", "20060612044348"]
 author: "Lisha"
 repliers: ["iFrog", "Ryukenshen", "Stephen", "Darwin", "Cyrus", "Bagel"]
 authors: ["Lisha", "iFrog", "Ryukenshen", "Stephen", "Darwin", "Cyrus", "Bagel"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_319161", captured: "20060612044348", sha256: "7a81491bdc195938cb40e2a35fc0f2f45bc100c6f61ddd86030998145ce347ea", wayback_url: "https://web.archive.org/web/20060612044348/http://www.toolkitzone.com/forums/viewtopic.php?p=319161"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_29624_view_next", captured: "20060612044006", sha256: "efad2e117efd9b73c5a54543f4dc956466a510f90c6f02f77160b51b29079294", wayback_url: "https://web.archive.org/web/20060612044006/http://www.toolkitzone.com/forums/viewtopic.php?t=29624&view=next"}
 links: []
 ---
 

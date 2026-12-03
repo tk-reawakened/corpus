@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=23018"
 written: "2005-08-29T19:51:00"
 last_post: "2005-09-01T06:30:00"
 date_confidence: "exact"
-captured: ["20060114025347"]
+captured: ["20051103224014", "20060114025347"]
 author: "joenorton"
 repliers: ["OBCT", "Tooks", "Z", "venstor"]
 authors: ["joenorton", "OBCT", "Tooks", "Z", "venstor"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "utf-8"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_252744_amp_3Bsid_a91b6a4b985b6d46ad3d570b770ae057", captured: "20060114025347", sha256: "36112a8f2573b86e9fbdf7fb312ef96854b72ad6bf0c80dc4fb0bf6b45605cd3", wayback_url: "https://web.archive.org/web/20060114025347/http://www.toolkitzone.com/forums/viewtopic.php?p=252744&amp%3Bsid=a91b6a4b985b6d46ad3d570b770ae057"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_23018_amp_3Bsid_0303a14d5c3df7baace12a78a8459c7f", captured: "20051103224014", sha256: "462cd204f7576b7218dc8d96488a8b4ddfe2a2ae9c9db18d7f86989afcce4e99", wayback_url: "https://web.archive.org/web/20051103224014/http://www.toolkitzone.com/forums/viewtopic.php?t=23018&amp%3Bsid=0303a14d5c3df7baace12a78a8459c7f"}
 links:
   - {url: "http://img.photobucket.com/albums/v202/joenorton/740399a1.png", status: "external", local: null}
   - {url: "http://www.toolkitzone.com/mygames/images/857/4031.PNG", status: "never-captured", local: null}

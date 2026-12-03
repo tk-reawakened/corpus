@@ -16,8 +16,7 @@ f_description: "A young woman awakens in the untamed forest world of Kalahan, un
 f_led_by: "venstor"
 f_rating: "60 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_2796_bm_true", captured: "20060329194337", sha256: "e14c933e9f6e4c69233cfd9d1e207f266241cc17dfc3023c7c7ef195cc12fcd1", wayback_url: "https://web.archive.org/web/20060329194337/http://www.toolkitzone.com/games.php?image=2796&bm=true"}
 ---
@@ -34,5 +33,6 @@ Better version of idle animation #2
 June 17 2005, 12:45 am
 I wish to open your head and drink your brain juice. Amazing.
 August 10 2005, 1:32 pm
-If you drink his brain juice he will die, and then an angry mob will hunt you down for ruining his game... :D
+If you drink his brain juice he will die, and then an angry mob will hunt you down for ruining his game...
+:D
 [![Dankbird Idle #1](games/phpThumb.php?src=../mygames/images/58/2777.gif&w=175)](games.php?image=2777)

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=23451"
 written: "2005-09-12T17:17:00"
 last_post: "2005-09-14T01:19:00"
 date_confidence: "exact"
-captured: ["20051018074303", "20060113013515", "20060113043440", "20060113043505", "20060113043528", "20060113043552", "20060113043619", "20060113043642"]
+captured: ["20051018074303", "20051103224156", "20060113013515", "20060113043440", "20060113043505", "20060113043528", "20060113043552", "20060113043619", "20060113043642"]
 author: "venstor"
 repliers: ["Rydath", "Caliber Mengsk", "darth duck", "dark", "OBCT", "Tectonic", "joenorton", "new game maker"]
 authors: ["venstor", "Rydath", "Caliber Mengsk", "darth duck", "dark", "OBCT", "Tectonic", "joenorton", "new game maker"]
@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_256561_amp_3Bsid_890a680c1f7cfdf246cec4ed6c3fb992", captured: "20060113043440", sha256: "d4f797cb08ca7b206600a803e25fe2c0774140fd53a82ae179e939dc3cef2dae", wayback_url: "https://web.archive.org/web/20060113043440/http://www.toolkitzone.com/forums/viewtopic.php?p=256561&amp%3Bsid=890a680c1f7cfdf246cec4ed6c3fb992"}
@@ -32,6 +32,7 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_257020_amp_3Bsid_890a680c1f7cfdf246cec4ed6c3fb992", captured: "20060113043642", sha256: "4f453eaa1e7703227bece1c823a3cd295a3d3a909002ded91ea2ccfdbe054f66", wayback_url: "https://web.archive.org/web/20060113043642/http://www.toolkitzone.com/forums/viewtopic.php?p=257020&amp%3Bsid=890a680c1f7cfdf246cec4ed6c3fb992"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_257075", captured: "20060113013515", sha256: "24062e7e9155043a2a3ce4a2259ffb3ec2d37d06020930e1a69d54b8227620a7", wayback_url: "https://web.archive.org/web/20060113013515/http://www.toolkitzone.com/forums/viewtopic.php?p=257075"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_257075_amp_3Bsid_1c851afe37ccbb9fb1374d4ef5cd908a", captured: "20051018074303", sha256: "5dfccec93045bed6330cf08080280ec1d11f51c6d0bb1ca2a225d5cec23847d1", wayback_url: "https://web.archive.org/web/20051018074303/http://www.toolkitzone.com/forums/viewtopic.php?p=257075&amp%3Bsid=1c851afe37ccbb9fb1374d4ef5cd908a"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_23451_amp_3Bsid_1c851afe37ccbb9fb1374d4ef5cd908a", captured: "20051103224156", sha256: "6021a4e0c5b78c0f9f2d60660b49e7fb0e2ed49ee214ef3b9cf8ca32e9301ca9", wayback_url: "https://web.archive.org/web/20051103224156/http://www.toolkitzone.com/forums/viewtopic.php?t=23451&amp%3Bsid=1c851afe37ccbb9fb1374d4ef5cd908a"}
 links:
   - {url: "http://www.humanbalance.net/gale/us/", status: "external", local: null}
   - {url: "http://www.toolkitzone.com/games.php?image=4397", status: "captured", local: "wayback/toolkitzone.com/games.php__image_4397"}

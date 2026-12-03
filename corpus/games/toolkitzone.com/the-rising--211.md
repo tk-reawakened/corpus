@@ -12,13 +12,13 @@ author: "Night_Elf"
 repliers: []
 authors: ["Night_Elf"]
 comments_present: 0
+f_about: "No information added."
 f_description: "Jellyphant's first proper game. Based in a medieval period. A saboteur called Faller was sent into a rebellious faction and was betrayed, and forced to flee. He must return to the king, and kill the traitor."
 f_led_by: "Night_Elf"
 f_rating: "2 votes cast"
 f_status: "Development"
-f_toolkit_version: "2.x"
 f_website: "Jellyphant"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__game_211_bm_true", captured: "20050414205524", sha256: "e076380e9b28e0aad9b7267a67bd926bf2fadc3f54becc761ad3aee609ac89c7", wayback_url: "https://web.archive.org/web/20050414205524/http://www.toolkitzone.com/games.php?game=211&bm=true"}
   - {path: "wayback/toolkitzone.com/games.php__mode_news_game_211", captured: "20051018075046", sha256: "d586f2fc9fcfd1651a721bf59964c6aa248e7a6b83cb674f27eaf9bd11cbbdd0", wayback_url: "https://web.archive.org/web/20051018075046/http://www.toolkitzone.com:80/games.php?mode=news&game=211&PHPSESSID=eaa9c9280dabed579d7cb6e60f0d2acb"}
@@ -49,23 +49,60 @@ May 13, 2005
 May 8, 2005
 April 24, 2005
 April 15, 2005
-0 images
-No images in this gallery.
-0 images
-No images in this gallery.
-2 images
 [![At-rest fighting sprites](games/phpThumb.php?src=../mygames/images/211/2689.gif&w=110)](games.php?image=2689)
 [![Demon Head](games/phpThumb.php?src=../mygames/images/211/2073.gif&w=110)](games.php?image=2073)
 April 23, 2005
 February 14, 2005
-3 images
 [![The Rising Flag](games/phpThumb.php?src=../mygames/images/211/2232.jpg&w=110)](games.php?image=2232)
 [![Haru](games/phpThumb.php?src=../mygames/images/211/1460.jpg&w=110)](games.php?image=1460)
 [![Faller\'s Armour](games/phpThumb.php?src=../mygames/images/211/1501.jpg&w=110)](games.php?image=1501)
 March 1, 2005
 February 19, 2005
 February 19, 2005
-1 images
 [![Game Over](games/phpThumb.php?src=../mygames/images/211/2648.jpg&w=110)](games.php?image=2648)
 April 21, 2005
 [![Menu](games/phpThumb.php?src=../mygames/images/211/1457.jpg&w=175)](games.php?image=1457)
+
+## Pages
+
+**Pages** (2)
+August 21 2004, 7:36 am
+The Jellyphant team who helped make this game....
+August 11 2004, 10:37 am
+Information about The Rising and characters from The Rising...
+
+## News
+
+**News Items** (4)
+April 15 2005, 11:40 am
+The Rising FINALLY has functional speech bubbles :-D
+Say good-night mwin!
+The code still needs just a LITTLE bit of tweaking to tidy it up but we now have speech bubbles more or less fully active....
+September 18 2004, 8:32 am
+It worked. :D
+To use any special attack on The Rising, you now must FIRST get the correct Power Stone and then draw the correct kind of energy from a Power fountain :D...
+September 13 2004, 6:10 am
+As some people know, getting the special attacks on The Rising to work has been quite a task! We couldn't equip magic from the menu (its a custom menu make on TK2) but we didn't want something lame like getting magic when you reached a level. We want...
+August 6 2004, 2:33 pm
+Part of my team had an idea for a Rising 2 - I could scarcly believe it, I didn't think a reasonable sequel to this game was possible, but there you are. Jellyphant strikes again.
+The story has only just been completed, and of course, the actu...
+
+## Media
+
+Found a media item for this game? Then click [here](games.php?mode=media&view=report&game=211) and tell us about it!
+
+## Feedback
+
+**Feedback** (1)
+**Brad**
+April 19 2005, 8:35 pm
+It's looking good; the only thing that may need improvement is board design....
+1 Reply
+
+## Overview
+
+The code still needs just a LITTLE bit of tweaking to tidy it up but we now have speech bubbles more or less fully active.... **[ [more](games.php?news=1590)]**
+February 15 2005, 9:50 am
+This is just a very early trailer. The quality leaves a bit to be desired, but I'm working on a new one.... **[ [more](games.php?file=147)]**
+The Jellyphant team who helped make this game.
+Information about The Rising and characters from The Rising

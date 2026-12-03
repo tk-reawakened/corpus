@@ -15,7 +15,7 @@ comments_present: 0
 f_author_source: "ViperCat"
 f_name: "Dialogue and Variables"
 f_submitted_by: "ViperCat"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/fileman.php__id_3_file_887", captured: "20060304191339", sha256: "cef824b6af874639284b49c8b23549d65b831a2370ec66852558eb3e24a61fd7", wayback_url: "https://web.archive.org/web/20060304191339/http://www.toolkitzone.com:80/fileman.php?id=3&file=887&PHPSESSID=9e94a0bfd739af13980670d1e820a329"}
   - {path: "wayback/toolkitzone.com/fileman.php__id_5_file_887", captured: "20060312124401", sha256: "af784c363762270e13f51a0db44c7c26054b8e93ed7d60aac65d689eea68dc78", wayback_url: "https://web.archive.org/web/20060312124401/http://www.toolkitzone.com:80/fileman.php?id=5&file=887&PHPSESSID=9e94a0bfd739af13980670d1e820a329"}
@@ -40,11 +40,11 @@ Text(1,1,"Text....")
 See the '1,1' are the X! and Y! Coords of the text.You can also change the color depending on RGB or Red Green and Blue shades.You can change these colors with the "ColorRGB" command.Example:
 #ColorRGB(250, 0, 0)
 #Text(1,1,"Text...")
-Wich appears as - at 1,1. Text...
+Wich appears as - Text... at 1,1.
 Now since you see what you can do for color, let's look at the font. The "Font" command changes the font of the text that appears on screen with Text and Mwin.Example:
 #Font("Arial")
 #MWin("Hi!!")
-The text in the Message Window would appear as - if you have Arial as a font. Hi!!
+The text in the Message Window would appear as - Hi!! if you have Arial as a font.
 Variables
 Variables can be used as alot of things.They are used to identify or declare values like so -
 #hi!=1
@@ -54,4 +54,3 @@ You can use dialogue and variables together in a very effective way.Mostly to se
 #health!=playerHP[0]!
 #Text(1,5,"Your health is - health!")
 See it is a simple thing to do.Well this is 1 out of many tutorials to come for you beginners out there.
-**Browse Sections**

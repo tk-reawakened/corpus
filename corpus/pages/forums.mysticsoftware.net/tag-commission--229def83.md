@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/tag/commission"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Tag: commission"
 original_url: "http://forums.mysticsoftware.net/tag/commission"
 written: null
 date_confidence: "unknown"
@@ -12,15 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/tag/commission", captured: "20211205162823", sha256: "9b33f6527fcd702f32e6dd1e6b4150e13fb744fe58e4c92c8a4170e08a8419c2", wayback_url: "https://web.archive.org/web/20211205162823/http://forums.mysticsoftware.net/tag/commission"}
 ---
 
-# - Menu ☰
+# Tag: commission
 
-Tag: commission
-Page: 1 2 3 4 5 6 7 8 9 10 11 12
 [![](/i/thumb/bubble_dragon_wearing_a_suit_with_cards.png)](/art/bubble_dragon_wearing_a_suit_with_cards)
 [![](/i/thumb/super_pretty_magical_recruitment.png)](/art/super_pretty_magical_recruitment)
 [![](/i/thumb/t-shirt_sizes.png)](/art/t-shirt_sizes)
@@ -57,4 +55,3 @@ Page: 1 2 3 4 5 6 7 8 9 10 11 12
 [![](/i/thumb/pretty_blue_flame.png)](/art/pretty_blue_flame)
 [![](/i/thumb/common_case_of_goodraitus.png)](/art/common_case_of_goodraitus)
 [![](/i/thumb/licenced_fox.png)](/art/licenced_fox)
-Page: 1 2 3 4 5 6 7 8 9 10 11 12

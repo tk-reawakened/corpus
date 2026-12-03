@@ -12,9 +12,9 @@ author: "Kingdom of Socks by JtK"
 repliers: []
 authors: ["Kingdom of Socks by JtK"]
 comments_present: 0
-f_status: "All Design Development Demo Full Game Completed"
+f_status: "AllDesignDevelopmentDemoFull GameCompleted"
 f_username: "Kingdom of Socks by JtK"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__user_10472", captured: "20060612042036", sha256: "8096e408c5550f98631952ca7f5f429602f94567f0e1118966ae1472a29e3360", wayback_url: "https://web.archive.org/web/20060612042036/http://www.toolkitzone.com/games.php?user=10472"}
 ---
@@ -22,26 +22,26 @@ source_captures:
 # HOT PICKS
 
 **GAME**
-A young woman awakens in the untamed forest world of Kalahan, unsure of her origin or purpose. Along with a band of fast friends, she'll embark on a mission of self-discovery, and indeed, discover the very nature of the cosmos.... [Illicit Soul](games.php?game=58)
+A young woman awakens in the untamed forest world of Kalahan, unsure of her origin or purpose. Along with a band of fast friends, she'll embark on a mission of self-discovery, and indeed, discover the very nature of the cosmos.... **[ [more](games.php?game=58)]**
 **IMAGE**
-It's now finished!. I am envisioning this as a very soothing place that you'd want to stop by once in a while. I'll try my best to keep this area interesting with insects, animals and dynamic npcs. I resized this bTW for better viewing. Origina s... [Aryx Garden](games.php?image=2066)
 Heraldry: Freija
+It's now finished!. I am envisioning this as a very soothing place that you'd want to stop by once in a while. I'll try my best to keep this area interesting with insects, animals and dynamic npcs. I resized this bTW for better viewing. Origina s... **[ [more](games.php?image=2066)]**
 **FILE**
-This is actually a re-release of the original demo, but it will be the official one until the actual full release of Mortalis. Most importantly, this demo is to show off the sweet original soundtrack Dev has been working on for the last while. How... [Mortalis Demo Re-Release](games.php?file=192)
 Mortalis
+This is actually a re-release of the original demo, but it will be the official one until the actual full release of Mortalis. Most importantly, this demo is to show off the sweet original soundtrack Dev has been working on for the last while. How... **[ [more](games.php?file=192)]**
 **SEARCH > USERNAME**
 **filters**
-All Design Development Demo Full Game Completed
-All 1.x 2.x 3.x
+AllDesignDevelopmentDemoFull GameCompleted
+All1.x2.x3.x
 last update
-All This Week Last Week This Month Last Month
+AllThis WeekLast WeekThis MonthLast Month
 min. rating
-All 4.5 4 3.5 3 2.5 2 1.5
+All4.543.532.521.5
 **extras**
 sort by
-Last Update Rating Name
+Last UpdateRatingName
 results per page
-5 10 15 20
+5101520
 June 8, 2006, 3:58 pm
 status: design - toolkit: 3.x - images: 0 - pages: 0 - news: 0 - files: 0
 Take the place as the evil Mr.l337sock's right hand, Sockdude. Your mission is to rescue Sockman, that has been captured by the King of Socks. He is held in the King Castle dungeons, but rescuing him won't be that easy...

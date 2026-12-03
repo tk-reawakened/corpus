@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/fyreshyft.mysticsoftware.net/files/projects.html", captured: "20050326113209", sha256: "79667680eddc863a166e6f8af5a41145460929debc6f13b083500dcb311c4311", wayback_url: "https://web.archive.org/web/20050326113209/http://fyreshyft.mysticsoftware.net/files/projects.html"}
 ---
@@ -20,7 +20,7 @@ source_captures:
 # Ageless Status
 
 Future Plans & Projects
-Ah, the "Projects" page... This is where I'll keep anyone who comes by updated as to my current status on , as well as news of any other projects I may have planned for the future. **Ageless**
+Ah, the "Projects" page... This is where I'll keep anyone who comes by updated as to my current status on **Ageless**, as well as news of any other projects I may have planned for the future.
 **Ageless Status**
 As it stands, a good deal of my demo is complete. My progress lately has been rather slow, since several other things have been going on in my non-PC life. But, as before, I still lack the following:
 - Enemy Graphics & Animations

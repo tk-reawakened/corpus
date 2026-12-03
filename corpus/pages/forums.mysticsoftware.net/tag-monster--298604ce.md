@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/tag/monster"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Tag: monster"
 original_url: "http://forums.mysticsoftware.net/tag/monster"
 written: null
 date_confidence: "unknown"
@@ -12,15 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/tag/monster", captured: "20210922074550", sha256: "c60b993bf597709c22cd3fabdba825f94083d172d9c5c4289278699bee454680", wayback_url: "https://web.archive.org/web/20210922074550/http://forums.mysticsoftware.net/tag/monster"}
 ---
 
-# - Menu ☰
+# Tag: monster
 
-Tag: monster
-Page: 1
 [![](/i/thumb/anti-valentines_2021.png)](/art/anti-valentines_2021)
 [![](/i/thumb/tasty_morsel.png)](/art/tasty_morsel)
 [![](/i/thumb/that_one_dragon_from_wonder_boy_in_monster_land.png)](/art/that_one_dragon_from_wonder_boy_in_monster_land)
@@ -39,4 +37,3 @@ Page: 1
 [![](/i/thumb/escape_plan.png)](/art/escape_plan)
 [![](/i/thumb/daisy.png)](/art/daisy)
 [![](/i/thumb/blue_screen_of_death_monster.png)](/art/blue_screen_of_death_monster)
-Page: 1

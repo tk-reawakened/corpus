@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=23110"
 written: "2005-09-01T21:38:00"
 last_post: "2005-09-03T01:01:00"
 date_confidence: "exact"
-captured: ["20051031004936"]
+captured: ["20051031004936", "20051105130908"]
 author: "crossedgun"
 repliers: ["Hamster", "OBCT", "phantom_x1986", "Caliber Mengsk", "p90m16mp5a4"]
 authors: ["crossedgun", "Hamster", "OBCT", "phantom_x1986", "Caliber Mengsk", "p90m16mp5a4"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_253291_amp_3Bsid_3fbefe8bbeb7e326407723096016219a", captured: "20051031004936", sha256: "cad0966c9702635706478b49913cb4ccf882b540773f065cb5b6a891dc69391c", wayback_url: "https://web.archive.org/web/20051031004936/http://www.toolkitzone.com/forums/viewtopic.php?p=253291&amp%3Bsid=3fbefe8bbeb7e326407723096016219a"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_23110_amp_3Bsid_3fbefe8bbeb7e326407723096016219a", captured: "20051105130908", sha256: "a1df57a239aa8735988d04ed64c5747243939b7de964dc040e3c5f016025d51c", wayback_url: "https://web.archive.org/web/20051105130908/http://www.toolkitzone.com/forums/viewtopic.php?t=23110&amp%3Bsid=3fbefe8bbeb7e326407723096016219a"}
 links: []
 ---
 

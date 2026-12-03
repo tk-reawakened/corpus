@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=22968"
 written: "2005-08-28T16:13:00"
 last_post: "2005-08-28T22:07:00"
 date_confidence: "exact"
-captured: ["20051107045046"]
+captured: ["20051107045046", "20051107110510"]
 author: "Tao-Kun"
 repliers: ["Tooks"]
 authors: ["Tao-Kun", "Tooks"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "utf-8"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_251442_amp_3Bsid_7c95990c6f37ba05cb8f6df4fafb4745", captured: "20051107045046", sha256: "8d729473b4b166659f09013a4a08d2992ba934664c21cb60f1d587acd004b27e", wayback_url: "https://web.archive.org/web/20051107045046/http://www.toolkitzone.com/forums/viewtopic.php?p=251442&amp%3Bsid=7c95990c6f37ba05cb8f6df4fafb4745"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_22968_amp_3Bsid_7c95990c6f37ba05cb8f6df4fafb4745", captured: "20051107110510", sha256: "9692e8eef1949da5b60716d9169e647bc989d9e82fbe1ee84e34a8b9c06aee64", wayback_url: "https://web.archive.org/web/20051107110510/http://www.toolkitzone.com/forums/viewtopic.php?t=22968&amp%3Bsid=7c95990c6f37ba05cb8f6df4fafb4745"}
 links: []
 ---
 

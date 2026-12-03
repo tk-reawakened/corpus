@@ -12,11 +12,11 @@ author: "leviathan278"
 repliers: []
 authors: ["leviathan278"]
 comments_present: 0
+f_description: "(early fragments of storyline)"
 f_led_by: "leviathan278"
 f_rating: "0 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_5477", captured: "20060207075349", sha256: "e6cfb633a1c019baa76700f8774bc6fdab677328fac2cb7510a0c228eba4ae8c", wayback_url: "https://web.archive.org/web/20060207075349/http://www.toolkitzone.com/games.php?image=5477"}
 ---
@@ -25,7 +25,9 @@ source_captures:
 
 January 27, 2006, 11:12 pm
 Design
-(early fragments of storyline) In this story Midnight 13 the evil being Kyuu is absorbing all the power from the creatures known as Espers. Fenrir Wolfbane a lone teenage boy with little recollection of his past must travel with a group of other followers through his world and the esper world Yanos using the time machine Epoch created by Professor Avon Reeve to destroy Kyuu whome resides in the great castle Mugenjou using the vortex from his time gate to wreak havoc upon the populace.
+(early fragments of storyline)
+In this story Midnight 13 the evil being Kyuu is absorbing all the power from the creatures known as Espers.
+Fenrir Wolfbane a lone teenage boy with little recollection of his past must travel with a group of other followers through his world and the esper world Yanos using the time machine Epoch created by Professor Avon Reeve to destroy Kyuu whome resides in the great castle Mugenjou using the vortex from his time gate to wreak havoc upon the populace.
 **Midnight 13**
 January 27 2006, 11:12 pm
 early stage concept battle scene for Midnight 13 anyone whod like to help is welcomed just pm me

@@ -16,8 +16,7 @@ f_description: "You play as Void you live only to avenage what happens today."
 f_led_by: "swordmaster"
 f_rating: "0 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_6227", captured: "20060521072455", sha256: "7dcb44d84717fcce3df246732371c500449e5450c3b853c3efb9d7a388a3abd2", wayback_url: "https://web.archive.org/web/20060521072455/http://www.toolkitzone.com/games.php?image=6227"}
 ---

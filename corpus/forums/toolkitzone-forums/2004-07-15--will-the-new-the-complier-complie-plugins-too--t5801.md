@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=5801"
 written: "2004-07-15T22:11:00"
 last_post: "2004-08-06T17:14:00"
 date_confidence: "exact"
-captured: ["20040921165438"]
+captured: ["20040921165438", "20040929152806"]
 author: "Master Tamer"
 repliers: ["Occasionally_Correct", "Insanity", "mordavia"]
 authors: ["Master Tamer", "Occasionally_Correct", "Insanity", "mordavia"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_70870_amp_", captured: "20040921165438", sha256: "bba0849a47a4c6982191be1f25ae63288cc975e9e1e0f96728871c56915ab09d", wayback_url: "https://web.archive.org/web/20040921165438/http://www.toolkitzone.com/forums/viewtopic.php?p=70870&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_5801_amp_", captured: "20040929152806", sha256: "29252b0cefbc96e5e097cd6ce6d62fc575183ccb5720875c32f54a94ba57bcf9", wayback_url: "https://web.archive.org/web/20040929152806/http://www.toolkitzone.com/forums/viewtopic.php?t=5801&amp="}
 links:
   - {url: "http://img.photobucket.com/albums/v491/Diddums/banner.png", status: "external", local: null}
   - {url: "http://img85.exs.cx/img85/3596/Niloc.gif", status: "external", local: null}

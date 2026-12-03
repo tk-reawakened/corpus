@@ -16,8 +16,7 @@ f_description: "A mystical adventure to save the world as always, You play a mer
 f_led_by: "Alexol"
 f_rating: "0 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__game_1790", captured: "20060319065147", sha256: "9f9e46e0725d771c386267be8f442abd54c5c80d50299c2a8d86cf8b71e881eb", wayback_url: "https://web.archive.org/web/20060319065147/http://toolkitzone.com:80/games.php?game=1790&PHPSESSID=bdcceeefceef8ff863ad82d0d089ece4"}
   - {path: "wayback/toolkitzone.com/games.php__mode_news_game_1790", captured: "20060319065455", sha256: "c60a9f2579a77ec85a3b0d978399d09092fe9502c5327642cc7e6a49aebee1c3", wayback_url: "https://web.archive.org/web/20060319065455/http://toolkitzone.com:80/games.php?mode=news&game=1790&PHPSESSID=bdcceeefceef8ff863ad82d0d089ece4"}
@@ -35,11 +34,23 @@ source_captures:
 
 A mystical adventure to save the world as always, You play a mercenary hired to take a princess on her journey to restore the crystals that keep the darkness of the world sealed via portals but someone wants to stop you...
 **World of Glacia**
-(2) **News Items**
-results per page
-5 10 20 30 40 50
+**News Items** (2)
 February 20 2006, 8:57 am
 All of Aldas Villages' Boards are now comleted, all that's left for the demo is the programs and the shrine...
 February 12 2006, 5:15 pm
 The first demo is planned to be out within 3 weeks but due to other studies it may be longer...
 [![Glacia Seal](games/phpThumb.php?src=../mygames/images/1790/5625.png&w=175)](games.php?image=5625)
+
+## About
+
+**Begining plot**
+Last Updated: February 12 2006, 5:13 pm
+As your mercenary wakes up one morning he finds a letter asking him to visit the elder's house, He gets there to find the princess Elena of Garondol waiting with the elder. The elder says that it is time for Elena to restore the Ancient Seals of the Crystals and your mercenary has been chosen to be her bodyguard. Your first journey is to the Aldas Temple to the east but what happens next is for me to know and for you to find out soon (maybe not too soon though)
+
+## Media
+
+Found a media item for this game? Then click [here](games.php?mode=media&view=report&game=1790) and tell us about it!
+
+## Overview
+
+All of Aldas Villages' Boards are now comleted, all that's left for the demo is the programs and the shrine... **[ [more](games.php?news=3030)]**

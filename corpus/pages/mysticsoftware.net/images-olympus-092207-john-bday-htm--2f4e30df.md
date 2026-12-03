@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/images/olympus/092207/john_bday.htm", captured: "20081120054915", sha256: "f63909bcfcb2c22e9eb9ce95a2f1940359bdbce3e80b05a62b6ed0e829f7f9a6", wayback_url: "https://web.archive.org/web/20081120054915/http://www.mysticsoftware.net/images/olympus/092207/john_bday.htm"}
 ---

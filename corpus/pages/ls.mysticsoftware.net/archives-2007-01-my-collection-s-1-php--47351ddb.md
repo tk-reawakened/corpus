@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 f_name: "(Required)"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/ls.mysticsoftware.net/archives/2007/01/my_collection_s_1.php", captured: "20070116174525", sha256: "6046cb08478e82712780b0cbf5dc98d96216fa0ce9901bd91cc184ad1b5f1e9e", wayback_url: "https://web.archive.org/web/20070116174525/http://ls.mysticsoftware.net/archives/2007/01/my_collection_s_1.php"}
 ---
@@ -22,7 +22,7 @@ source_captures:
 
 My Collection ~ Series Two ~ I'm crazy....
 January 2007 - 15:01
-Comments | | Posted in: , , , , [0](http://ls.mysticsoftware.net/archives/2007/01/my_collection_s_1.php#comments) [Post a Comment](http://ls.mysticsoftware.net/archives/2007/01/my_collection_s_1.php#comments) [Anime](http://ls.mysticsoftware.net/archives/anime/) [Figures](http://ls.mysticsoftware.net/archives/my_collection/merchandise/figures/) [Hanbun no Tsuki ga Noboru Sora](http://ls.mysticsoftware.net/archives/anime/hanbun_no_tsuki_ga_noboru_sora/) [Merchandise](http://ls.mysticsoftware.net/archives/my_collection/merchandise/) [My Collection](http://ls.mysticsoftware.net/archives/my_collection/)
+[0](http://ls.mysticsoftware.net/archives/2007/01/my_collection_s_1.php#comments) Comments | [Post a Comment](http://ls.mysticsoftware.net/archives/2007/01/my_collection_s_1.php#comments) | Posted in: [Anime](http://ls.mysticsoftware.net/archives/anime/), [Figures](http://ls.mysticsoftware.net/archives/my_collection/merchandise/figures/), [Hanbun no Tsuki ga Noboru Sora](http://ls.mysticsoftware.net/archives/anime/hanbun_no_tsuki_ga_noboru_sora/), [Merchandise](http://ls.mysticsoftware.net/archives/my_collection/merchandise/), [My Collection](http://ls.mysticsoftware.net/archives/my_collection/)
 Welcome to My Collection! Today on series two....
 ![All of it, that's on a shelf at least...](/images/images_2/my_col_shelf_all.jpg)
 **All of it, that's on a shelf at least...**

@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/devlog/project/sonic-the-hedgehog-tk-1/feed/5689/index", captured: "20150306054021", sha256: "09abfaadaa34655702abf213804122680c34dc8ef45565c3708890a6a916fbe1", wayback_url: "https://web.archive.org/web/20150306054021/http://rpgtoolkit.net/devlog/project/sonic-the-hedgehog-tk-1/feed/5689/"}
 ---
@@ -21,4 +21,4 @@ source_captures:
 
 [
 ![Sirdeanalot](thumb/80/community/images/avatars/upload/29735_1422270158.png)
-Platformer 2014 Sonic TK
+Sonic TK Platformer

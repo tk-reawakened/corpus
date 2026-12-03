@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=30440"
 written: "2006-06-11T00:42:00"
 last_post: "2006-06-11T01:05:00"
 date_confidence: "exact"
-captured: ["20060628062136"]
+captured: ["20060612032003", "20060628061750", "20060628062136"]
 author: "ShadowknightEXE"
 repliers: ["Maria"]
 authors: ["ShadowknightEXE", "Maria"]
@@ -20,11 +20,13 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_326430_amp_3Bsid_7d08da24988c57a13ad3b528728759c8", captured: "20060628062136", sha256: "4ce8a9d7830faee089056e64c35315aaaed96f019a3c752c1ab2bfd59f1c79d0", wayback_url: "https://web.archive.org/web/20060628062136/http://toolkitzone.com/forums/viewtopic.php?p=326430&amp%3Bsid=7d08da24988c57a13ad3b528728759c8"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_30436_view_previous", captured: "20060612032003", sha256: "dd6025c75f4de044f4d215086e2a698a5cab2dc86e5bfafb2602f131c1bc153c", wayback_url: "https://web.archive.org/web/20060612032003/http://www.toolkitzone.com/forums/viewtopic.php?t=30436&view=previous"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_30440_amp_3Bsid_7d08da24988c57a13ad3b528728759c8", captured: "20060628061750", sha256: "0c8a0a73bce1e0cefd29f8e2cc2d565b1d173037706d64e481e0b01fd1bdf7d8", wayback_url: "https://web.archive.org/web/20060628061750/http://toolkitzone.com/forums/viewtopic.php?t=30440&amp%3Bsid=7d08da24988c57a13ad3b528728759c8"}
 links: []
 ---
 

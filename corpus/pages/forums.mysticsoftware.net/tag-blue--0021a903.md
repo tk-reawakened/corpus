@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/tag/blue"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Tag: blue"
 original_url: "http://forums.mysticsoftware.net/tag/blue"
 written: null
 date_confidence: "unknown"
@@ -12,15 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/tag/blue", captured: "20210922083016", sha256: "ab8dfb69452b66319450efddccab70ee53757a5eb19eea1e2d5b433938436011", wayback_url: "https://web.archive.org/web/20210922083016/http://forums.mysticsoftware.net/tag/blue"}
 ---
 
-# - Menu ☰
+# Tag: blue
 
-Tag: blue
-Page: 1 2
 [![](/i/thumb/blue_spherical_curse.png)](/art/blue_spherical_curse)
 [![](/i/thumb/pretty_blue_flame.png)](/art/pretty_blue_flame)
 [![](/i/thumb/cecilia_fox.png)](/art/cecilia_fox)
@@ -57,4 +55,3 @@ Page: 1 2
 [![](/i/thumb/ace_the_golden.png)](/art/ace_the_golden)
 [![](/i/thumb/kouryuu.png)](/art/kouryuu)
 [![](/i/thumb/jedi_zeo.png)](/art/jedi_zeo)
-Page: 1 2

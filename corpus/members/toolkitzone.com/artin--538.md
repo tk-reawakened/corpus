@@ -21,7 +21,7 @@ f_name: "(redacted: name)"
 f_occupation: "Making waffles"
 f_rank: "Member"
 f_username: "(\\/)artin"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/community.php__user_538", captured: "20070324074715", sha256: "577141c01d58c1d41d513a61fd4bca99cf488aa9679e3415ccd178256fd8ac87", wayback_url: "https://web.archive.org/web/20070324074715/http://toolkitzone.com/community.php?user=538"}
 ---
@@ -29,13 +29,7 @@ source_captures:
 # (\/)artin
 
 ![Avatar](forum/images/avatars/10865292864601002d6f1e4.jpg)
-**Sex:**
-Male
-**Awards:**
 Total of 16 places and 47 users.
-**MSN:**
-(redacted: email)
 ![Box](templates/default/images/icons/more.gif) **Awards (1)**
-My Awards
 [![Thumb](../thumb.php?src=vault/contests/18.png&iar=1&aoe=1&bw=1&h=80)](../community.php?award=23)
 Runner-Up

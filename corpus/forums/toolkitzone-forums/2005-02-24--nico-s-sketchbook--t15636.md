@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=15636"
 written: "2005-02-24T03:36:00"
 last_post: "2005-03-07T12:07:00"
 date_confidence: "exact"
-captured: ["20050328001404", "20050328001435", "20050328001633", "20050328001637", "20050328001641", "20050328001645", "20050328001648", "20050328001654", "20050328001657", "20050328001919", "20050328001924"]
+captured: ["20050320051415", "20050328001404", "20050328001435", "20050328001633", "20050328001637", "20050328001641", "20050328001645", "20050328001648", "20050328001654", "20050328001657", "20050328001919", "20050328001924", "20050330235725"]
 author: "nico"
 repliers: ["Pearljammin", "seveneternal", "angelis", "khin", "ifreet", "Ross L."]
 authors: ["nico", "Pearljammin", "seveneternal", "angelis", "khin", "ifreet", "Ross L."]
@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_171582_amp_", captured: "20050328001435", sha256: "cd5e68ef016fd90fb0a273992e534c3a1e860734f80ef0b6746694948756d565", wayback_url: "https://web.archive.org/web/20050328001435/http://www.toolkitzone.com/forums/viewtopic.php?p=171582&amp="}
@@ -35,6 +35,8 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_171652_amp_", captured: "20050328001657", sha256: "6a9a379e3655188a7fbe0f53b96ca09d56314dea7c4cdf4b965fde587f3862de", wayback_url: "https://web.archive.org/web/20050328001657/http://www.toolkitzone.com/forums/viewtopic.php?p=171652&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_177044_amp_", captured: "20050328001919", sha256: "88b0ded6857e424c67ae8abb1ca8f8c615d75e9fa1ecd5c59f0a4e235b94facb", wayback_url: "https://web.archive.org/web/20050328001919/http://www.toolkitzone.com/forums/viewtopic.php?p=177044&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_177056_amp_", captured: "20050328001924", sha256: "168a5a45e7cebd55d74175236e5ba476ffa8be1277f42cd5f27b7285fd0db458", wayback_url: "https://web.archive.org/web/20050328001924/http://www.toolkitzone.com/forums/viewtopic.php?p=177056&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_15636", captured: "20050320051415", sha256: "5914965e7d85eb36cff980b454981a01fee507754d678c0a96bb2db57e7fac3c", wayback_url: "https://web.archive.org/web/20050320051415/http://www.toolkitzone.com/forums/viewtopic.php?t=15636"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_15636_amp_", captured: "20050330235725", sha256: "8e87b73dcad5f748816eec35dba0df281a86ab6f0880c2c918d032371a05c4cd", wayback_url: "https://web.archive.org/web/20050330235725/http://www.toolkitzone.com/forums/viewtopic.php?t=15636&amp="}
 links:
   - {url: "http://www.geocities.com/jon72126/raziel4.jpg", status: "external", local: null}
   - {url: "http://www.geocities.com/jon72126/sith2.jpg", status: "external", local: null}

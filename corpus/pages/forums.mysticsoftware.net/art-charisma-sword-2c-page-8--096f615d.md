@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/charisma_sword%2C_page_8"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Charisma Sword, Page 8"
 original_url: "http://forums.mysticsoftware.net/art/charisma_sword%2C_page_8"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/charisma_sword%2C_page_8", captured: "20210725063637", sha256: "4cdd3d175dc6cf2a50f8a93f115f51ea4e4ca21a9a2668c3e8745660910c7d54", wayback_url: "https://web.archive.org/web/20210725063637/http://forums.mysticsoftware.net/art/charisma_sword%2C_page_8"}
 ---
 
-# - Menu ☰
+# Charisma Sword, Page 8
 
-Charisma Sword, Page 8
 [![](/i/standard/charisma_sword,_page_8.png)](/art/charisma_sword%2C_page_8?size=big)
-| [Big Version](/art/charisma_sword%2C_page_8?size=big) [Download Hi-Res](/i/full/charisma_sword,_page_8.png)
-Charisma Sword, Page 8
+[Big Version](/art/charisma_sword%2C_page_8?size=big) | [Download Hi-Res](/i/full/charisma_sword,_page_8.png)
 Drawn **July 12th, 2020**
 Guess I'll keep it.
 [url=https://art.by.virmir.com/art/charisma_sword,_page_8][img]https://art.by.virmir.com/i/thumb/charisma_sword,_page_8.png[/img][/url]

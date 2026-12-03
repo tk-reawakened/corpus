@@ -12,28 +12,25 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__search__mode_say_user_12682", captured: "20100102012507", sha256: "95d7d9fda028378d1561aacc966860dc52cec54e7e2e5f6b3b8046b8907e8878", wayback_url: "https://web.archive.org/web/20100102012507/http://toolkitzone.com/games.php?search&mode=say&user=12682"}
 ---
 
 # Helpful
 
-**Date Added**![Sorted By](templates/default/images/icons/sorted.gif)
+**Date Added** ![Sorted By](templates/default/images/icons/sorted.gif)
 **Helpful**
 **Score**
-I liked this game alot it's a real breath of fresh air, from the normal TK games. That being said though, I don't really like the graphics, just to plain for me. That and the horrible bug I encountered at the end of the game. Apperently the last boss fires invisible bullets, cause I kept getting h... [Data 1 on Galaxy Defender](games.php?say=481&highlight)
 Posted on Saturday 6.07am, June 28th, 2008
+I liked this game alot it's a real breath of fresh air, from the normal TK games. That being said though, I don't really like the graphics, just to plain for me. That and the horrible bug I encountered at the end of the game. Apperently the last boss fires invisible bullets, cause I kept getting h...
 No votes.
-72%
-I liked this game a lot, it was very creepy, and it's the first toolkit game I've seen come at ya in this sortof horror kinda way. I love how there were graphics in the foreground as well as the background the hanging chains come to mind as the part of the game that used this the best, and the rain... [Data 1 on Vii](games.php?say=479&highlight)
 Posted on Tuesday 11.44pm, June 24th, 2008
+I liked this game a lot, it was very creepy, and it's the first toolkit game I've seen come at ya in this sortof horror kinda way. I love how there were graphics in the foreground as well as the background the hanging chains come to mind as the part of the game that used this the best, and the rain...
 No votes.
-70%
-I really had a lot of fun with the game, there was a lot of little touches that really made it stand out. The actual game it self is very simple but it was the little things, the humor and the blob style, that made this one of the few toolkit games that I actually played long enough to beat. Oh an... [Data 1 on The Blobs: Chickit Hunt](games.php?say=468&highlight)
 Posted on Sunday 7.31am, June 8th, 2008
+I really had a lot of fun with the game, there was a lot of little touches that really made it stand out. The actual game it self is very simple but it was the little things, the humor and the blob style, that made this one of the few toolkit games that I actually played long enough to beat. Oh an...
 No votes.
-68%
 Keyword(s)
 Any Games |- Profiles |- In-Depth |- News |- Images |- Files Have Your Say Media Jobs |- Adverts |- Resumes
 Match By

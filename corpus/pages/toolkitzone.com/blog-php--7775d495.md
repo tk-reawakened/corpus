@@ -15,7 +15,7 @@ comments_present: 0
 f_joined: "June 22, 2004"
 f_location: "(redacted: location)"
 f_username: "akura davis"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/blog.php__mode_view_view_user_user_2951", captured: "20051030003002", sha256: "203b0b1de9da04c257165584916ef01b72b8410cfa8bd6a653d2daa9cc2ec6c6", wayback_url: "https://web.archive.org/web/20051030003002/http://www.toolkitzone.com/blog.php?mode=view&view=user&user=2951"}
 ---
@@ -25,15 +25,22 @@ source_captures:
 20 February, 2005
 Havent been here for a while... i wonder if anythings changed... Most likely not. xD
 19 December, 2004
-What to do....? Well, im looking for a girl friend, not here though. Too many boys. (Heh...)
+What to do....?
+Well, im looking for a girl friend, not here though. Too many boys. (Heh...)
 11 December, 2004
-Bien, hora de ponerse al día... El sence havent I que mide el tiempo de cada uno pensó que me bebieron... ¡Eso era divertido! Así pues, acabo de comenzar el workingon mi nuevo juego... encontrado en la sección del juego como: Arkins: La aventura... solamente en su englés Arkins: The Adventure... Bien, thats él sobre todo. conjeturo. ¡Su viernes! ¡YaY! ...
+Bien, hora de ponerse al día... El sence havent I que mide el tiempo de cada uno pensó que me bebieron... ¡Eso era divertido! Así pues, acabo de comenzar el workingon mi nuevo juego... encontrado en la sección del juego como: Arkins: La aventura... solamente en su englés Arkins: The Adventure... Bien, thats él sobre todo. conjeturo. ¡Su viernes! ¡YaY!
+...
 28 October, 2004
-Soy doce y tengo gusto de comer a la gente en línea, lol. La autorización, dejó para conseguir al retórico de la palabra. ¿Cuál es malo? El mundo puede nunca saber... Asno. Le odio, usted bobba. ¡De todas formas, el agua donde vivo es.... lol realmente malo! Thats (In English)= I'm twelve and i like to eat people online, lol. Ok, let get to the word rhetoric. Whats it mean? The world may never know... Ass. I hate you, you bobba. Anyway, the water where i live is really bad.... lol! Cool...
+Soy doce y tengo gusto de comer a la gente en línea, lol. La autorización, dejó para conseguir al retórico de la palabra. ¿Cuál es malo? El mundo puede nunca saber... Asno. Le odio, usted bobba. ¡De todas formas, el agua donde vivo es.... lol realmente malo!
+Thats (In English)=
+I'm twelve and i like to eat people online, lol. Ok, let get to the word rhetoric. Whats it mean? The world may never know... Ass. I hate you, you bobba. Anyway, the water where i live is really bad.... lol!
+Cool...
 17 October, 2004
 You can call me Kaura, witch i made. I made it by taking my nick name, Akura and changing the A And K around, making Kaura.
 11 October, 2004
-Do any of you remeber the show Outlaw Star? :) Oh, sorry for not updating my blog, as for nothing happening. Well, other then geting baned from the local library. xD
+Do any of you remeber the show Outlaw Star?
+:)
+Oh, sorry for not updating my blog, as for nothing happening. Well, other then geting baned from the local library. xD
 18 September, 2004
 I FORGOT to work on my game! Damn it all! GGGGrrrrrrrrrrrrr!!!
 12 September, 2004

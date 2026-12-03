@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12631"
 written: "2004-12-15T00:15:00"
 last_post: "2004-12-15T03:05:00"
 date_confidence: "exact"
-captured: ["20041228072613"]
+captured: ["20041228072613", "20050107060835"]
 author: "Koh Wei Zane"
 repliers: ["Compugeek"]
 authors: ["Koh Wei Zane", "Compugeek"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_139936_amp_", captured: "20041228072613", sha256: "0f3066a783b64fd2bbd477166f945646c9612212bd28e28813dedf0f976d26e0", wayback_url: "https://web.archive.org/web/20041228072613/http://www.toolkitzone.com:80/forums/viewtopic.php?p=139936&amp"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12631_amp_", captured: "20050107060835", sha256: "17dfb6082f3855210f028abbfeb27b5187376068959b504a95c57404d373d725", wayback_url: "https://web.archive.org/web/20050107060835/http://www.toolkitzone.com/forums/viewtopic.php?t=12631&amp="}
 links:
   - {url: "http://www.eweek.com/article2/0,1759,1740275,00.asp", status: "external", local: null}
   - {url: "http://www.jms101.btinternet.co.uk/basic_sets/misc/santa/tongue.gif", status: "external", local: null}

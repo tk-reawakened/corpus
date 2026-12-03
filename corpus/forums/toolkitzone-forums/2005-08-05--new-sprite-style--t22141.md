@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=22141"
 written: "2005-08-05T17:56:00"
 last_post: "2005-08-18T23:22:00"
 date_confidence: "exact"
-captured: ["20051031003325"]
+captured: ["20051031003325", "20051107045159"]
 author: "rpgmaster24"
 repliers: ["DarkClownNizzo", "Noob From The Grave", "Z", "phishit", "JaK"]
 authors: ["rpgmaster24", "DarkClownNizzo", "Noob From The Grave", "Z", "phishit", "JaK"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "utf-8"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_247680_amp_3Bsid_0303a14d5c3df7baace12a78a8459c7f", captured: "20051031003325", sha256: "579e5ce06850d4ec62d1ea6fd7f802f51067f75870858947f11759c4ada490ec", wayback_url: "https://web.archive.org/web/20051031003325/http://www.toolkitzone.com/forums/viewtopic.php?p=247680&amp%3Bsid=0303a14d5c3df7baace12a78a8459c7f"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_22141_amp_3Bsid_0303a14d5c3df7baace12a78a8459c7f", captured: "20051107045159", sha256: "8c952a90e39a799daaea80a24d107d6a0335130fef2ab1ff71f7c3a287cc1bd2", wayback_url: "https://web.archive.org/web/20051107045159/http://www.toolkitzone.com/forums/viewtopic.php?t=22141&amp%3Bsid=0303a14d5c3df7baace12a78a8459c7f"}
 links:
   - {url: "http://i15.photobucket.com/albums/a390/doomed_blue_dragon/mikefull.gif", status: "external", local: null}
   - {url: "http://i15.photobucket.com/albums/a390/doomed_blue_dragon/mikefull3.gif", status: "external", local: null}

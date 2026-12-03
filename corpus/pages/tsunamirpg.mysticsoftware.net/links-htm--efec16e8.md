@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/tsunamirpg.mysticsoftware.net/links.htm", captured: "20020905192813", sha256: "027e90f558595feec8f21a46a69241b7b810c0065451a45add8858ce1c1dedaf", wayback_url: "https://web.archive.org/web/20020905192813/http://tsunamirpg.mysticsoftware.net/links.htm"}
   - {path: "wayback/mysticsoftware.net/tsunamirpg.mysticsoftware.net/links.htm-6f2e6d", captured: "20020905192813", sha256: "027e90f558595feec8f21a46a69241b7b810c0065451a45add8858ce1c1dedaf", wayback_url: "https://web.archive.org/web/20020905192813/http://tsunamirpg.mysticsoftware.net/links.htm"}

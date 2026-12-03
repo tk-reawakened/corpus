@@ -15,8 +15,7 @@ comments_present: 0
 f_author_source: "Christopher Reeves"
 f_name: "VIP Board Editor Extras"
 f_submitted_by: "Chris Reeves"
-f_version: "1.0"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/fileman.php__id_3_file_1212", captured: "20051228155055", sha256: "0cc81a702c4d0a443d8b4f7d0fadf652fe00c73b1027a639519138e7687bb8a1", wayback_url: "https://web.archive.org/web/20051228155055/http://toolkitzone.com:80/fileman.php?id=3&file=1212&PHPSESSID=0a881862420a90ffe9cc1dbe19b4eb95"}
 ---
@@ -31,4 +30,3 @@ Open source development from Chris Reeves that adds a nice array of features to 
 All I got to say is, thank you sooo much! =)
 21 December, 2005
 Keep in mind this causes an editor bug to appear at times
-**Browse Sections**

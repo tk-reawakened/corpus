@@ -9,28 +9,31 @@ thread_id: "15565"
 title: "Slasher's Sketchbook (Updated March 24th)"
 original_url: "http://toolkitzone.com/forums/viewtopic.php?t=15565"
 written: "2005-02-22T04:05:00"
-last_post: "2005-03-25T02:51:00"
+last_post: "2005-03-28T23:30:00"
 date_confidence: "exact"
-captured: ["20050328001406", "20050328001432"]
+captured: ["20050320050933", "20050328001406", "20050328001432", "20050330235713"]
 author: "Slasher"
 repliers: ["Pearljammin", "Gnarf", "Devastation"]
 authors: ["Slasher", "Pearljammin", "Gnarf", "Devastation"]
-posts_present: 8
+posts_present: 9
 pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_170955_amp_", captured: "20050328001432", sha256: "03d9c0c06370f3d2e17a547c0d342d014f85a9ae7b0de0a7a671dedaca1519c4", wayback_url: "https://web.archive.org/web/20050328001432/http://www.toolkitzone.com/forums/viewtopic.php?p=170955&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_171066_amp_", captured: "20050328001406", sha256: "8733d0c4d42b5235651728f7268a09bfe12e2aeadd83b8f00c496a8c1bbf7e6d", wayback_url: "https://web.archive.org/web/20050328001406/http://www.toolkitzone.com/forums/viewtopic.php?p=171066&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_15565", captured: "20050320050933", sha256: "c15fbc58587b9b543035e61fd161ba51359a9f0506733d1b114eb0898e05c475", wayback_url: "https://web.archive.org/web/20050320050933/http://www.toolkitzone.com/forums/viewtopic.php?t=15565"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_15565_amp_", captured: "20050330235713", sha256: "6ff3d5d055480aae8f06c60bf4119bad066e23ca06e1853e888c4a5ea911ff65", wayback_url: "https://web.archive.org/web/20050330235713/http://www.toolkitzone.com/forums/viewtopic.php?t=15565&amp="}
 links:
   - {url: "http://img168.exs.cx/img168/9065/pandemoniumnpcconcepts4xw.jpg", status: "external", local: null}
   - {url: "http://img201.exs.cx/img201/1786/sophiaandbutterballfriendsfore.jpg", status: "external", local: null}
   - {url: "http://img201.exs.cx/img201/4917/devastationominousbardofstarfl.jpg", status: "external", local: null}
   - {url: "http://img214.exs.cx/img214/1511/pandemoniumslasherposter1ef.jpg", status: "external", local: null}
+  - {url: "http://img225.exs.cx/img225/6618/slasher07pandemoniumcropped5yl.jpg", status: "external", local: null}
   - {url: "http://img53.exs.cx/img53/3176/face3zy.jpg", status: "external", local: null}
 ---
 
@@ -86,3 +89,9 @@ Those are really good! I especially like that one with the staff and the cloak..
 
 Heh, thanks. Update time!
 ![](http://img53.exs.cx/img53/3176/face3zy.jpg)
+
+### Slasher · 2005-03-28 23:30 · #B187098
+
+**Slasher's Sketchbook (Updated March 28th)**
+
+![](http://img225.exs.cx/img225/6618/slasher07pandemoniumcropped5yl.jpg)

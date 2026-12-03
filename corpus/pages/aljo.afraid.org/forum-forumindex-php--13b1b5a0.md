@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/aljo.afraid.org/forum/forumindex.php", captured: "20061010090730", sha256: "a151c349830f5b4061b58f2527477b37a86abe89b677a12919cbef525416089c", wayback_url: "https://web.archive.org/web/20061010090730/http://aljo.afraid.org:80/forum/forumindex.php"}
 ---
@@ -21,6 +21,7 @@ source_captures:
 
 [![](images/newbiehaven.gif)](index.php)
 The new home of the Newbie Haven
+Remember me.
 Forum Control
 Other Links
 The time now is Tue Oct 10, 2006 11:07 am
@@ -41,10 +42,11 @@ Need Help with musical tallent or would like to share your song with the world, 
 Thu Sep 14, 2006 1:54 pm
 [Legomaster88](profile.php?mode=viewprofile&u=7) [![View latest post](templates/subSilver/images/icon_latest_reply.gif)](viewtopic.php?p=150#150)
 All times are GMT
-Our users have posted a total of articles We have registered users The newest registered user is **204**
-**23**
-In total there is user online :: 0 Registered, 0 Hidden and 1 Guest [ ] [ ] Most users ever online was on Tue Sep 19, 2006 4:47 am Registered Users: None **1** Administrator Moderator
-**6**
+Our users have posted a total of **204** articles
+We have **23** registered users
+The newest registered user is **[test](profile.php?mode=viewprofile&u=35)**
+In total there is **1** user online :: 0 Registered, 0 Hidden and 1 Guest [ Administrator ] [ Moderator ]
+Most users ever online was **6** on Tue Sep 19, 2006 4:47 am
 This data is based on users active over the past five minutes
 New posts
 No new posts

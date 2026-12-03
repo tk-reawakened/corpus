@@ -16,9 +16,8 @@ f_description: "3 evil ones were known as the daddies. They arrived by The Black
 f_led_by: "Dude Man"
 f_rating: "5 votes cast"
 f_status: "Development"
-f_toolkit_version: "2.x"
 f_website: "DMD Games"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_4235", captured: "20060113013330", sha256: "761df0b63d773c0a37e0c1de1f86eb117a0584505486d39db3981f090df35f46", wayback_url: "https://web.archive.org/web/20060113013330/http://www.toolkitzone.com/games.php?image=4235"}
 ---

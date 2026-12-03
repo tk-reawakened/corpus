@@ -13,20 +13,20 @@ repliers: []
 authors: []
 comments_present: 0
 duplicate_of: "toolkitzone.com/toolkitzone.com/blog.php?a=comments&id=1005"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/blog.php__a_comments_id_1007", captured: "20040908023722", sha256: "24d58e6c4ffdd6d3569a20706e821e6924862709d5e995889c3e4ba8b6d67549", wayback_url: "https://web.archive.org/web/20040908023722/http://www.toolkitzone.com/blog.php?a=comments&id=1007"}
 ---
 
 # number of recent entries
 
-5 10 20 30 40 50
+51020304050
 **results per page**
-5 10 20 30 40 50
+51020304050
 **characters shown**
-entire entry 100 200 300 400 500
+entire entry100200300400500
 blogs > recent entries
-(10) **recent entries**
+**recent entries** (10)
 07 September, 2004
 "have you, yes, you, seen ctrl+alt+del yet? www.ctrlaltdel-online.com (no its not a link i have forgoten which tag hyperlinks it) anyway bannanas are cool"...
 07 September, 2004

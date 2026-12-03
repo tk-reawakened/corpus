@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/blog.php", captured: "20040606124116", sha256: "53e56cda89cef950c3da656b901f55a5f9f27ac6bfb34ab2bb63538eb8c8d987", wayback_url: "https://web.archive.org/web/20040606124116/http://toolkitzone.com/blog.php"}
   - {path: "wayback/toolkitzone.com/blog.php-614cfc", captured: "20050317183815", sha256: "85770e0bfdce2043db55de298e7153a55fc1b2dcafba20043daf63bb588169f6", wayback_url: "https://web.archive.org/web/20050317183815/http://www.toolkitzone.com/blog.php"}
@@ -20,13 +20,13 @@ source_captures:
 
 # number of recent entries
 
-5 10 20 30 40 50
+51020304050
 **results per page**
-5 10 20 30 40 50
+51020304050
 **characters shown**
-entire entry 100 200 300 400 500
+entire entry100200300400500
 blogs > recent entries
-(10) **recent entries**
+**recent entries** (10)
 06 March, 2005
 "Today, in polish TV, program 1, at hour 23:50 (11:50 pm) is shown... Apocalypse Now, director's edition. Hell, it'll end 'bout 2 pm but I'm gonna watch it. Tommorow at school my polish teacher will mopst likely give me F and scream at me for not doing my homework, but screw it."...
 05 March, 2005

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=30634"
 written: "2006-06-17T02:25:00"
 last_post: "2006-06-20T05:35:00"
 date_confidence: "exact"
-captured: ["20060629082932"]
+captured: ["20060622084854", "20060629082932"]
 author: "UltimaWizard"
 repliers: ["Colin", "Khin", "SuperIsoRPG", "Maria", "Bad Kids", "RayIsMe"]
 authors: ["UltimaWizard", "Colin", "Khin", "SuperIsoRPG", "Maria", "Bad Kids", "RayIsMe"]
@@ -20,13 +20,14 @@ pages_present: [1]
 pages_total: 3
 posts_per_page: 15
 complete: false
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps:
   - {page: 2, start: 16, end: 30, url: "http://toolkitzone.com/forums/viewtopic.php?t=30634&start=15", reason: "never-captured"}
   - {page: 3, start: 31, end: 45, url: "http://toolkitzone.com/forums/viewtopic.php?t=30634&start=30", reason: "never-captured"}
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_328940_amp_3Bsid_497143305248e29d431accf0730516d1", captured: "20060629082932", sha256: "474015828bcb280dc8badf34321d7bb7b23d570c91fecdc7c48a739d6bc69435", wayback_url: "https://web.archive.org/web/20060629082932/http://www.toolkitzone.com/forums/viewtopic.php?p=328940&amp%3Bsid=497143305248e29d431accf0730516d1"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_30634", captured: "20060622084854", sha256: "853122de726fd611af73bf539c9b652eaf70c68eeb85db4151d53541fd87f14e", wayback_url: "https://web.archive.org/web/20060622084854/http://www.toolkitzone.com/forums/viewtopic.php?t=30634"}
 links:
   - {url: "http://tk3.toolkitzone.com/bugs/", status: "captured", local: "wayback/toolkitzone.com/tk3.toolkitzone.com/bugs/index"}
   - {url: "http://www.toolkitzone.com/index.php?id=46", status: "captured", local: "wayback/toolkitzone.com/index.php__id_46"}

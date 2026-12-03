@@ -16,8 +16,7 @@ f_description: "A young woman awakens in the untamed forest world of Kalahan, un
 f_led_by: "venstor"
 f_rating: "57 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__file_300", captured: "20060209234404", sha256: "2771601f7620e75040d7b5f5f845b6a63a62aae31de999bbee8da446437285bf", wayback_url: "https://web.archive.org/web/20060209234404/http://www.toolkitzone.com:80/games.php?file=300&PHPSESSID=869056dcb25a523f5baf9d3745505efe"}
 ---
@@ -29,10 +28,11 @@ Development
 A young woman awakens in the untamed forest world of Kalahan, unsure of her origin or purpose. Along with a band of fast friends, she'll embark on a mission of self-discovery, and indeed, discover the very nature of the cosmos.
 **Illicit Soul**
 September 3 2005, 5:08 am
-A reorchestration of "Yomi's Theme" from Terranigma. A sort of goofy theme done in a distortion guitar to highlight Cerna's naivete along with her otherworldliness. I really need to figure out how to work Anvil Studio to shrink the filesize on these MIDI files. They're huge.
-(13) **Download Tracker**
+A reorchestration of "Yomi's Theme" from Terranigma. A sort of goofy theme done in a distortion guitar to highlight Cerna's naivete along with her otherworldliness.
+I really need to figure out how to work Anvil Studio to shrink the filesize on these MIDI files. They're huge.
+**Download Tracker** (13)
 v = has voted on file | f = given project feedback | c = commented on file
-, , (vc), (c), , (c), , , , , (vc), , [*insert name here*](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=8328) [7LegionArmy](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=7614) [Akromius](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=7217) [Devastation](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=4234) [ForeverNoobish](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=4006) [hazard-9](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=7263) [Lightblade](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=5345) [Moonews](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=19) [Mr.Troublesome](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=7910) [Nick Champagne](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=6220) [phishit](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=997) [Rydath](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=5633) [Valgarde](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=7607)
+[*insert name here*](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=8328), [7LegionArmy](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=7614), [Akromius](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=7217) (vc), [Devastation](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=4234) (c), [ForeverNoobish](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=4006), [hazard-9](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=7263) (c), [Lightblade](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=5345), [Moonews](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=19), [Mr.Troublesome](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=7910), [Nick Champagne](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=6220), [phishit](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=997) (vc), [Rydath](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=5633), [Valgarde](http://www.toolkitzone.com/forums/profile.php?mode=viewprofile&u=7607)
 September 4 2005, 7:13 am
 Dude, I can't hear a thing. Could the flaw be in my machine, or in the song?
 September 4 2005, 7:14 pm

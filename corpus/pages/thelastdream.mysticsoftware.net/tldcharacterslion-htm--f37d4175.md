@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 f_name: "Lionheart"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/thelastdream.mysticsoftware.net/tldcharacterslion.htm", captured: "20020813214324", sha256: "496555cf9ce2e7073208f8ba6fa826012d1ddebdcd13c0a90183842c870c7c23", wayback_url: "https://web.archive.org/web/20020813214324/http://thelastdream.mysticsoftware.net/tldcharacterslion.htm"}
 ---

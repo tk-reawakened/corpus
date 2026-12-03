@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12248"
 written: "2004-12-06T23:48:00"
 last_post: "2004-12-14T03:58:00"
 date_confidence: "exact"
-captured: ["20050119034054"]
+captured: ["20050119034054", "20050125050611"]
 author: "Tetsuo"
 repliers: ["Zap!", "marcos", "tacofernandez", "Slasher", "mr picso", "zzz"]
 authors: ["Tetsuo", "Zap!", "marcos", "tacofernandez", "Slasher", "mr picso", "zzz"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_139394_amp_", captured: "20050119034054", sha256: "3ac6c3fee0124ceb73ab586923887b2e39d8de241cb0c7fcaa6b5b6680e967ad", wayback_url: "https://web.archive.org/web/20050119034054/http://www.toolkitzone.com/forums/viewtopic.php?p=139394&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12248_amp_", captured: "20050125050611", sha256: "8f167807588163095f0d661e40db585eabe6c13ef62d56c55b5814aef891c815", wayback_url: "https://web.archive.org/web/20050125050611/http://www.toolkitzone.com/forums/viewtopic.php?t=12248&amp="}
 links:
   - {url: "http://theepok.free.fr/IMG/ff7/images/groupe2.jpg", status: "external", local: null}
   - {url: "http://www.beatrush.com/minicomics/Tifatales3/ttlogo.jpg", status: "external", local: null}

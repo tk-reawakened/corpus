@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 2
 posts_per_page: 10
 complete: false
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps:
   - {page: 2, start: 11, end: 20, url: "http://toolkitzone.com/forum/viewtopic.php?t=30819&start=10", reason: "never-captured"}
 source_captures:

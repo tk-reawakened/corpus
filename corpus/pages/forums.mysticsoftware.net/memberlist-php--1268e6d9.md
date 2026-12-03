@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/memberlist.php"
 site: "forums.mysticsoftware.net"
-title: "Select sort method: Order Joined Date Username Location Total posts Email Website Top Ten Posters Ascending Descending"
+title: "Select sort method: Joined DateUsernameLocationTotal postsEmailWebsiteTop Ten Posters Order AscendingDescending"
 original_url: "http://forums.mysticsoftware.net/memberlist.php"
 written: "2002-04-11"
 date_confidence: "day"
@@ -13,16 +13,14 @@ repliers: []
 authors: []
 comments_present: 0
 f_website: "Michael J. Hill"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/memberlist.php", captured: "20020603173354", sha256: "732bea04b8febafc2a195466097440aa2e3baf1933de527f18977826cd26ae20", wayback_url: "https://web.archive.org/web/20020603173354/http://forums.mysticsoftware.net/memberlist.php"}
 ---
 
-# Select sort method: Order Joined Date Username Location Total posts Email Website Top Ten Posters Ascending Descending
+# Select sort method: Joined DateUsernameLocationTotal postsEmailWebsiteTop Ten Posters Order AscendingDescending
 
-USA
 11 Apr 2002
-579
 12 Apr 2002
 Michigan
 12 Apr 2002
@@ -38,14 +36,11 @@ CA, USA
 14 Apr 2002
 Phoenix, AZ
 14 Apr 2002
-198
 Albury, Australia
 15 Apr 2002
 Crystal Forest
 15 Apr 2002
 15 Apr 2002
-548
-USA
 15 Apr 2002
 Pecos, Texas, Usa (the middle of Nowhere)
 15 Apr 2002
@@ -84,7 +79,6 @@ Somewhere out there......
 30 Apr 2002
 Devon -- UK
 01 May 2002
-USA
 01 May 2002
 Germany
 01 May 2002
@@ -94,7 +88,6 @@ A cave somewhere
 02 May 2002
 Norway
 03 May 2002
-usa
 03 May 2002
 03 May 2002
 unknown
@@ -111,6 +104,6 @@ Dallas, Texas
 09 May 2002
 Savannah, Georgia, USA
 11 May 2002
-Page of **1** **2**
+Page **1** of **2**
 All times are GMT - 4 Hours
-Jump to: Select a forum General ---------------- General Discussion General Chit Chat Programming Board Mystic Software - Resources ---------------- Discussion Requests Submissions G's Shack MS/R Development Comments Mystic Software Hosted Sites ---------------- Dark Age GameStudio 43 Godiva Lambda Studios Main RPG Makers Anonymous The LastDream The Mages Trilogy TK Community Toolkit Game Reviews
+Jump to: Select a forumGeneral----------------General DiscussionGeneral Chit ChatProgramming BoardMystic Software - Resources----------------DiscussionRequestsSubmissionsG's ShackMS/R Development CommentsMystic Software Hosted Sites----------------Dark AgeGameStudio 43GodivaLambda Studios MainRPG Makers AnonymousThe LastDreamThe Mages TrilogyTK CommunityToolkit Game Reviews

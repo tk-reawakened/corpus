@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=5358"
 written: "2004-07-06T06:25:00"
 last_post: "2004-10-07T17:36:00"
 date_confidence: "exact"
-captured: ["20050109004254"]
+captured: ["20050109004254", "20050130093551"]
 author: "Flicky"
 repliers: ["Kitsokai", "Ireng"]
 authors: ["Flicky", "Kitsokai", "Ireng"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_106470_amp_", captured: "20050109004254", sha256: "e8d4c48bd2b7fdbbe49c129537d9557eb0cca98e02330acf745744bb501cbfe6", wayback_url: "https://web.archive.org/web/20050109004254/http://www.toolkitzone.com/forums/viewtopic.php?p=106470&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_5358_amp_", captured: "20050130093551", sha256: "7315d7784191b7af81fc0ff2320961b7e3d92a9352289bccacc23afa9b0a0ff8", wayback_url: "https://web.archive.org/web/20050130093551/http://www.toolkitzone.com/forums/viewtopic.php?t=5358&amp="}
 links:
   - {url: "http://www.selectsmart.com/FREE/select.php?client=SorceressKnight", status: "external", local: null}
 ---

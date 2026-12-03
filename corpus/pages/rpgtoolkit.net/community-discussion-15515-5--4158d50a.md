@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net-asof2016/community/discussion/15515/5", captured: "20150428155327", sha256: "c8ba79aa9ce18ca03b131abe47c466c08172a35f2ecd3625d523a5b3fea39e9e", wayback_url: "https://web.archive.org/web/20150428155327/http://rpgtoolkit.net/community/discussion/15515/5"}
   - {path: "wayback/rpgtoolkit.net/community/discussion/15515/5", captured: "20150428155327", sha256: "c8ba79aa9ce18ca03b131abe47c466c08172a35f2ecd3625d523a5b3fea39e9e", wayback_url: "https://web.archive.org/web/20150428155327/http://rpgtoolkit.net/community/discussion/15515/5"}
@@ -20,5 +20,5 @@ source_captures:
 
 # Bubble Ghost / Grindalf
 
-there are currently online [three members](community/members/)
+there are [three members](community/members/) currently online
 You are not authorised to read this forum.

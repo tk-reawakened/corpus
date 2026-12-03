@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/druidsoft.mysticsoftware.net/inked.htm", captured: "20030411201156", sha256: "123d8358b83042d571e634d6adbb518513fabaf7a619661898b33f935747cfb9", wayback_url: "https://web.archive.org/web/20030411201156/http://druidsoft.mysticsoftware.net/inked.htm"}
 ---

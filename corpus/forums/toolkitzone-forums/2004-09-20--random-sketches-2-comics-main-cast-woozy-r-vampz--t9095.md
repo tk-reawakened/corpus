@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=9095"
 written: "2004-09-20T11:14:00"
 last_post: "2004-09-28T12:32:00"
 date_confidence: "exact"
-captured: ["20050108025805", "20050411044458", "20050411060200", "20050411070208", "20050414205352", "20050414205552", "20050414205833", "20050414205905", "20050414210209", "20050414210233", "20051018053924", "20051029101826", "20051030005112", "20051030193705", "20051031044549", "20051031064551", "20051101024218", "20051103223951", "20051112083821", "20060110233218", "20060110234355", "20060110234514", "20060111001650", "20060111005032", "20060111010424"]
+captured: ["20050108025805", "20050410210431", "20050411044458", "20050411060200", "20050411070208", "20050414205352", "20050414205552", "20050414205833", "20050414205905", "20050414210209", "20050414210233", "20051018053924", "20051029101826", "20051029114617", "20051030005112", "20051030193705", "20051031044549", "20051031064551", "20051101024218", "20051103223951", "20051112083821", "20060110233218", "20060110234355", "20060110234514", "20060111001650", "20060111005032", "20060111010424", "20060111043423"]
 author: "Raven Ryan"
 repliers: ["Sevat Syvalluis", "Artemis", "threefjefff", "US Patriot", "TK Game Boy"]
 authors: ["Raven Ryan", "Sevat Syvalluis", "Artemis", "threefjefff", "US Patriot", "TK Game Boy"]
@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_100096", captured: "20051030193705", sha256: "2ccb134a4d2cbc4b86821f604e32c0681b1447bb106c91e1da48ef45245cab94", wayback_url: "https://web.archive.org/web/20051030193705/http://www.toolkitzone.com/forums/viewtopic.php?p=100096"}
@@ -49,6 +49,9 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_99631_amp_", captured: "20050414205905", sha256: "01ce25ca019369b16804c68de50db85e64da005518b3c8543c24cab0b5881f97", wayback_url: "https://web.archive.org/web/20050414205905/http://www.toolkitzone.com/forums/viewtopic.php?p=99631&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_99631_amp_3Bsid_2f575cf884dad2de25be346a78c0082c", captured: "20051018053924", sha256: "4dba676aa4181e5acfb6126ba2e51c710a255e9deaee6c7fb4babd54a932a079", wayback_url: "https://web.archive.org/web/20051018053924/http://www.toolkitzone.com/forums/viewtopic.php?p=99631&amp%3Bsid=2f575cf884dad2de25be346a78c0082c"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_99871_amp_3Bsid_a4ac27b1d2982d6a068089c505ab5c42", captured: "20060111010424", sha256: "fb6d459df036919cd389ab78910d26e35856399200d29c224d4356e784d632b9", wayback_url: "https://web.archive.org/web/20060111010424/http://www.toolkitzone.com/forums/viewtopic.php?p=99871&amp%3Bsid=a4ac27b1d2982d6a068089c505ab5c42"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_9095_amp_", captured: "20050410210431", sha256: "d6e528f28cb8b0045780fdaf5c8d2590a915aab498860f694ffff02800f4e60e", wayback_url: "https://web.archive.org/web/20050410210431/http://www.toolkitzone.com/forums/viewtopic.php?t=9095&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_9095_amp_3Bview_next_amp_3Bsid_2f575cf884dad2de25be346a78c0082c", captured: "20051029114617", sha256: "a7c033cd49049616d79c75118e01d481d8a1e83fe7518402ba4930f5860f4975", wayback_url: "https://web.archive.org/web/20051029114617/http://www.toolkitzone.com/forums/viewtopic.php?t=9095&amp%3Bview=next&amp%3Bsid=2f575cf884dad2de25be346a78c0082c"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_9095_amp_3Bview_previous_amp_3Bsid_a4ac27b1d2982d6a068089c505ab5c42", captured: "20060111043423", sha256: "93183c071ab6f6fa495643091f7c06cbec2e7dbe18b9d243cc45fdc50413ca85", wayback_url: "https://web.archive.org/web/20060111043423/http://www.toolkitzone.com/forums/viewtopic.php?t=9095&amp%3Bview=previous&amp%3Bsid=a4ac27b1d2982d6a068089c505ab5c42"}
 links:
   - {url: "http://overkill2013.geahost.com/comics/RandV.png", status: "external", local: null}
   - {url: "http://overkill2013.geahost.com/comics/WoozyHit.png", status: "external", local: null}

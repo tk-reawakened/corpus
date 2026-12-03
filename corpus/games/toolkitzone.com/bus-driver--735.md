@@ -17,8 +17,7 @@ f_led_by: "John@aljo"
 f_other_members: "Allan@Aljo"
 f_rating: "4 votes cast"
 f_status: "Completed"
-f_toolkit_version: "2.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__game_735", captured: "20051031053335", sha256: "e4ae78f6949b3d8fe7a6b417355d5c1e6374a8ad19509ec2771e72ad95328058", wayback_url: "https://web.archive.org/web/20051031053335/http://toolkitzone.com:80/games.php?game=735&PHPSESSID=4e0821e1379b3db407f02c1d9ad01d65"}
 ---
@@ -28,8 +27,7 @@ source_captures:
 You are driving a bus and the object is to hit all the annoying little kids but stay away from the washer pans that are out in the rode. A 2nd place winner from The Shack this game is short and sweet.
 **Bus Driver**
 December 11 2004, 7:43 pm
-Not much to say except I felt an urge to post the game here. Its an aiight game and shows that RPGCode can be used for more than just RPG's. Post your scores in the comments if ya want to. Get the game ] [more](http://aljo.afraid.org/games/busd/busd.... <b>[<a href=)
-**Latest File**
+Not much to say except I felt an urge to post the game here. Its an aiight game and shows that RPGCode can be used for more than just RPG's. Post your scores in the comments if ya want to. Get the game [more](http://aljo.afraid.org/games/busd/busd.... <b>[<a href=)]
 February 8 2005, 4:17 am
 [![in-game play](games/phpThumb.php?src=../mygames/images/735/2045.gif&w=110)](games.php?image=2045)
 [![Title Screen](games/phpThumb.php?src=../mygames/images/735/2044.gif&w=110)](games.php?image=2044)

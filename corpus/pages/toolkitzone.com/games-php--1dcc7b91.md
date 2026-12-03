@@ -16,9 +16,8 @@ f_led_by: "kiochi_2006"
 f_other_members: "KYDATA"
 f_rating: "2 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
 f_website: "Apocalypsis of Time"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_6094", captured: "20060522201853", sha256: "dc721126cf6257e7b21e048d46870b481f1b697631a3b3b9f84bcc022dd61943", wayback_url: "https://web.archive.org/web/20060522201853/http://www.toolkitzone.com/games.php?image=6094"}
 ---

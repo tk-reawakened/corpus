@@ -16,9 +16,8 @@ f_description: "The red prof.blob has gone slightly insane and has made plans to
 f_led_by: "Blob Dude"
 f_rating: "13 votes cast"
 f_status: "Full Game"
-f_toolkit_version: "2.x"
 f_website: "Impossible Productions"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_3033", captured: "20051212103639", sha256: "b5ee9b1d0b62cf3603499a9ab9ea901e2780efb386f2dc78de80d3986f8ef4a4", wayback_url: "https://web.archive.org/web/20051212103639/http://www.toolkitzone.com/games.php?image=3033"}
 ---

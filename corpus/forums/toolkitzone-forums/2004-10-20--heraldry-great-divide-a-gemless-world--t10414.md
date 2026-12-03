@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=10414"
 written: "2004-10-20T22:17:00"
 last_post: "2004-10-21T17:40:00"
 date_confidence: "exact"
-captured: ["20050109004639"]
+captured: ["20050109004639", "20050121023834"]
 author: "Ross L."
 repliers: ["Frei", "Sevat Syvalluis", "blackpanther6389", "machsprinter"]
 authors: ["Ross L.", "Frei", "Sevat Syvalluis", "blackpanther6389", "machsprinter"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_114458_amp_", captured: "20050109004639", sha256: "b12ed77cd4dfc80756d4dcecff118426a9f27328fde13eef1ffb1c991b65094f", wayback_url: "https://web.archive.org/web/20050109004639/http://www.toolkitzone.com/forums/viewtopic.php?p=114458&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_10414_amp_", captured: "20050121023834", sha256: "f8881a972d0b32c280095411982664af7bf285ba89c010cfab5b1da52c7f80d4", wayback_url: "https://web.archive.org/web/20050121023834/http://www.toolkitzone.com/forums/viewtopic.php?t=10414&amp="}
 links: []
 ---
 

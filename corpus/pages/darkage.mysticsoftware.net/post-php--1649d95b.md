@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/darkage.mysticsoftware.net/post.php__mode_2_message_1514_author_dreammakermaster", captured: "20050321015205", sha256: "a1043495dceb5fa1fbc9172866e3ccd1a2f4de336d825faff60d5ac9f158c58c", wayback_url: "https://web.archive.org/web/20050321015205/http://darkage.mysticsoftware.net/post.php?mode=2&message=1514&author=dreammakermaster"}
 ---

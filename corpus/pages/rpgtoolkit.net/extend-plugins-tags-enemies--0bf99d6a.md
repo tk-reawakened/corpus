@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/extend/plugins/tags/enemies/index", captured: "20141119220855", sha256: "a2e0f36e5997a7d4e14cdf4fae2bef831978a25e6a57b0ada1f8b7b593559cbd", wayback_url: "https://web.archive.org/web/20141119220855/http://rpgtoolkit.net/extend/plugins/tags/enemies/"}
 ---

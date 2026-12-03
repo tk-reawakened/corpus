@@ -20,8 +20,8 @@ pages_present: [2]
 pages_total: 3
 posts_per_page: 15
 complete: false
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps:
   - {page: 1, start: 1, end: 15, url: "http://toolkitzone.com/forums/viewtopic.php?t=7177", reason: "never-captured"}
   - {page: 3, start: 31, end: 45, url: "http://toolkitzone.com/forums/viewtopic.php?t=7177&start=30", reason: "never-captured"}
@@ -205,7 +205,7 @@ Read the following for an explanation of my mediocrity.
 **Quote:**
 
 > [Posted news update from rpgadev.com]
-> Sorry about the lack of updates. I am in Trinidad for the summer and I dont have steady internet access. In a few weeks when I head out to school, my access should be more stable and not to mention faster (dial-up is so discouraging).
+> Sorry about the lack of updates. I am in Trinidad for the summer and I don’t have steady internet access. In a few weeks when I head out to school, my access should be more stable and not to mention faster (dial-up is so discouraging).
 > Development on RPGA is coming along nicely. The main focus now is on the editor. At this point in time the editor consists of enough tools and features that one would need to create a game. Click here and let these screenshots speak for themselves. More tools and features would be added as development continues.
 > I know not much attention has been forwarded to the creation and maintenance of this site, but my main focus right now is RPGA itself. I want to make sure that I have a book full of meaningful pages before I pay attention to its outside cover.
 >

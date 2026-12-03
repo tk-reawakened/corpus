@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/always_tail"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Always Tail"
 original_url: "http://forums.mysticsoftware.net/art/always_tail"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/always_tail", captured: "20210510180504", sha256: "d71d79ef6a2197f00d0abe1406286905743639e5b322cb57c41c03feaf2638bb", wayback_url: "https://web.archive.org/web/20210510180504/http://forums.mysticsoftware.net/art/always_tail"}
 ---
 
-# - Menu ☰
+# Always Tail
 
-Always Tail
 [![](/i/standard/always_tail.png)](/art/always_tail?size=big)
-| [Big Version](/art/always_tail?size=big) [Download Hi-Res](/i/full/always_tail.png)
-Always Tail
+[Big Version](/art/always_tail?size=big) | [Download Hi-Res](/i/full/always_tail.png)
 Drawn **December 14th, 2020**
 Remember, Chase, always.
 [url=https://art.by.virmir.com/art/always_tail][img]https://art.by.virmir.com/i/thumb/always_tail.png[/img][/url]

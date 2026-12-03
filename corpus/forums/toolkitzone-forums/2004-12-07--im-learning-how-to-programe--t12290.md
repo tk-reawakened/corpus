@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12290"
 written: "2004-12-07T21:11:00"
 last_post: "2004-12-12T20:08:00"
 date_confidence: "exact"
-captured: ["20041227215438"]
+captured: ["20041227215438", "20050106135459"]
 author: "double D"
 repliers: ["TheCPPFreak220", "Levi", "saberknight"]
 authors: ["double D", "TheCPPFreak220", "Levi", "saberknight"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_138559_amp_", captured: "20041227215438", sha256: "4f66977e1fb4c265723cd7b9ac2e1d75a14267212787b47496df626f2334cbfc", wayback_url: "https://web.archive.org/web/20041227215438/http://www.toolkitzone.com/forums/viewtopic.php?p=138559&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12290_amp_", captured: "20050106135459", sha256: "b3f8c3f3267dda21a75d5157783c6d66dba21f8c3ff416cad3f672bbee5087c8", wayback_url: "https://web.archive.org/web/20050106135459/http://www.toolkitzone.com/forums/viewtopic.php?t=12290&amp="}
 links:
   - {url: "http://www.opengl.org/", status: "external", local: null}
 ---

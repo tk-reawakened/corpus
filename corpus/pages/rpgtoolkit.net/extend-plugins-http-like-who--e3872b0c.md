@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 duplicate_of: "rpgtoolkit.net/rpgtoolkit.net/extend/plugins/http/like/"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/extend/plugins/http/like/who/index", captured: "20120520134221", sha256: "43c819dc07b981f5e147afdae08c4ace81e68564811ff7c456702a5cabbbafca", wayback_url: "https://web.archive.org/web/20120520134221/http://rpgtoolkit.net/extend/plugins/http/like/who/"}
 ---
@@ -23,10 +23,10 @@ source_captures:
 [![furyX639](thumb/80/community/images/avatars/upload/14726_1301739624.png)](member/furyx639/)
 Released
 **January 28th, 2009**
-Viewed times **331**
-Downloaded times **146**
-Developed by furyX639
+Viewed **331** times
+Downloaded **146** times
 HTTP
+Developed by furyX639
 **Lets you make HTTP requests, letting you load a webpage or upload a file.**
 1. About
 2. Reference

@@ -16,7 +16,7 @@ f_author_source: "Setu_Firestorm"
 f_name: "Hoshima Original Soundtrack"
 f_submitted_by: "Setu_Firestorm"
 f_website: "setu.castleparadox.com"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/fileman.php__id_3_file_846", captured: "20041103011825", sha256: "4f09ee59feda41779316c736a7145342b2276bc1a30a28c4c573dbebb262c057", wayback_url: "https://web.archive.org/web/20041103011825/http://www.toolkitzone.com/fileman.php?id=3&file=846"}
   - {path: "wayback/toolkitzone.com/fileman.php__id_5_file_846", captured: "20060312124345", sha256: "8694a8d0591973ecb88b74f618fe25df91a9ba382bde128208c25698496e33a6", wayback_url: "https://web.archive.org/web/20060312124345/http://www.toolkitzone.com:80/fileman.php?id=5&file=846&PHPSESSID=79ba73a0799d4c1be6b0501c1d869e37"}
@@ -32,4 +32,3 @@ Perfect for rpgs. Sorry about previous statement it just sounded too...anime-ish
 I'm actually going to give a shot at making Hoshima on The TK3. Hopefully it turns out.
 05 April, 2005
 Pardon my ignorance, but what is Hoshima? Is this original music made by someone named Hoshima, or is this ripped from a show or game named Hoshima?
-**Browse Sections**

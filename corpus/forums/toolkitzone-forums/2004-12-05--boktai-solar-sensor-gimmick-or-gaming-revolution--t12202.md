@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12202"
 written: "2004-12-05T23:35:00"
 last_post: "2004-12-06T05:35:00"
 date_confidence: "exact"
-captured: ["20050115140702"]
+captured: ["20050115140702", "20050125050410"]
 author: "Slasher"
 repliers: ["Rabbi May Cry", "Moonews", "eternal gladiator", "Gnarf"]
 authors: ["Slasher", "Rabbi May Cry", "Moonews", "eternal gladiator", "Gnarf"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_135422_amp_", captured: "20050115140702", sha256: "6ba54270fb712bd12cbd1c1108837818ef9dbfcff9261acef8da0ba9f6eec6e3", wayback_url: "https://web.archive.org/web/20050115140702/http://www.toolkitzone.com/forums/viewtopic.php?p=135422&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12202_amp_", captured: "20050125050410", sha256: "bbb0e4d4a6950fd95e95f0fa4afc22dba3267022af02bf219fb861a56297b10a", wayback_url: "https://web.archive.org/web/20050125050410/http://www.toolkitzone.com/forums/viewtopic.php?t=12202&amp="}
 links:
   - {url: "http://www.gamespot.com/ps2/action/operatorsside/index.html", status: "external", local: null}
 ---

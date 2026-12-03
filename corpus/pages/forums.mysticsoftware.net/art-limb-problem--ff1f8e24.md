@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/limb_problem"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Limb Problem"
 original_url: "http://forums.mysticsoftware.net/art/limb_problem"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/limb_problem", captured: "20220123112025", sha256: "416488c5151194605c0db185d749dcd867a1e8855be79f34c81dcc07a861f675", wayback_url: "https://web.archive.org/web/20220123112025/http://forums.mysticsoftware.net/art/limb_problem"}
 ---
 
-# - Menu ☰
+# Limb Problem
 
-Limb Problem
 [![](/i/standard/limb_problem.png)](/art/limb_problem?size=big)
-| [Big Version](/art/limb_problem?size=big) [Download Hi-Res](/i/full/limb_problem.png)
-Limb Problem
+[Big Version](/art/limb_problem?size=big) | [Download Hi-Res](/i/full/limb_problem.png)
 Drawn **March 22nd, 2014**
 Blasted card catalog.
 [url=https://art.by.virmir.com/art/limb_problem][img]https://art.by.virmir.com/i/thumb/limb_problem.png[/img][/url]

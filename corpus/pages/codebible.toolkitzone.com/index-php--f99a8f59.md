@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/codebible.toolkitzone.com/index.php__title_Special_3AUserlogin_returnto_Main_Page", captured: "20100621051514", sha256: "1535096f9a4de2a4d1679a3ec9b8dad86ff28584ca53b0e55fb54ee998551866", wayback_url: "https://web.archive.org/web/20100621051514/http://codebible.toolkitzone.com/index.php?title=Special%3AUserlogin&returnto=Main_Page"}
 ---
@@ -20,4 +20,4 @@ source_captures:
 # Log in / create account
 
 You must have cookies enabled to log in to CodeBible.
-Retrieved from " " <http://codebible.toolkitzone.com/index.php?title=Special:Userlogin>
+Retrieved from " <http://codebible.toolkitzone.com/index.php?title=Special:Userlogin>"

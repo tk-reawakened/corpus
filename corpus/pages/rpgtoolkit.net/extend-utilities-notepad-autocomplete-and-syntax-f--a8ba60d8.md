@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/extend/utilities/notepad-autocomplete-and-syntax-files/like/index", captured: "20110507235823", sha256: "ad5a39de3cc08fb5f8168da4d718786ce4dac1f21f832f45e431c5d585ca4622", wayback_url: "https://web.archive.org/web/20110507235823/http://rpgtoolkit.net/extend/utilities/notepad-autocomplete-and-syntax-files/like/"}
 ---
@@ -21,10 +21,10 @@ source_captures:
 
 Released
 **October 4th, 2009**
-Viewed times **87**
-Downloaded times **37**
-Developed by xavero
+Viewed **87** times
+Downloaded **37** times
 Notepad++ Autocomplete and Syntax files
+Developed by xavero
 **For those that use Notepad++ when coding, it adds support for all the rpg code commands and syntax colouring.**
 This is an excellent addition for anyone who uses Notepad++ as their text editor of choice. It adds all of the RPG Code commands, as well as, defines RPG Code's syntax enabling syntax highlighting and auto-complete.
 *Note: For Vista/WIndows 7 users you must install the userDefineLang to "%APPDATA%/Notepad++." Type it in the address bar of explorer and copy the xml file there instead of where the readme.txt specifies.*

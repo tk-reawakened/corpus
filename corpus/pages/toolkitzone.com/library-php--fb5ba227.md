@@ -14,7 +14,7 @@ authors: []
 comments_present: 0
 path: "Library > Fiction"
 f_about: "The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects."
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/library.php__mode_browse_sec_42_page_4", captured: "20051230055018", sha256: "fc6df247eddb23ed05bb11a0a2b54b51d4bbf20a3159d8d68cd2a8a771b1fd8b", wayback_url: "https://web.archive.org/web/20051230055018/http://toolkitzone.com:80/library.php?mode=browse&sec=42&page=4&PHPSESSID=22af9c29bceeb94dce4bcfc8b732692e"}
 ---
@@ -23,11 +23,11 @@ source_captures:
 
 **Library > Fiction**
 **Sub-Categories**
-(22) **Documents**
+**Documents** (22)
 results per page
-5 10 20 30 40 50
+51020304050
 sort by
-author date added title type
+authordate addedtitletype
 Library > Fiction
 April 15 2005, 9:13 pm
 Tale from Allan@aljo based on the default Toolkit demo, Jewel of Destiny, by CBM. The opening two chapters see Frap and his friend Tano beginning their adventure.
@@ -46,8 +46,8 @@ The third chapter sees Freddy have his first fight with a familiar community nam
 The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects.
 **Single Keyword**
 **Search In**
-keywords author
+keywordsauthor
 **Results per Page**
-5 10 20 30 40 50
+51020304050
 **Sort By**
-author date added title type
+authordate addedtitletype

@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/dmdgames.mysticsoftware.net/Games/Dippy%20Quest.htm", captured: "20041112191753", sha256: "69b009cbb92606c36c2f149b8a4771be52b76f26d245128880f3d899e47c7ff1", wayback_url: "https://web.archive.org/web/20041112191753/http://dmdgames.mysticsoftware.net/Games/Dippy%20Quest.htm"}
 ---

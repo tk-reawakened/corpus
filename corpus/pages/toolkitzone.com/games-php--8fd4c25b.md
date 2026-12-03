@@ -16,8 +16,7 @@ f_description: "Evil Vegetarian Zombies are trying to take over the world..."
 f_led_by: "Hamster"
 f_rating: "12 votes cast"
 f_status: "Abandoned"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_3481", captured: "20060215060556", sha256: "075edef87ee044e76589d181264b5c2826726e3991553cc291011e42fe3fccd8", wayback_url: "https://web.archive.org/web/20060215060556/http://www.toolkitzone.com/games.php?image=3481"}
 ---
@@ -28,9 +27,10 @@ December 24, 2005, 12:41 am
 Abandoned
 Evil Vegetarian Zombies are trying to take over the world...
 **Sauce Packet Conspiracy**
-> Uber Burger and Pizza Tyme [In-Game Gallery](games.php?mode=images&view=0&game=956)
 July 5 2005, 7:56 am
-yet another npc free board. im only doing a few of the boards now. Anyways, this is the food court/pedestrian underpass by the expo center. uber burger is a massive fast food franchise present in all my failed game attempts, even in my one final fantasy clone.
+yet another npc free board.
+im only doing a few of the boards now.
+Anyways, this is the food court/pedestrian underpass by the expo center. uber burger is a massive fast food franchise present in all my failed game attempts, even in my one final fantasy clone.
 No votes cast
 ![Uber Burger and Pizza Tyme](/mygames/images/956/3481.JPG)
 No comments.

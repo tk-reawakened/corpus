@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/tag/flag"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Tag: flag"
 original_url: "http://forums.mysticsoftware.net/tag/flag"
 written: null
 date_confidence: "unknown"
@@ -12,15 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/tag/flag", captured: "20210725065241", sha256: "3d83645bb4bbea43b329a31914d88248b0e59641d7804b7eacd82ab45374787c", wayback_url: "https://web.archive.org/web/20210725065241/http://forums.mysticsoftware.net/tag/flag"}
 ---
 
-# - Menu ☰
+# Tag: flag
 
-Tag: flag
-Page: 1 2
 [![](/i/thumb/buy_my_book.png)](/art/buy_my_book)
 [![](/i/thumb/proto_crimson_flag_take_2_-_flash_animatic_from_2007.png)](/art/proto_crimson_flag_take_2_-_flash_animatic_from_2007)
 [![](/i/thumb/royal_equipment.png)](/art/royal_equipment)
@@ -57,4 +55,3 @@ Page: 1 2
 [![](/i/thumb/four_of_clubs.png)](/art/four_of_clubs)
 [![](/i/thumb/crimson_flag_emiline.png)](/art/crimson_flag_emiline)
 [![](/i/thumb/two_of_clubs.png)](/art/two_of_clubs)
-Page: 1 2

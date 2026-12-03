@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=5091"
 written: "2004-06-28T17:18:00"
 last_post: "2004-06-28T17:18:00"
 date_confidence: "exact"
-captured: ["20050119211539"]
+captured: ["20050119211539", "20050130093527"]
 author: "DragnBreth"
 repliers: []
 authors: ["DragnBreth"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_51480_amp_", captured: "20050119211539", sha256: "f18fb23546eb9c0e413ed455e619ced20ec275cac09c4ce3da32d7411f3f380c", wayback_url: "https://web.archive.org/web/20050119211539/http://www.toolkitzone.com/forums/viewtopic.php?p=51480&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_5091_amp_", captured: "20050130093527", sha256: "5e15c7cbdf4c5d68eea7a05caa3ba060eef9ab49c90ad9263388cb8a9a6d51d5", wayback_url: "https://web.archive.org/web/20050130093527/http://www.toolkitzone.com/forums/viewtopic.php?t=5091&amp="}
 links:
   - {url: "http://www.fictionpress.com/~dragnbreth", status: "external", local: null}
 ---

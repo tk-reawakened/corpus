@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=22900"
 written: "2005-08-26T19:05:00"
 last_post: "2005-08-28T19:14:00"
 date_confidence: "exact"
-captured: ["20051112093652", "20051231090254", "20051231090318"]
+captured: ["20051030231233", "20051112093652", "20051231090254", "20051231090318"]
 author: "Caliber Mengsk"
 repliers: ["RDemusX", "Marz", "xstevexcorex", "Ryukenshen", "Tooks", "Ross L.", "RPGLand2000"]
 authors: ["Caliber Mengsk", "RDemusX", "Marz", "xstevexcorex", "Ryukenshen", "Tooks", "Ross L.", "RPGLand2000"]
@@ -20,13 +20,14 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_250505_amp_3Bsid_c9db429f3b84f4ffc4d6eda4605ff354", captured: "20051231090254", sha256: "4efa07bfa26fe1ff17eed1bfc422384ae0c3742d727e3b6081f390ceb7319118", wayback_url: "https://web.archive.org/web/20051231090254/http://www.toolkitzone.com/forums/viewtopic.php?p=250505&amp%3Bsid=c9db429f3b84f4ffc4d6eda4605ff354"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_250518_amp_3Bsid_c9db429f3b84f4ffc4d6eda4605ff354", captured: "20051231090318", sha256: "fc193a7d983bcbd19144672da65e47f55ac916eda533842f59baf69946a6245c", wayback_url: "https://web.archive.org/web/20051231090318/http://www.toolkitzone.com/forums/viewtopic.php?p=250518&amp%3Bsid=c9db429f3b84f4ffc4d6eda4605ff354"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_251394_amp_3Bsid_7c95990c6f37ba05cb8f6df4fafb4745", captured: "20051112093652", sha256: "33eda42fc7aad883b58d9b4d9487a1c0ec7f3af39547249cb587f1919c4c6619", wayback_url: "https://web.archive.org/web/20051112093652/http://www.toolkitzone.com/forums/viewtopic.php?p=251394&amp%3Bsid=7c95990c6f37ba05cb8f6df4fafb4745"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_22900_amp_3Bsid_7c95990c6f37ba05cb8f6df4fafb4745", captured: "20051030231233", sha256: "67ebf280e3f1ef05063c89bc7576bde6323eabb6d6d90a55509f3cdb73e6bed2", wayback_url: "https://web.archive.org/web/20051030231233/http://www.toolkitzone.com/forums/viewtopic.php?t=22900&amp%3Bsid=7c95990c6f37ba05cb8f6df4fafb4745"}
 links:
   - {url: "http://www.toolkitzone.com/games.php?image=4207", status: "captured", local: "wayback/toolkitzone.com/games.php__image_4207"}
   - {url: "http://www.toolkitzone.com/games.php?image=4211", status: "captured", local: "wayback/toolkitzone.com/games.php__image_4211"}

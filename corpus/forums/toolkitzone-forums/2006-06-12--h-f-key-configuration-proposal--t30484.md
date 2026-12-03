@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=30484"
 written: "2006-06-12T16:58:00"
 last_post: "2006-06-28T03:29:00"
 date_confidence: "exact"
-captured: ["20060628084135"]
+captured: ["20060628082553", "20060628084135"]
 author: "Khin"
 repliers: ["slipknot42388", "Icbim", "DarkMoon", "Scott92002000", "OBCT"]
 authors: ["Khin", "slipknot42388", "Icbim", "DarkMoon", "Scott92002000", "OBCT"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_327040_amp_3Bsid_3c64fbe8d7edab80a780b70e61bbd064", captured: "20060628084135", sha256: "c5f0c5efbaaecd91353a8137fe4fe07db02289efbb209d750c277f5c950be11e", wayback_url: "https://web.archive.org/web/20060628084135/http://toolkitzone.com/forums/viewtopic.php?p=327040&amp%3Bsid=3c64fbe8d7edab80a780b70e61bbd064"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_30484_amp_3Bsid_3c64fbe8d7edab80a780b70e61bbd064", captured: "20060628082553", sha256: "cbfb5e32b1c6aea2414d9b1f40ca87c9585ed7056f768a8e3faf8f3647e390f1", wayback_url: "https://web.archive.org/web/20060628082553/http://toolkitzone.com/forums/viewtopic.php?t=30484&amp%3Bsid=3c64fbe8d7edab80a780b70e61bbd064"}
 links:
   - {url: "http://piarts.mysticsoftware.net/EXPO/config_battle.jpg", status: "never-captured", local: null}
   - {url: "http://piarts.mysticsoftware.net/EXPO/config_field.gif", status: "never-captured", local: null}

@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "utf-8"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_294067_amp_3Bsid_261ccecbd8cf338342ad29f7ad0a4213", captured: "20060218141726", sha256: "955dd5221e5ba17db74228713c2d6e950b4406ed83294c86afc4c2ca18803e29", wayback_url: "https://web.archive.org/web/20060218141726/http://www.toolkitzone.com/forums/viewtopic.php?p=294067&amp%3Bsid=261ccecbd8cf338342ad29f7ad0a4213"}
@@ -40,6 +40,7 @@ I think it would be like this:
 **Code:**
 
 ```
+
 .......<--(don't know command for checking tile where the player presses on)
 
 putitem(item.itm)
@@ -74,6 +75,7 @@ Pixels. Divide by 32 to get the tile coords.
 **Code:**
 
 ```
+
 createItem(:"myitem.itm", 1) )
 
 mouseClick(ix!, iy!,[wait!])
@@ -112,6 +114,7 @@ GettplayerCoords method
 **Code:**
 
 ```
+
 G! = 0
 
 e! = 0
@@ -150,6 +153,7 @@ Player move method
 **Code:**
 
 ```
+
 // BY:AC Your local programmer... GREETINGS!~
 
 // this programs a little buggy but it works decent
@@ -201,6 +205,7 @@ pathfind(p_x!,p_y!,mc_x!,mc_y!,moveto$)
 push(moveto$,"YOURCHAR") //without.tem for ex. "frap"
 
 branch(:move)
+
 ```
 
 ### Whist · 2006-02-03 16:06 · #B294736
@@ -213,6 +218,9 @@ branch(:move)
 > **Code:**
 >
 > ```
+>
+>
+>
 > G! = 0
 >
 >
@@ -272,6 +280,9 @@ branch(:move)
 > **Code:**
 >
 > ```
+>
+>
+>
 > // BY:AC Your local programmer... GREETINGS!~
 >
 >
@@ -348,6 +359,12 @@ branch(:move)
 >
 >
 > branch(:move)
+>
+>
+>
+>
+>
+>
 > ```
 >
 
@@ -369,6 +386,7 @@ Something more or less on the sides of this
 **Code:**
 
 ```
+
 *create item
 
 *get the item name
@@ -378,6 +396,7 @@ x!=prompt("What tile would you like to put the <itm$> on?(x value)")
 y!=prompt("What tile would you like to put the <itm$> on?(x value)")
 
 putItem(item_num!, x!, y!, layer!)
+
 ```
 
 ### Whist · 2006-02-04 16:01 · #B294991
@@ -389,6 +408,9 @@ putItem(item_num!, x!, y!, layer!)
 > **Code:**
 >
 > ```
+>
+>
+>
 > *create item
 >
 >
@@ -402,6 +424,9 @@ putItem(item_num!, x!, y!, layer!)
 >
 >
 > putItem(item_num!, x!, y!, layer!)
+>
+>
+>
 > ```
 >
 

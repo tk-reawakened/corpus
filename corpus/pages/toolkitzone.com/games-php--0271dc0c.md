@@ -16,8 +16,7 @@ f_description: "Zelda game i am making for a mate. Have decided to make it publi
 f_led_by: "drcrazy4"
 f_rating: "0 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_4649", captured: "20060213232433", sha256: "b155497d4a391e31927318bc5aa269effb153be62eacf39887687f2fe895d882", wayback_url: "https://web.archive.org/web/20060213232433/http://www.toolkitzone.com/games.php?image=4649"}
 ---

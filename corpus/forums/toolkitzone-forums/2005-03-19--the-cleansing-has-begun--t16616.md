@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=16616"
 written: "2005-03-19T21:31:00"
 last_post: "2005-03-20T19:31:00"
 date_confidence: "exact"
-captured: ["20050408224050", "20050413064938", "20050413065006", "20050414100801", "20050414100854", "20050414101158", "20050414101402", "20050414101434", "20050908151418", "20050912163708", "20051030201047", "20051030201118", "20051030235338", "20051105131935", "20051105131959", "20051108175243", "20051231083619", "20051231083643", "20051231083822", "20060110234241", "20060110235228", "20060111005146"]
+captured: ["20050408224050", "20050410210738", "20050413064938", "20050413065006", "20050414100801", "20050414100854", "20050414101158", "20050414101402", "20050414101434", "20050908151418", "20050912163708", "20051018104848", "20051030201047", "20051030201118", "20051030235338", "20051105131935", "20051105131959", "20051108175243", "20051112074805", "20051231083619", "20051231083643", "20051231083822", "20060110234241", "20060110235228", "20060111005146", "20060111041351"]
 author: "QuickCat"
 repliers: ["The Envy", "Penguin", "Dont_Think_So", "gcn_zelda", "US Patriot", "Rhodes (not signed in)", "fireemblempridex"]
 authors: ["QuickCat", "The Envy", "Penguin", "Dont_Think_So", "gcn_zelda", "US Patriot", "Rhodes (not signed in)", "fireemblempridex"]
@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_182797", captured: "20051108175243", sha256: "aad81dbca674ab056867053534896ffa54126734079f7f65a2a5804ff4a173f7", wayback_url: "https://web.archive.org/web/20051108175243/http://www.toolkitzone.com/forums/viewtopic.php?p=182797"}
@@ -46,6 +46,10 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_183128", captured: "20050414100854", sha256: "41f9f9af428932aed00e527048238098c54305fd9800c187120be97c5bb244ee", wayback_url: "https://web.archive.org/web/20050414100854/http://www.toolkitzone.com/forums/viewtopic.php?p=183128"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_183128_amp_", captured: "20050408224050", sha256: "acaa3bc4c482348ff65c70ab49fa2e62cb20883a1c570eb4f6cfb761d9990057", wayback_url: "https://web.archive.org/web/20050408224050/http://www.toolkitzone.com/forums/viewtopic.php?p=183128&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_183128_amp_3Bsid_12bc7f89f161d7a7ca4d0b1c2790c624", captured: "20051231083822", sha256: "d90296d768317000ed15f4f3df4c11105a532aac1b27dbd681f7e102fe745f32", wayback_url: "https://web.archive.org/web/20051231083822/http://www.toolkitzone.com/forums/viewtopic.php?p=183128&amp%3Bsid=12bc7f89f161d7a7ca4d0b1c2790c624"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_16616_amp_", captured: "20050410210738", sha256: "ebe534d63460871852f2ed37f89cf6600f4e83704da5c28276c6ece080ca9762", wayback_url: "https://web.archive.org/web/20050410210738/http://www.toolkitzone.com/forums/viewtopic.php?t=16616&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_16616_amp_3Bsid_8c95fa494557902212213fbdb678012c", captured: "20051112074805", sha256: "9fcce430a805fe1627bd8e53a63614fa9c0f37f993068089520b79a0668ef3fa", wayback_url: "https://web.archive.org/web/20051112074805/http://www.toolkitzone.com/forums/viewtopic.php?t=16616&amp%3Bsid=8c95fa494557902212213fbdb678012c"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_16616_amp_3Bview_next_amp_3Bsid_96d583dd345e7d12c4cf669449947d1e", captured: "20060111041351", sha256: "04f77f6e4c2d430671c50c885faa73670ca34e3723968ca8c9dc249b3f9647ba", wayback_url: "https://web.archive.org/web/20060111041351/http://www.toolkitzone.com/forums/viewtopic.php?t=16616&amp%3Bview=next&amp%3Bsid=96d583dd345e7d12c4cf669449947d1e"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_16616_amp_3Bview_previous_amp_3Bsid_0f5c6892be2b3fc0aee151646061f5a8", captured: "20051018104848", sha256: "220678cc31ae18436c42029ecc2e9337d79a24490ccb6be99c1fcb612729d767", wayback_url: "https://web.archive.org/web/20051018104848/http://www.toolkitzone.com/forums/viewtopic.php?t=16616&amp%3Bview=previous&amp%3Bsid=0f5c6892be2b3fc0aee151646061f5a8"}
 links:
   - {url: "http://www.magictrade.dk/images/kort/the_dark/Cleansing.jpg", status: "external", local: null}
 ---

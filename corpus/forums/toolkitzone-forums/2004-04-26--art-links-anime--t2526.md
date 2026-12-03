@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=2526"
 written: "2004-04-26T03:01:00"
 last_post: "2004-11-21T21:33:00"
 date_confidence: "exact"
-captured: ["20050111163115"]
+captured: ["20050111163115", "20050129185444"]
 author: "Montai"
 repliers: ["CyberWolf", "Slim", "The_Sleeping_Dragon", "Cyrus", "Angry Blader", "Hydralisk", "Tenala", "eternal gladiator", "angelis"]
 authors: ["Montai", "CyberWolf", "Slim", "The_Sleeping_Dragon", "Cyrus", "Angry Blader", "Hydralisk", "Tenala", "eternal gladiator", "angelis"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_128081_amp_", captured: "20050111163115", sha256: "63b1b18303ad69dab3e9d1b9486775ac8d3ec72901cabe5a3f419f3b208d6ce1", wayback_url: "https://web.archive.org/web/20050111163115/http://www.toolkitzone.com/forums/viewtopic.php?p=128081&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_2526_amp_", captured: "20050129185444", sha256: "c2456f706adeb2de404e85abd4e355610ba3476ab3499b641c3fa9432efa6a1c", wayback_url: "https://web.archive.org/web/20050129185444/http://www.toolkitzone.com/forums/viewtopic.php?t=2526&amp="}
 links:
   - {url: "http://animeworld.com/howtodraw/", status: "external", local: null}
   - {url: "http://bakaneko.com/howto/", status: "external", local: null}

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12004"
 written: "2004-12-01T14:07:00"
 last_post: "2004-12-01T20:32:00"
 date_confidence: "exact"
-captured: ["20050113181754"]
+captured: ["20050113181754", "20050124155239"]
 author: "BahamutG"
 repliers: ["Levi", "Guest"]
 authors: ["BahamutG", "Levi", "Guest"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_133009_amp_", captured: "20050113181754", sha256: "e67bc16fd7f2c68720e6b19736d23b9d9955c33c8aeaeabc9409ad81afcdf450", wayback_url: "https://web.archive.org/web/20050113181754/http://www.toolkitzone.com/forums/viewtopic.php?p=133009&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12004_amp_", captured: "20050124155239", sha256: "b4eda4b92ec51bb0486c87a44b918dbb07883a484861cf9e663611888f85f894", wayback_url: "https://web.archive.org/web/20050124155239/http://www.toolkitzone.com/forums/viewtopic.php?t=12004&amp="}
 links:
   - {url: "http://www.freewebs.com/hotgimmick/ch/images/cerr.jpg", status: "external", local: null}
   - {url: "http://www.freewebs.com/hotgimmick/ch/images/cerr1.jpg", status: "external", local: null}

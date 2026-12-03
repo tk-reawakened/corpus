@@ -17,8 +17,7 @@ f_led_by: "AAV"
 f_other_members: "Frankinstine66"
 f_rating: "0 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_4156", captured: "20051030193753", sha256: "a43201cc4d536424a42d06c2a72a0d5e003aee5df42b105b6e5d60cf9f0cb6eb", wayback_url: "https://web.archive.org/web/20051030193753/http://www.toolkitzone.com/games.php?image=4156"}
 ---
@@ -36,5 +35,6 @@ This here is a another GFX preveiw. still in a birds eye veiw. This isn't the gr
 August 23 2005, 5:04 am
 Sooooo PS1-ey!
 August 27 2005, 7:58 pm
-what is it, it looks like a bunch of old car batteries without decals being thrown down a culvert. It looks like it'll be a good game.
+what is it, it looks like a bunch of old car batteries without decals being thrown down a culvert.
+It looks like it'll be a good game.
 [![Nano Research Facility](games/phpThumb.php?src=../mygames/images/1461/4157.PNG&w=175)](games.php?image=4157)

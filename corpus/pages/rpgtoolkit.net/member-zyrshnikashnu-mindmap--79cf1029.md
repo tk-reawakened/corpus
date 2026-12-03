@@ -14,7 +14,7 @@ authors: []
 comments_present: 0
 f_about: "part"
 f_location: "(redacted: location)"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/member/zyrshnikashnu/mindmap/index", captured: "20150429133220", sha256: "3fc5b06cb45628434895603c0b639010a8900d370b10a7b2a13e1439f4ebb2b4", wayback_url: "https://web.archive.org/web/20150429133220/http://rpgtoolkit.net/member/zyrshnikashnu/mindmap/"}
 ---
@@ -22,29 +22,26 @@ source_captures:
 # Pancake Stack / Asimir
 
 [![Zyrshnikashnu](thumb/80/community/images/avatars/upload/5322658694bf75067db38e.jpg)](member/zyrshnikashnu/)
-Global Moderator, Engineer Guild 2004 Zyrshnikashnu
+Zyrshnikashnu
+Global Moderator, Engineer Guild
 idea
 able
 details
-set
 well
 make
 changed
 feel
 after
-off
 seafroggys
 builds
 take
 release
 area
 creative
-out
 until
 than
 else
 correct
-amp
 every
 built
 person
@@ -56,20 +53,15 @@ several
 works
 birthday
 welcome
-see
 imgur
 test
 update
-but
 world
 weekend
-pvp
 error
 asimir
 video
-who
 something
-map
 likely
 weve
 like
@@ -77,25 +69,17 @@ address
 going
 move
 gone
-1200
 things
-way
 stuff
-why
 being
 host
-com
 keep
 where
 last
 also
-one
-end
-lag
 released
 sorry
 immediately
-log
 much
 week
 nobody
@@ -105,12 +89,9 @@ free
 probably
 same
 http
-try
 know
 everyone
-run
 what
-www
 anyway
 tell
 data
@@ -122,13 +103,10 @@ z3ro
 fixed
 issue
 cool
-new
 short
 hopefully
 years
 saved
-fix
-199
 tower
 enough
 spawn
@@ -139,8 +117,6 @@ days
 changes
 please
 hamster
-two
-net
 makes
 first
 because
@@ -155,19 +131,13 @@ join
 xavier
 quot
 portal
-hes
 would
 bukkit
-any
 other
 pretty
-got
-yet
-bit
 desert
 server
 source
-bad
 note
 door
 around
@@ -176,14 +146,10 @@ really
 time
 went
 which
-saw
-ton
-far
 long
 yeah
 craftnode
 youll
-old
 program
 anything
 block
@@ -199,14 +165,12 @@ build
 soon
 updating
 youve
-irc
 problem
 best
 more
 post
 point
 looks
-ill
 doing
 sunday
 seriously
@@ -216,14 +180,10 @@ these
 down
 done
 vampz
-url
 they
 semicolon
-did
 think
-job
 back
-nss
 good
 still
 outside
@@ -231,13 +191,11 @@ quote
 team
 when
 right
-ive
 updated
 sure
 thanks
 voice
 line
-let
 awful
 need
 effect

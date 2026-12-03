@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=29784"
 written: "2006-05-12T13:00:00"
 last_post: "2006-05-13T13:58:00"
 date_confidence: "exact"
-captured: ["20060612034030"]
+captured: ["20060612034030", "20060612034145", "20060612034205"]
 author: "Kabuki"
 repliers: ["Ryukenshen", "csir"]
 authors: ["Kabuki", "Ryukenshen", "csir"]
@@ -20,11 +20,13 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_320611", captured: "20060612034030", sha256: "ee536cb506f6dd6d9c18beb8eca33bf8d3edd014dbcef0234486acf6953f2bd2", wayback_url: "https://web.archive.org/web/20060612034030/http://www.toolkitzone.com/forums/viewtopic.php?p=320611"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_29784", captured: "20060612034205", sha256: "3170ad2a24cc009849ec39326d541694c816f716a7200a2ab46c1aed4fffd1f8", wayback_url: "https://web.archive.org/web/20060612034205/http://www.toolkitzone.com/forums/viewtopic.php?t=29784"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_29802_view_next", captured: "20060612034145", sha256: "97e24098cedd3a27d0790fc2dc5e55e55cffcdea8d5370355e25251613c14410", wayback_url: "https://web.archive.org/web/20060612034145/http://www.toolkitzone.com/forums/viewtopic.php?t=29802&view=next"}
 links:
   - {url: "http://www.toolkitzone.com/forums/viewtopic.php?t=26409", status: "never-captured", local: null}
   - {url: "http://www.toolkitzone.com/forums/viewtopic.php?t=26630", status: "never-captured", local: null}

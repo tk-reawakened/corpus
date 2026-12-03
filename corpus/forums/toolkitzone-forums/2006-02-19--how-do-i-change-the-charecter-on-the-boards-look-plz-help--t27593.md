@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=27593"
 written: "2006-02-19T01:40:00"
 last_post: "2006-02-19T02:45:00"
 date_confidence: "exact"
-captured: ["20060305160229"]
+captured: ["20060305155410", "20060305160229"]
 author: "Newbiee"
 repliers: ["Walker-san", "DrJ"]
 authors: ["Newbiee", "Walker-san", "DrJ"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "utf-8"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_299705_amp_3Bsid_41a8f0424612fd95602078968b75364d", captured: "20060305160229", sha256: "30b762ae492c052d1aff5a8778f484f1a2fc7a146e08bbed97a123804f5c3314", wayback_url: "https://web.archive.org/web/20060305160229/http://toolkitzone.com/forums/viewtopic.php?p=299705&amp%3Bsid=41a8f0424612fd95602078968b75364d"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_27593_amp_3Bsid_41a8f0424612fd95602078968b75364d", captured: "20060305155410", sha256: "bbd920a8233e6e2df20c5a34c724c95807487ead2ebd488b5cc48e55a42141f9", wayback_url: "https://web.archive.org/web/20060305155410/http://toolkitzone.com/forums/viewtopic.php?t=27593&amp%3Bsid=41a8f0424612fd95602078968b75364d"}
 links:
   - {url: "http://toolkitzone.com/forums/viewtopic.php?t=27592", status: "never-captured", local: null}
 ---

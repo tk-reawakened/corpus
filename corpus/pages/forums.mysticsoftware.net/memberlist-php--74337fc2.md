@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/memberlist.php__mode_viewprofile_u_81", captured: "20071109205608", sha256: "8aafc0adfcc2b86369d9a534c49ff818bed46d981b635a4d1a23895b1720266d", wayback_url: "https://web.archive.org/web/20071109205608/http://forums.mysticsoftware.net/memberlist.php?mode=viewprofile&u=81"}
 ---
@@ -28,10 +28,10 @@ Viewing profile - AlienDude
 **Sun Jul 29, 2007 8:39 am**
 **Strong Badia (Baltimore, MD)**
 **USCG**
-**yes**
 **<http://www.taralax.com>**
-- Traveller Farewell (adapted from the series by Brian Lumley) BEING REBUILT GENOME BY GENOME!
 **Quote:**
 > May your star always be good to you and may your travels be swift.
 >
-Necroscope
+- Traveller Farewell
+(adapted from the Necroscope series by Brian Lumley)
+[Taralax Studios](http://www.taralax.com) BEING REBUILT GENOME BY GENOME! Smile

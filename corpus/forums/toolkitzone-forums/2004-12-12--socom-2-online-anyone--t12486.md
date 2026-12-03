@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12486"
 written: "2004-12-12T00:22:00"
 last_post: "2004-12-15T00:00:00"
 date_confidence: "exact"
-captured: ["20050119034429"]
+captured: ["20050119034429", "20050128065013"]
 author: "Whist"
 repliers: ["Akura_TheDragonBlader", "Gnarf", "Randy", "Moonews", "Serge"]
 authors: ["Whist", "Akura_TheDragonBlader", "Gnarf", "Randy", "Moonews", "Serge"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_139727_amp_", captured: "20050119034429", sha256: "f6f765b6c4ff7da1ebcebed62438018c0cccbc1a1ea22118cd87e4746040901b", wayback_url: "https://web.archive.org/web/20050119034429/http://www.toolkitzone.com/forums/viewtopic.php?p=139727&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12486_amp_", captured: "20050128065013", sha256: "43f228abac349abf8eb4856355065dadf16bbd123f773fdb48a8d8e4846aab94", wayback_url: "https://web.archive.org/web/20050128065013/http://www.toolkitzone.com/forums/viewtopic.php?t=12486&amp="}
 links:
   - {url: "http://img10.exs.cx/img10/3061/tkcsigfinal0ro.jpg", status: "external", local: null}
   - {url: "http://img12.exs.cx/img12/3234/outstandingcopy.jpg", status: "external", local: null}

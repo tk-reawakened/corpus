@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/reviews/chimeranempire_youngknight.htm", captured: "20021029035410", sha256: "8b3ddcb228492a654c531f1174541066513eaacfde898f34903fbe8a4f57c9d3", wayback_url: "https://web.archive.org/web/20021029035410/http://www.mysticsoftware.net/reviews/chimeranempire_youngknight.htm"}
 ---
@@ -32,6 +32,7 @@ source_captures:
 ![](../images/top-ne.gif)
 ![](../images/top-w.gif)
 Plug-ins
+- Savage
 ![](../images/top-e.gif)
 ![](../images/top-sw.gif)
 ![](../images/top-s.gif)
@@ -41,7 +42,8 @@ Plug-ins
 ![](../images/top-ne.gif)
 ![](../images/top-w.gif)
 **The Chimeran Empire**
-Reviewer: YoungKnight Game Author: Hyren
+Reviewer: YoungKnight
+Game Author: Hyren
 **Gameplay/Story: 13/30**
 What story? These two guys, like, died fighting against Chimera, won, but got killed by the guy's sword. That's Cheap! The gameplay was good though, nice, thorough, battles and warnings of strong enemies ahead. Pretty fun, if you can figure out what to do.
 **Graphics: 17/20**

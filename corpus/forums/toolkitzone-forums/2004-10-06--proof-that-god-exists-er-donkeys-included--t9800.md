@@ -3,29 +3,31 @@ kind: forum-thread
 id: "toolkitzone-forums/9800"
 site: "toolkitzone.com"
 board: "toolkitzone.com forums (phpBB2)"
-forum: "Cubic"
+forum: "OT Republic embassy"
 skin: "phpbb2"
 thread_id: "9800"
 title: "Proof That God Exists! (Er...donkeys included)"
 original_url: "http://toolkitzone.com/forums/viewtopic.php?t=9800"
 written: "2004-10-06T03:30:00"
-last_post: "2004-10-09T03:42:00"
+last_post: "2004-12-28T19:06:00"
 date_confidence: "exact"
-captured: ["20041226085544"]
+captured: ["20041226085544", "20050108024855"]
 author: "the_slasher07"
-repliers: ["R043482", "seveneternal", "Asimir"]
-authors: ["the_slasher07", "R043482", "seveneternal", "Asimir"]
-posts_present: 7
+repliers: ["R043482", "seveneternal", "Asimir", "ahriman", "mr picso"]
+authors: ["the_slasher07", "R043482", "seveneternal", "Asimir", "ahriman", "mr picso"]
+posts_present: 9
 pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_107548_amp_", captured: "20041226085544", sha256: "564e154a11dba7775aaa395b9b032e9838945a4127f42ab20b8b0bd02a147965", wayback_url: "https://web.archive.org/web/20041226085544/http://www.toolkitzone.com/forums/viewtopic.php?p=107548&amp="}
-links: []
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_9800_amp_", captured: "20050108024855", sha256: "06945d234c3634730a9db1ce304c710b72c00fe122d63540cf2547e7f8142e7b", wayback_url: "https://web.archive.org/web/20050108024855/http://www.toolkitzone.com/forums/viewtopic.php?t=9800&amp="}
+links:
+  - {url: "http://www.cywh.com/ot/forum/files/join_tk_amy.jpg", status: "external", local: null}
 ---
 
 # Proof That God Exists! (Er...donkeys included)
@@ -72,3 +74,20 @@ Reading this very sentence, could anyone (without looking at the title of the po
 Huh?
 Didn't think you could remember.
 That's what I always thought phpbb posts did to me Razz
+
+### ahriman · 2004-12-28 16:03 · #B147069
+
+WHAT DID YOU SAY ABOUT THE NEO-NAZIS!!!???
+
+### mr picso · 2004-12-28 19:06 · #B147115
+
+**R043482 wrote:**
+
+> if you eliminate any chance that we can resist, therefore, you will force the individual to succumb to the power of the TK Army... er...
+> *Cough*
+> I mean Donkeys!!!
+>
+
+Oh no! Quick! Show a picture of TK Amy!
+![](http://www.cywh.com/ot/forum/files/join_tk_amy.jpg)
+That should take their minds off of it.

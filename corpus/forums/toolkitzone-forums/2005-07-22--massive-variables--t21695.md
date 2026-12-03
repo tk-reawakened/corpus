@@ -3,7 +3,7 @@ kind: forum-thread
 id: "toolkitzone-forums/21695"
 site: "toolkitzone.com"
 board: "toolkitzone.com forums (phpBB2)"
-forum: "Advanced Coding"
+forum: "Code"
 skin: "phpbb2"
 thread_id: "21695"
 title: "Massive Variables..."
@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=21695"
 written: "2005-07-22T22:43:00"
 last_post: "2005-08-11T02:31:00"
 date_confidence: "exact"
-captured: ["20051018072025", "20060108234822", "20060108235642", "20060108235931", "20060109003533", "20060109011059"]
+captured: ["20051018072025", "20051030005231", "20060108234822", "20060108235642", "20060108235931", "20060109003533", "20060109011059", "20060109041052", "20060109044549"]
 author: "JJ12121616"
 repliers: ["Dont_Think_So", "p90m16mp5a4"]
 authors: ["JJ12121616", "Dont_Think_So", "p90m16mp5a4"]
@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_236519_amp_3Bsid_43c8c512fdf4dc06c2b9174cf5a65c4a", captured: "20060109011059", sha256: "ec96f22165c8dcb502c4919017871255499c9053574de05fdcc988aef8feb74d", wayback_url: "https://web.archive.org/web/20060109011059/http://www.toolkitzone.com/forums/viewtopic.php?p=236519&amp%3Bsid=43c8c512fdf4dc06c2b9174cf5a65c4a"}
@@ -30,6 +30,9 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_244074_amp_3Bsid_43c8c512fdf4dc06c2b9174cf5a65c4a", captured: "20060108235642", sha256: "ab6d44773785217df2d30ab0b932b954709a6a289238e54e965bb5cf79cc0404", wayback_url: "https://web.archive.org/web/20060108235642/http://www.toolkitzone.com/forums/viewtopic.php?p=244074&amp%3Bsid=43c8c512fdf4dc06c2b9174cf5a65c4a"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_244180", captured: "20060109003533", sha256: "02cf8fce482863c2915fe1a933f33960a69206f42ff9ea464986985babfa81b1", wayback_url: "https://web.archive.org/web/20060109003533/http://www.toolkitzone.com/forums/viewtopic.php?p=244180"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_244180_amp_3Bsid_7cde889a94523dc3911efb6795047320", captured: "20051018072025", sha256: "819a5cc792f996fccca0f31de8918faec3d50fa32544a8be8a6138e875fa1ae2", wayback_url: "https://web.archive.org/web/20051018072025/http://www.toolkitzone.com/forums/viewtopic.php?p=244180&amp%3Bsid=7cde889a94523dc3911efb6795047320"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_21695_amp_3Bsid_7cde889a94523dc3911efb6795047320", captured: "20051030005231", sha256: "2bc9abaca8b368d08c7f42701697bb9b0969224ab07c0f503fa08718af77c6f1", wayback_url: "https://web.archive.org/web/20051030005231/http://www.toolkitzone.com/forums/viewtopic.php?t=21695&amp%3Bsid=7cde889a94523dc3911efb6795047320"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_21695_amp_3Bview_next_amp_3Bsid_43c8c512fdf4dc06c2b9174cf5a65c4a", captured: "20060109041052", sha256: "f45ae41eb91a898ccacde0818f0d2e9808763dd7cc8316e0d1032af4dfff472a", wayback_url: "https://web.archive.org/web/20060109041052/http://www.toolkitzone.com/forums/viewtopic.php?t=21695&amp%3Bview=next&amp%3Bsid=43c8c512fdf4dc06c2b9174cf5a65c4a"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_21695_amp_3Bview_previous_amp_3Bsid_43c8c512fdf4dc06c2b9174cf5a65c4a", captured: "20060109044549", sha256: "a0a9170b3de5ef5c0e0ee00968ea5f19d35c74e8fe76ec2605d29e023dd51a58", wayback_url: "https://web.archive.org/web/20060109044549/http://www.toolkitzone.com/forums/viewtopic.php?t=21695&amp%3Bview=previous&amp%3Bsid=43c8c512fdf4dc06c2b9174cf5a65c4a"}
 links:
   - {url: "http://www.toolkitzone.com/stuff/files/101/CLinkedList.zip", status: "captured", local: "wayback/toolkitzone.com/stuff/files/101/CLinkedList.zip"}
 ---

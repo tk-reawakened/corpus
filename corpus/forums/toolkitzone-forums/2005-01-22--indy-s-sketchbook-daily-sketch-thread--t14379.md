@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=14379"
 written: "2005-01-22T09:10:00"
 last_post: "2005-01-26T01:47:00"
 date_confidence: "exact"
-captured: ["20050326002607", "20050326002655", "20050326002711", "20050326002727", "20050326002731", "20050326002830", "20050326002834", "20050326002838", "20050326002846", "20050326002857", "20050326002858", "20050326002902", "20050326002906", "20050326002910", "20050326002915"]
+captured: ["20050320051326", "20050326002607", "20050326002655", "20050326002711", "20050326002727", "20050326002731", "20050326002830", "20050326002834", "20050326002838", "20050326002846", "20050326002857", "20050326002858", "20050326002902", "20050326002906", "20050326002910", "20050326002915", "20050330235652"]
 author: "Indy"
 repliers: ["Koh Wei Zane", "Gnarf", "Ivan", "Pearljammin", "khin", "TK Game Boy", "Zap!", "reignofmagic", "blackpanther6389"]
 authors: ["Indy", "Koh Wei Zane", "Gnarf", "Ivan", "Pearljammin", "khin", "TK Game Boy", "Zap!", "reignofmagic", "blackpanther6389"]
@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 9
 posts_per_page: 15
 complete: false
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps:
   - {page: 2, start: 16, end: 30, url: "http://toolkitzone.com/forums/viewtopic.php?t=14379&start=15", reason: "never-captured"}
   - {page: 3, start: 31, end: 45, url: "http://toolkitzone.com/forums/viewtopic.php?t=14379&start=30", reason: "never-captured"}
@@ -47,6 +47,8 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_159770_amp_", captured: "20050326002906", sha256: "4c7baa28d26b44f73b7ba381ddb9733848fa729ab1e08b6f94af823e6345b844", wayback_url: "https://web.archive.org/web/20050326002906/http://www.toolkitzone.com/forums/viewtopic.php?p=159770&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_159815_amp_", captured: "20050326002910", sha256: "4a2cdc19e056d63fe18b478d2ceffaa3933462fdfc6319bba912e10c566bc7ba", wayback_url: "https://web.archive.org/web/20050326002910/http://www.toolkitzone.com/forums/viewtopic.php?p=159815&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_159821_amp_", captured: "20050326002915", sha256: "5e5a5057ce33af7b935878f7b4f4481378f6b928a8d70ae65e84fd2ffe87811c", wayback_url: "https://web.archive.org/web/20050326002915/http://www.toolkitzone.com/forums/viewtopic.php?p=159821&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_14379", captured: "20050320051326", sha256: "a36814f1ed7843f48111facd5e9cea6cd6a89c6b99e5457fa6eab57cafe82559", wayback_url: "https://web.archive.org/web/20050320051326/http://www.toolkitzone.com/forums/viewtopic.php?t=14379"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_14379_amp_", captured: "20050330235652", sha256: "8cecb09f5adb295ba557e39b551497c3c883a9cba884fe6d32f8f116b328d208", wayback_url: "https://web.archive.org/web/20050330235652/http://www.toolkitzone.com/forums/viewtopic.php?t=14379&amp="}
 links:
   - {url: "http://thanian-nation.com/images/portfolio/tnart016.jpg", status: "external", local: null}
   - {url: "http://thanian-nation.com/temp/conankb.jpg", status: "external", local: null}

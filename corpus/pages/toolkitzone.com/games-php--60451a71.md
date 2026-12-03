@@ -16,8 +16,7 @@ f_description: "Eternal Sphere project."
 f_led_by: "EB"
 f_rating: "35 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_2679_bm_true", captured: "20060306004447", sha256: "5325dbd8dff3816583d6769c7dc7145a7761b688b79f4e10b0b5f6054fad44c6", wayback_url: "https://web.archive.org/web/20060306004447/http://www.toolkitzone.com/games.php?image=2679&bm=true"}
 ---
@@ -32,7 +31,8 @@ April 22 2005, 10:13 am
 Another equip menu shot. Yummy.
 ![Shot 08](/mygames/images/313/2679.JPG)
 April 22 2005, 12:22 pm
-Oooo! Very sexy!
+Oooo!
+Very sexy!
 April 24 2005, 4:14 pm
 how did you do that
 May 8 2005, 12:02 pm

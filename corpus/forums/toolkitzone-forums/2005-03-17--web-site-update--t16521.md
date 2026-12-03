@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=16521"
 written: "2005-03-17T21:00:00"
 last_post: "2005-03-17T23:38:00"
 date_confidence: "exact"
-captured: ["20050318042755", "20050318104351", "20050318104452", "20050318104830", "20050318105154", "20050318182335", "20050318182351", "20050318182556"]
+captured: ["20050318042755", "20050318104148", "20050318104351", "20050318104452", "20050318104830", "20050318105154", "20050318182335", "20050318182351", "20050318182556"]
 author: "Cyrus"
 repliers: ["Slasher", "RDemusX", "blackpanther6389"]
 authors: ["Cyrus", "Slasher", "RDemusX", "blackpanther6389"]
@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_181920", captured: "20050318182351", sha256: "25a89e78e624452fb5f0a803b5854847541408e207f8507778ef6a70f93957ae", wayback_url: "https://web.archive.org/web/20050318182351/http://toolkitzone.com/forums/viewtopic.php?p=181920"}
@@ -32,6 +32,7 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_181951_amp_", captured: "20050318104830", sha256: "bcafd912e2429497605ea8e0b12e8b4fa026dcb76fa1aae5895e94a0644c8ac9", wayback_url: "https://web.archive.org/web/20050318104830/http://toolkitzone.com/forums/viewtopic.php?p=181951&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_181984", captured: "20050318104452", sha256: "d62ae465430aa63f84d956aec20ad574f9cd3d8f4cc11892164d00761f2a0499", wayback_url: "https://web.archive.org/web/20050318104452/http://toolkitzone.com/forums/viewtopic.php?p=181984"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_181984_amp_", captured: "20050318042755", sha256: "52e1725408b0f54750543ba413417fcdd05123ba0e9fa58f7e502b365239f56a", wayback_url: "https://web.archive.org/web/20050318042755/http://toolkitzone.com/forums/viewtopic.php?p=181984&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_16521_amp_", captured: "20050318104148", sha256: "0e238babe0806931522667b16c8465775b93c64f55d5cbdf91f8a62dee803a63", wayback_url: "https://web.archive.org/web/20050318104148/http://toolkitzone.com/forums/viewtopic.php?t=16521&amp="}
 links:
   - {url: "http://www.tarnishedheart.com", status: "external", local: null}
 ---

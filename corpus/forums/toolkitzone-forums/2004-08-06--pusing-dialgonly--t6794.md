@@ -3,7 +3,7 @@ kind: forum-thread
 id: "toolkitzone-forums/6794"
 site: "toolkitzone.com"
 board: "toolkitzone.com forums (phpBB2)"
-forum: "suggestions &amp; bugs"
+forum: "toolkit 3.x"
 skin: "phpbb2"
 thread_id: "6794"
 title: "Pusing Dialgonly???"
@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=6794"
 written: "2004-08-06T15:39:00"
 last_post: "2004-08-17T18:22:00"
 date_confidence: "exact"
-captured: ["20040906182002", "20040928044306"]
+captured: ["20040906182002", "20040907230937", "20040928044306"]
 author: "Master Tamer"
 repliers: ["Occasionally_Correct", "The_Anonym0us", "KSNiloc", "Marz", "neiltaco", "Colosseus", "Rueben"]
 authors: ["Master Tamer", "Occasionally_Correct", "The_Anonym0us", "KSNiloc", "Marz", "neiltaco", "Colosseus", "Rueben"]
@@ -20,12 +20,13 @@ pages_present: [1, 2]
 pages_total: 2
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_70832_amp_", captured: "20040906182002", sha256: "4c98b75c9381e0c62b2a5c0044a3024a781973486b0f8f08391f1db7f44e3b22", wayback_url: "https://web.archive.org/web/20040906182002/http://www.toolkitzone.com/forums/viewtopic.php?p=70832&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_77166_amp_", captured: "20040928044306", sha256: "b1b965c6a87d2a859ccf47ac9654c45f2153de55aa6faa46725d7c95aecc8b43", wayback_url: "https://web.archive.org/web/20040928044306/http://www.toolkitzone.com/forums/viewtopic.php?p=77166&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_6794_amp_", captured: "20040907230937", sha256: "84499b1a2134f308dd7e153a0310153f7da7011f107f124ad7abafd6e12d7e67", wayback_url: "https://web.archive.org/web/20040907230937/http://www.toolkitzone.com/forums/viewtopic.php?t=6794&amp="}
 links:
   - {url: "http://darkage.mysticsoftware.net", status: "captured", local: "wayback/mysticsoftware.net/darkage.mysticsoftware.net/index-431440"}
   - {url: "http://www.cywh.com/disc.php?forum=5/", status: "external", local: null}

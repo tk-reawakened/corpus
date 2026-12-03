@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/swap"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Swap"
 original_url: "http://forums.mysticsoftware.net/art/swap"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/swap", captured: "20210725050441", sha256: "1fcbcd74b0d41779ee9514fb89bdd95b5b798ad0ed4cd1a1873c2ca07c505f45", wayback_url: "https://web.archive.org/web/20210725050441/http://forums.mysticsoftware.net/art/swap"}
 ---
 
-# - Menu ☰
+# Swap
 
-Swap
 [![](/i/standard/swap.png)](/art/swap?size=big)
-| [Big Version](/art/swap?size=big) [Download Hi-Res](/i/full/swap.png)
-Swap
+[Big Version](/art/swap?size=big) | [Download Hi-Res](/i/full/swap.png)
 Drawn **September 21st, 2020**
 One of two things happened.
 [url=https://art.by.virmir.com/art/swap][img]https://art.by.virmir.com/i/thumb/swap.png[/img][/url]

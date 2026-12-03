@@ -3,7 +3,7 @@ kind: forum-thread
 id: "toolkitzone-forums/17295"
 site: "toolkitzone.com"
 board: "toolkitzone.com forums (phpBB2)"
-forum: "music"
+forum: "Media"
 skin: "phpbb2"
 thread_id: "17295"
 title: "Tupac is STILL alive!"
@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=17295"
 written: "2005-04-03T14:32:00"
 last_post: "2005-04-03T22:41:00"
 date_confidence: "exact"
-captured: ["20050406054442", "20051031035446"]
+captured: ["20050406054442", "20050408222125", "20051031035446", "20051107122008", "20051113061542"]
 author: "Mick"
 repliers: ["Brad", "Rhodes.", "BlackPanther"]
 authors: ["Mick", "Brad", "Rhodes.", "BlackPanther"]
@@ -20,12 +20,15 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_189967", captured: "20051031035446", sha256: "c7a4a8d1b392b311e24bbb57798a4ab3a95bf40b38cadfab286ecc7b4e55b890", wayback_url: "https://web.archive.org/web/20051031035446/http://www.toolkitzone.com/forums/viewtopic.php?p=189967"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_189967_amp_", captured: "20050406054442", sha256: "262917de43bb405e125651efdd2692dede6f8abd724f5ef2aaacbe88d49f371f", wayback_url: "https://web.archive.org/web/20050406054442/http://www.toolkitzone.com/forums/viewtopic.php?p=189967&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_17295_amp_", captured: "20050408222125", sha256: "4e922cc86ff92c39042e0ec3ae9e1105ca45ade2a370814a936d29f796217fa9", wayback_url: "https://web.archive.org/web/20050408222125/http://www.toolkitzone.com/forums/viewtopic.php?t=17295&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_17295_amp_3Bview_next_amp_3Bsid_ded5be4dd1d10ec17549850ee58044fe", captured: "20051107122008", sha256: "a98608d43a39b0b4b397f18b862e64f46ca03fafdcf24dd9da6814704ddb4c42", wayback_url: "https://web.archive.org/web/20051107122008/http://www.toolkitzone.com/forums/viewtopic.php?t=17295&amp%3Bview=next&amp%3Bsid=ded5be4dd1d10ec17549850ee58044fe"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_17295_amp_3Bview_previous_amp_3Bsid_ded5be4dd1d10ec17549850ee58044fe", captured: "20051113061542", sha256: "29fa500209c9984925dde3c17a90084ac9864e052ea572eb542238f53f3a1808", wayback_url: "https://web.archive.org/web/20051113061542/http://www.toolkitzone.com/forums/viewtopic.php?t=17295&amp%3Bview=previous&amp%3Bsid=ded5be4dd1d10ec17549850ee58044fe"}
 links:
   - {url: "http://www.cnnonline.co.nr/tupac.htm", status: "external", local: null}
 ---

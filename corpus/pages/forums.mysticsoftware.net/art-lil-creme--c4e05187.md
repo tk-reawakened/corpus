@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/lil_creme"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Lil' Creme"
 original_url: "http://forums.mysticsoftware.net/art/lil_creme"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/lil_creme", captured: "20211024091731", sha256: "bbd21c82f4145b7690bc0b42e7443aa2c6e25c3e919a6f3c742d09a1910f704c", wayback_url: "https://web.archive.org/web/20211024091731/http://forums.mysticsoftware.net/art/lil_creme"}
 ---
 
-# - Menu ☰
+# Lil' Creme
 
-Lil' Creme
 [![](/i/standard/lil_creme.png)](/art/lil_creme?size=big)
-| [Big Version](/art/lil_creme?size=big) [Download Hi-Res](/i/full/lil_creme.png)
-Lil' Creme
+[Big Version](/art/lil_creme?size=big) | [Download Hi-Res](/i/full/lil_creme.png)
 Drawn **December 19th, 2016**
 Doing what she does best.
 [url=https://art.by.virmir.com/art/lil_creme][img]https://art.by.virmir.com/i/thumb/lil_creme.png[/img][/url]

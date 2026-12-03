@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=27432"
 written: "2006-02-15T03:27:00"
 last_post: "2006-02-20T05:02:00"
 date_confidence: "exact"
-captured: ["20060304215848", "20060324113905"]
+captured: ["20060304215848", "20060324113905", "20060324114234", "20060324114321"]
 author: "Vancex"
 repliers: ["Dont_Think_So", "leonheart"]
 authors: ["Vancex", "Dont_Think_So", "leonheart"]
@@ -20,12 +20,14 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "utf-8"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_298337_amp_3Bsid_ba706b3b349665fd8b869bd57bdc2f0c", captured: "20060304215848", sha256: "ea02679a42e7c87dcb11aa14e25350443784406cfce460f9b94841bc66870f2a", wayback_url: "https://web.archive.org/web/20060304215848/http://www.toolkitzone.com/forums/viewtopic.php?p=298337&amp%3Bsid=ba706b3b349665fd8b869bd57bdc2f0c"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_300034_amp_3Bsid_d68bd6ae0d6c02b950ae92fbfd57a280", captured: "20060324113905", sha256: "e63d3167151e6a4f5dd72979a7f7cb8c5f1a189f29e2736edd339d8ea37a86a0", wayback_url: "https://web.archive.org/web/20060324113905/http://www.toolkitzone.com/forums/viewtopic.php?p=300034&amp%3Bsid=d68bd6ae0d6c02b950ae92fbfd57a280"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_27432_amp_3Bview_next_amp_3Bsid_d68bd6ae0d6c02b950ae92fbfd57a280", captured: "20060324114234", sha256: "85548b74759e299fd0b23b2e544a3f0e795b65e33963b794dbee18ca4d8a778c", wayback_url: "https://web.archive.org/web/20060324114234/http://www.toolkitzone.com/forums/viewtopic.php?t=27432&amp%3Bview=next&amp%3Bsid=d68bd6ae0d6c02b950ae92fbfd57a280"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_27432_amp_3Bview_previous_amp_3Bsid_d68bd6ae0d6c02b950ae92fbfd57a280", captured: "20060324114321", sha256: "fa50f713f61f5da2b859ddc455c1002886e01b9c299d654cb4a01c1b49cb05de", wayback_url: "https://web.archive.org/web/20060324114321/http://www.toolkitzone.com/forums/viewtopic.php?t=27432&amp%3Bview=previous&amp%3Bsid=d68bd6ae0d6c02b950ae92fbfd57a280"}
 links: []
 ---
 

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=23019"
 written: "2005-08-29T21:24:00"
 last_post: "2005-08-30T21:48:00"
 date_confidence: "exact"
-captured: ["20051031004659", "20051231090431"]
+captured: ["20051030231448", "20051031004659", "20051231090431"]
 author: "Trent"
 repliers: ["EB", "Marz", "Spyder", "Michael J. Hill", "spitfire", "Noob From The Grave"]
 authors: ["Trent", "EB", "Marz", "Spyder", "Michael J. Hill", "spitfire", "Noob From The Grave"]
@@ -20,12 +20,13 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_251965_amp_3Bsid_91b7f0157ed6ccac7b83b2655db64811", captured: "20051231090431", sha256: "346a13c237ebb7f39b8047db88c36976f022fccac5751c606434cb463c830713", wayback_url: "https://web.archive.org/web/20051231090431/http://www.toolkitzone.com/forums/viewtopic.php?p=251965&amp%3Bsid=91b7f0157ed6ccac7b83b2655db64811"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_252346_amp_3Bsid_9c68ee882dba0dafb2b2867966d123c7", captured: "20051031004659", sha256: "6a00555db5cde8436ece3d380da25d9e1e7242ab4f717fc917caa9bbc040bf1b", wayback_url: "https://web.archive.org/web/20051031004659/http://www.toolkitzone.com/forums/viewtopic.php?p=252346&amp%3Bsid=9c68ee882dba0dafb2b2867966d123c7"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_23019_amp_3Bsid_9c68ee882dba0dafb2b2867966d123c7", captured: "20051030231448", sha256: "21333d82118e50b8b2d620632f726fcc3212426669ef9cf54f88dd161abe818c", wayback_url: "https://web.archive.org/web/20051030231448/http://www.toolkitzone.com/forums/viewtopic.php?t=23019&amp%3Bsid=9c68ee882dba0dafb2b2867966d123c7"}
 links: []
 ---
 

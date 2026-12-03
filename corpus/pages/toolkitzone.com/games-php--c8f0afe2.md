@@ -12,13 +12,12 @@ author: "SuperIsoRPG"
 repliers: []
 authors: ["SuperIsoRPG"]
 comments_present: 0
-f_description: "\"In ancient times, they called today armageddon. The time has come\" The first chapter of the epic Lazarus Mist Trilogy. Developed by Red Tree Developers Published by SplitFussion"
+f_description: "\"In ancient times, they called today armageddon. The time has come\""
 f_led_by: "SuperIsoRPG"
 f_rating: "28 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
 f_website: "Red Tree Developers"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_6703", captured: "20060707000124", sha256: "1b083913ddf8c0a32de38becf3ed0d517c9fa41fd31be70f4b4b50b85298addf", wayback_url: "https://web.archive.org/web/20060707000124/http://www.toolkitzone.com/games.php?image=6703"}
 ---
@@ -27,9 +26,11 @@ source_captures:
 
 June 25, 2006, 4:29 pm
 Development
-"In ancient times, they called today armageddon. The time has come" The first chapter of the epic Lazarus Mist Trilogy. Developed by Red Tree Developers Published by SplitFussion
+"In ancient times, they called today armageddon. The time has come"
+The first chapter of the epic Lazarus Mist Trilogy.
+Developed by Red Tree Developers
+Published by SplitFussion
 **Lazarus Mist : Frozen Sun**
-> Yet another in-game screen [In-Game Gallery](games.php?mode=images&view=0&game=1764)
 June 24 2006, 6:17 pm
 Right, i've got the real MWIN working on a real map from the real demo. Really.
 ![Yet another in-game screen](/mygames/images/1764/6703.JPG)

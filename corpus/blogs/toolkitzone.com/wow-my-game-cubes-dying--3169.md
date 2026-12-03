@@ -16,7 +16,7 @@ f_interests: "Nothing"
 f_joined: "May 1, 2004"
 f_location: "(redacted: location)"
 f_username: "Symphonia"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/blog.php__mode_view_entry_3169", captured: "20051212223219", sha256: "4001f0e4b6699f91f2b69d1b9a35d30a9165a26929bd7ae60e282dc48b5e1869", wayback_url: "https://web.archive.org/web/20051212223219/http://www.toolkitzone.com:80/blog.php?mode=view&entry=3169&PHPSESSID=860b2bc8b76e3853c949f63972654d54"}
 ---
@@ -24,7 +24,10 @@ source_captures:
 # Wow my game cubes dying
 
 by Symphonia on August 24, 2005
-Not that i use it much... I hate this... everything is dying... MONKEY
+Not that i use it much...
+I hate this...
+everything is dying...
+MONKEY
 August 25 2005, 6:53 am
 It's the entropy, my friend, it's the entropy...
 August 25 2005, 10:38 am
@@ -35,5 +38,5 @@ August 27 2005, 2:56 pm
 Tos is not coming for the ps2...
 ![](forums/images/avatars/8489969934325f15d573a1.gif)
 Sep 11, 2005
-Aug 24, 2005
 Jul 16, 2005
+Jun 2, 2005

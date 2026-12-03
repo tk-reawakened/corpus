@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/images/olympus/nov_2k6/thanksgiving_2k6.htm", captured: "20081120060148", sha256: "ab231ca2c0091df13681df8c4a4fb96e3afbf7f3e7eee083809265cdb9562bfd", wayback_url: "https://web.archive.org/web/20081120060148/http://www.mysticsoftware.net/images/olympus/nov_2k6/thanksgiving_2k6.htm"}
 ---

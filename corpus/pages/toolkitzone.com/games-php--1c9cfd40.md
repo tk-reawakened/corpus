@@ -16,9 +16,8 @@ f_description: "this is going to be my first seriuos game. it is for a site a fr
 f_led_by: "tc"
 f_rating: "0 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
 f_website: "this is the test site( dutch)"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_4314", captured: "20060315033942", sha256: "6ebd7aad04cfe94ee1785f8d214f36fed233284a0a2d147b06e7540cb11c6e8a", wayback_url: "https://web.archive.org/web/20060315033942/http://www.toolkitzone.com/games.php?image=4314"}
 ---

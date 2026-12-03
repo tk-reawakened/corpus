@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 duplicate_of: "mysticsoftware.net/mysticsoftware.net/resources/"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/resources__C_D_3BO_3DA", captured: "20220522131004", sha256: "43efc965dfbfbf4e96eefb161e9b252c110ce3179e3cae0d527fd98d13b53d97", wayback_url: "https://web.archive.org/web/20220522131004/http://mysticsoftware.net/resources/?C=D%3BO%3DA"}
 ---
@@ -39,11 +39,9 @@ source_captures:
 ![[ ]](/icons/compressed.gif)
 <347_testNo.4.zip>
 2008-10-05 01:00
-119
 ![[ ]](/icons/compressed.gif)
 <348_CN_Midi_Pack_1.zip>
 2008-10-05 01:00
-10K
 ![[ ]](/icons/compressed.gif)
 <349_stackedwood.zip>
 2008-10-05 01:00
@@ -51,19 +49,15 @@ source_captures:
 ![[ ]](/icons/unknown.gif)
 [350_Guide To Making An RPG.doc](350_Guide%20To%20Making%20An%20RPG.doc)
 2008-10-05 01:00
-48K
 ![[ ]](/icons/compressed.gif)
 <351_XSMwin.zip>
 2008-10-05 01:00
-20K
 ![[ ]](/icons/compressed.gif)
 <352_South_Park.zip>
 2008-10-05 01:00
-22K
 ![[ ]](/icons/compressed.gif)
 [354_With The Lights Out.zip](354_With%20The%20Lights%20Out.zip)
 2008-10-05 01:00
-45K
 ![[TXT]](/icons/text.gif)
 <360_test.txt>
 2008-10-05 01:00
@@ -74,11 +68,9 @@ source_captures:
 ![[ ]](/icons/compressed.gif)
 [362_Star Ocean MIDIs.zip](362_Star%20Ocean%20MIDIs.zip)
 2008-10-05 01:00
-97K
 ![[ ]](/icons/compressed.gif)
 [363_Wind Waker Midis.zip](363_Wind%20Waker%20Midis.zip)
 2008-10-05 01:00
-33K
 ![[ ]](/icons/compressed.gif)
 [364_Carls Battle System Ver1.2.zip](364_Carls%20Battle%20System%20Ver1.2.zip)
 2008-10-05 01:00
@@ -86,14 +78,12 @@ source_captures:
 ![[ ]](/icons/compressed.gif)
 <365_Pezmania_Mediapack.zip>
 2008-10-05 01:00
-17K
 ![[ ]](/icons/compressed.gif)
 <366_dhghsreghkhgsleger.zip>
 2008-10-05 01:00
 ![[ ]](/icons/compressed.gif)
 <367_overworldmapgenerator.zip>
 2008-10-05 01:00
-80K
 ![[ ]](/icons/compressed.gif)
 [368_FZs Misc. Tiles.zip](368_FZs%20Misc.%20Tiles.zip)
 2008-10-05 01:00
@@ -101,7 +91,6 @@ source_captures:
 ![[ ]](/icons/compressed.gif)
 <369_TKbackup.zip>
 2008-10-05 01:00
-14K
 ![[ ]](/icons/compressed.gif)
 <370_rmxp_autotiles_png.zip>
 2008-10-05 01:00
@@ -113,11 +102,9 @@ source_captures:
 ![[ ]](/icons/compressed.gif)
 [372_Organized RPG.zip](372_Organized%20RPG.zip)
 2008-10-05 01:00
-15K
 ![[ ]](/icons/compressed.gif)
 <373_lunar-tst.zip>
 2008-10-05 01:00
-94K
 ![[ ]](/icons/compressed.gif)
 <374_Fighters.zip>
 2008-10-05 01:00
@@ -133,15 +120,12 @@ source_captures:
 ![[ ]](/icons/compressed.gif)
 <377_battle.zip>
 2008-10-05 01:00
-912
 ![[ ]](/icons/compressed.gif)
 <378_battle.zip>
 2008-10-05 01:00
-949
 ![[ ]](/icons/compressed.gif)
 [380_game music.zip](380_game%20music.zip)
 2008-10-05 01:00
-63K
 ![[ ]](/icons/compressed.gif)
 <381_prompt.zip>
 2008-10-05 01:00
@@ -181,7 +165,6 @@ source_captures:
 ![[ ]](/icons/compressed.gif)
 <390_KH.zip>
 2008-10-05 01:00
-65K
 ![[ ]](/icons/compressed.gif)
 <391_KH2.zip>
 2008-10-05 01:00
@@ -193,11 +176,9 @@ source_captures:
 ![[ ]](/icons/compressed.gif)
 <397_Bookcase.zip>
 2008-10-05 01:00
-711
 ![[ ]](/icons/compressed.gif)
 <399_easymenu.zip>
 2008-10-05 01:00
-90K
 ![[ ]](/icons/compressed.gif)
 [400_Shining Force PC.zip](400_Shining%20Force%20PC.zip)
 2008-10-05 01:00
@@ -209,11 +190,9 @@ source_captures:
 ![[ ]](/icons/compressed.gif)
 [402_Quest part 2.zip](402_Quest%20part%202.zip)
 2008-10-05 01:00
-733
 ![[ ]](/icons/compressed.gif)
 <403_CnCtiles.zip>
 2008-10-05 01:00
-11K
 ![[ ]](/icons/compressed.gif)
 [404_RMXP CharSet.zip](404_RMXP%20CharSet.zip)
 2008-10-05 01:00
@@ -237,31 +216,24 @@ source_captures:
 ![[ ]](/icons/compressed.gif)
 <409_Tech_Tiles.zip>
 2008-10-05 01:00
-756
 ![[ ]](/icons/compressed.gif)
 <410_Tech_Tiles.zip>
 2008-10-05 01:00
-756
 ![[ ]](/icons/compressed.gif)
 <411_Status_Effect_Pack.zip>
 2008-10-05 01:00
-839
 ![[ ]](/icons/compressed.gif)
 <412_Household_Tiles.zip>
 2008-10-05 01:00
-807
 ![[ ]](/icons/compressed.gif)
 [413_Furniture Tiles.zip](413_Furniture%20Tiles.zip)
 2008-10-05 01:00
-318
 ![[ ]](/icons/compressed.gif)
 <414_Arcane.zip>
 2008-10-05 01:00
-499
 ![[ ]](/icons/compressed.gif)
 [415_AOE I Music.zip](415_AOE%20I%20Music.zip)
 2008-10-05 01:00
-94K
 ![[ ]](/icons/compressed.gif)
 [416_AOE I SE.zip](416_AOE%20I%20SE.zip)
 2008-10-05 01:00
@@ -280,7 +252,6 @@ source_captures:
 ![[ ]](/icons/compressed.gif)
 [420_Stick Dice.zip](420_Stick%20Dice.zip)
 2008-10-05 01:00
-38K
 ![[ ]](/icons/compressed.gif)
 [421_Pokemon ultimate collection.zip](421_Pokemon%20ultimate%20collection.zip)
 2008-10-05 01:00
@@ -292,7 +263,6 @@ source_captures:
 ![[ ]](/icons/compressed.gif)
 <423_crashsounds.zip>
 2008-10-05 01:00
-89K
 ![[ ]](/icons/compressed.gif)
 <424_Tuckerson.zip>
 2008-10-05 01:00
@@ -332,7 +302,6 @@ source_captures:
 ![[TXT]](/icons/text.gif)
 <A-What-Not-Primar.txt>
 2008-10-05 01:00
-11K
 ![[ ]](/icons/compressed.gif)
 <AljosNeverFailReadWritePlugin.zip>
 2008-10-05 01:00
@@ -340,7 +309,6 @@ source_captures:
 ![[ ]](/icons/compressed.gif)
 <Arcade.zip>
 2008-10-05 01:00
-12K
 ![[ ]](/icons/unknown.gif)
 <BattleMap2.1.prg>
 2008-10-05 01:00
@@ -348,11 +316,9 @@ source_captures:
 ![[ ]](/icons/compressed.gif)
 <BattleMap21.zip>
 2008-10-05 01:00
-632
 ![[ ]](/icons/compressed.gif)
 <BattleMap210.zip>
 2008-10-05 01:00
-632
 ![[ ]](/icons/unknown.gif)
 <BattleSystem.prg>
 2008-10-05 01:00
@@ -368,7 +334,6 @@ source_captures:
 ![[ ]](/icons/compressed.gif)
 <C&CTiles.zip>
 2008-10-05 01:00
-24K
 ![[ ]](/icons/unknown.gif)
 <C_Lib1.prg>
 2008-10-05 01:00
@@ -396,11 +361,9 @@ source_captures:
 ![[ ]](/icons/compressed.gif)
 <CurativeMethodPack.zip>
 2008-10-05 01:00
-359
 ![[ ]](/icons/compressed.gif)
 <CustomShop.zip>
 2008-10-05 01:00
-12K
 ![[ ]](/icons/binary.gif)
 <DB3.exe>
 2008-10-05 01:00
@@ -412,7 +375,6 @@ source_captures:
 ![[ ]](/icons/compressed.gif)
 <DMDCharactors.zip>
 2008-10-05 01:00
-39K
 ![[ ]](/icons/compressed.gif)
 <DMDSounds.zip>
 2008-10-05 01:00
@@ -424,11 +386,9 @@ source_captures:
 ![[ ]](/icons/compressed.gif)
 <DMwin.zip>
 2008-10-05 01:00
-28K
 ![[ ]](/icons/compressed.gif)
 <DesertTsts.zip>
 2008-10-05 01:00
-44K
 ![[ ]](/icons/unknown.gif)
 <Destroyed_Inside.tst>
 2008-10-05 01:00
@@ -452,19 +412,15 @@ source_captures:
 ![[ ]](/icons/compressed.gif)
 <Editbox.zip>
 2008-10-05 01:00
-19K
 ![[ ]](/icons/compressed.gif)
 <ExtendedFunctions.zip>
 2008-10-05 01:00
-12K
 ![[ ]](/icons/unknown.gif)
 <FJwin.prg>
 2008-10-05 01:00
-749
 ![[ ]](/icons/unknown.gif)
 <Fishing.prg>
 2008-10-05 01:00
-727
 ![[ ]](/icons/compressed.gif)
 <Fishing.zip>
 2008-10-05 01:00
@@ -480,11 +436,9 @@ source_captures:
 ![[ ]](/icons/compressed.gif)
 [Fun Pack.zip](Fun%20Pack.zip)
 2008-10-05 01:00
-56K
 ![[ ]](/icons/compressed.gif)
 <GDuck.zip>
 2008-10-05 01:00
-71K
 ![[ ]](/icons/unknown.gif)
 <GetArbor.prg>
 2008-10-05 01:00
@@ -492,11 +446,9 @@ source_captures:
 ![[ ]](/icons/compressed.gif)
 <GundamCharaset.zip>
 2008-10-05 01:00
-28K
 ![[ ]](/icons/unknown.gif)
 <Hospital.prg>
 2008-10-05 01:00
-337
 ![[ ]](/icons/compressed.gif)
 [J.MIAH'S Rock Paper Sci Program.zip](J.MIAH'S%20Rock%20Paper%20Sci%20Program.zip)
 2008-10-05 01:00
@@ -504,7 +456,6 @@ source_captures:
 ![[ ]](/icons/unknown.gif)
 <J.MIAH'S_Lotto_Program.ZIP>
 2008-10-05 01:00
-22K
 ![[ ]](/icons/unknown.gif)
 <JAMs_method_pack.prg>
 2008-10-05 01:00
@@ -512,11 +463,9 @@ source_captures:
 ![[ ]](/icons/unknown.gif)
 <Jer1400s_Duck.prg>
 2008-10-05 01:00
-11K
 ![[ ]](/icons/unknown.gif)
 [KH Music.ZIP](KH%20Music.ZIP)
 2008-10-05 01:00
-14K
 ![[ ]](/icons/binary.gif)
 <KSCode1_0_0.exe>
 2008-10-05 01:00
@@ -524,15 +473,12 @@ source_captures:
 ![[ ]](/icons/compressed.gif)
 <KaimuPlugs.zip>
 2008-10-05 01:00
-53K
 ![[ ]](/icons/compressed.gif)
 [Kobold-Overworld tiles.zip](Kobold-Overworld%20tiles.zip)
 2008-10-05 01:00
-42K
 ![[ ]](/icons/compressed.gif)
 <LPMidis.zip>
 2008-10-05 01:00
-15K
 ![[ ]](/icons/binary.gif)
 <LaunchAnyFile.exe>
 2008-10-05 01:00
@@ -548,15 +494,12 @@ source_captures:
 ![[ ]](/icons/compressed.gif)
 <Menu.zip>
 2008-10-05 01:00
-43K
 ![[ ]](/icons/compressed.gif)
 <MenuMK2.zip>
 2008-10-05 01:00
-67K
 ![[ ]](/icons/compressed.gif)
 <MetallicaMidis.zip>
 2008-10-05 01:00
-61K
 ![[ ]](/icons/compressed.gif)
 [Midi Pack.zip](Midi%20Pack.zip)
 2008-10-05 01:00
@@ -568,7 +511,6 @@ source_captures:
 ![[ ]](/icons/compressed.gif)
 [Mwin MK2.zip](Mwin%20MK2.zip)
 2008-10-05 01:00
-41K
 ![[TXT]](/icons/text.gif)
 <NV_Tweak.txt>
 2008-10-05 01:00
@@ -603,7 +545,6 @@ source_captures:
 179K
 ![[ ]](/icons/unknown.gif)
 2008-10-05 01:00
-686
 ![[ ]](/icons/compressed.gif)
 <Phoenix.zip>
 2008-10-05 01:00
@@ -619,13 +560,11 @@ source_captures:
 ![[ ]](/icons/compressed.gif)
 <PipBoy2000.zip>
 2008-10-05 01:00
-82K
 ![[ ]](/icons/unknown.gif)
 2008-10-05 01:00
 ![[ ]](/icons/compressed.gif)
 <Prompt.zip>
 2008-10-05 01:00
-22K
 ![[ ]](/icons/compressed.gif)
 <RPG95characters.zip>
 2008-10-05 01:00
@@ -633,7 +572,6 @@ source_captures:
 ![[ ]](/icons/compressed.gif)
 <RPGDante98Char.zip>
 2008-10-05 01:00
-56K
 ![[ ]](/icons/compressed.gif)
 <RPGMaker95.zip>
 2008-10-05 01:00
@@ -641,7 +579,6 @@ source_captures:
 ![[ ]](/icons/compressed.gif)
 <RPGMaker95ENE.zip>
 2008-10-05 01:00
-57K
 ![[ ]](/icons/compressed.gif)
 <RPGMakerAlt.zip>
 2008-10-05 01:00
@@ -673,15 +610,12 @@ source_captures:
 ![[ ]](/icons/compressed.gif)
 [Shortcut to blackjack.zip](Shortcut%20to%20blackjack.zip)
 2008-10-05 01:00
-671
 ![[ ]](/icons/unknown.gif)
 <Showtime.prg>
 2008-10-05 01:00
-669
 ![[ ]](/icons/compressed.gif)
 <SmudgeyzMethodz.zip>
 2008-10-05 01:00
-767
 ![[ ]](/icons/compressed.gif)
 <SpitfireMwin.zip>
 2008-10-05 01:00
@@ -693,7 +627,6 @@ source_captures:
 ![[TXT]](/icons/text.gif)
 [Suspense The Zero Hour.txt](Suspense%20The%20Zero%20Hour.txt)
 2008-10-05 01:00
-21K
 ![[ ]](/icons/compressed.gif)
 <TKPaint.zip>
 2008-10-05 01:00
@@ -713,11 +646,9 @@ source_captures:
 ![[ ]](/icons/unknown.gif)
 [The Wasteland.doc](The%20Wasteland.doc)
 2008-10-05 01:00
-22K
 ![[ ]](/icons/unknown.gif)
 [Tile Light Effects.doc](Tile%20Light%20Effects.doc)
 2008-10-05 01:00
-24K
 ![[ ]](/icons/compressed.gif)
 <Tiles.zip>
 2008-10-05 01:00
@@ -749,15 +680,12 @@ source_captures:
 ![[ ]](/icons/compressed.gif)
 <WalzMIDI.zip>
 2008-10-05 01:00
-38K
 ![[ ]](/icons/compressed.gif)
 <WalzMIDI2.zip>
 2008-10-05 01:00
-53K
 ![[ ]](/icons/unknown.gif)
 <Wizard.prg>
 2008-10-05 01:00
-354
 ![[ ]](/icons/compressed.gif)
 <ZeldaMegaTileSet.zip>
 2008-10-05 01:00
@@ -769,11 +697,9 @@ source_captures:
 ![[ ]](/icons/compressed.gif)
 <ZerosBattleSystem.zip>
 2008-10-05 01:00
-26K
 ![[ ]](/icons/compressed.gif)
 <_BWMSV1_.zip>
 2008-10-05 01:00
-54K
 ![[ ]](/icons/compressed.gif)
 <adam_pokemon-set.zip>
 2008-10-05 01:00
@@ -781,7 +707,6 @@ source_captures:
 ![[ ]](/icons/compressed.gif)
 <advancemenu.zip>
 2008-10-05 01:00
-60K
 ![[ ]](/icons/compressed.gif)
 <amazingmwin3.zip>
 2008-10-05 01:00
@@ -805,11 +730,9 @@ source_captures:
 ![[ ]](/icons/compressed.gif)
 <bolt.zip>
 2008-10-05 01:00
-32K
 ![[ ]](/icons/compressed.gif)
 [bradseguin-custom menu.zip](bradseguin-custom%20menu.zip)
 2008-10-05 01:00
-718
 ![[ ]](/icons/compressed.gif)
 <console.zip>
 2008-10-05 01:00
@@ -821,7 +744,6 @@ source_captures:
 ![[TXT]](/icons/text.gif)
 <decemberists_soldiering_ref.txt>
 2008-10-05 01:00
-382
 ![[ ]](/icons/compressed.gif)
 <duck.zip>
 2008-10-05 01:00
@@ -829,7 +751,6 @@ source_captures:
 ![[ ]](/icons/compressed.gif)
 <eternal_blade_midi.zip>
 2008-10-05 01:00
-16K
 ![[ ]](/icons/compressed.gif)
 <ff8midi67.zip>
 2008-10-05 01:00
@@ -837,11 +758,9 @@ source_captures:
 ![[ ]](/icons/compressed.gif)
 <fire.zip>
 2008-10-05 01:00
-43K
 ![[ ]](/icons/compressed.gif)
 <fourth_deminsion_music.zip>
 2008-10-05 01:00
-16K
 ![[ ]](/icons/compressed.gif)
 <fred_cards-set.zip>
 2008-10-05 01:00
@@ -861,11 +780,9 @@ source_captures:
 ![[ ]](/icons/compressed.gif)
 <fred_pika-set.zip>
 2008-10-05 01:00
-10K
 ![[ ]](/icons/compressed.gif)
 <grey_terrain-set.zip>
 2008-10-05 01:00
-72K
 ![[ ]](/icons/compressed.gif)
 <guildoflastdestruction.zip>
 2008-10-05 01:00
@@ -877,26 +794,21 @@ source_captures:
 ![[ ]](/icons/compressed.gif)
 <ice.zip>
 2008-10-05 01:00
-47K
 ![[ ]](/icons/unknown.gif)
 <idiost.prg>
 2008-10-05 01:00
-116
 ![[ ]](/icons/unknown.gif)
 <idiots.prg>
 2008-10-05 01:00
-116
 ![[ ]](/icons/unknown.gif)
 <index.htmold>
 2008-10-05 01:00
-179
 ![[ ]](/icons/unknown.gif)
 2008-10-05 01:00
 1.7K
 ![[ ]](/icons/compressed.gif)
 <james_starwars-set.zip>
 2008-10-05 01:00
-23K
 ![[ ]](/icons/unknown.gif)
 <jlpsmeths.prg>
 2008-10-05 01:00
@@ -904,11 +816,9 @@ source_captures:
 ![[ ]](/icons/compressed.gif)
 <jonathan_jury.zip>
 2008-10-05 01:00
-22K
 ![[ ]](/icons/compressed.gif)
 <jtg_terrain-set.zip>
 2008-10-05 01:00
-89K
 ![[ ]](/icons/compressed.gif)
 <ksniloc_sendback_2.zip>
 2008-10-05 01:00
@@ -931,7 +841,6 @@ source_captures:
 ![[ ]](/icons/compressed.gif)
 [l3lue's NPC set01.zip](l3lue's%20NPC%20set01.zip)
 2008-10-05 01:00
-42K
 ![[ ]](/icons/compressed.gif)
 <lego_tst_zootso.zip>
 2008-10-05 01:00
@@ -951,7 +860,6 @@ source_captures:
 ![[ ]](/icons/compressed.gif)
 <lunar-tst.zip>
 2008-10-05 01:00
-94K
 ![[ ]](/icons/unknown.gif)
 <materia.doc>
 2008-10-05 01:00
@@ -959,7 +867,6 @@ source_captures:
 ![[ ]](/icons/compressed.gif)
 <menusystem.zip>
 2008-10-05 01:00
-19K
 ![[ ]](/icons/compressed.gif)
 <metronomeinstrument.zip>
 2008-10-05 01:00
@@ -975,7 +882,6 @@ source_captures:
 ![[ ]](/icons/compressed.gif)
 <moonews_exile_pcs.zip>
 2008-10-05 01:00
-56K
 ![[ ]](/icons/compressed.gif)
 <moonews_ff6charset.zip>
 2008-10-05 01:00
@@ -1007,7 +913,6 @@ source_captures:
 ![[ ]](/icons/compressed.gif)
 <raintest.zip>
 2008-10-05 01:00
-92K
 ![[ ]](/icons/compressed.gif)
 <reschange.zip>
 2008-10-05 01:00
@@ -1023,7 +928,6 @@ source_captures:
 ![[ ]](/icons/compressed.gif)
 <rmxp_charaset.zip>
 2008-10-05 01:00
-28K
 ![[ ]](/icons/compressed.gif)
 <rmxp_sfx.zip>
 2008-10-05 01:00
@@ -1035,11 +939,9 @@ source_captures:
 ![[ ]](/icons/compressed.gif)
 <rmxp_trial_bkg_music.zip>
 2008-10-05 01:00
-24K
 ![[ ]](/icons/compressed.gif)
 <rmxp_trial_enemy.zip>
 2008-10-05 01:00
-55K
 ![[ ]](/icons/compressed.gif)
 <rmxp_trial_sound_ogg.zip>
 2008-10-05 01:00
@@ -1051,7 +953,6 @@ source_captures:
 ![[ ]](/icons/compressed.gif)
 <rotate.zip>
 2008-10-05 01:00
-79K
 ![[ ]](/icons/compressed.gif)
 <rpgmaker2ksounds.zip>
 2008-10-05 01:00
@@ -1070,11 +971,9 @@ source_captures:
 ![[ ]](/icons/compressed.gif)
 <six_gauntlets_music.zip>
 2008-10-05 01:00
-10K
 ![[ ]](/icons/unknown.gif)
 <smudgeymethodz.prg>
 2008-10-05 01:00
-608
 ![[ ]](/icons/unknown.gif)
 <specialbattle.prg>
 2008-10-05 01:00
@@ -1082,7 +981,6 @@ source_captures:
 ![[ ]](/icons/compressed.gif)
 <specialbattle.zip>
 2008-10-05 01:00
-845
 ![[ ]](/icons/compressed.gif)
 <stack&queue.zip>
 2008-10-05 01:00
@@ -1094,7 +992,6 @@ source_captures:
 ![[ ]](/icons/compressed.gif)
 <stats.zip>
 2008-10-05 01:00
-754
 ![[ ]](/icons/compressed.gif)
 <stealv2.zip>
 2008-10-05 01:00
@@ -1102,23 +999,18 @@ source_captures:
 ![[ ]](/icons/unknown.gif)
 <story.prg>
 2008-10-05 01:00
-772
 ![[ ]](/icons/compressed.gif)
 <summonX.zip>
 2008-10-05 01:00
-18K
 ![[ ]](/icons/compressed.gif)
 <summonX2.zip>
 2008-10-05 01:00
-17K
 ![[ ]](/icons/compressed.gif)
 <summonX3.zip>
 2008-10-05 01:00
-21K
 ![[ ]](/icons/compressed.gif)
 <summonX4.zip>
 2008-10-05 01:00
-21K
 ![[ ]](/icons/unknown.gif)
 <test.prg>
 2008-10-05 01:00
@@ -1132,7 +1024,6 @@ source_captures:
 ![[ ]](/icons/unknown.gif)
 <tutorial.doc>
 2008-10-05 01:00
-22K
 ![[TXT]](/icons/text.gif)
 <tutorial.txt>
 2008-10-05 01:00
@@ -1152,7 +1043,6 @@ source_captures:
 ![[ ]](/icons/compressed.gif)
 <wasteland3set.zip>
 2008-10-05 01:00
-84K
 ![[ ]](/icons/unknown.gif)
 <yesno.prg>
 2008-10-05 01:00
@@ -1171,7 +1061,6 @@ source_captures:
 ![[ ]](/icons/compressed.gif)
 [zootso_dungeon enemies.zip](zootso_dungeon%20enemies.zip)
 2008-10-05 01:00
-17K
 ![[ ]](/icons/compressed.gif)
 <zootso_gobbowarrior.zip>
 2008-10-05 01:00
@@ -1179,7 +1068,6 @@ source_captures:
 ![[ ]](/icons/compressed.gif)
 <zootso_goldensunenemies.zip>
 2008-10-05 01:00
-13K
 ![[ ]](/icons/compressed.gif)
 <zsoft_tileset.zip>
 2008-10-05 01:00

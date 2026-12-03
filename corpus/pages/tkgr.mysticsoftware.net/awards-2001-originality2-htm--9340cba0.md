@@ -12,14 +12,14 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/tkgr.mysticsoftware.net/awards/2001/originality2.htm", captured: "20040811061534", sha256: "66aaa31be8df3b18712564b7bfc6e17340682111063871f07a02fd7118175fcd", wayback_url: "https://web.archive.org/web/20040811061534/http://tkgr.mysticsoftware.net/awards/2001/originality2.htm"}
 ---
 
 # JOHNNY TRIGGER by Wasteland
 
-Winner of the TKGR AWARD **ORIGINALITY**
+Winner of the TKGR **ORIGINALITY** AWARD
 ![](originality2001.gif)
 > As I said, it wasn't an easy choice. But I'm sure many will agree that Johnny Trigger is a great example of using imagination to create an unique game.
 > In this one, Wasteland created a great atmosphere, unique to the RPGToolkit world, and even in the whole gaming world, there are very few games (if not none) having an as great western feel.

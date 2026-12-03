@@ -16,8 +16,7 @@ f_description: "When a powerful race from the future creates a world, there is b
 f_led_by: "Internet? whats that?"
 f_rating: "4 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_6519_bm_true", captured: "20060612053106", sha256: "f7b3c7e89e18e5bc7961ec7a256b97db6364c97b925ee0f126f445ffe3593216", wayback_url: "https://web.archive.org/web/20060612053106/http://www.toolkitzone.com/games.php?image=6519&bm=true"}
 ---

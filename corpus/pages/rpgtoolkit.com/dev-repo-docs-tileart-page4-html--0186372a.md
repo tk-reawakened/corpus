@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.com/dev_repo/docs/tileart/page4.html", captured: "20010503095611", sha256: "c80ca7470f843fe0787b29e2e8adde6db0a795d0d62dc698183cdb303592ca91", wayback_url: "https://web.archive.org/web/20010503095611/http://www.rpgtoolkit.com/dev_repo/docs/tileart/page4.html"}
 ---

@@ -16,8 +16,7 @@ f_led_by: "DrakeLord"
 f_other_members: "slipknot42388"
 f_rating: "4 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_5356", captured: "20060314001401", sha256: "ed4c11a50075796373d1c65a60c4f957469f57500d80af82daa00c70fffcaf96", wayback_url: "https://web.archive.org/web/20060314001401/http://toolkitzone.com/games.php?image=5356"}
 ---
@@ -36,7 +35,8 @@ That's alot of green...but no matter its stills a great board. Well put together
 January 9 2006, 6:05 pm
 Is the gaurd from FFIV, and I can easily see the grid.
 January 9 2006, 6:16 pm
-Not that I know of. It's from RPG Maker from what I know. I downloaded it from the Resouces. And yes the grid is easily seen. The two different grass tiles don't go together all that well. And the guard is supposedly guarding Ithal to keep people from going in. There's a seach team looking for a theif. *cough* You can sneak in by going in right below the fence... *cough*
+Not that I know of. It's from RPG Maker from what I know. I downloaded it from the Resouces. And yes the grid is easily seen. The two different grass tiles don't go together all that well.
+And the guard is supposedly guarding Ithal to keep people from going in. There's a seach team looking for a theif. *cough* You can sneak in by going in right below the fence... *cough*
 January 9 2006, 10:20 pm
 Very nice board. Keep them coming! ;)
 January 10 2006, 12:57 am

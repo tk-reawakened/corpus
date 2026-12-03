@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_265168_amp_3Bsid_b4534c849086ea60f22aa5790d1e69a7", captured: "20051219230028", sha256: "05c62ddbd4a8134081ceafe850def40592cf3057d2230f769977c4e07865c2e0", wayback_url: "https://web.archive.org/web/20051219230028/http://toolkitzone.com/forums/viewtopic.php?p=265168&amp%3Bsid=b4534c849086ea60f22aa5790d1e69a7"}
@@ -38,6 +38,7 @@ Here is my code and here is the promblem
 **Code:**
 
 ```
+
 Autolocal
 
 RenderNow("ON")

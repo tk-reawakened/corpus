@@ -14,12 +14,10 @@ authors: ["Z"]
 comments_present: 0
 f_description: "Its about a boy who has to save his people from monsters, More in-depth story inside, It has Revenge,action, blood, monsters,more revenge and lots of NPC's . Check it out here!!!"
 f_led_by: "Z"
-f_other_members: ", , FZ joenorton Flamencos"
 f_rating: "18 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
 f_website: "D-Fi Studios"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_5488", captured: "20060321133900", sha256: "36e12ceaaf8bda147a9f05f7e36466969acc81aa84f41ac2093bf9906b2f58d1", wayback_url: "https://web.archive.org/web/20060321133900/http://www.toolkitzone.com/games.php?image=5488"}
 ---

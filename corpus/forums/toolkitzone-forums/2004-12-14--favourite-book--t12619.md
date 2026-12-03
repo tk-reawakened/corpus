@@ -8,34 +8,140 @@ skin: "phpbb2"
 thread_id: "12619"
 title: "Favourite book"
 original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12619"
-written: "2004-12-14T23:12:00"
+written: "2004-12-14T21:09:00"
 last_post: "2004-12-15T07:18:00"
 date_confidence: "exact"
-captured: ["20050119211923"]
-author: "Ross L."
-repliers: ["GibbZ", "Rabbi May Cry", "RPGLand2000", "Brad", "Slasher", "Dont_Think_So", "blackpanther6389", "Ekamp", "Colin", "Ivan", "seveneternal"]
-authors: ["Ross L.", "GibbZ", "Rabbi May Cry", "RPGLand2000", "Brad", "Slasher", "Dont_Think_So", "blackpanther6389", "Ekamp", "Colin", "Ivan", "seveneternal"]
-posts_present: 15
-pages_present: [2]
+captured: ["20050119211923", "20050129185749"]
+author: "Danny 666"
+repliers: ["TheCPPFreak220", "Brad", "rpgmaster24", "US Patriot", "sivart", "Cesque", "Rabbi May Cry", "Ersuis", "soc", "Ross L.", "GibbZ", "RPGLand2000", "Slasher", "Dont_Think_So", "blackpanther6389", "Ekamp", "Colin", "Ivan", "seveneternal"]
+authors: ["Danny 666", "TheCPPFreak220", "Brad", "rpgmaster24", "US Patriot", "sivart", "Cesque", "Rabbi May Cry", "Ersuis", "soc", "Ross L.", "GibbZ", "RPGLand2000", "Slasher", "Dont_Think_So", "blackpanther6389", "Ekamp", "Colin", "Ivan", "seveneternal"]
+posts_present: 30
+pages_present: [1, 2]
 pages_total: 4
 posts_per_page: 15
 complete: false
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps:
-  - {page: 1, start: 1, end: 15, url: "http://toolkitzone.com/forums/viewtopic.php?t=12619", reason: "never-captured"}
   - {page: 3, start: 31, end: 45, url: "http://toolkitzone.com/forums/viewtopic.php?t=12619&start=30", reason: "never-captured"}
   - {page: 4, start: 46, end: 60, url: "http://toolkitzone.com/forums/viewtopic.php?t=12619&start=45", reason: "never-captured"}
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_140055_amp_", captured: "20050119211923", sha256: "0d5bbd21413272d0388095feba373158ccd8bf394e0d45c8f5e26388b97e0ef9", wayback_url: "https://web.archive.org/web/20050119211923/http://www.toolkitzone.com/forums/viewtopic.php?p=140055&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12619_amp_", captured: "20050129185749", sha256: "8607e8a23f3fbab9e59fb0ff29844b84c24760966094bd8e38e48dd791f93cc1", wayback_url: "https://web.archive.org/web/20050129185749/http://www.toolkitzone.com/forums/viewtopic.php?t=12619&amp="}
 links:
   - {url: "http://hitchhikersmovie.com", status: "external", local: null}
 ---
 
 # Favourite book
 
-> [!missing] gap:1-15 · http://toolkitzone.com/forums/viewtopic.php?t=12619 · never-captured
-> Page 1 of 4 was not recovered.
+### Danny 666 · 2004-12-14 21:09 · #B139609
+
+whata sevey1s favoyurite nbook?
+Mines "The giver" by Lois something.
+
+### TheCPPFreak220 · 2004-12-14 21:16 · #B139618
+
+The Bourne Series
+
+### Brad · 2004-12-14 21:16 · #B139620
+
+The Giver? Wow, I read that last year. It's an awsome book.
+
+### rpgmaster24 · 2004-12-14 21:21 · #B139626
+
+The Dark Tower series, the Wastelands was the best.
+
+### Brad · 2004-12-14 21:24 · #B139630
+
+Oh, wait, The giver is good, but it's not my favourite.
+My favourite would probebly be "Ashes to ashes" by Tami Hoag, or "A thin dark line" by Tami Hoag.
+
+### US Patriot · 2004-12-14 21:25 · #B139633
+
+I like Robinson Crusoe
+
+### sivart · 2004-12-14 21:40 · #B139644
+
+The Chrysalids by John Wyndam
+(the giver is Lois Lourey (if thats spelled right))
+
+### Brad · 2004-12-14 21:42 · #B139647
+
+The Chrysalids? That sounds fammiliar... Maybe I'v read it before.
+Right now I'm almost done reading "Watership Down."
+I love books. Very Happy
+
+### Cesque · 2004-12-14 21:44 · #B139649
+
+Animal Farm, 1984, Jurassic Park, The so-called Evil, Bible 2: Return of the Apostoles.
+One of the above is fictional one... can you guess which?
+
+### Brad · 2004-12-14 21:47 · #B139654
+
+I have read Animal-Farm. It's about government systems, and the animals kill the farmer, right? Smile
+
+**Danny 666 wrote:**
+
+> whata sevey1s favoyurite nbook?
+>
+
+Err.......
+
+**Danny 666 wrote:**
+
+> ME NEED SPELL LESSON D'OY!
+
+### Rabbi May Cry · 2004-12-14 22:15 · #B139683
+
+**Danny 666 wrote:**
+
+> whata sevey1s favoyurite nbook?
+>
+
+Ironic that a post devoted to reading would have spelling like that...
+I loved the "Chronicles of Narnia". I was at the theatre the other day, and saw a poster for a "The Lion, the Witch, and the Wardrobe" movie!!
+Huzzah! (sorry, mr picso)
+And hey, did anyone know that those books are an allegory for the Bible? You probably do. I hope you do, for CS Lewis' sake.
+
+### Ersuis · 2004-12-14 22:22 · #B139685
+
+I did. :)
+And for all my evil Satanic, heathen non-Christian socialistic ways, I still like Narnia. ;)
+My favorite books, as of recent, are the Hitchhiker's Guide to Galaxy (I have the whole series in one book) and the Silmarillion. Only read Heart of Darkness once before (plus went back and reread some sections), but I'll put that as a favorite just because I'm still awestruck by it.
+
+### Cesque · 2004-12-14 22:44 · #B139694
+
+**Quote:**
+
+> and the animals kill the farmer, right?
+>
+
+No, they actually simply throw him out, as far as I remember. Then, the landlord (who tried to get the farm of that previous one) ends up trading with the animals (Napoleon, that is, which began ruling the animals along with Squeak).
+It's about communistic revolution.
+
+**Quote:**
+
+> Silmarillion
+>
+
+Blegh. I hated it.
+
+**Quote:**
+
+> I loved the "Chronicles of Narnia".
+>
+
+Never heard of it...
+
+### sivart · 2004-12-14 22:56 · #B139696
+
+The Chrysalids is about a world where you must be up to the standard if you will everyone has to be phiscly and mentaly alike kinda and a grop of friends arnt.. etc and
+Watership down is awsome!
+
+### soc · 2004-12-14 23:09 · #B139701
+
+I really liked "Zen and the Art of Motorcycle Maintenance" by Robert Pirsig...
+Booh, Socrates....
 
 ### Ross L. · 2004-12-14 23:12 · #B139704
 

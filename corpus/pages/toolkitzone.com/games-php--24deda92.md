@@ -12,9 +12,9 @@ author: "Faith by slipknot42388"
 repliers: []
 authors: ["Faith by slipknot42388"]
 comments_present: 0
-f_status: "All Design Development Demo Full Game Completed"
+f_status: "AllDesignDevelopmentDemoFull GameCompleted"
 f_username: "Faith by slipknot42388"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__user_4507", captured: "20060717064050", sha256: "09d710b0ea786e5c72e17364bb0149321361c06a09a62feeb9d4d6c80665b28d", wayback_url: "https://web.archive.org/web/20060717064050/http://toolkitzone.com/games.php?user=4507"}
 ---
@@ -23,28 +23,28 @@ source_captures:
 
 **GAME**
 [![Shot 01](games/phpThumb.php?src=../mygames/images/313/2672.JPG&w=176&bw=2&bg=000000)](games.php?game=313)
-Eternal Sphere project.... [Eternal Sphere](games.php?game=313)
+Eternal Sphere project.... **[ [more](games.php?game=313)]**
 **IMAGE**
 [![Heraldry: Freija](games/phpThumb.php?src=../mygames/images/69/1538.jpg&w=176&bw=2&bg=000000)](games.php?image=1538)
-A small yet busy avenue leading to Aryx Academy. Took me 8 hours to finish...with a mouse... [Aryx Avenue](games.php?image=1538)
 Heraldry: Freija
+A small yet busy avenue leading to Aryx Academy. Took me 8 hours to finish...with a mouse... **[ [more](games.php?image=1538)]**
 **FILE**
 [![Menu - Main](games/phpThumb.php?src=../mygames/images/706/1707.png&w=176&bw=2&bg=000000)](games.php?file=192)
-This is actually a re-release of the original demo, but it will be the official one until the actual full release of Mortalis. Most importantly, this demo is to show off the sweet original soundtrack Dev has been working on for the last while. How... [Mortalis Demo Re-Release](games.php?file=192)
 Mortalis
+This is actually a re-release of the original demo, but it will be the official one until the actual full release of Mortalis. Most importantly, this demo is to show off the sweet original soundtrack Dev has been working on for the last while. How... **[ [more](games.php?file=192)]**
 **SEARCH > USERNAME**
 **filters**
-All Design Development Demo Full Game Completed
-All 1.x 2.x 3.x
+AllDesignDevelopmentDemoFull GameCompleted
+All1.x2.x3.x
 last update
-All This Week Last Week This Month Last Month
+AllThis WeekLast WeekThis MonthLast Month
 min. rating
-All 4.5 4 3.5 3 2.5 2 1.5
+All4.543.532.521.5
 **extras**
 sort by
-Last Update Rating Name
+Last UpdateRatingName
 results per page
-5 10 15 20
+5101520
 July 15, 2006, 11:37 pm
 status: development - toolkit: 3.x - images: 7 - pages: 0 - news: 2 - files: 2
 Faith Chapter 1: The Becoming Of A Warrior. You play the role of a young man named Star. who lives in a world where people study the art of faith. Faith is made up of elemental powers that people try and master. you set out on a quest to master all of the faith power, traveling the world to do so. all in all not know a war is about to start and you'll play a major role in it

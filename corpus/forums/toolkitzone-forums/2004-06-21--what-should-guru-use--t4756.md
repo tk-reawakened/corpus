@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=4756"
 written: "2004-06-21T05:42:00"
 last_post: "2004-06-25T13:55:00"
 date_confidence: "exact"
-captured: ["20040919005810"]
+captured: ["20040919005810", "20040929152627"]
 author: "Guru"
 repliers: ["Deathy", "DarkwinterDreams"]
 authors: ["Guru", "Deathy", "DarkwinterDreams"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_50035_amp_", captured: "20040919005810", sha256: "814c4b8bf7df887f76b92ae867e7a022b1d15f038cc357386ebda70f95e4eed0", wayback_url: "https://web.archive.org/web/20040919005810/http://www.toolkitzone.com/forums/viewtopic.php?p=50035&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_4756_amp_", captured: "20040929152627", sha256: "7404c68d021f7e2d427a7ddafc161cb9693be12822742c44930b7d7925d58e33", wayback_url: "https://web.archive.org/web/20040929152627/http://www.toolkitzone.com/forums/viewtopic.php?t=4756&amp="}
 links:
   - {url: "http://img.photobucket.com/albums/v207/funeral6/ShadowsFall1.gif", status: "external", local: null}
   - {url: "http://img.photobucket.com/albums/v491/Diddums/banner.png", status: "external", local: null}

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=16451"
 written: "2005-03-16T06:31:00"
 last_post: "2005-03-17T00:30:00"
 date_confidence: "exact"
-captured: ["20050317182436"]
+captured: ["20050317182436", "20050317201242"]
 author: "reignofmagic"
 repliers: ["RDemusX", "The_Sleeping_Dragon", "tacofernandez", "Xavier", "Doc_Wellsy", "Mike", "tr|ex", "Akura_TheDragonBlader", "Eternal EoN", "Dredogol", "Spyder", "tsmpaul"]
 authors: ["reignofmagic", "RDemusX", "The_Sleeping_Dragon", "tacofernandez", "Xavier", "Doc_Wellsy", "Mike", "tr|ex", "Akura_TheDragonBlader", "Eternal EoN", "Dredogol", "Spyder", "tsmpaul"]
@@ -20,12 +20,13 @@ pages_present: [1]
 pages_total: 2
 posts_per_page: 15
 complete: false
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps:
   - {page: 2, start: 16, end: 30, url: "http://toolkitzone.com/forums/viewtopic.php?t=16451&start=15", reason: "never-captured"}
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_181259_amp_", captured: "20050317182436", sha256: "5eee233c7e296b04d076f5967480cf2a66b0f26d7118238b68a5d05697ba5195", wayback_url: "https://web.archive.org/web/20050317182436/http://www.toolkitzone.com/forums/viewtopic.php?p=181259&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_16451_amp_", captured: "20050317201242", sha256: "7c594fe758c25b9215aa78308fb3d757950a26031c4a992f2e7b8e054ea896ad", wayback_url: "https://web.archive.org/web/20050317201242/http://www.toolkitzone.com/forums/viewtopic.php?t=16451&amp="}
 links:
   - {url: "http://colin.mysticsoftware.net", status: "external", local: null}
 ---

@@ -2,7 +2,7 @@
 kind: page
 id: "toolkitzone.com/toolkitzone.com/games.php?image=2439"
 site: "toolkitzone.com"
-title: "IN THE MAKING"
+title: "Asgard Royal Knights"
 original_url: "http://www.toolkitzone.com/games.php?image=2439"
 written: "2005-05-14T05:37:00"
 date_confidence: "exact"
@@ -12,23 +12,21 @@ author: "Minion"
 repliers: []
 authors: ["Minion"]
 comments_present: 0
-f_description: "Game By Authoritive Anarchy inc. jump into a fantasy game taken place centurys ago in a medieval paridise. visit the country of asgard, and defeat countless villains. you are one of four asgard royal knights. Your mission, to destroy the evil that lies in the mountainous volcanic country of Junai."
+f_description: "Game By Authoritive Anarchy inc."
 f_led_by: "Minion"
-f_other_members: ", , , Ryan Mikeman Lightblade The Envy"
 f_rating: "10 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_2439", captured: "20060108151949", sha256: "f98de98411a8852786550aef2fd932556399990b90cba1dc8a1e6b850a121c14", wayback_url: "https://web.archive.org/web/20060108151949/http://www.toolkitzone.com/games.php?image=2439"}
 ---
 
-# IN THE MAKING
+# Asgard Royal Knights
 
 May 14, 2005, 5:37 am
 Development
-Game By Authoritive Anarchy inc. jump into a fantasy game taken place centurys ago in a medieval paridise. visit the country of asgard, and defeat countless villains. you are one of four asgard royal knights. Your mission, to destroy the evil that lies in the mountainous volcanic country of Junai.
-**IN THE MAKING**
+Game By Authoritive Anarchy inc.
+jump into a fantasy game taken place centurys ago in a medieval paridise. visit the country of asgard, and defeat countless villains. you are one of four asgard royal knights. Your mission, to destroy the evil that lies in the mountainous volcanic country of Junai. **IN THE MAKING**
 **Asgard Royal Knights**
 March 28 2005, 1:24 pm
 well... This is a new NPC... The game is gona be in 3d but I make the 2d sprites and stuff... Please comment if you see anything that can be improved :)

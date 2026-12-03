@@ -16,8 +16,7 @@ f_description: "Evil Vegetarian Zombies are trying to take over the world..."
 f_led_by: "Hamster"
 f_rating: "12 votes cast"
 f_status: "Abandoned"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__news_1488", captured: "20060301234522", sha256: "51f0e5b94bbf9d9febecd7841caabc9e5e62cd7af7d942be37f03117024e4d4e", wayback_url: "https://web.archive.org/web/20060301234522/http://www.toolkitzone.com:80/games.php?news=1488&PHPSESSID=3934c52890fe880668895e691c734b1e"}
 ---
@@ -28,7 +27,7 @@ December 24, 2005, 12:41 am
 Abandoned
 Evil Vegetarian Zombies are trying to take over the world...
 **Sauce Packet Conspiracy**
-by Hamster **Game info(Updated)**
+**Game info(Updated)** by Hamster
 March 21 2005, 6:29 pm
 everything is different now.. obviously.
 No comments.

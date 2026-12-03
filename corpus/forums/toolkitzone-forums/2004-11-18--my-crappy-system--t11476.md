@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11476"
 written: "2004-11-18T02:12:00"
 last_post: "2004-11-18T15:50:00"
 date_confidence: "exact"
-captured: ["20041226222525"]
+captured: ["20041226222525", "20050102201100"]
 author: "matt72186"
 repliers: ["ivaninschool", "Spyder"]
 authors: ["matt72186", "ivaninschool", "Spyder"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_126745_amp_", captured: "20041226222525", sha256: "2f2078150030c11a18bf9ab189f2a14627c1722e1857403fe80b00f6646c6a86", wayback_url: "https://web.archive.org/web/20041226222525/http://www.toolkitzone.com/forums/viewtopic.php?p=126745&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11476_amp_", captured: "20050102201100", sha256: "ddd5a6b5e76d6967a8b468538a69d940729e4e6194ec74aa7c29d52a0f78d83f", wayback_url: "https://web.archive.org/web/20050102201100/http://www.toolkitzone.com/forums/viewtopic.php?t=11476&amp="}
 links:
   - {url: "http://www.newegg.com/app/ViewProductDesc.asp?description=13-131-510&depa=1", status: "external", local: null}
   - {url: "http://www.newegg.com/app/ViewProductDesc.asp?description=13-180-064&depa=1", status: "external", local: null}
@@ -41,6 +42,7 @@ It was made from spare pieces from various computers people were throwing out, i
 **Code:**
 
 ```
+
 Operating System: XP Pro SP2
 
 AMD Duron Processor 801MHZ, 448 MB RAM

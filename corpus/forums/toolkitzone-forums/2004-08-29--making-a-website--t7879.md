@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=7879"
 written: "2004-08-29T01:12:00"
 last_post: "2004-08-29T19:51:00"
 date_confidence: "exact"
-captured: ["20050120115905"]
+captured: ["20050120115905", "20050130235824"]
 author: "TheBrainchild"
 repliers: ["Colin", "Mike", "zzz", "Gnarf", "Ross L."]
 authors: ["TheBrainchild", "Colin", "Mike", "zzz", "Gnarf", "Ross L."]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_84468_amp_", captured: "20050120115905", sha256: "6e6f2e91859aff736085c605767c54955b889f8ac4ed435b76c96becf0b9322e", wayback_url: "https://web.archive.org/web/20050120115905/http://www.toolkitzone.com/forums/viewtopic.php?p=84468&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_7879_amp_", captured: "20050130235824", sha256: "eb79df24bd2386647f8ff707a42ab34e69ce59193cddebce96f20cf3fa0d9754", wayback_url: "https://web.archive.org/web/20050130235824/http://www.toolkitzone.com/forums/viewtopic.php?t=7879&amp="}
 links:
   - {url: "http://img43.exs.cx/img43/7163/kokobannersmall.jpg", status: "external", local: null}
 ---

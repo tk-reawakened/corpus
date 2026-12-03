@@ -14,7 +14,7 @@ authors: ["Year"]
 comments_present: 0
 f_author: "Year"
 f_country: "Comments and Ratings"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/aljo.afraid.org/index.php__page_midi/all.php", captured: "20040416193810", sha256: "7d71ce36b922485afc37e5ae0b5072c085239c3843f43c8fc88743c5a4ec8fc3", wayback_url: "https://web.archive.org/web/20040416193810/http://aljo.afraid.org:80/index.php?page=midi/all.php"}
 ---
@@ -91,7 +91,6 @@ Game
 [Angel](midi/sounds/2ShAGGy_AnGel[1].mid)
 Shaggy
 2000
-Pop
 [Angel Of Music](midi/sounds/angelofmusic.mid)
 Other
 [Another One Bites The Dust](midi/sounds/Bite_the_Dust.mid)
@@ -122,17 +121,14 @@ George Strait
 [Back To Your Heart](midi/sounds/back_to_your_heart.mid)
 Back Street Boys
 1995
-Pop
 [Background Music](midi/sounds/bgmusic.mid)
 Other
 [BackStreets Back (Everybody)](midi/sounds/everybody.mid)
 BackStreet Boys
 1997
-Pop
 [Bad Boys](midi/sounds/cops.mid)
 Inner Circle
 1993
-Pop
 [Bad Moon Rising](midi/sounds/badmoon3.mid)
 Creedence Clearwater Revival
 1969
@@ -189,7 +185,6 @@ Oldie
 [Bills Bills Bills](midi/sounds/bills_bills_bills.mid)
 Destiny's Child
 1999
-Pop
 [Blarney Pilgrim](midi/sounds/blarneypilg.mid)
 Trad Are The Morrigan
 1998
@@ -228,7 +223,6 @@ Simon & Garfunkel
 Walter Ho
 Originally Composed
 [Boom Boom Boom](midi/sounds/boom_boom_boom.mid)
-Pop
 [Boot Scoot Boogey](midi/sounds/bootsctn.mid)
 [Born Country](midi/sounds/borncountry.mid)
 [Born To Be Wild](midi/sounds/born_wild.mid)
@@ -381,12 +375,10 @@ Game
 [Dont Turn Around](midi/sounds/dta[1].mid)
 Ace of Base
 1993
-Pop
 [Dont Worry. Be Happy.](midi/sounds/dontworrybehappy.mid)
 Oldie
 [Down Under](midi/sounds/downunder.mid)
 Men At Work
-Pop
 [Dracula Theme](midi/sounds/Dracula_theme.mid)
 Other
 [Draggin The Line](midi/sounds/draggin[1].mid)
@@ -396,7 +388,6 @@ Oldie
 [Dreaming Of You](midi/sounds/DreamingOfYou[1].mid)
 Selena
 1995
-Pop
 [Drift Away](midi/sounds/driftaway.mid)
 Dobie Gray
 1973
@@ -490,7 +481,6 @@ Ray Charles
 [It Wasnt Me](midi/sounds/2ShaGGy_ItWasntMe[1].mid)
 Shaggy
 2000
-Pop
 [Its A Beautiful Life](midi/sounds/bl2[1].mid)
 Don McLean
 1983
@@ -551,7 +541,6 @@ Other
 Year
 Genre
 [Who Let The Dogs Out](midi/sounds/dogs.mid)
-Pop
 [With Arms Wide Open](midi/sounds/creed_witharmswideopen.mid)
 Creed
 2000

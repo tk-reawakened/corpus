@@ -12,13 +12,12 @@ author: "Icbim"
 repliers: []
 authors: ["Icbim"]
 comments_present: 0
-f_description: "The mind has gotten the best of Irvine, my best friend of 17 years. What has led him to believe I would strive to become better... What has led him to believe that I want to make him know who is better? Irvine is gone. Jelousy has led him to his end....and that will live down its poetry... never"
+f_description: "The mind has gotten the best of Irvine, my best friend of 17 years. What has led him to believe I would strive to become better... What has led him to believe that I want to make him know who is better? Irvine is gone. Jelousy has led him to his end....and that will never live down its poetry..."
 f_led_by: "Icbim"
 f_rating: "4 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
 f_website: "COMING SOON"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_6361", captured: "20060622044401", sha256: "8fd50abcc122e34d84035ce37a1a84c13e41c1ab1caba6b0c7aba53f1925785b", wayback_url: "https://web.archive.org/web/20060622044401/http://www.toolkitzone.com/games.php?image=6361"}
 ---
@@ -28,9 +27,8 @@ source_captures:
 [COMING SOON](http://www.toolkitzone.com/stuff/files/3770/ADSTUDIOS%20BANNER1.png)
 June 13, 2006, 11:16 am
 Development
-*The mind has gotten the best of Irvine, my best friend of 17 years. What has led him to believe I would strive to become better... What has led him to believe that I want to make him know who is better? Irvine is gone. Jelousy has led him to his end....and that will live down its poetry... **never***
+*The mind has gotten the best of Irvine, my best friend of 17 years. What has led him to believe I would strive to become better... What has led him to believe that I want to make him know who is better? Irvine is gone. Jelousy has led him to his end....and that will **never** live down its poetry...*
 **Antique**
-> Happy Reck Profile (WIP) [Concept Gallery](games.php?mode=images&view=4&game=2011)
 May 28 2006, 3:42 pm
 He just needs to take a run through photoshop and he'll be all good.
 No votes cast

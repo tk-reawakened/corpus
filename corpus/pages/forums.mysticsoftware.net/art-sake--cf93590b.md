@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/sake"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Sake"
 original_url: "http://forums.mysticsoftware.net/art/sake"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/sake", captured: "20211024095755", sha256: "e14680c0048e02198969e1465d67505f41b8b1b47b1eaa32b3c616938d3876fa", wayback_url: "https://web.archive.org/web/20211024095755/http://forums.mysticsoftware.net/art/sake"}
 ---
 
-# - Menu ☰
+# Sake
 
-Sake
 [![](/i/standard/sake.png)](/art/sake?size=big)
-| [Big Version](/art/sake?size=big) [Download Hi-Res](/i/full/sake.png)
-Sake
+[Big Version](/art/sake?size=big) | [Download Hi-Res](/i/full/sake.png)
 Drawn **December 20th, 2020**
 Happens to most of us at some point.
 [url=https://art.by.virmir.com/art/sake][img]https://art.by.virmir.com/i/thumb/sake.png[/img][/url]

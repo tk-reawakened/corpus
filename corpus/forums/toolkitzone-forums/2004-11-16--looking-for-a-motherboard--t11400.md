@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11400"
 written: "2004-11-16T02:22:00"
 last_post: "2004-11-16T10:49:00"
 date_confidence: "exact"
-captured: ["20041226222859"]
+captured: ["20041226222859", "20050102201228"]
 author: "Compugeek"
 repliers: ["Spyder", "Randy"]
 authors: ["Compugeek", "Spyder", "Randy"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_125831_amp_", captured: "20041226222859", sha256: "63297466cbb074b14f7f23b4e8f44aad4bb97a87ac733fdbb893e22580fda21a", wayback_url: "https://web.archive.org/web/20041226222859/http://www.toolkitzone.com/forums/viewtopic.php?p=125831&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11400_amp_", captured: "20050102201228", sha256: "f36a41709fad70b2b3e1cb3c7185641453add3de867900b3621837f0574644e9", wayback_url: "https://web.archive.org/web/20050102201228/http://www.toolkitzone.com/forums/viewtopic.php?t=11400&amp="}
 links:
   - {url: "http://www.commell-sys.com/Product/SBC/LV-670.HTM", status: "external", local: null}
   - {url: "http://www.mbx.com/pcs/container.cfm?CID=4", status: "external", local: null}

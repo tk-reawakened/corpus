@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/snake_stature"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Snake Statue"
 original_url: "http://forums.mysticsoftware.net/art/snake_stature"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/snake_stature", captured: "20220812112020", sha256: "39c92308b86cb0096ac6becbff0f9afc8628394ba1ad17ee3e5cb4f6fa7d4b96", wayback_url: "https://web.archive.org/web/20220812112020/http://forums.mysticsoftware.net/art/snake_stature"}
 ---
 
-# - Menu ☰
+# Snake Statue
 
-Snake Statue
 [![](/i/standard/snake_stature.png)](/art/snake_stature?size=big)
-| [Big Version](/art/snake_stature?size=big) [Download Hi-Res](/i/full/snake_stature.png)
-Snake Statue
+[Big Version](/art/snake_stature?size=big) | [Download Hi-Res](/i/full/snake_stature.png)
 Drawn **February 9th, 2014**
 Commission for Chase_Reynard!
 [url=https://art.by.virmir.com/art/snake_stature][img]https://art.by.virmir.com/i/thumb/snake_stature.png[/img][/url]

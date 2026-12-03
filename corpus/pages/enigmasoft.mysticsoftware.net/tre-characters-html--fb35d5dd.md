@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/enigmasoft.mysticsoftware.net/tre/characters.html", captured: "20020610163102", sha256: "d2e376fbee6502a43af077e2fc71abbea87535ea51301514fbc24762abafa138", wayback_url: "https://web.archive.org/web/20020610163102/http://enigmasoft.mysticsoftware.net/tre/characters.html"}
 ---

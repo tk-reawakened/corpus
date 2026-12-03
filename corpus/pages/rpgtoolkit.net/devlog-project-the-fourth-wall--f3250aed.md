@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/devlog/project/the-fourth-wall/index", captured: "20120221080208", sha256: "6dda8cbf3d1a72c043e4cb8ea4571490a15fcf085ab87055a357ecada9d22b1e", wayback_url: "https://web.archive.org/web/20120221080208/http://rpgtoolkit.net/devlog/project/the-fourth-wall/"}
 ---
@@ -21,7 +21,7 @@ source_captures:
 
 [
 ![IntaFlex](thumb/80/community/images/avatars/upload/11747_1329258968.gif)
-Role-Playing 2012 The Fourth Wall
+The Fourth Wall Role-Playing
 [![IntaFlex](thumb/32/community/images/avatars/upload/11747_1329258968.gif)](member/intaflex/)
 Lead Developer
 Activity
@@ -33,4 +33,4 @@ not enough data
 Completion
 Unranked
 no progress data
-Viewed times **68**
+Viewed **68** times

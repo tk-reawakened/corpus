@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=16458"
 written: "2005-03-16T15:47:00"
 last_post: "2005-03-17T07:17:00"
 date_confidence: "exact"
-captured: ["20050317182844"]
+captured: ["20050317182844", "20050317204937"]
 author: "John@aljo"
 repliers: ["tacofernandez", "Mike", "Xavier", "R043482", "seveneternal", "YSayianZ IIXII", "Brad"]
 authors: ["John@aljo", "tacofernandez", "Mike", "Xavier", "R043482", "seveneternal", "YSayianZ IIXII", "Brad"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_181344_amp_", captured: "20050317182844", sha256: "0cd199157b72b92941ccc0795a2c8792d0b00141c610e9fdcdc634c31bd57ab3", wayback_url: "https://web.archive.org/web/20050317182844/http://www.toolkitzone.com/forums/viewtopic.php?p=181344&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_16458_amp_", captured: "20050317204937", sha256: "d6be2288697d017267a4c01691dc98957d81b8cccfa49e42df2a1a9b4c6d7feb", wayback_url: "https://web.archive.org/web/20050317204937/http://www.toolkitzone.com/forums/viewtopic.php?t=16458&amp="}
 links:
   - {url: "http://aljo.afraid.org/llamachat/images/oh.gif", status: "external", local: null}
   - {url: "http://aljo.afraid.org/llamachat/images/sad.gif", status: "external", local: null}

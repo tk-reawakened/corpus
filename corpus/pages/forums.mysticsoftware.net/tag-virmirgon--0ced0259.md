@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/tag/virmirgon"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Tag: virmirgon"
 original_url: "http://forums.mysticsoftware.net/tag/virmirgon"
 written: null
 date_confidence: "unknown"
@@ -12,15 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/tag/virmirgon", captured: "20210615023700", sha256: "928a6674cabff9a1f152ab19801977fdee1c33e2f0c6181ee8419676ae2e5fea", wayback_url: "https://web.archive.org/web/20210615023700/http://forums.mysticsoftware.net/tag/virmirgon"}
 ---
 
-# - Menu ☰
+# Tag: virmirgon
 
-Tag: virmirgon
-Page: 1 2
 [![](/i/thumb/ooops.png)](/art/ooops)
 [![](/i/thumb/maras_alternate_plan.png)](/art/maras_alternate_plan)
 [![](/i/thumb/offering.png)](/art/offering)
@@ -56,4 +54,3 @@ Page: 1 2
 [![](/i/thumb/virmirgon_reference.png)](/art/virmirgon_reference)
 [![](/i/thumb/dragon_science.png)](/art/dragon_science)
 [![](/i/thumb/break_time.png)](/art/break_time)
-Page: 1 2

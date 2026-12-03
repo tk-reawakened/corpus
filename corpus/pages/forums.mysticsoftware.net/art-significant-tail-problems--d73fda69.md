@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/significant_tail_problems"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Significant Tail Problems"
 original_url: "http://forums.mysticsoftware.net/art/significant_tail_problems"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/significant_tail_problems", captured: "20220123120345", sha256: "ffa4fcb3b926a4e472961d13303b7fa193de45974b3bfc596a70dcc755811a10", wayback_url: "https://web.archive.org/web/20220123120345/http://forums.mysticsoftware.net/art/significant_tail_problems"}
 ---
 
-# - Menu ☰
+# Significant Tail Problems
 
-Significant Tail Problems
 [![](/i/standard/significant_tail_problems.png)](/art/significant_tail_problems?size=big)
-| [Big Version](/art/significant_tail_problems?size=big) [Download Hi-Res](/i/full/significant_tail_problems.png)
-Significant Tail Problems
+[Big Version](/art/significant_tail_problems?size=big) | [Download Hi-Res](/i/full/significant_tail_problems.png)
 Drawn **August 16th, 2016**
 Doodle for Radioactive Toast!
 [url=https://art.by.virmir.com/art/significant_tail_problems][img]https://art.by.virmir.com/i/thumb/significant_tail_problems.png[/img][/url]

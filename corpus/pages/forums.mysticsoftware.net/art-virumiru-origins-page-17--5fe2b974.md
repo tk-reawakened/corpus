@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/virumiru_origins,_page_17"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Virumiru Origins, page 17"
 original_url: "http://forums.mysticsoftware.net/art/virumiru_origins,_page_17"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/virumiru_origins,_page_17", captured: "20220626043536", sha256: "0b389f8cfab63b6009c4314609c231cb555c145ade254379e382b1f7181c1bde", wayback_url: "https://web.archive.org/web/20220626043536/http://forums.mysticsoftware.net/art/virumiru_origins,_page_17"}
 ---
 
-# - Menu ☰
+# Virumiru Origins, page 17
 
-Virumiru Origins, page 17
 [![](/i/standard/virumiru_origins,_page_17.png)](/art/virumiru_origins%2C_page_17?size=big)
-| [Big Version](/art/virumiru_origins%2C_page_17?size=big) [Download Hi-Res](/i/full/virumiru_origins,_page_17.png)
-Virumiru Origins, page 17
+[Big Version](/art/virumiru_origins%2C_page_17?size=big) | [Download Hi-Res](/i/full/virumiru_origins,_page_17.png)
 Drawn **February 23rd, 2014**
 As an alternative to mitosis, Virmirs also reproduce through alternate dimensions and time paradoxes.
 [url=https://art.by.virmir.com/art/virumiru_origins,_page_17][img]https://art.by.virmir.com/i/thumb/virumiru_origins,_page_17.png[/img][/url]

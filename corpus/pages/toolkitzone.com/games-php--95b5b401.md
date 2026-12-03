@@ -17,8 +17,7 @@ f_description: "You are dead. Now what? You're reincarnated into one of 16 diffe
 f_led_by: "doomedbluedragon"
 f_rating: "3 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_4719", captured: "20051212104259", sha256: "c799591f329722aad99cace5cef424f9d8e079039ffd66138ddb0761f7b6b002", wayback_url: "https://web.archive.org/web/20051212104259/http://www.toolkitzone.com/games.php?image=4719"}
 ---

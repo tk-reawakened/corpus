@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=3635"
 written: "2004-05-22T16:34:00"
 last_post: "2004-10-17T11:19:00"
 date_confidence: "exact"
-captured: ["20050109004540"]
+captured: ["20050109004540", "20050130093419"]
 author: "fireemblempridex"
 repliers: ["CyberWolf", "zzz", "threefjefff", "khainethebloodyhanded", "Sevat Syvalluis", "eternal gladiator", "Gnarf", "Hunter4hire", "Willy Wonka"]
 authors: ["fireemblempridex", "CyberWolf", "zzz", "threefjefff", "khainethebloodyhanded", "Sevat Syvalluis", "eternal gladiator", "Gnarf", "Hunter4hire", "Willy Wonka"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 30
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_111847_amp_", captured: "20050109004540", sha256: "1b2aadeb0606a1532433a244ce052a05e354a0cf2993b2e5f16f9210e5ae84ff", wayback_url: "https://web.archive.org/web/20050109004540/http://www.toolkitzone.com/forums/viewtopic.php?p=111847&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_3635_amp_", captured: "20050130093419", sha256: "27b966eea3009fa33eb8d5869088ff9d110b2f14e8b4e3b8f596669006ec1444", wayback_url: "https://web.archive.org/web/20050130093419/http://www.toolkitzone.com/forums/viewtopic.php?t=3635&amp="}
 links:
   - {url: "http://toolkitzone.com/forums/viewtopic.php?t=4658", status: "never-captured", local: null}
   - {url: "http://toolkitzone.com/forums/viewtopic.php?t=5501", status: "never-captured", local: null}

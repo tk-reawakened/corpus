@@ -20,8 +20,8 @@ pages_present: []
 pages_total: null
 posts_per_page: null
 complete: null
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/rpgtoolkit.com/cgi-bin/acforum.cgi__forum_1001_mode_1_msg_8748", captured: "20031023234109", sha256: "9f6bdfb2b40e4939bc5005cc38be8d456723648597a7d98a2c9443a526ef4515", wayback_url: "https://web.archive.org/web/20031023234109/http://www.rpgtoolkit.com/cgi-bin/acforum.cgi?forum=1001&mode=1&msg=8748"}
@@ -36,7 +36,7 @@ links:
 ### furysamurai · 2003-09-30 21:22 · #A1001-8748
 
 I am just clueless on how to do this. When I double-click the icon, a window on the screen that says file download flashes on and off repeatedly. What do I do?
-~§~
+~ƒ§~
 
 ### ersuis · 2003-09-30 21:46 · #A1001-8750
 

@@ -12,12 +12,12 @@ author: "John@aljo"
 repliers: []
 authors: ["John@aljo"]
 comments_present: 0
+f_about: "No information added."
 f_led_by: "John@aljo"
 f_other_members: "Allan@Aljo"
 f_rating: "5 votes cast"
 f_status: "Completed"
-f_toolkit_version: "2.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__game_734-9235f3", captured: "20050209111836", sha256: "9a7c22d4ab8221b6946496953768aef5701098fdcc6337e09864a49906a22176", wayback_url: "https://web.archive.org/web/20050209111836/http://www.toolkitzone.com/games.php?game=734"}
   - {path: "wayback/toolkitzone.com/games.php__game_734", captured: "20051018044659", sha256: "9a7c22d4ab8221b6946496953768aef5701098fdcc6337e09864a49906a22176", wayback_url: "https://web.archive.org/web/20051018044659/http://toolkitzone.com/games.php?game=734"}
@@ -35,9 +35,7 @@ source_captures:
 
 Little Man Classic is the Original Little Man With a Pea Shooter that was featured in MrG's Shack Challenge with a few modifications to appeal to the general TK User. This includes a small variety of original graphics, musical score, and game play.The object of the game is to effectivly manuver Little Man, locate the Pea, and shoot it across the level without Little Man or the Pea being lost down a bottomless pit.
 **Little Man Classic**
-(5) **News Items**
-results per page
-5 10 20 30 40 50
+**News Items** (5)
 October 23 2005, 8:49 am
 if you download Little Man now you can update correctly since our last copy depended on our old IP. Now we have a universal Domain Name so it should for now on be no trouble ever updating unless the server is down. ...
 February 18 2005, 9:15 am
@@ -49,3 +47,18 @@ If any of yall have played Little Man you probably have gotten to level 4 (if yo
 December 11 2004, 7:23 pm
 Finally figured I should put it up here. It is actually in a finished condition though I am thinking about fixing some bugs in some of the levels. I of course will not do this unless I get a complaint or 2 as I am working on making a revised platfo...
 [![Title](games/phpThumb.php?src=../mygames/images/734/1735.gif&w=175)](games.php?image=1735)
+
+## Media
+
+Found a media item for this game? Then click [here](games.php?mode=media&view=report&game=734) and tell us about it!
+
+## Images
+
+[![GamePlay](games/phpThumb.php?src=../mygames/images/734/1734.gif&w=110)](games.php?image=1734)
+December 11, 2004
+
+## Overview
+
+GAMES
+If any of yall have played Little Man you probably have gotten to level 4 (if you updated) and relized it was impossible to beat. This has been fixed. Also level 8 has been fixed in that it drew the pea in 2 areas. I also made an update patch for the... **[ [more](games.php?news=1280)]**
+February 8 2005, 3:57 pm

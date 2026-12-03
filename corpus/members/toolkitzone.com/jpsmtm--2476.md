@@ -20,7 +20,7 @@ f_location: "(redacted: location)"
 f_name: "(redacted: name)"
 f_rank: "Member"
 f_username: "jpsmtm"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/community.php__user_2476", captured: "20070217112556", sha256: "dae38c36d0aa84a556d0e0a350c18f85bc44c905f98312e8be77e8831addfd30", wayback_url: "https://web.archive.org/web/20070217112556/http://www.toolkitzone.com/community.php?user=2476"}
 ---
@@ -28,18 +28,10 @@ source_captures:
 # jpsmtm
 
 ![Avatar](forum/images/avatars/113562731645a2c082d3d9f.jpg)
-**Sex:**
-Male
-**About Me:**
 I am he as you are he as you are me and we are all together.
-**Awards:**
 Total of 16 places and 41 users.
-**MSN:**
-(redacted: email)
 ![Box](templates/default/images/icons/more.gif) **Awards (3)**
-My Awards
 [![Thumb](../thumb.php?src=vault/contests/40.gif&iar=1&aoe=1&bw=1&h=80)](../community.php?award=39)
-Winner
 [![Thumb](../thumb.php?src=vault/contests/43.gif&iar=1&aoe=1&bw=1&h=80)](../community.php?award=44)
 Runner-Up
 [![Thumb](../thumb.php?src=vault/contests/42.gif&iar=1&aoe=1&bw=1&h=80)](../community.php?award=43)

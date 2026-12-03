@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/challenge.php", captured: "20040610200515", sha256: "78f384b0f5c6e020cd3904530682d15423393338644660cc08423f8fcfa1d858", wayback_url: "https://web.archive.org/web/20040610200515/http://www.mysticsoftware.net/challenge.php"}
 ---

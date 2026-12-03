@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/reviews/alcatraz_sophia.htm", captured: "20020512213728", sha256: "7681352a71a4dbda7d77578e6c82b0c2741246b95fdbf5007ecf002081314389", wayback_url: "https://web.archive.org/web/20020512213728/http://www.mysticsoftware.net/reviews/alcatraz_sophia.htm"}
 ---
@@ -32,6 +32,7 @@ source_captures:
 ![](../images/top-ne.gif)
 ![](../images/top-w.gif)
 Plug-ins
+- Savage
 ![](../images/top-e.gif)
 ![](../images/top-sw.gif)
 ![](../images/top-s.gif)
@@ -40,7 +41,8 @@ Plug-ins
 ![](../images/top-n.gif)
 ![](../images/top-ne.gif)
 ![](../images/top-w.gif)
-Reviewer: Sophia Game Author: Craig Reeves
+Reviewer: Sophia
+Game Author: Craig Reeves
 Brief Intro
 Aspen High finally got out of jail and ready to start his life over… But his past keeps coming back and hunts him. With the help from some new friends, will he ever discover the truth about his past?
 Story 18/20
@@ -56,8 +58,10 @@ One of the most annoying things for me, there's about 5-8 seconds pauses between
 Over all
 82/100
 Additional comments:
-For the players: This game is not something you can finish in a hour, expect to spend at least a whole day on it.(if you plan on playing it non-stop) The story and characters are the best part of this game, which can only be enjoyed if you play through the game instead of just checking out the beginning.
-For Craig: I highly suggest you some how downsize the game a bit and upload a bug-free version. I know it's not easy because you have a slow modem, but it will be worth it to get more people to download this game that you have obviously worked very hard for. You have no idea how scary it is to see there's three patches needed to be install along with a 38 MB game.
+For the players:
+This game is not something you can finish in a hour, expect to spend at least a whole day on it.(if you plan on playing it non-stop) The story and characters are the best part of this game, which can only be enjoyed if you play through the game instead of just checking out the beginning.
+For Craig:
+I highly suggest you some how downsize the game a bit and upload a bug-free version. I know it's not easy because you have a slow modem, but it will be worth it to get more people to download this game that you have obviously worked very hard for. You have no idea how scary it is to see there's three patches needed to be install along with a 38 MB game.
 This Review is written by Sophia Hsu, dated April 25, 2002
 ![](../images/top-e.gif)
 ![](../images/top-sw.gif)

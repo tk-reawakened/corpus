@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=23253"
 written: "2005-09-06T02:03:00"
 last_post: "2005-09-14T17:33:00"
 date_confidence: "exact"
-captured: ["20051029105939", "20051101041957", "20051107124539"]
+captured: ["20051029105939", "20051101041957", "20051107124539", "20051112085409"]
 author: "Symphonia"
 repliers: ["EB", "Spyder", "Talyn", "p90m16mp5a4", "Doc_Wellsy"]
 authors: ["Symphonia", "EB", "Spyder", "Talyn", "p90m16mp5a4", "Doc_Wellsy"]
@@ -20,13 +20,14 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_254559_amp_3Bsid_7a756daddd94b481c1a0ae68fde4b02a", captured: "20051101041957", sha256: "d9338ea3625f95aa95410a8aa6e6a43fdc3779c24b6cf94ccb26c35908838976", wayback_url: "https://web.archive.org/web/20051101041957/http://www.toolkitzone.com/forums/viewtopic.php?p=254559&amp%3Bsid=7a756daddd94b481c1a0ae68fde4b02a"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_255056_amp_3Bsid_3fbefe8bbeb7e326407723096016219a", captured: "20051029105939", sha256: "106d38abd296b2313a6e447df72aee57a20a215a48ed7e3b9daee0c258bc7245", wayback_url: "https://web.archive.org/web/20051029105939/http://www.toolkitzone.com/forums/viewtopic.php?p=255056&amp%3Bsid=3fbefe8bbeb7e326407723096016219a"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_257189_amp_3Bsid_cc194ea384cda74cd58b441534454b34", captured: "20051107124539", sha256: "d9727ca879485b75f7f25cd830226e62a2d6813772f80b535505704167e94b04", wayback_url: "https://web.archive.org/web/20051107124539/http://www.toolkitzone.com/forums/viewtopic.php?p=257189&amp%3Bsid=cc194ea384cda74cd58b441534454b34"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_23253_amp_3Bsid_7a756daddd94b481c1a0ae68fde4b02a", captured: "20051112085409", sha256: "0fcfc4ccfe51d6c55a1638dd090cd4d457cd59d91d3769f0526fea3bcd6d112d", wayback_url: "https://web.archive.org/web/20051112085409/http://www.toolkitzone.com/forums/viewtopic.php?t=23253&amp%3Bsid=7a756daddd94b481c1a0ae68fde4b02a"}
 links:
   - {url: "http://www.toolkitzone.com/stuff/files/1989/Battle.PNG", status: "never-captured", local: null}
 ---

@@ -12,13 +12,12 @@ author: "Icbim"
 repliers: []
 authors: ["Icbim"]
 comments_present: 0
-f_description: "The mind has gotten the best of Irvine, my best friend of 17 years. What has led him to believe I would strive to become better... What has led him to believe that I want to make him know who is better? Irvine is gone. Jelousy has led him to his end....and that will live down its poetry... never"
+f_description: "The mind has gotten the best of Irvine, my best friend of 17 years. What has led him to believe I would strive to become better... What has led him to believe that I want to make him know who is better? Irvine is gone. Jelousy has led him to his end....and that will never live down its poetry..."
 f_led_by: "Icbim"
 f_rating: "4 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
 f_website: "COMING SOON"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_6304", captured: "20060622023040", sha256: "4767dd954283a17f42819100389a31f174fb0d6331e34c40e99eb7704f70d854", wayback_url: "https://web.archive.org/web/20060622023040/http://www.toolkitzone.com/games.php?image=6304"}
 ---
@@ -28,7 +27,7 @@ source_captures:
 [COMING SOON](http://www.toolkitzone.com/stuff/files/3770/ADSTUDIOS%20BANNER1.png)
 June 13, 2006, 11:16 am
 Development
-*The mind has gotten the best of Irvine, my best friend of 17 years. What has led him to believe I would strive to become better... What has led him to believe that I want to make him know who is better? Irvine is gone. Jelousy has led him to his end....and that will live down its poetry... **never***
+*The mind has gotten the best of Irvine, my best friend of 17 years. What has led him to believe I would strive to become better... What has led him to believe that I want to make him know who is better? Irvine is gone. Jelousy has led him to his end....and that will **never** live down its poetry...*
 **Antique**
 May 22 2006, 9:26 pm
 I\'d say one of the best ones i\'ve ever done. Shows a shadow of the main character sitting in the grass with a cool little background and it saying \"Antique\" and what not.

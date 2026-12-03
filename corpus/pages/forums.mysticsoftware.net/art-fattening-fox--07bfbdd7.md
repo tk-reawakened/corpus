@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/fattening_fox"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Fattening Fox"
 original_url: "http://forums.mysticsoftware.net/art/fattening_fox"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/fattening_fox", captured: "20211205171126", sha256: "76d5b38f1e96718a30b358cb73584d9192c510cbd5aa9d01ed37e6a2e2db15c9", wayback_url: "https://web.archive.org/web/20211205171126/http://forums.mysticsoftware.net/art/fattening_fox"}
 ---
 
-# - Menu ☰
+# Fattening Fox
 
-Fattening Fox
 [![](/i/standard/fattening_fox.png)](/art/fattening_fox?size=big)
-| [Big Version](/art/fattening_fox?size=big) [Download Hi-Res](/i/full/fattening_fox.png)
-Fattening Fox
+[Big Version](/art/fattening_fox?size=big) | [Download Hi-Res](/i/full/fattening_fox.png)
 Drawn **October 3rd, 2020**
 Commission for Railfox!
 [url=https://art.by.virmir.com/art/fattening_fox][img]https://art.by.virmir.com/i/thumb/fattening_fox.png[/img][/url]

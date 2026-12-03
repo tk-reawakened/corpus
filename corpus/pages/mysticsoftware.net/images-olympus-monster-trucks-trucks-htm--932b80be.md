@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/images/olympus/monster_trucks/trucks.htm", captured: "20081120070529", sha256: "e341850eabc4b63dadf0c031cbece1ea6b0a31b48ec8f9abf624379a69f3d73f", wayback_url: "https://web.archive.org/web/20081120070529/http://www.mysticsoftware.net/images/olympus/monster_trucks/trucks.htm"}
 ---

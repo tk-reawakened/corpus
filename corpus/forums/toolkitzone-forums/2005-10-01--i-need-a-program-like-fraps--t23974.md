@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=23974"
 written: "2005-10-01T19:07:00"
 last_post: "2005-10-01T19:16:00"
 date_confidence: "exact"
-captured: ["20060111131007"]
+captured: ["20060111105218", "20060111131007"]
 author: "Buzzkill2000"
 repliers: ["Gnarf"]
 authors: ["Buzzkill2000", "Gnarf"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "utf-8"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_261645_amp_3Bsid_4324174f595c7258485ba558b2f120f0", captured: "20060111131007", sha256: "ad4d1d78acb11cae38f51896b2eae3563bbf67dbdb80db4b13456219f746866b", wayback_url: "https://web.archive.org/web/20060111131007/http://www.toolkitzone.com/forums/viewtopic.php?p=261645&amp%3Bsid=4324174f595c7258485ba558b2f120f0"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_23974_amp_3Bsid_4324174f595c7258485ba558b2f120f0", captured: "20060111105218", sha256: "4d960a1d03e9d2a4721930da77a99ce8303d44f5bcec2d1754d8576b28c7e71e", wayback_url: "https://web.archive.org/web/20060111105218/http://www.toolkitzone.com/forums/viewtopic.php?t=23974&amp%3Bsid=4324174f595c7258485ba558b2f120f0"}
 links:
   - {url: "http://www.planetgamecam.com/", status: "external", local: null}
 ---

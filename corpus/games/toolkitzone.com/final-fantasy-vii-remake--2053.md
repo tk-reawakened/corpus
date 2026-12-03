@@ -16,8 +16,7 @@ f_description: "Only made this as experience for future projects."
 f_led_by: "kirky365"
 f_rating: "0 votes cast"
 f_status: "Completed"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__mode_awards_game_2053", captured: "20060612061638", sha256: "284c1d16aaae1ae7e1fc2728d7c94f2d8009c6df70ea0e770da7218beae019ed", wayback_url: "https://web.archive.org/web/20060612061638/http://www.toolkitzone.com/games.php?mode=awards&game=2053"}
   - {path: "wayback/toolkitzone.com/games.php__mode_feedback_game_2053", captured: "20060612061651", sha256: "b76f515e94372835f70d8ea79de73332f97b90944ad982ff0dfe1b0cef41e596", wayback_url: "https://web.archive.org/web/20060612061651/http://www.toolkitzone.com/games.php?mode=feedback&game=2053"}
@@ -28,7 +27,3 @@ source_captures:
 
 Only made this as experience for future projects.
 **Final Fantasy VII remake**
-(0) **Feedback**
-feedback per page
-5 10 20 30 40 50
-No feedback received.

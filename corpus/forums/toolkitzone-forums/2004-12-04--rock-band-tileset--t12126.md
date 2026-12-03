@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12126"
 written: "2004-12-04T18:27:00"
 last_post: "2004-12-18T18:21:00"
 date_confidence: "exact"
-captured: ["20050114192021"]
+captured: ["20050114192021", "20050124155550"]
 author: "ericdog18"
 repliers: ["sivart", "Kurt Cobain"]
 authors: ["ericdog18", "sivart", "Kurt Cobain"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_134594_amp_", captured: "20050114192021", sha256: "fe36ae62f4c754806a287b382c62893cae43aaa9311b5511d5ec7fed48f789fb", wayback_url: "https://web.archive.org/web/20050114192021/http://www.toolkitzone.com/forums/viewtopic.php?p=134594&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12126_amp_", captured: "20050124155550", sha256: "c30fa49fec130ce5f8542d04af8a154656cee944c76ea998e09e0d2c105153c5", wayback_url: "https://web.archive.org/web/20050124155550/http://www.toolkitzone.com/forums/viewtopic.php?t=12126&amp="}
 links: []
 ---
 

@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/reviews/project%20joka_marcuslewton.htm", captured: "20030110005935", sha256: "8ec045d87a6eaf0eb2a01129dfa33fcba66b5807b8f2f19c1d7ad14ecc6b55a8", wayback_url: "https://web.archive.org/web/20030110005935/http://mysticsoftware.net/reviews/project%20joka_marcuslewton.htm"}
 ---
@@ -32,6 +32,7 @@ source_captures:
 ![](../images/top-ne.gif)
 ![](../images/top-w.gif)
 Plug-ins
+- Savage
 ![](../images/top-e.gif)
 ![](../images/top-sw.gif)
 ![](../images/top-s.gif)
@@ -41,9 +42,11 @@ Plug-ins
 ![](../images/top-ne.gif)
 ![](../images/top-w.gif)
 **Project Joka**
-Reviewer: Marcus Lewton Game Author: Tomoso
+Reviewer: Marcus Lewton
+Game Author: Tomoso
 **Story, What's it all about? (5/10)**
-It's one of those war stories, just put it like that. I don't really want to go into lots of detail on what the game play is like and what are the main characters like. Basically just see for yourself. : Overall I would say a half decent attempt for a storyline
+It's one of those war stories, just put it like that. I don't really want to go into lots of detail on what the game play is like and what are the main characters like. Basically just see for yourself. :
+Overall I would say a half decent attempt for a storyline
 **Boards (5/10)**
 Umm, Mmmm now this is going to be hard to describe. So I'll just show you…
 ![](/images/project%20joka_review.gif)

@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/markofdragon.mysticsoftware.net/join.htm", captured: "20030411103920", sha256: "b691225aa2f7f7d225bd981cbfc0ad200c1ac76683e03d0d0f5559f06ab81846", wayback_url: "https://web.archive.org/web/20030411103920/http://markofdragon.mysticsoftware.net/join.htm"}
 ---

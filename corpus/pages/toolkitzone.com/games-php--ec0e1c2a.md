@@ -16,9 +16,8 @@ f_description: "Join Richard and his best friend Tom on a quest of revenge!"
 f_led_by: "zeno"
 f_rating: "5 votes cast"
 f_status: "Full Game"
-f_toolkit_version: "3.x"
 f_website: "Awesome Gaming Site"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_1421", captured: "20060223201057", sha256: "3f2fc06fb00e6805ec4229b5b0790e67da0515c919944cc080ef40c79df4147f", wayback_url: "https://web.archive.org/web/20060223201057/http://www.toolkitzone.com/games.php?image=1421"}
 ---

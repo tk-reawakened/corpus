@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11872"
 written: "2004-11-28T20:14:00"
 last_post: "2004-12-06T03:48:00"
 date_confidence: "exact"
-captured: ["20050115140646"]
+captured: ["20050115140646", "20050124025406"]
 author: "mr picso"
 repliers: ["eternal gladiator", "Slasher", "Rabbi May Cry", "Night_Elf"]
 authors: ["mr picso", "eternal gladiator", "Slasher", "Rabbi May Cry", "Night_Elf"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_135384_amp_", captured: "20050115140646", sha256: "b0f0f3617e42fdc8d739a6b08a2ccd19f879f9254cca89d1dd618bfc6344c4df", wayback_url: "https://web.archive.org/web/20050115140646/http://www.toolkitzone.com/forums/viewtopic.php?p=135384&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11872_amp_", captured: "20050124025406", sha256: "66fb64dffedb6293655a36f76f8cbcb328dfc99d5b5f6b4080dbb70d9deb9996", wayback_url: "https://web.archive.org/web/20050124025406/http://www.toolkitzone.com/forums/viewtopic.php?t=11872&amp="}
 links: []
 ---
 
@@ -57,10 +58,10 @@ Master: "Shut up. You committed a sin. I don't ever want to speak to you again. 
 ### Rabbi May Cry · 2004-11-29 21:47 · #B131720
 
 Woman: Hi! Honey!
-Yang: Its my wife.
+Yang: It’s my wife.
 This is Cecil.
 He saved my life.
-Yangs Wife: Thanks!
+Yang’s Wife: Thanks!
 -FF 2 (SNES)
 
 ### mr picso · 2004-11-29 21:52 · #B131724

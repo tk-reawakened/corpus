@@ -3,7 +3,7 @@ kind: forum-thread
 id: "toolkitzone-forums/12536"
 site: "toolkitzone.com"
 board: "toolkitzone.com forums (phpBB2)"
-forum: "music"
+forum: "Media"
 skin: "phpbb2"
 thread_id: "12536"
 title: "Who likes Nirvana?"
@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12536"
 written: "2004-12-13T01:08:00"
 last_post: "2005-03-27T04:32:00"
 date_confidence: "exact"
-captured: ["20050119211847", "20050406053854", "20050412125846", "20050412125854", "20050412125915", "20050412130020", "20050412131152", "20050412131341", "20050412131457", "20050412131621", "20050412131918", "20050412132019", "20050412132027", "20050412132314", "20050412132400", "20051018062731", "20051018062801", "20051029050033", "20051030010205", "20051030010230", "20051030010320", "20051030200224", "20051030200257", "20051030200317", "20051030233709", "20051105123340", "20051107125736", "20051112081422", "20051112085813", "20051231081333", "20051231081447", "20051231081511", "20060114004246", "20060114021445", "20060114021543", "20060114021904", "20060114021957"]
+captured: ["20050119211847", "20050128065209", "20050406053854", "20050412125846", "20050412125854", "20050412125915", "20050412130020", "20050412131152", "20050412131341", "20050412131457", "20050412131621", "20050412131918", "20050412132019", "20050412132027", "20050412132314", "20050412132400", "20051018062731", "20051018062801", "20051018101303", "20051018110300", "20051029050033", "20051030010205", "20051030010230", "20051030010320", "20051030200224", "20051030200257", "20051030200317", "20051030233709", "20051105123340", "20051107125736", "20051107130035", "20051112081422", "20051112085813", "20051112114854", "20051231081333", "20051231081447", "20051231081511", "20060114004246", "20060114021445", "20060114021543", "20060114021904", "20060114021957"]
 author: "Kurt Cobain"
 repliers: ["spitfire", "taco", "Hamster", "Randy", "matt72186", "Albel_the_Wicked", "Asuraseiyaryu", "Zio", "sivart", "Slasher", "Pearljammin", "Dominea", "Cesque", "EB", "Grant", "Skitchy", "DBZ FAN Y2K"]
 authors: ["Kurt Cobain", "spitfire", "taco", "Hamster", "Randy", "matt72186", "Albel_the_Wicked", "Asuraseiyaryu", "Zio", "sivart", "Slasher", "Pearljammin", "Dominea", "Cesque", "EB", "Grant", "Skitchy", "DBZ FAN Y2K"]
@@ -20,8 +20,8 @@ pages_present: [1, 2]
 pages_total: 2
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_138795", captured: "20060114004246", sha256: "6b80f51e2dea3ff9ce99427aa108f61588bc23ee8a47c16f5fe3def9deccf44c", wayback_url: "https://web.archive.org/web/20060114004246/http://www.toolkitzone.com/forums/viewtopic.php?p=138795"}
@@ -61,6 +61,11 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_139978_amp_", captured: "20050119211847", sha256: "7c6ebaebd7e6a1d776d07531d873a0e008546ab19d546aa2df12e4c071d887e6", wayback_url: "https://web.archive.org/web/20050119211847/http://www.toolkitzone.com/forums/viewtopic.php?p=139978&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_139978_amp_3Bsid_00b0922f5f75e95510a220ed582b0817", captured: "20051030010320", sha256: "cc8b85573e1b4a5270ca3f7db4faa02f04b095d7557095725de98a9026c2cc42", wayback_url: "https://web.archive.org/web/20051030010320/http://www.toolkitzone.com/forums/viewtopic.php?p=139978&amp%3Bsid=00b0922f5f75e95510a220ed582b0817"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_186368_amp_", captured: "20050406053854", sha256: "7d50f9848a0e66716b189889113c48226752a19ede7bdf0d9d2ac57feba3283e", wayback_url: "https://web.archive.org/web/20050406053854/http://www.toolkitzone.com/forums/viewtopic.php?p=186368&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12536_amp_", captured: "20050128065209", sha256: "69e1d6130af070c714a37551b6907e6361b11da016c7d272654e348b06484e7b", wayback_url: "https://web.archive.org/web/20050128065209/http://www.toolkitzone.com/forums/viewtopic.php?t=12536&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12536_amp_3Bpostdays_0_amp_3Bpostorder_asc_amp_3Bstart_15_amp_3Bsid_00b0922f5f75e95510a220ed582b0817", captured: "20051018110300", sha256: "b74b9b3c56bfbaf7f50e830004246af528c81ba50a3f12812762acc427c02eaf", wayback_url: "https://web.archive.org/web/20051018110300/http://www.toolkitzone.com/forums/viewtopic.php?t=12536&amp%3Bpostdays=0&amp%3Bpostorder=asc&amp%3Bstart=15&amp%3Bsid=00b0922f5f75e95510a220ed582b0817"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12536_amp_3Bsid_8d935d6c545ca6d98bbc585bd23d26e9", captured: "20051107130035", sha256: "757925669cc39f2d17b19b92d502ccba007ed28bfeecd13f5f0c75871ab3200a", wayback_url: "https://web.archive.org/web/20051107130035/http://www.toolkitzone.com/forums/viewtopic.php?t=12536&amp%3Bsid=8d935d6c545ca6d98bbc585bd23d26e9"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12536_amp_3Bview_next_amp_3Bsid_00b0922f5f75e95510a220ed582b0817", captured: "20051018101303", sha256: "650e26a3cc39fbebb6c7ab9be1d4ff62990c9fbeea4a97ddaced43f4a5f2754a", wayback_url: "https://web.archive.org/web/20051018101303/http://www.toolkitzone.com/forums/viewtopic.php?t=12536&amp%3Bview=next&amp%3Bsid=00b0922f5f75e95510a220ed582b0817"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12536_amp_3Bview_previous_amp_3Bsid_00b0922f5f75e95510a220ed582b0817", captured: "20051112114854", sha256: "328ddeea604cb8d703a31ba167d8dcc355a44e69af560ba69010e2bde94fd353", wayback_url: "https://web.archive.org/web/20051112114854/http://www.toolkitzone.com/forums/viewtopic.php?t=12536&amp%3Bview=previous&amp%3Bsid=00b0922f5f75e95510a220ed582b0817"}
 links: []
 ---
 
@@ -316,8 +321,8 @@ I still listen to 'em every now and then.
 
 ### Grant · 2005-02-25 01:28 · #B171938
 
-Nirvana was okay, I mean really come now dont even compare him to Page or anyone from the Beatles. Jimmy Page came up with the Led Zeppelin sound and the Beatles well that is self explanatory. Nirvana would be gone and a nobody now if he wouldnt have shot himself. Because he shot himself he is remembered in all his glory.
-For instance lets say Rhodes didnt die in a fire, do you think he would still be herald as such a good guitarist? No not really, look at Michael Shnecker (excuse me I spelled it wrong) the guy who played in UFO and the Scorpions. He was just plain awesome on the guitar but now a days people are just like who? Jimmi Hendrix, he died he lasts forever. People only remember him as who he was and for respect of the dead no one will say anything bad about them. But if he lived to today, people would just remember him as a talented black man who had a drug addiction.
+Nirvana was okay, I mean really come now don’t even compare him to Page or anyone from the Beatles. Jimmy Page came up with the Led Zeppelin sound and the Beatles well that is self explanatory. Nirvana would be gone and a nobody now if he wouldn’t have shot himself. Because he shot himself he is remembered in all his glory.
+For instance lets say Rhodes didn’t die in a fire, do you think he would still be herald as such a good guitarist? No not really, look at Michael Shnecker (excuse me I spelled it wrong) the guy who played in UFO and the Scorpions. He was just plain awesome on the guitar but now a days people are just like who? Jimmi Hendrix, he died he lasts forever. People only remember him as who he was and for respect of the dead no one will say anything bad about them. But if he lived to today, people would just remember him as a talented black man who had a drug addiction.
 
 ### Skitchy · 2005-02-26 15:03 · #B172511
 

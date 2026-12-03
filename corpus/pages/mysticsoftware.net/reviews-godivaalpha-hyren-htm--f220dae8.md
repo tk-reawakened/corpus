@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/reviews/godivaalpha_hyren.htm", captured: "20020816122411", sha256: "f82e5842df57df112ebd6d1318b996ecb73a6e851831f54313b0be4162e596d8", wayback_url: "https://web.archive.org/web/20020816122411/http://www.mysticsoftware.net/reviews/godivaalpha_hyren.htm"}
 ---
@@ -32,6 +32,7 @@ source_captures:
 ![](../images/top-ne.gif)
 ![](../images/top-w.gif)
 Plug-ins
+- Savage
 ![](../images/top-e.gif)
 ![](../images/top-sw.gif)
 ![](../images/top-s.gif)
@@ -41,7 +42,8 @@ Plug-ins
 ![](../images/top-ne.gif)
 ![](../images/top-w.gif)
 **Godiva: Alpha 1.1b**
-Reviewer: Hyren Game Author: Spyder
+Reviewer: Hyren
+Game Author: Spyder
 Wow. Godiva Alpha's a really good game, but......
 **Bugs 3/10**
 OK. The game was awsome but BUG INFESTED! Whenever I try to equip my Red Mage with a Fire Talisman, the game locks up my computer! There's a few minor bugs with the town tiles, but nothing serious. The castle is completely messed up, though.

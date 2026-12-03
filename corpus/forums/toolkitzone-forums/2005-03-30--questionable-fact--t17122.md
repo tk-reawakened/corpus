@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=17122"
 written: "2005-03-30T21:04:00"
 last_post: "2005-04-25T23:28:00"
 date_confidence: "exact"
-captured: ["20050408223315", "20050414100959", "20050414101139", "20050414101406", "20050414101506", "20050414101558", "20051018071414", "20051030001846", "20051105132138", "20051105132202", "20051107113053", "20051112081446", "20051112084448", "20051112091811", "20060111100205", "20060111120756"]
+captured: ["20050408223315", "20050410210503", "20050414100959", "20050414101139", "20050414101406", "20050414101506", "20050414101558", "20051018071414", "20051030001846", "20051030230022", "20051105132138", "20051105132202", "20051107034032", "20051107113053", "20051112081446", "20051112084448", "20051112091811", "20051231121905", "20060111100205", "20060111120756"]
 author: "YSayianZ IIXII"
 repliers: ["gcn_zelda", "Scott92002000", "Joao", "ahriman", "Penguin", "Mr Picso"]
 authors: ["YSayianZ IIXII", "gcn_zelda", "Scott92002000", "Joao", "ahriman", "Penguin", "Mr Picso"]
@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_187941", captured: "20051030001846", sha256: "49c1123199a4b6cf0c72fcb12c20caf5684cd2f10d9e9a7589380f061ea1e937", wayback_url: "https://web.archive.org/web/20051030001846/http://www.toolkitzone.com/forums/viewtopic.php?p=187941"}
@@ -40,6 +40,10 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_199685_amp_3Bsid_5d505110c028f3998b5f12ce62ac4959", captured: "20051112084448", sha256: "e0bc8dfe274d780c54e4d06bf9bf68c6911a14cf74463076f62e09b0dab9adde", wayback_url: "https://web.archive.org/web/20051112084448/http://www.toolkitzone.com/forums/viewtopic.php?p=199685&amp%3Bsid=5d505110c028f3998b5f12ce62ac4959"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_199689", captured: "20060111100205", sha256: "780911c11d57a1b051b26c2e301de413941d0f21da08ad09f3ad2cbc49d84518", wayback_url: "https://web.archive.org/web/20060111100205/http://www.toolkitzone.com/forums/viewtopic.php?p=199689"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_199689_amp_3Bsid_5d505110c028f3998b5f12ce62ac4959", captured: "20051018071414", sha256: "c097932c48dcdfeb1b05fa437c829a4da31c526b3ad469519104fdf9edb0bf8d", wayback_url: "https://web.archive.org/web/20051018071414/http://www.toolkitzone.com/forums/viewtopic.php?p=199689&amp%3Bsid=5d505110c028f3998b5f12ce62ac4959"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_17122_amp_", captured: "20050410210503", sha256: "b0fb651d43695585a9d891a546908bc7b2ebfea8694fef40ba4fe8b6758c83f9", wayback_url: "https://web.archive.org/web/20050410210503/http://www.toolkitzone.com/forums/viewtopic.php?t=17122&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_17122_amp_3Bsid_dfae5af166a7d93441f7221d61ce57be", captured: "20051030230022", sha256: "73dace9dac1fb01fb0f9d83e4c48a9634a905ce6e255120a74683bdfb9a73f6f", wayback_url: "https://web.archive.org/web/20051030230022/http://www.toolkitzone.com/forums/viewtopic.php?t=17122&amp%3Bsid=dfae5af166a7d93441f7221d61ce57be"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_17122_amp_3Bview_next_amp_3Bsid_2efe93bd329a6f86f7df7086737d2e68", captured: "20051231121905", sha256: "432ff349c1096876b7e98c1597c85309cc9dcc94f5803daf336bf8420806d66b", wayback_url: "https://web.archive.org/web/20051231121905/http://www.toolkitzone.com/forums/viewtopic.php?t=17122&amp%3Bview=next&amp%3Bsid=2efe93bd329a6f86f7df7086737d2e68"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_17122_amp_3Bview_previous_amp_3Bsid_5d505110c028f3998b5f12ce62ac4959", captured: "20051107034032", sha256: "ff035a998a06be0c6b65d9f1270cdeca26f2ed357a42fe34ffee17c7c1c3960c", wayback_url: "https://web.archive.org/web/20051107034032/http://www.toolkitzone.com/forums/viewtopic.php?t=17122&amp%3Bview=previous&amp%3Bsid=5d505110c028f3998b5f12ce62ac4959"}
 links: []
 ---
 

@@ -3,7 +3,7 @@ kind: forum-thread
 id: "toolkitzone-forums/21592"
 site: "toolkitzone.com"
 board: "toolkitzone.com forums (phpBB2)"
-forum: "Advanced Coding"
+forum: "Code"
 skin: "phpbb2"
 thread_id: "21592"
 title: "Day &amp; Night System"
@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=21592"
 written: "2005-07-20T21:31:00"
 last_post: "2005-08-22T01:37:00"
 date_confidence: "exact"
-captured: ["20051105132842", "20060111122108", "20060111122134", "20060111122201", "20060111122224", "20060111122248", "20060111122348", "20060111122734", "20060111122858", "20060111123000", "20060111123350"]
+captured: ["20051018055026", "20051101035853", "20051105132842", "20051108142951", "20060111122108", "20060111122134", "20060111122201", "20060111122224", "20060111122248", "20060111122348", "20060111122734", "20060111122858", "20060111123000", "20060111123350", "20060111172127", "20060111184246"]
 author: "????"
 repliers: ["p90m16mp5a4", "Juggernaut", "TKFanBoy", "Bleed_On_You", "~Shadow~", "Tao-Kun", "paslechoix", "brandan34", "tc", "Gwendolene"]
 authors: ["????", "p90m16mp5a4", "Juggernaut", "TKFanBoy", "Bleed_On_You", "~Shadow~", "Tao-Kun", "paslechoix", "brandan34", "tc", "Gwendolene"]
@@ -20,8 +20,8 @@ pages_present: [1, 2]
 pages_total: 2
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_235437_amp_3Bsid_8647f7e03c56792aa343fb8220df7f6c", captured: "20060111122108", sha256: "1f4f04d51f7356b0c87af48a55c242b6dd62293dcf3e5f98c94bb8b9b6f1a566", wayback_url: "https://web.archive.org/web/20060111122108/http://www.toolkitzone.com/forums/viewtopic.php?p=235437&amp%3Bsid=8647f7e03c56792aa343fb8220df7f6c"}
@@ -35,6 +35,11 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_245017_amp_3Bsid_8647f7e03c56792aa343fb8220df7f6c", captured: "20060111123000", sha256: "819bc4882d200ea75ab8381f7f94ac91e4bf9e50fac6a79b1809e57686d4b900", wayback_url: "https://web.archive.org/web/20060111123000/http://www.toolkitzone.com/forums/viewtopic.php?p=245017&amp%3Bsid=8647f7e03c56792aa343fb8220df7f6c"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_248136_amp_3Bsid_8647f7e03c56792aa343fb8220df7f6c", captured: "20060111123350", sha256: "f0bd50f8408fde3f02c33ed471f47df62aa3c2e6dbf2ee41aa98bb4bc304581a", wayback_url: "https://web.archive.org/web/20060111123350/http://www.toolkitzone.com/forums/viewtopic.php?p=248136&amp%3Bsid=8647f7e03c56792aa343fb8220df7f6c"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_248789_amp_3Bsid_7cde889a94523dc3911efb6795047320", captured: "20051105132842", sha256: "3f46882589ce340da8ca24d8d7402b3c0ac1263b1e82c79c6ef83b8f3bf51968", wayback_url: "https://web.archive.org/web/20051105132842/http://www.toolkitzone.com/forums/viewtopic.php?p=248789&amp%3Bsid=7cde889a94523dc3911efb6795047320"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_21592_amp_3Bsid_7cde889a94523dc3911efb6795047320", captured: "20051018055026", sha256: "714f960c5ffcaf28de382876003752dc9560ed5c89cf5001934933ed98413903", wayback_url: "https://web.archive.org/web/20051018055026/http://www.toolkitzone.com/forums/viewtopic.php?t=21592&amp%3Bsid=7cde889a94523dc3911efb6795047320"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_21592_amp_3Bstart_0_amp_3Bsid_7cde889a94523dc3911efb6795047320", captured: "20051108142951", sha256: "1884393049665c42475c0253561e39c4f738b02a9adb7a3602941af7218f088e", wayback_url: "https://web.archive.org/web/20051108142951/http://www.toolkitzone.com/forums/viewtopic.php?t=21592&amp%3Bstart=0&amp%3Bsid=7cde889a94523dc3911efb6795047320"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_21592_amp_3Bstart_15_amp_3Bsid_7cde889a94523dc3911efb6795047320", captured: "20051101035853", sha256: "68712558dbdc98a53d67646bb7dfd8d32acf2de9d4fba26e78c7b0847476a5b2", wayback_url: "https://web.archive.org/web/20051101035853/http://www.toolkitzone.com/forums/viewtopic.php?t=21592&amp%3Bstart=15&amp%3Bsid=7cde889a94523dc3911efb6795047320"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_21592_amp_3Bview_next_amp_3Bsid_8647f7e03c56792aa343fb8220df7f6c", captured: "20060111172127", sha256: "8d68e97f3b647954222b978e46949dfbd2d4a20a838267a6ae19f41b02fe5b29", wayback_url: "https://web.archive.org/web/20060111172127/http://www.toolkitzone.com/forums/viewtopic.php?t=21592&amp%3Bview=next&amp%3Bsid=8647f7e03c56792aa343fb8220df7f6c"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_21592_amp_3Bview_previous_amp_3Bsid_8647f7e03c56792aa343fb8220df7f6c", captured: "20060111184246", sha256: "4f12577a926a867400c00bfb048480b4f033cfaf682df6ef9527f28eb4274775", wayback_url: "https://web.archive.org/web/20060111184246/http://www.toolkitzone.com/forums/viewtopic.php?t=21592&amp%3Bview=previous&amp%3Bsid=8647f7e03c56792aa343fb8220df7f6c"}
 links: []
 ---
 
@@ -145,6 +150,7 @@ Modifier le ton de l'écran i don't know in english
 **Code:**
 
 ```
+
 :start_cycle
 
 #DoTime()
@@ -218,6 +224,7 @@ Modifier le ton de l'écran i don't know in english
          #ForceRedraw()
 
 }
+
 ```
 
 Thank winter moon. For more see his/her methods in the library.

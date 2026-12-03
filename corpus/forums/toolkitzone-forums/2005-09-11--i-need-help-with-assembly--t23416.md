@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=23416"
 written: "2005-09-11T02:45:00"
 last_post: "2005-09-11T02:45:00"
 date_confidence: "exact"
-captured: ["20051018074104", "20051225210400"]
+captured: ["20051018074104", "20051225203801", "20051225210400", "20051225212234"]
 author: "TKFanBoy"
 repliers: []
 authors: ["TKFanBoy"]
@@ -20,12 +20,14 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "utf-8"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_256231", captured: "20051225210400", sha256: "aa71abeba08c88c429074961dc4f714a5633a0407580a459e7352ea6ed00e952", wayback_url: "https://web.archive.org/web/20051225210400/http://www.toolkitzone.com/forums/viewtopic.php?p=256231"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_256231_amp_3Bsid_2d4b9306af6d1b871ab294752492fbe1", captured: "20051018074104", sha256: "290f377592ef77163f45da42568b3178e214af88a7180c74c4c70b21f5be4a25", wayback_url: "https://web.archive.org/web/20051018074104/http://www.toolkitzone.com/forums/viewtopic.php?p=256231&amp%3Bsid=2d4b9306af6d1b871ab294752492fbe1"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_23416_amp_3Bview_next_amp_3Bsid_d0cd2a6b3196ca296be285e24befdb7f", captured: "20051225212234", sha256: "03211d6ccf4eaa258bc785673e4476f1dcb163a33e414d27d603fefb8332fa8c", wayback_url: "https://web.archive.org/web/20051225212234/http://www.toolkitzone.com/forums/viewtopic.php?t=23416&amp%3Bview=next&amp%3Bsid=d0cd2a6b3196ca296be285e24befdb7f"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_23416_amp_3Bview_previous_amp_3Bsid_d0cd2a6b3196ca296be285e24befdb7f", captured: "20051225203801", sha256: "c78258eb2d53ab13dcf5e8b2da37287bfd92a78652121c8315cd901240cccfda", wayback_url: "https://web.archive.org/web/20051225203801/http://www.toolkitzone.com/forums/viewtopic.php?t=23416&amp%3Bview=previous&amp%3Bsid=d0cd2a6b3196ca296be285e24befdb7f"}
 links: []
 ---
 
@@ -40,6 +42,7 @@ HEre's my code
 **Code:**
 
 ```
+
 Title Add and Subtract, Version 2 (AddSub2.asm)
 
 INCLUDE Irvine32.inc

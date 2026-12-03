@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.net/games.php__hot_", captured: "20080414175655", sha256: "8432832d6d6594d7d41dc3b9c7b51234f2e6acdae0e1dae48f139c5dd8d3fb27", wayback_url: "https://web.archive.org/web/20080414175655/http://www.toolkitzone.net:80/games.php?hot"}
 ---
@@ -26,9 +26,17 @@ Shot of the Day
 **User**
 *15 votes cast.*
 Year's Highest Rated
-(13 votes)
-(13 votes)
+4.53 (13 votes)
+1.92 (13 votes)
 Recent Votes
+![User Rating](../templates/default/images/icons/rating_blue_5.gif)
+![User Rating](../templates/default/images/icons/rating_blue_5.gif)
+![User Rating](../templates/default/images/icons/rating_blue_1.gif)
+![User Rating](../templates/default/images/icons/rating_blue_4.gif)
+![User Rating](../templates/default/images/icons/rating_blue_4.gif)
+![User Rating](../templates/default/images/icons/rating_blue_5.gif)
 Hot Shots
-Top rated, recent, etc.![TBD](templates/default/images/icons/more.gif) **[Latest](games.php?hot)**
-History of featured shots. **[Shot of the Day](games.php?hot&mode=history)**
+![TBD](templates/default/images/icons/more.gif) **[Latest](games.php?hot)**
+Top rated, recent, etc.
+Best of the best.
+History of featured shots.

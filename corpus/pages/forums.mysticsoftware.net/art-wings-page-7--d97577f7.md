@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/wings,_page_7"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Wings, Page 7"
 original_url: "http://forums.mysticsoftware.net/art/wings,_page_7"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/wings,_page_7", captured: "20211024090550", sha256: "605a6ac44985c4419b76a77a2b70b51ff6167877c2d304351524fb44adbf1710", wayback_url: "https://web.archive.org/web/20211024090550/http://forums.mysticsoftware.net/art/wings,_page_7"}
 ---
 
-# - Menu ☰
+# Wings, Page 7
 
-Wings, Page 7
 [![](/i/standard/wings,_page_7.png)](/art/wings%2C_page_7?size=big)
-| [Big Version](/art/wings%2C_page_7?size=big) [Download Hi-Res](/i/full/wings,_page_7.png)
-Wings, Page 7
+[Big Version](/art/wings%2C_page_7?size=big) | [Download Hi-Res](/i/full/wings,_page_7.png)
 Drawn **December 30th, 2019**
 That's a bigger problem.
 [url=https://art.by.virmir.com/art/wings,_page_7][img]https://art.by.virmir.com/i/thumb/wings,_page_7.png[/img][/url]

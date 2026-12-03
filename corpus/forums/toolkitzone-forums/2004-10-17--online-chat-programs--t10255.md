@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=10255"
 written: "2004-10-17T19:07:00"
 last_post: "2004-10-20T00:21:00"
 date_confidence: "exact"
-captured: ["20041226085909"]
+captured: ["20041226085909", "20041228174756"]
 author: "faero"
 repliers: ["Levi", "nova11"]
 authors: ["faero", "Levi", "nova11"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_113323_amp_", captured: "20041226085909", sha256: "a6818c7dcdefd7cb08564c70cf9761bf633fc047f778650799779e8fb84d743c", wayback_url: "https://web.archive.org/web/20041226085909/http://www.toolkitzone.com/forums/viewtopic.php?p=113323&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_10255_amp_", captured: "20041228174756", sha256: "16b42e628f7e1944df33b585e751dee6bfe4279568ce400453ef1731d0a46793", wayback_url: "https://web.archive.org/web/20041228174756/http://www.toolkitzone.com/forums/viewtopic.php?t=10255&amp="}
 links:
   - {url: "http://liquidtempest.com/locu.zip", status: "external", local: null}
 ---

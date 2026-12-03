@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11317"
 written: "2004-11-13T17:47:00"
 last_post: "2004-11-13T18:52:00"
 date_confidence: "exact"
-captured: ["20050110143101"]
+captured: ["20050110143101", "20050122222843"]
 author: "Alex0Xander"
 repliers: ["Dont_Think_So"]
 authors: ["Alex0Xander", "Dont_Think_So"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_124755_amp_", captured: "20050110143101", sha256: "fbc9990ce5c3ed4ebbeeb1c4bc9ac30746e8a004afa09d1449fa502a7ee18a1a", wayback_url: "https://web.archive.org/web/20050110143101/http://www.toolkitzone.com/forums/viewtopic.php?p=124755&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11317_amp_", captured: "20050122222843", sha256: "7f1114404c7c1d46e6b367f399b45f476b0cfa9026f5f5e039268bc39c25b7e8", wayback_url: "https://web.archive.org/web/20050122222843/http://www.toolkitzone.com/forums/viewtopic.php?t=11317&amp="}
 links: []
 ---
 
@@ -37,6 +38,7 @@ I'm doing everything custom, including stats. Threads run with other threads whe
 **Code:**
 
 ```
+
 **monsa$ being a variable declared outside battle, which would be some*
 
 *like; monsa$ = "Griever.prg"

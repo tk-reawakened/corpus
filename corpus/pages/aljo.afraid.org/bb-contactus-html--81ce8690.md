@@ -12,14 +12,14 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/aljo.afraid.org/bb/contactus.html", captured: "20060507032508", sha256: "171176007981db26ae03546199b39818c5d17a23070d002cd1574a9679f1f558", wayback_url: "https://web.archive.org/web/20060507032508/http://aljo.afraid.org:80/bb/contactus.html"}
 ---
 
 # Beautiful Bengals by Spencer
 
-Use this page to contact us for further information. **Contact Us**
+Use this page to contact us for further information.
 **Beautiful Bengals by Spencer**
 - (redacted: address)
 - Carrollton , TX 75007

@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_75470_amp_", captured: "20040912085333", sha256: "b1aefe84a46fee559f081b2258d915bd21e9ef6085445c1068901385f7249055", wayback_url: "https://web.archive.org/web/20040912085333/http://www.toolkitzone.com/forums/viewtopic.php?p=75470&amp="}
@@ -322,6 +322,7 @@ Cursor Title Screen
 }
 
 }
+
 ```
 
 Mouse Driven Title Screen
@@ -329,6 +330,7 @@ Mouse Driven Title Screen
 **Code:**
 
 ```
+
 ***************************************
 
 *This is a clickable title screen menu*

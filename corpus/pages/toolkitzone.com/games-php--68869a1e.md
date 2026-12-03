@@ -12,9 +12,9 @@ author: "Ander's Journey by UltimaWizard"
 repliers: []
 authors: ["Ander's Journey by UltimaWizard"]
 comments_present: 0
-f_status: "All Design Development Demo Full Game Completed"
+f_status: "AllDesignDevelopmentDemoFull GameCompleted"
 f_username: "Ander's Journey by UltimaWizard"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__user_5566", captured: "20051018033443", sha256: "496efb0bd6a949f5ba07eb35dc0142cd675666514df0f5d5838fdb1df7a20750", wayback_url: "https://web.archive.org/web/20051018033443/http://www.toolkitzone.com/games.php?user=5566"}
 ---
@@ -23,28 +23,28 @@ source_captures:
 
 **GAME**
 [![New Alley](games/phpThumb.php?src=../mygames/images/17/1882.png&w=176&bw=2&bg=000000)](games.php?game=17)
-Fictitious modern RPG Based from 70s and 80s England, when an English Civil War was imminent.... [Bounty](games.php?game=17)
+Fictitious modern RPG Based from 70s and 80s England, when an English Civil War was imminent.... **[ [more](games.php?game=17)]**
 **IMAGE**
 [![Heraldry: Freija](games/phpThumb.php?src=../mygames/images/69/2065.jpg&w=176&bw=2&bg=000000)](games.php?image=2065)
-Yes, you got it. The game promises realtime world to which people's actions will be based upon. Every game-world minute corresponds to our world's 10 second. Is that too fast? We could adjust it.... [Realtime Clock](games.php?image=2065)
 Heraldry: Freija
+Yes, you got it. The game promises realtime world to which people's actions will be based upon. Every game-world minute corresponds to our world's 10 second. Is that too fast? We could adjust it.... **[ [more](games.php?image=2065)]**
 **FILE**
 [![Menu - Character](games/phpThumb.php?src=../mygames/images/706/1701.png&w=176&bw=2&bg=000000)](games.php?file=78)
-Here is the demo of Mortalis. It includes about an hour of gameplay, the custom battle system (made in flash) and menu system, original graphics, ripped music, and flash cinema. All that good stuff.... [Mortalis Demo](games.php?file=78)
 Mortalis
+Here is the demo of Mortalis. It includes about an hour of gameplay, the custom battle system (made in flash) and menu system, original graphics, ripped music, and flash cinema. All that good stuff.... **[ [more](games.php?file=78)]**
 **SEARCH > USERNAME**
 **filters**
-All Design Development Demo Full Game Completed
-All 1.x 2.x 3.x
+AllDesignDevelopmentDemoFull GameCompleted
+All1.x2.x3.x
 last update
-All This Week Last Week This Month Last Month
+AllThis WeekLast WeekThis MonthLast Month
 min. rating
-All 4.5 4 3.5 3 2.5 2 1.5
+All4.543.532.521.5
 **extras**
 sort by
-Last Update Rating Name
+Last UpdateRatingName
 results per page
-5 10 15 20
+5101520
 October 16, 2005, 12:08 pm
 status: development - toolkit: 3.x - images: 8 - pages: 11 - news: 15 - files: 3
 A loner, Ander, just arrived from a hunting trip in the nearby woods, has his village murdered. On his quest for survival and redemption, he uncovers a myth beyond belief, and a power beyond imagination.

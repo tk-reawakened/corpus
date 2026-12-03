@@ -17,9 +17,8 @@ f_led_by: "MrB"
 f_other_members: "Devastation"
 f_rating: "35 votes cast"
 f_status: "Demo"
-f_toolkit_version: "3.x"
 f_website: "Starflare Productions"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_4580", captured: "20051029045213", sha256: "cf4e3c07a04b4766db1712d7b4b25fa75f1be23e0331d52a0bb1108d4ef80ab5", wayback_url: "https://web.archive.org/web/20051029045213/http://www.toolkitzone.com/games.php?image=4580"}
 ---
@@ -40,5 +39,6 @@ Looks really cool Mr.B! The only thing you should add is "Command" at the top of
 September 27 2005, 11:14 am
 i will give this a 5 cus it is so decent but I recommend shortening the length of the command box or filling the bottom!
 September 27 2005, 6:28 pm
-Looks professional... As always!
+Looks professional...
+As always!
 [![Beginning Dream](games/phpThumb.php?src=../mygames/images/70/442.jpg&w=175)](games.php?image=442)

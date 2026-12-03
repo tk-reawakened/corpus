@@ -16,8 +16,7 @@ f_description: "A young woman awakens in the untamed forest world of Kalahan, un
 f_led_by: "venstor"
 f_rating: "57 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__post_36", captured: "20060213133525", sha256: "47b385a5fdd8e1e83bf264277f83a09a22d405969840cbc58c940d88be27c6ef", wayback_url: "https://web.archive.org/web/20060213133525/http://www.toolkitzone.com:80/games.php?post=36&PHPSESSID=869056dcb25a523f5baf9d3745505efe"}
 ---

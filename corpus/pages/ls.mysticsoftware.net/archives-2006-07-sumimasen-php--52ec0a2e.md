@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/ls.mysticsoftware.net/archives/2006/07/sumimasen.php", captured: "20060807183300", sha256: "c378e6981947f3fe7728d8d941f9169818d83a57ecf75850c29954df84db3bd1", wayback_url: "https://web.archive.org/web/20060807183300/http://ls.mysticsoftware.net/archives/2006/07/sumimasen.php"}
 ---

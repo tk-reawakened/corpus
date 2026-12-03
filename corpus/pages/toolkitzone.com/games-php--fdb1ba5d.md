@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__view_browse_mode_view_status_2", captured: "20040903231337", sha256: "85cb76790c41c0c12b2958f548efa38a62505a8830b737e5828761d5e2af0b27", wayback_url: "https://web.archive.org/web/20040903231337/http://www.toolkitzone.com/games.php?view=browse&mode=view&status=2"}
 ---
@@ -20,14 +20,15 @@ source_captures:
 # sort
 
 **sort by**
-title last update
+titlelast update
 **results per page**
-10 20 30 40 50
-(25) **games**
+1020304050
+**games** (25)
 last update on 03 September, 2004, game by [thing](forums/profile.php?mode=viewprofile&u=1072)
 A short game (half hour play?) about one mans quest to undo his stupid accident...
 last update on 02 September, 2004, game by [Twin Keyblade](forums/profile.php?mode=viewprofile&u=1395)
-Everyone has a pair of wings inside them. Just waiting to be set free...
+Everyone has a pair of wings inside them.
+Just waiting to be set free...
 last update on 02 September, 2004, game by [khin](forums/profile.php?mode=viewprofile&u=157)
 A third-person one-player RPG, H:F is one of the the four-volume HERALDRY series. The game promises to raise the standards of RPG TOOLKIT games--graphically, and gameplay-wise.
 last update on 02 September, 2004, game by [Travis Barker](forums/profile.php?mode=viewprofile&u=3337)

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12392"
 written: "2004-12-10T02:33:00"
 last_post: "2004-12-10T19:15:00"
 date_confidence: "exact"
-captured: ["20050117155134"]
+captured: ["20050117155134", "20050125195039"]
 author: "machsprinter"
 repliers: ["seveneternal", "Koh Wei Zane", "Nick", "zyrshnikashnu", "khin", "Gnarf", "Delano"]
 authors: ["machsprinter", "seveneternal", "Koh Wei Zane", "Nick", "zyrshnikashnu", "khin", "Gnarf", "Delano"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_137613_amp_", captured: "20050117155134", sha256: "150a94394e9df2fe42865daf1f7559a98db1e46283bba36be8f797edc4bf1778", wayback_url: "https://web.archive.org/web/20050117155134/http://www.toolkitzone.com/forums/viewtopic.php?p=137613&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12392_amp_", captured: "20050125195039", sha256: "3527fae061422a0ba6ea19094a00d59b7468992fa6d6ff36be888b35d149750b", wayback_url: "https://web.archive.org/web/20050125195039/http://www.toolkitzone.com/forums/viewtopic.php?t=12392&amp="}
 links:
   - {url: "http://www.toolkitzone.com/fileman/images/350.PNG", status: "captured", local: "wayback/toolkitzone.com/fileman/images/350.PNG"}
   - {url: "http://www.toolkitzone.com/stuff/files/3204/Shop.png", status: "never-captured", local: null}

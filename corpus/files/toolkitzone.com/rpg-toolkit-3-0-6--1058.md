@@ -16,7 +16,7 @@ f_author_source: "CBM & Contributors"
 f_name: "RPG Toolkit 3.0.6"
 f_submitted_by: "Xavier"
 f_version: "3.0.6"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/fileman.php__id_3_file_1058", captured: "20060428002207", sha256: "f7fe615004724b9be19ccf1c03309405cbd31a4817b141587b993df7ca0702fb", wayback_url: "https://web.archive.org/web/20060428002207/http://www.toolkitzone.com/fileman.php?id=3&file=1058"}
   - {path: "wayback/toolkitzone.com/fileman.php__id_7_file_1058", captured: "20060515200959", sha256: "a248a88e1281189e4441f3146c1d822c54673cd3eac4fac84ccdee16a17d100f", wayback_url: "https://web.archive.org/web/20060515200959/http://www.toolkitzone.com:80/fileman.php?id=7&file=1058&PHPSESSID=9c02af9a21adcb461753e477b247805f"}
@@ -26,13 +26,17 @@ source_captures:
 
 # RPG Toolkit 3.0.6
 
-The bugfix only release is here to address a whole array of issues in the editor and engine that have plagued users in recent versions. For a full list of fixes, click . Contributors for this release were Colin, Delano and Occasionally_Correct. Private testers were Ashe, Caliber Mengsk, Codester, Khin, oblivious_casualty, RDemusX and Serge. [here](library.php?mode=read&doc=217)
+The bugfix only release is here to address a whole array of issues in the editor and engine that have plagued users in recent versions. For a full list of fixes, click [here](library.php?mode=read&doc=217).
+Contributors for this release were Colin, Delano and Occasionally_Correct. Private testers were Ashe, Caliber Mengsk, Codester, Khin, oblivious_casualty, RDemusX and Serge.
 05 April, 2005
-This is great. It works with Win98 SE. What crashes with the TK3.0.5 now works here. I think I would be starting my projects here from now on.
+This is great.
+It works with Win98 SE. What crashes with the TK3.0.5 now works here.
+I think I would be starting my projects here from now on.
 05 April, 2005
 Wow! With this, I can start working on TBOC in TK3! Best Toolkit yet! 5 stars!
 05 April, 2005
-It actually still has a bug When you test play the screen flashes non-stop, everything else is ok.
+It actually still has a bug
+When you test play the screen flashes non-stop, everything else is ok.
 05 April, 2005
 That's because of VSync being off... It may be a good idea for TK3 to have a VSync option included... Too late for that suggestion now. x_x Newer video cards have an option to force VSync option, find it in your display properties.
 05 April, 2005
@@ -46,18 +50,22 @@ Yeeeeehah!!!! Patch time!!!
 12 April, 2005
 This might just be my computer but I have i sound in the title story that keeps repeating itself untill the board starts up, and i miss not being able to press up/down and left/right too move diaganally between obsticals (I didnt think that was a bug), Other then that im good. I just wish that in the next verson that you add text wrapping.
 14 April, 2005
-its all very nice the tk3 and so on but...... i do have a comment! I think tk3 is a bit laggy thats my opion and u dont have 2 say i am right but thats what i think!
+its all very nice the tk3 and so on but...... i do have a comment!
+I think tk3 is a bit laggy thats my opion and u dont have 2 say i am right but thats what i think!
 15 April, 2005
 Umm...the part where you can use the fill feature on the board doesnt work.
 17 April, 2005
 have they fixed the pushitem command yet in this update? Please answer, someone!
 18 April, 2005
-Follow the links, especially where it says "For a full list of fixes, click here". For the lazy; .
-<http://www.toolkitzone.com/library.php?mode=read&doc=216>
+Follow the links, especially where it says "For a full list of fixes, click here".
+For the lazy; <http://www.toolkitzone.com/library.php?mode=read&doc=216>.
 15 May, 2005
 I can't install the program after i download, help plz it said " This installion is corrupt. Please try download again" but i re download the program a few time, but it still say the same thing, help plz
 17 May, 2005
-on mine i still cant get it to run!!!what happends is open up the flash page and the tips but thats it!!!!!!!! they said they fixed that bug didnt they? could someone help!!!(my comp is XP) oh and yes i am running tk3.6
+on mine i still cant get it to run!!!what happends is open up the flash page and the tips but thats it!!!!!!!!
+they said they fixed that bug didnt they?
+could someone help!!!(my comp is XP)
+oh and yes i am running tk3.6
 01 June, 2005
 another thing the tk should have is anti-aliasing fonts, pics, etc. but definitely the BEST build yet, so little bugs, it's great.
 04 June, 2005
@@ -73,13 +81,15 @@ Hi! New here. Do any of you guys know where I can get an "uncorrupt" download of
 05 October, 2005
 oh...i hope it works with windows 2000...
 07 November, 2005
-It doesnt work with XP Service Pack1 or 2 Wait till the next release
+It doesnt work with XP Service Pack1 or 2
+Wait till the next release
 22 November, 2005
 yes it does, i downloaded it on service pack 1 and now i have service pack 2 and its perfect. It should work, just try redownloading it or something.
 14 December, 2005
 yo i cant get on it says i need actkrt3.dll,freeimage.dll,and audiere.dll in the working how do i do that?
 18 December, 2005
-Its nice, I enjoy it. On another note, lets restrain ourselves from posting stupid comments , and jamie inorder to get those .dll files you have to download them and place them in the correct folder, so go to google and search for those files.
+Its nice, I enjoy it.
+On another note, lets restrain ourselves from posting stupid comments , and jamie inorder to get those .dll files you have to download them and place them in the correct folder, so go to google and search for those files.
 14 February, 2006
 I cant get it to work!! it says file is corrupted no matter how many times i download it, cannot install. anyone tell me WHY??? btw i read all the faqs but nothing helps.
 20 February, 2006
@@ -88,4 +98,3 @@ Please fix TK3's BS T_T It's so much more buggy than TK2's, why didn't they just
 This is hella alot better then Sphere..Sphere is one of the hardest...This is really good if its your first time making an RPG video game. :D
 03 April, 2006
 Mine wont work i will try to download it and the download pop up will say that its currupt so i cant dowload the thing :(
-**Browse Sections**

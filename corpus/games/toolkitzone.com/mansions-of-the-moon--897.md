@@ -12,26 +12,26 @@ author: "RDemusX"
 repliers: []
 authors: ["RDemusX"]
 comments_present: 0
-f_description: "An advanced civillization from the future, is searching for a planet that can sustain life, since they destroyed thier home planet Earth. The people of Earth want to know what exactly went wrong the first time. RDX"
+f_description: "An advanced civillization from the future, is searching for a planet that can sustain life, since they destroyed thier home planet Earth. The people of Earth want to know what exactly went wrong the first time."
 f_led_by: "RDemusX"
 f_other_members: "gargamel"
 f_rating: "65 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__game_897", captured: "20051218073918", sha256: "0dee6978d1ae37f9e140951f1a123632c5cda09e9ab07f90c940f02afa15c5bf", wayback_url: "https://web.archive.org/web/20051218073918/http://toolkitzone.com:80/games.php?game=897&PHPSESSID=94e7c25786ffc77345af693370ff26e4"}
 ---
 
 # Mansions Of The Moon
 
-An advanced civillization from the future, is searching for a planet that can sustain life, since they destroyed thier home planet Earth. The people of Earth want to know what exactly went wrong the first time. RDX
+An advanced civillization from the future, is searching for a planet that can sustain life, since they destroyed thier home planet Earth. The people of Earth want to know what exactly went wrong the first time.
+RDX
 **Mansions Of The Moon**
 March 22 2005, 4:13 am
-I finally uploaded the Full Menu Demo which comes with one character to test along with two baords. I would appreciate any bugs to be posted at my forum ... in the correct topic ... Thanx RDX...
-**Latest File**
+I finally uploaded the Full Menu Demo which comes with one character to test along with two baords. I would appreciate any bugs to be posted at my forum ... in the correct topic ...
+Thanx
 March 21 2005, 7:51 am
-Now I have updated with two boards instead of one. Just thought more right now would be a little better. RDX...
+Now I have updated with two boards instead of one. Just thought more right now would be a little better.
 [![Newest](games/phpThumb.php?src=../mygames/images/897/4189.gif&w=110)](games.php?image=4189)
 [![New](games/phpThumb.php?src=../mygames/images/897/4188.gif&w=110)](games.php?image=4188)
 [![FMV Screen ...](games/phpThumb.php?src=../mygames/images/897/2549.gif&w=110)](games.php?image=2549)

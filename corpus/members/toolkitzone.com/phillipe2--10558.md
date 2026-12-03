@@ -18,7 +18,7 @@ f_last_visit: "October 7th 2006"
 f_rank: "Member"
 f_rankings: "No rankings."
 f_username: "phillipe2"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/community.php__user_10558", captured: "20100101181831", sha256: "2b053be95db3672225d23cb975beb0c8ce03ec5078579750c814accec9733e40", wayback_url: "https://web.archive.org/web/20100101181831/http://toolkitzone.com/community.php?user=10558"}
 ---
@@ -26,7 +26,5 @@ source_captures:
 # phillipe2
 
 **ICQ:**
-**MSN:**
-(redacted: email)
 Posted on Monday 2.56pm, April 10th, 2006
-i've seen the game and the concept simply blows me away. now i see you dont have much of a story..... i was wondering if you needed any help in that direction? i mean i can write custom stories. oh, and with custom stories i mean you tell me what you want, and i whip it up exactly the way you wa... [more![More](templates/default/images/icons/more.gif)](games.php?page=803#c27888)
+i've seen the game and the concept simply blows me away. now i see you dont have much of a story..... i was wondering if you needed any help in that direction? i mean i can write custom stories. oh, and with custom stories i mean you tell me what you want, and i whip it up exactly the way you wa... [more ![More](templates/default/images/icons/more.gif)](games.php?page=803#c27888)

@@ -2,7 +2,7 @@
 kind: page
 id: "otr.mysticsoftware.net/otr.mysticsoftware.net/?i=churchoftk"
 site: "otr.mysticsoftware.net"
-title: "Never Eat Shredded Wheat"
+title: "The Church of TK"
 original_url: "http://otr.mysticsoftware.net/?i=churchoftk"
 written: null
 date_confidence: "unknown"
@@ -12,14 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/otr.mysticsoftware.net/__i_churchoftk_amp_3BPHPSESSID_4d5e5dec119d42bc707b0cab69de5050", captured: "20070114220504", sha256: "b14e5f37f49e02346438428aace07d4be58ec5fff4793dd9170da74db0303f72", wayback_url: "https://web.archive.org/web/20070114220504/http://otr.mysticsoftware.net/?i=churchoftk&amp%3BPHPSESSID=4d5e5dec119d42bc707b0cab69de5050"}
 ---
 
-# Never Eat Shredded Wheat
+# The Church of TK
 
-The Church of TK
 Hierarchy
 - CBM, the Great Old One
 - His Earthly Disciples:
@@ -28,7 +27,6 @@ Hierarchy
 - Mr. Diddums, Gooey TK Emperor
 - Asimir, Somewhat of Something
 - Knights of TK
-- Rob
 - bracken
 - gcn_zelda
 - jello

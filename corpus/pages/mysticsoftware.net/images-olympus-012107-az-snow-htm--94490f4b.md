@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/images/olympus/012107/az_snow.htm", captured: "20081120074626", sha256: "be7bbd712ff2d6428996f35d89b6bf244b9d0cb905f957c112d8fb113124cdfc", wayback_url: "https://web.archive.org/web/20081120074626/http://www.mysticsoftware.net/images/olympus/012107/az_snow.htm"}
 ---

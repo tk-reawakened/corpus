@@ -16,8 +16,7 @@ f_description: "An adventure throughout the land of lynisia fighting darkness an
 f_led_by: "Alexol"
 f_rating: "0 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__game_1793", captured: "20060223004925", sha256: "b0c78e280f27cc6f0a36d364a2252aea070b676ec40927f9912dac8b636e705d", wayback_url: "https://web.archive.org/web/20060223004925/http://www.toolkitzone.com:80/games.php?game=1793&PHPSESSID=4f9de47f615cdf7ab322fff0e26afc0c"}
   - {path: "wayback/toolkitzone.com/games.php__mode_files_view_1_game_1793", captured: "20060614184846", sha256: "1d749bb81a7cf23ed21116b2c12d325c018d89063b53733676e9de97104aec23", wayback_url: "https://web.archive.org/web/20060614184846/http://toolkitzone.com:80/games.php?mode=files&view=1&game=1793&PHPSESSID=791c6df67d51ddcefe299c1fee2b9cdd"}
@@ -37,7 +36,7 @@ source_captures:
 An adventure throughout the land of lynisia fighting darkness and the evil empire
 **Millenial Symphonia**
 February 15 2006, 10:08 am
-After about 16 hours of work on the game The whole folder got corrupted and deleted itself, fortunately about 8 hours has been saved due to backing up ...
+After about 16 hours of work on the game The whole folder got corrupted and deleted itself, fortunately about 8 hours has been saved due to backing up
 [![Save/Load Screen](games/phpThumb.php?src=../mygames/images/1793/5661.PNG&w=110)](games.php?image=5661)
 [![Professor Green\'s Class](games/phpThumb.php?src=../mygames/images/1793/5656.PNG&w=110)](games.php?image=5656)
 [![Title Screen](games/phpThumb.php?src=../mygames/images/1793/5637.png&w=110)](games.php?image=5637)
@@ -51,3 +50,32 @@ This is the coding for the lod part of the game, once again the screenshot is th
 February 14 2006, 12:38 pm
 This is the coding for the save bit of my game The Screenshot is the actual screen
 [![Professor Green\'s Class](games/phpThumb.php?src=../mygames/images/1793/5656.PNG&w=175)](games.php?image=5656)
+
+## About
+
+**Begining Plot**
+Last Updated: February 13 2006, 7:20 am
+You start off in the school of mana in the capital of Xi'le, you are playing as the famous monster hunter and reasearcher Alexol Green. Suddenly you here a noise outside and see that the army fighter ship the phantom has landed. You go out to greet the army to find that it is your childhood friend Silfer. She asks you to come aboard and speaks with much urgency in her tone. "The Clouzilian Empire is trying to make the mana wells impure so that they can collect dark mana and restore the dark god Hydrae!"
+She then asks you if you could take the High priestess Heletia around the world making the impure mana wells pure again...
+
+## Pages
+
+**Pages** (2)
+This is the coding for the lod part of the game, once again the screenshot is the load screen...
+This is the coding for the save bit of my game The Screenshot is the actual screen...
+
+## News
+
+**News Items** (2)
+February 13 2006, 7:28 am
+The first Demo I believe will bw ready by the end of march but depending on how much time I spend on Glacia it could be longer...
+
+## Media
+
+Found a media item for this game? Then click [here](games.php?mode=media&view=report&game=1793) and tell us about it!
+
+## mode=files, view=1
+
+**Demo Folder** (1)
+April 23 2006, 2:16 pm
+This Demo allows you to visit three boards and have a conversation with a spirit...

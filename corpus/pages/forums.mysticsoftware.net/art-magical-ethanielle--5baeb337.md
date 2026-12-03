@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/magical_ethanielle"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Magical Ethanielle"
 original_url: "http://forums.mysticsoftware.net/art/magical_ethanielle"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/magical_ethanielle", captured: "20220123113207", sha256: "2131e8ccf6edc546aec88da4bea0e051d9f068e2edea7afe3766ef9e259d9e1b", wayback_url: "https://web.archive.org/web/20220123113207/http://forums.mysticsoftware.net/art/magical_ethanielle"}
 ---
 
-# - Menu ☰
+# Magical Ethanielle
 
-Magical Ethanielle
 [![](/i/standard/magical_ethanielle.png)](/art/magical_ethanielle?size=big)
-| [Big Version](/art/magical_ethanielle?size=big) [Download Hi-Res](/i/full/magical_ethanielle.png)
-Magical Ethanielle
+[Big Version](/art/magical_ethanielle?size=big) | [Download Hi-Res](/i/full/magical_ethanielle.png)
 Drawn **November 1st, 2015**
 Happens to the best of us.
 [url=https://art.by.virmir.com/art/magical_ethanielle][img]https://art.by.virmir.com/i/thumb/magical_ethanielle.png[/img][/url]

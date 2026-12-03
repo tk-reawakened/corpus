@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=4658"
 written: "2004-06-18T07:31:00"
 last_post: "2004-09-19T06:05:00"
 date_confidence: "exact"
-captured: ["20050121023650"]
+captured: ["20050121023650", "20050130093505"]
 author: "Gnarf"
 repliers: ["joeboxers", "Deathy", "Moo Of Doom", "Akura_TheDragonBlader", "eternal gladiator", "Dark Paladin"]
 authors: ["Gnarf", "joeboxers", "Deathy", "Moo Of Doom", "Akura_TheDragonBlader", "eternal gladiator", "Dark Paladin"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_96766_amp_", captured: "20050121023650", sha256: "d7538d256c391419ec2c390ec534ff52db75473097718d245f7d0ac30a99e1cf", wayback_url: "https://web.archive.org/web/20050121023650/http://www.toolkitzone.com/forums/viewtopic.php?p=96766&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_4658_amp_", captured: "20050130093505", sha256: "144358e133f5ce3dcf3ed8191d5236154b718e97a990d21f6e0db8d01800e210", wayback_url: "https://web.archive.org/web/20050130093505/http://www.toolkitzone.com/forums/viewtopic.php?t=4658&amp="}
 links:
   - {url: "http://img.photobucket.com/albums/v298/dorkpaladin/ArchlordZerato.png", status: "external", local: null}
   - {url: "http://www.posergallery.com/wip/20040618-132535.jpg", status: "external", local: null}

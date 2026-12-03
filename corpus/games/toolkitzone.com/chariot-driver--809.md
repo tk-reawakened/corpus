@@ -12,13 +12,13 @@ author: "tc"
 repliers: []
 authors: ["tc"]
 comments_present: 0
+f_about: "No information added."
 f_description: "you are karel a chariotdriver and you must kill kaldra to save the world, kaldra is a evil demon how is sommund by his evil followers, in your yourny you must fight against the followers of kaldra and ad the end you will fight against kaldra( this game is just a game i make to discover the tk)"
 f_led_by: "tc"
 f_rating: "2 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
 f_website: "tc\\'s games(dutch)"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__game_809", captured: "20060304144252", sha256: "128a9dc4ad40dc8820606c8a80164c6178ca3941d97e9cf8793d666305455ca4", wayback_url: "https://web.archive.org/web/20060304144252/http://www.toolkitzone.com:80/games.php?game=809&PHPSESSID=b425d785ec2d7108d407c1d97d428595"}
   - {path: "wayback/toolkitzone.com/games.php__mode_news_game_809", captured: "20060316205326", sha256: "7a196777cd48ab145f5457c06a0f78c7b38d5d2812328b11deeacf2a1ba67b01", wayback_url: "https://web.archive.org/web/20060316205326/http://www.toolkitzone.com:80/games.php?mode=news&game=809&PHPSESSID=b425d785ec2d7108d407c1d97d428595"}
@@ -37,13 +37,5 @@ source_captures:
 
 you are karel a chariotdriver and you must kill kaldra to save the world, kaldra is a evil demon how is sommund by his evil followers, in your yourny you must fight against the followers of kaldra and ad the end you will fight against kaldra( this game is just a game i make to discover the tk)
 **chariot driver**
-Found a media item for this game? Then click and tell us about it! [here](games.php?mode=media&view=report&game=809)
-**Review Media**
-0 items
-**Preview Media**
-0 items
-**Interview Media**
-0 items
-**Other Media**
-0 items
+Found a media item for this game? Then click [here](games.php?mode=media&view=report&game=809) and tell us about it!
 [![screenshot](games/phpThumb.php?src=../mygames/images/809/2318.JPG&w=175)](games.php?image=2318)

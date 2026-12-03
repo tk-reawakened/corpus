@@ -20,8 +20,8 @@ pages_present: []
 pages_total: null
 posts_per_page: null
 complete: null
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/mysticsoftware.net/darkage.mysticsoftware.net/viewmessage.php__id_1514_comefrom_-13", captured: "20050315073902", sha256: "8b1b0591fe2bd054a2800ba7f1c0d636b47920df72de4b6e119e1daf31928f1d", wayback_url: "https://web.archive.org/web/20050315073902/http://darkage.mysticsoftware.net/viewmessage.php?id=1514&comefrom=-13"}
@@ -34,4 +34,6 @@ links: []
 
 **Cool, and funny...**
 
-*(no text captured)*
+yet weird...and Happy New Year!
+And aside from the weird looks,
+pretty impressive!

@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 f_about: "The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects."
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/library.php__user_3770", captured: "20060614013658", sha256: "50cad9a57afa56fc008988844bfff26d815f2803a5e942cfb7f7c4306902d4fa", wayback_url: "https://web.archive.org/web/20060614013658/http://www.toolkitzone.com/library.php?user=3770"}
 ---
@@ -26,8 +26,8 @@ The hobby of game creation is not a simple one, it's all to easy to become frust
 The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects.
 **Single Keyword**
 **Search In**
-keywords author
+keywordsauthor
 **Results per Page**
-5 10 20 30 40 50
+51020304050
 **Sort By**
-author date added title type
+authordate addedtitletype

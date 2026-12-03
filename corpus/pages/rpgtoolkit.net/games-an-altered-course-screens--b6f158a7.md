@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net-asof2016/games/an-altered-course/screens/index", captured: "20141204141635", sha256: "c7a1b08cb47a825cd4c414af59fbc99d2029cac22991cad86e735628192b374b", wayback_url: "https://web.archive.org/web/20141204141635/http://rpgtoolkit.net/games/an-altered-course/screens/"}
   - {path: "wayback/rpgtoolkit.net/games/an-altered-course/screens/index", captured: "20141204141635", sha256: "c7a1b08cb47a825cd4c414af59fbc99d2029cac22991cad86e735628192b374b", wayback_url: "https://web.archive.org/web/20141204141635/http://rpgtoolkit.net/games/an-altered-course/screens/"}

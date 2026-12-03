@@ -17,8 +17,7 @@ f_led_by: "weirdo"
 f_other_members: "acelove25"
 f_rating: "4 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__game_1745", captured: "20060713213357", sha256: "6ce84a1c644d7deb6e6f931b1771938bf1f1de6a3dc31edfdb00f6ed761b7618", wayback_url: "https://web.archive.org/web/20060713213357/http://toolkitzone.com:80/games.php?game=1745&PHPSESSID=4c9e79ed7a876d2ebb616a0ece992cb6"}
 ---
@@ -28,7 +27,7 @@ source_captures:
 Fly through space buying and selling goods, killing pirates, and preying on inoccent traders. Based on the Palm game Space Traders.
 **SpaceVenture**
 July 9 2006, 7:40 pm
-I have returned to this project after a long time. Grimassault has made a couple more music files. I'm starting on some ideas for . This might actually be a decent game in a... [goods to trade](http://www.toolkitzone.com/games.php?gpage=902) **[ ] [more](games.php?news=3565)**
+I have returned to this project after a long time. Grimassault has made a couple more music files. I'm starting on some ideas for [goods to trade](http://www.toolkitzone.com/games.php?gpage=902). This might actually be a decent game in a... **[ [more](games.php?news=3565)]**
 [![XF-12 Concept](games/phpThumb.php?src=../mygames/images/1745/6844.jpg&w=110)](games.php?image=6844)
 [![Title Screen](games/phpThumb.php?src=../mygames/images/1745/6819.jpg&w=110)](games.php?image=6819)
 [![Ship Concept Art](games/phpThumb.php?src=../mygames/images/1745/5453.PNG&w=110)](games.php?image=5453)

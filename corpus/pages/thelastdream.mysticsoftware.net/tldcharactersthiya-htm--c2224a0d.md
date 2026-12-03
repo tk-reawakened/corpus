@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 f_name: "Thiya"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/thelastdream.mysticsoftware.net/tldcharactersthiya.htm", captured: "20020705065306", sha256: "23c32ea9641c4b918d9878c3ed61f167f3e9cdf225b8ea1e2d6700a6f1b5e74a", wayback_url: "https://web.archive.org/web/20020705065306/http://thelastdream.mysticsoftware.net/tldcharactersthiya.htm"}
 ---

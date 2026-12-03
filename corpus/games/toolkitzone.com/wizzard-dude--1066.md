@@ -12,12 +12,12 @@ author: "tc"
 repliers: []
 authors: ["tc"]
 comments_present: 0
+f_about: "No information added."
 f_description: "you are the sudent of a wizard"
 f_led_by: "tc"
 f_rating: "3 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__game_1066", captured: "20060304144446", sha256: "9025a771553020c106b0585e31a168c28959ab5ea59618377957890c2894f02f", wayback_url: "https://web.archive.org/web/20060304144446/http://www.toolkitzone.com:80/games.php?game=1066&PHPSESSID=b425d785ec2d7108d407c1d97d428595"}
   - {path: "wayback/toolkitzone.com/games.php__mode_pages_game_1066", captured: "20060314102708", sha256: "e0271a46aef0f50a0bd1062feb79b5070782caeb5b894f0b064a40f7f2e301a0", wayback_url: "https://web.archive.org/web/20060314102708/http://www.toolkitzone.com:80/games.php?mode=pages&game=1066&PHPSESSID=b425d785ec2d7108d407c1d97d428595"}
@@ -36,13 +36,5 @@ source_captures:
 
 you are the sudent of a wizard
 **wizzard dude**
-Found a media item for this game? Then click and tell us about it! [here](games.php?mode=media&view=report&game=1066)
-**Review Media**
-0 items
-**Preview Media**
-0 items
-**Interview Media**
-0 items
-**Other Media**
-0 items
+Found a media item for this game? Then click [here](games.php?mode=media&view=report&game=1066) and tell us about it!
 [![out side](games/phpThumb.php?src=../mygames/images/1066/2671.JPG&w=175)](games.php?image=2671)

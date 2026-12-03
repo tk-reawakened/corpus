@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=7113"
 written: "2004-08-13T09:44:00"
 last_post: "2004-08-14T15:30:00"
 date_confidence: "exact"
-captured: ["20040915043637"]
+captured: ["20040915043637", "20040918235946"]
 author: "muffinman"
 repliers: ["khaldore", "zzz"]
 authors: ["muffinman", "khaldore", "zzz"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_75286_amp_", captured: "20040915043637", sha256: "9454207b6453856afe9ecfa3dcca72ee850888ae36bc27115b3d6837df8d7f42", wayback_url: "https://web.archive.org/web/20040915043637/http://www.toolkitzone.com/forums/viewtopic.php?p=75286&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_7113_amp_", captured: "20040918235946", sha256: "52330662bf81046324f3a66454c5c8e8e1adbb0b8b8d4dc3b4dd302fde757906", wayback_url: "https://web.archive.org/web/20040918235946/http://www.toolkitzone.com/forums/viewtopic.php?t=7113&amp="}
 links:
   - {url: "http://img55.exs.cx/img55/5484/Swordoffate.gif", status: "external", local: null}
   - {url: "http://img72.exs.cx/img72/6003/Link-AnimatedB.gif", status: "external", local: null}

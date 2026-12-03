@@ -17,8 +17,7 @@ f_led_by: "jpsmtm"
 f_other_members: "shadowoflinux"
 f_rating: "4 votes cast"
 f_status: "Demo"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_5676", captured: "20060312230258", sha256: "bafa0212aac30bc1346ce585d872cb2b4c2c7bb8dd4372132129c74714bf6b1e", wayback_url: "https://web.archive.org/web/20060312230258/http://toolkitzone.com/games.php?image=5676"}
 ---

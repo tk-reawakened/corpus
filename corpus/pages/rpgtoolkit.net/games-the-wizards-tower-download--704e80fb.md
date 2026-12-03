@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/games/the-wizards-tower/download/index", captured: "20141203164237", sha256: "ea3d822001aeaf4f96cb416235b22e023f845a7e8483dc9d6b525316722f04ef", wayback_url: "https://web.archive.org/web/20141203164237/http://rpgtoolkit.net/games/the-wizards-tower/download/"}
 ---
@@ -35,4 +35,4 @@ Recently downloaded by...
 [![Shao](thumb/40/community/images/avatars/upload/4177_1384514417.png)](member/shao/)
 [![Marz](thumb/40/community/images/avatars/upload/86425383345de15b08496f.jpg)](member/marz/)
 [![Sirdeanalot](thumb/40/community/images/avatars/upload/29735_1417550804.png)](member/sirdeanalot/)
-Downloaded times **140**
+Downloaded **140** times

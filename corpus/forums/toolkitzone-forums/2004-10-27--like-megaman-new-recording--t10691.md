@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=10691"
 written: "2004-10-27T02:10:00"
 last_post: "2004-10-27T14:22:00"
 date_confidence: "exact"
-captured: ["20050109194008"]
+captured: ["20050109194008", "20050121203719"]
 author: "t0m"
 repliers: ["Randy", "seveneternal", "DarkwinterDreams"]
 authors: ["t0m", "Randy", "seveneternal", "DarkwinterDreams"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_117762_amp_", captured: "20050109194008", sha256: "690b355e7210c745b01338ac2a750dd94f7d7cb74a84c04863e1582ff29c0e55", wayback_url: "https://web.archive.org/web/20050109194008/http://www.toolkitzone.com/forums/viewtopic.php?p=117762&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_10691_amp_", captured: "20050121203719", sha256: "be49aee278e20dc08b221f48f2013b892ccb857b43c984bb7c56946eb070a8b9", wayback_url: "https://web.archive.org/web/20050121203719/http://www.toolkitzone.com/forums/viewtopic.php?t=10691&amp="}
 links:
   - {url: "http://www.mire.alt-man.co.uk/megaman_wily.mp3", status: "external", local: null}
 ---

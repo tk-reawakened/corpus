@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/gamestudio43.mysticsoftware.net/graphic.htm", captured: "20040902063302", sha256: "7c88990643e46ddaa161e29b7d7c63d71084fb0ef4d1d11d48f1b1eac122c9f6", wayback_url: "https://web.archive.org/web/20040902063302/http://gamestudio43.mysticsoftware.net/graphic.htm"}
 ---
@@ -83,4 +83,4 @@ Cost in USD
 38.04
 For any other sizes (bigger than 100x100) not indicated, simply calculate by using this method: **[ (image width x height) / (100 x 100) ] x [ price indicated in red box]**
 *Above calculation do not apply to images smaller than 100x100... instead you will be charged with the base price indicated in the red box.*
-*Got other questions?Ask Me.
+*Got other questions? Ask Me.

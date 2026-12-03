@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/zeok.mysticsoftware.net/download.htm", captured: "20021012183456", sha256: "3161e73f67ac887965add1df3478aba615c8e86c909be5dbe68d53abc6bbb151", wayback_url: "https://web.archive.org/web/20021012183456/http://zeok.mysticsoftware.net/download.htm"}
   - {path: "wayback/mysticsoftware.net/zeok.mysticsoftware.net/download.htm-78f007", captured: "20021012183456", sha256: "3161e73f67ac887965add1df3478aba615c8e86c909be5dbe68d53abc6bbb151", wayback_url: "https://web.archive.org/web/20021012183456/http://zeok.mysticsoftware.net/download.htm"}

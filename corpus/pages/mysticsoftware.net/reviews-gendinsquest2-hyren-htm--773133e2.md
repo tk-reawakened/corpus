@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/reviews/gendinsquest2_hyren.htm", captured: "20020816121121", sha256: "1f78cc3673b7859e0715b78cb8583c1a21dad6f13f9baecc3a68fdf2b0666163", wayback_url: "https://web.archive.org/web/20020816121121/http://www.mysticsoftware.net/reviews/gendinsquest2_hyren.htm"}
 ---
@@ -32,6 +32,7 @@ source_captures:
 ![](../images/top-ne.gif)
 ![](../images/top-w.gif)
 Plug-ins
+- Savage
 ![](../images/top-e.gif)
 ![](../images/top-sw.gif)
 ![](../images/top-s.gif)
@@ -41,7 +42,8 @@ Plug-ins
 ![](../images/top-ne.gif)
 ![](../images/top-w.gif)
 **Gendin's Quest 2**
-Reviewer: Hyren Game Author: Doc Wellsy
+Reviewer: Hyren
+Game Author: Doc Wellsy
 **Story 8/10**
 Fairly original story. These three amulets were stolen and the prince tries to recover them so he runs away. Then you have to go find him and then the amulets.
 **Graphics 8.5/10**

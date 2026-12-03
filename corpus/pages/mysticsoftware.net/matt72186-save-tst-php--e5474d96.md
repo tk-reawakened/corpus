@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/matt72186/save_tst.php", captured: "20041130132014", sha256: "915a43d92fea5f516876ba20bf6cbee768604d08e341f2e98e7c42c8b62a05a2", wayback_url: "https://web.archive.org/web/20041130132014/http://mysticsoftware.net/matt72186/save_tst.php"}
 ---
@@ -20,6 +20,7 @@ source_captures:
 # Tileset Image Generator (Demo)
 
 Select a tileset file to generate an image:
-Known problems: Note: I currently do not have plans to support isometric tilesets, but it is a possibility in the future as the development of *.iso tiles continues
+Known problems:
 *Isometric tilesets do not work.
+Note: I currently do not have plans to support isometric tilesets, but it is a possibility in the future as the development of *.iso tiles continues
 [Get the Source!](rpgtoolkit_tst.rar)

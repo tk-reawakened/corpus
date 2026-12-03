@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=6973"
 written: "2004-08-10T17:31:00"
 last_post: "2004-08-13T11:50:00"
 date_confidence: "exact"
-captured: ["20040818045938", "20050120115640"]
+captured: ["20040818045938", "20050120115640", "20050130093741"]
 author: "RPG fan #1"
 repliers: ["ViperCat"]
 authors: ["RPG fan #1", "ViperCat"]
@@ -20,12 +20,13 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_72896_amp_", captured: "20040818045938", sha256: "afbd9600473a1b42e95d15f9a199da3eb6e984e806aea505b43093d6d0e8c6fc", wayback_url: "https://web.archive.org/web/20040818045938/http://www.toolkitzone.com/forums/viewtopic.php?p=72896&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_74624_amp_", captured: "20050120115640", sha256: "650de805ee5927a595c39e956710fb4e5988574978995c351f063c767bc51c0e", wayback_url: "https://web.archive.org/web/20050120115640/http://www.toolkitzone.com/forums/viewtopic.php?p=74624&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_6973_amp_", captured: "20050130093741", sha256: "bc194bbfefb85e78e82714f4e7f85d75126e34d5449e7efde0ddd89d4e0544a7", wayback_url: "https://web.archive.org/web/20050130093741/http://www.toolkitzone.com/forums/viewtopic.php?t=6973&amp="}
 links:
   - {url: "http://www.posergallery.com/wip/20040807-2151.gif", status: "external", local: null}
 ---

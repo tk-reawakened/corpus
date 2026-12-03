@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12507"
 written: "2004-12-12T13:59:00"
 last_post: "2004-12-12T20:27:00"
 date_confidence: "exact"
-captured: ["20041228072710"]
+captured: ["20041228072710", "20050106135246"]
 author: "Buzzkill2000"
 repliers: ["Woozy", "Angel of Death", "sivart", "Caliber Mengsk"]
 authors: ["Buzzkill2000", "Woozy", "Angel of Death", "sivart", "Caliber Mengsk"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_138577_amp_", captured: "20041228072710", sha256: "eb15609d850cca1d0257f6e251e1079e5cda13a7bc7c3ffa6bfa931ee104ee4f", wayback_url: "https://web.archive.org/web/20041228072710/http://www.toolkitzone.com/forums/viewtopic.php?p=138577&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12507_amp_", captured: "20050106135246", sha256: "d32f0fb5c5ae79b21ff4cff6419608630877ec40323f6f22589c39c45fb299c7", wayback_url: "https://web.archive.org/web/20050106135246/http://www.toolkitzone.com/forums/viewtopic.php?t=12507&amp="}
 links:
   - {url: "http://www.toolkitzone.com/library.php?mode=read&doc=81", status: "captured", local: "wayback/toolkitzone.com/library.php__mode_read_doc_81"}
 ---

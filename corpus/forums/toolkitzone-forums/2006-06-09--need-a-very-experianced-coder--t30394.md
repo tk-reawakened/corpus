@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=30394"
 written: "2006-06-09T19:39:00"
 last_post: "2006-06-14T02:33:00"
 date_confidence: "exact"
-captured: ["20060621193839", "20060623043437"]
+captured: ["20060612065520", "20060612070827", "20060621193839", "20060623043437"]
 author: "ShrunkQuasar"
 repliers: ["forensixman", "Internet? whats that?", "ddl2829", "Malegnis", "greybara", "Quake", "phantom_x1986", "Drixinity", "Spiritus"]
 authors: ["ShrunkQuasar", "forensixman", "Internet? whats that?", "ddl2829", "Malegnis", "greybara", "Quake", "phantom_x1986", "Drixinity", "Spiritus"]
@@ -20,13 +20,15 @@ pages_present: [1]
 pages_total: 2
 posts_per_page: 15
 complete: false
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps:
   - {page: 2, start: 16, end: 30, url: "http://toolkitzone.com/forums/viewtopic.php?t=30394&start=15", reason: "never-captured"}
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_327365_amp_3Bsid_0c57ae130f48701185e9e82c931b6e62", captured: "20060621193839", sha256: "42ca191acc5f7744fa817633c98ae4d60301a886bc365169831fc524a2b21c72", wayback_url: "https://web.archive.org/web/20060621193839/http://toolkitzone.com/forums/viewtopic.php?p=327365&amp%3Bsid=0c57ae130f48701185e9e82c931b6e62"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_327386_amp_3Bsid_607d17dce845e208392ed0e4c4a22849", captured: "20060623043437", sha256: "423c07aae27fc58565b95a33c6dd7550dd1717c4173a3fadb71ede63449d47bb", wayback_url: "https://web.archive.org/web/20060623043437/http://toolkitzone.com/forums/viewtopic.php?p=327386&amp%3Bsid=607d17dce845e208392ed0e4c4a22849"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_30343_view_next", captured: "20060612065520", sha256: "b0a84270c279beea1cfb976a78fe0c017fb8619cbd724c3d72c84e7592a6bfe1", wayback_url: "https://web.archive.org/web/20060612065520/http://www.toolkitzone.com/forums/viewtopic.php?t=30343&view=next"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_30389_view_previous", captured: "20060612070827", sha256: "64167830c3edc0f98e46bd0f139078a813aaf452e3b1adde8a214016305b9f02", wayback_url: "https://web.archive.org/web/20060612070827/http://www.toolkitzone.com/forums/viewtopic.php?t=30389&view=previous"}
 links:
   - {url: "http://www.SOMEOTHERRPGMAKERzone.com", status: "external", local: null}
   - {url: "http://www.TOOLKITzone.com", status: "captured", local: "wayback/toolkitzone.com/index"}

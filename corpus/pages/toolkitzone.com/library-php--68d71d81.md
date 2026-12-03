@@ -14,7 +14,7 @@ authors: []
 comments_present: 0
 path: "Library > Programming"
 f_about: "The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects."
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/library.php__mode_browse_sec_30", captured: "20051107103439", sha256: "5c926865f925eba50c3365daa82471496c313c8e7c1ad016cfab9496ca4fc5c3", wayback_url: "https://web.archive.org/web/20051107103439/http://toolkitzone.com/library.php?mode=browse&sec=30"}
   - {path: "wayback/toolkitzone.com/library.php__mode_browse_sec_30-1aa256", captured: "20051107103439", sha256: "5c926865f925eba50c3365daa82471496c313c8e7c1ad016cfab9496ca4fc5c3", wayback_url: "https://web.archive.org/web/20051107103439/http://www.toolkitzone.com/library.php?mode=browse&sec=30"}
@@ -24,11 +24,11 @@ source_captures:
 
 **Library > Programming**
 **Sub-Categories**
-(4) **Documents**
+**Documents** (4)
 results per page
-5 10 20 30 40 50
+51020304050
 sort by
-author date added title type
+authordate addedtitletype
 Library > Programming
 August 1 2005, 11:27 am
 Lord Partikle discusses the history of the language and introduces the C++ hello world program.
@@ -44,8 +44,8 @@ Tutorial introducing the basics of web development language PHP for those comple
 The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects.
 **Single Keyword**
 **Search In**
-keywords author
+keywordsauthor
 **Results per Page**
-5 10 20 30 40 50
+51020304050
 **Sort By**
-author date added title type
+authordate addedtitletype

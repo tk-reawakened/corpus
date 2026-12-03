@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 f_about: "The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects."
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/library.php__user_31", captured: "20051030002144", sha256: "a619c3d344e9eb8e1556c686a2037ff4f4173ec064612201e78a7480537e3280", wayback_url: "https://web.archive.org/web/20051030002144/http://www.toolkitzone.com/library.php?user=31"}
 ---
@@ -29,8 +29,8 @@ Brand new series of weekly columns from Matt72186 all about using the new object
 The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects.
 **Single Keyword**
 **Search In**
-keywords author
+keywordsauthor
 **Results per Page**
-5 10 20 30 40 50
+51020304050
 **Sort By**
-author date added title type
+authordate addedtitletype

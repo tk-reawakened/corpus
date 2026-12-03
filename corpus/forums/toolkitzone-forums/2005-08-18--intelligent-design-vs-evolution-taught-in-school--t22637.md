@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=22637"
 written: "2005-08-18T20:17:00"
 last_post: "2005-08-22T20:59:00"
 date_confidence: "exact"
-captured: ["20051112092908", "20060112031636", "20060112031702", "20060112031728", "20060112031753", "20060112031817", "20060112031842", "20060112031912", "20060112031936", "20060112032001", "20060112032025", "20060112032053", "20060112032132", "20060112032158", "20060112032222", "20060112032245"]
+captured: ["20051018090624", "20051029113541", "20051107045449", "20051112092908", "20051112104055", "20060112031636", "20060112031702", "20060112031728", "20060112031753", "20060112031817", "20060112031842", "20060112031912", "20060112031936", "20060112032001", "20060112032025", "20060112032053", "20060112032132", "20060112032158", "20060112032222", "20060112032245", "20060112075001", "20060112090326", "20060112091424", "20060112091448"]
 author: "SidZero"
 repliers: ["Asimir", "Colin", "Ivan", "zyrshnikashnu", "RPGLand2000", "US Patriot"]
 authors: ["SidZero", "Asimir", "Colin", "Ivan", "zyrshnikashnu", "RPGLand2000", "US Patriot"]
@@ -20,8 +20,8 @@ pages_present: [1, 3]
 pages_total: 3
 posts_per_page: 15
 complete: false
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps:
   - {page: 2, start: 16, end: 30, url: "http://toolkitzone.com/forums/viewtopic.php?t=22637&start=15", reason: "capture-failed"}
 source_captures:
@@ -41,6 +41,14 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_248127_amp_3Bsid_7e752f6f73780c4ff0ac98ac0e78e461", captured: "20060112032222", sha256: "24393c1d58038c26a92d1fdd2a882fa8809ad03ebe1defc5b899005ef9ef9b27", wayback_url: "https://web.archive.org/web/20060112032222/http://www.toolkitzone.com/forums/viewtopic.php?p=248127&amp%3Bsid=7e752f6f73780c4ff0ac98ac0e78e461"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_248220_amp_3Bsid_7e752f6f73780c4ff0ac98ac0e78e461", captured: "20060112032245", sha256: "7f9c53b36de82243d4184caac4ed1f1e31d8fc884f99e57155f65dfa36db4bd7", wayback_url: "https://web.archive.org/web/20060112032245/http://www.toolkitzone.com/forums/viewtopic.php?p=248220&amp%3Bsid=7e752f6f73780c4ff0ac98ac0e78e461"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_249147_amp_3Bsid_8c29c353c8b0a6becc7c099580dd7ca0", captured: "20051112092908", sha256: "80fae18f9e804900216a0b08e740a480f8873e0657b6b0c0642f6325e84409b2", wayback_url: "https://web.archive.org/web/20051112092908/http://www.toolkitzone.com/forums/viewtopic.php?p=249147&amp%3Bsid=8c29c353c8b0a6becc7c099580dd7ca0"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_22637_amp_3Bpostdays_0_amp_3Bpostorder_asc_amp_3Bstart_15_amp_3Bsid_7e752f6f73780c4ff0ac98ac0e78e461", captured: "20060112091424", sha256: "dbb7d57c5b2a52cd8a899e133c135197a50ba5db5a2c262dca2ee584a9ec9c72", wayback_url: "https://web.archive.org/web/20060112091424/http://www.toolkitzone.com/forums/viewtopic.php?t=22637&amp%3Bpostdays=0&amp%3Bpostorder=asc&amp%3Bstart=15&amp%3Bsid=7e752f6f73780c4ff0ac98ac0e78e461"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_22637_amp_3Bpostdays_0_amp_3Bpostorder_asc_amp_3Bstart_30_amp_3Bsid_7e752f6f73780c4ff0ac98ac0e78e461", captured: "20060112091448", sha256: "a10834eb439a5aab0d6c1a772bef7707675e673cc5064c5a8ae2fbbea4e3fc4b", wayback_url: "https://web.archive.org/web/20060112091448/http://www.toolkitzone.com/forums/viewtopic.php?t=22637&amp%3Bpostdays=0&amp%3Bpostorder=asc&amp%3Bstart=30&amp%3Bsid=7e752f6f73780c4ff0ac98ac0e78e461"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_22637_amp_3Bsid_8c29c353c8b0a6becc7c099580dd7ca0", captured: "20051107045449", sha256: "5da2c4cc0656ce888e77f19649a347cb0a3a43ee94c9c060974386d06b257df3", wayback_url: "https://web.archive.org/web/20051107045449/http://www.toolkitzone.com/forums/viewtopic.php?t=22637&amp%3Bsid=8c29c353c8b0a6becc7c099580dd7ca0"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_22637_amp_3Bstart_0_amp_3Bsid_8c29c353c8b0a6becc7c099580dd7ca0", captured: "20051029113541", sha256: "2b589edcdca4843ee4d95bbc3d75a7a9bba150de3c58eb5ea6f454a0f0b033e1", wayback_url: "https://web.archive.org/web/20051029113541/http://www.toolkitzone.com/forums/viewtopic.php?t=22637&amp%3Bstart=0&amp%3Bsid=8c29c353c8b0a6becc7c099580dd7ca0"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_22637_amp_3Bstart_15_amp_3Bsid_8c29c353c8b0a6becc7c099580dd7ca0", captured: "20051018090624", sha256: "b8162261d93f61d7ba5e238fee5ae6f22b217df8ddf3966c3d93ae6b438635c3", wayback_url: "https://web.archive.org/web/20051018090624/http://www.toolkitzone.com/forums/viewtopic.php?t=22637&amp%3Bstart=15&amp%3Bsid=8c29c353c8b0a6becc7c099580dd7ca0"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_22637_amp_3Bstart_30_amp_3Bsid_8c29c353c8b0a6becc7c099580dd7ca0", captured: "20051112104055", sha256: "ca9ac5b39fad769ab27c6bdd9565385b3e900d8da264f91521c6d2d4e0bd83fc", wayback_url: "https://web.archive.org/web/20051112104055/http://www.toolkitzone.com/forums/viewtopic.php?t=22637&amp%3Bstart=30&amp%3Bsid=8c29c353c8b0a6becc7c099580dd7ca0"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_22637_amp_3Bview_next_amp_3Bsid_7e752f6f73780c4ff0ac98ac0e78e461", captured: "20060112075001", sha256: "4ce379e1d41bd45c41771afc8aa34d2141d0c87584063926a7cb2ba4bea744ff", wayback_url: "https://web.archive.org/web/20060112075001/http://www.toolkitzone.com/forums/viewtopic.php?t=22637&amp%3Bview=next&amp%3Bsid=7e752f6f73780c4ff0ac98ac0e78e461"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_22637_amp_3Bview_previous_amp_3Bsid_7e752f6f73780c4ff0ac98ac0e78e461", captured: "20060112090326", sha256: "117176b00b3647339eb5c82e372fceef6c17948788aa025f2bb802fbbfaffd63", wayback_url: "https://web.archive.org/web/20060112090326/http://www.toolkitzone.com/forums/viewtopic.php?t=22637&amp%3Bview=previous&amp%3Bsid=7e752f6f73780c4ff0ac98ac0e78e461"}
 links:
   - {url: "http://news.yahoo.com/s/space/20050818/sc_space/intelligentdesignandevolutionatthewhitehouse", status: "external", local: null}
 ---
@@ -70,7 +78,7 @@ I don't see intelligent design as a religious thing, so much as just one theory 
 
 ### Colin · 2005-08-18 20:36 · #B247614
 
-'Intelligent design' should obviously not be taught as a viable alternative to evolution because it is not a viable alternative to evolution. We can only teach alternatives that actually have equal support or at least close enough to equal support to make them actually alternatives. In the case of 'intelligent design', virtually no oneeven most Christiansfinds the lack of logic compelling. Teaching it in school would actually generate support for something that has none, but the people being taught this would not know that it not 'equal' in scope to evolution.
+'Intelligent design' should obviously not be taught as a viable alternative to evolution because it is not a viable alternative to evolution. We can only teach alternatives that actually have equal support or at least close enough to equal support to make them actually alternatives. In the case of 'intelligent design', virtually no one—even most Christians—finds the lack of logic compelling. Teaching it in school would actually generate support for something that has none, but the people being taught this would not know that it not 'equal' in scope to evolution.
 Then we have people who say that if one is really less true then the people being taught should be able to decide for themselves whether one is less true, but I find this notion ridiculous. The fools who believe 'intelligent design' (once again, this is not most Christians) would love to teach it to elementary school students who are not capable of making their own decisions, and will instead accept it as a viable alternative. Trying to pass 'intelligent design' as science to elementary school students (or any students) is a purely political move, and just should not happen.
 
 ### Asimir · 2005-08-18 20:47 · #B247619
@@ -108,7 +116,7 @@ Err... that's not what we're talking about at all Neutral
 
 **Colin wrote:**
 
-> 'Intelligent design' should obviously not be taught as a viable alternative to evolution because it is not a viable alternative to evolution. We can only teach alternatives that actually have equal support or at least close enough to equal support to make them actually alternatives. In the case of 'intelligent design', virtually no oneeven most Christiansfinds the lack of logic compelling. Teaching it in school would actually generate support for something that has none, but the people being taught this would not know that it not 'equal' in scope to evolution.
+> 'Intelligent design' should obviously not be taught as a viable alternative to evolution because it is not a viable alternative to evolution. We can only teach alternatives that actually have equal support or at least close enough to equal support to make them actually alternatives. In the case of 'intelligent design', virtually no one—even most Christians—finds the lack of logic compelling. Teaching it in school would actually generate support for something that has none, but the people being taught this would not know that it not 'equal' in scope to evolution.
 >
 
 Damn you, Colin, always posting the arguments before I can!

@@ -16,8 +16,7 @@ f_description: "History tells of an ancient artifact if ended up in the wrong ha
 f_led_by: "BlackPanther"
 f_rating: "0 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_3253", captured: "20051218073122", sha256: "bfbd4b8c82f0b14c043cf00a8df174a72b25aaa740822846e88587490350c88d", wayback_url: "https://web.archive.org/web/20051218073122/http://toolkitzone.com/games.php?image=3253"}
 ---

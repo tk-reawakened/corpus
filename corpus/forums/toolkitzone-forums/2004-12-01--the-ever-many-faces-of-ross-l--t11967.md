@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11967"
 written: "2004-12-01T00:19:00"
 last_post: "2004-12-01T11:43:00"
 date_confidence: "exact"
-captured: ["20050113181523"]
+captured: ["20050113181523", "20050124025242"]
 author: "ss4jr"
 repliers: ["Ross L.", "Nih", "eternal gladiator", "angelis", "Levi"]
 authors: ["ss4jr", "Ross L.", "Nih", "eternal gladiator", "angelis", "Levi"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_132799_amp_", captured: "20050113181523", sha256: "f45bd2e4952794c89808fc034b45116d996c99570de1fcd6694cb3ec0cb13ff6", wayback_url: "https://web.archive.org/web/20050113181523/http://www.toolkitzone.com/forums/viewtopic.php?p=132799&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11967_amp_", captured: "20050124025242", sha256: "36cd69038ff91849f6b3ea313946ec959798bb216978f73c744e26b5232bb92d", wayback_url: "https://web.archive.org/web/20050124025242/http://www.toolkitzone.com/forums/viewtopic.php?t=11967&amp="}
 links:
   - {url: "http://img131.exs.cx/img131/8452/ThemanyfacesofRoss.jpg", status: "external", local: null}
 ---

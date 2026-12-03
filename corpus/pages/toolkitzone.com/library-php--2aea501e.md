@@ -14,7 +14,7 @@ authors: []
 comments_present: 0
 path: "Library > Toolkit 3.x > News"
 f_about: "The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects."
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/library.php__mode_browse_sec_15_page_1", captured: "20060222072747", sha256: "362d4c6633f651d2d5bfa2fded7f9d586833d87a9bf2af986f749890e8a3e10e", wayback_url: "https://web.archive.org/web/20060222072747/http://www.toolkitzone.com:80/library.php?mode=browse&sec=15&page=1&PHPSESSID=ef05e627eb8c2677174592c2e7f83195"}
 ---
@@ -22,11 +22,11 @@ source_captures:
 # News
 
 **Library > Toolkit 3.x > News**
-(12) **Documents**
+**Documents** (12)
 results per page
-5 10 20 30 40 50
+51020304050
 sort by
-author date added title type
+authordate addedtitletype
 Library > Toolkit 3.x > News
 January 5 2006, 8:06 am
 It has been a long while since news was last posted regarding the next release, 3.0.7, which will see the Toolkit have a re-written engine. Considering development still has a long way to go, we thought it best to provide you patient folks with a quick look at what's going on behind the scenes and create some screenshots to demonstrate new features in action.
@@ -45,8 +45,8 @@ News of the next version being marked down as a release which will target as man
 The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects.
 **Single Keyword**
 **Search In**
-keywords author
+keywordsauthor
 **Results per Page**
-5 10 20 30 40 50
+51020304050
 **Sort By**
-author date added title type
+authordate addedtitletype

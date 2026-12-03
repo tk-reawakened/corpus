@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/fyreshyft.mysticsoftware.net/files/about.html", captured: "20050326112644", sha256: "fbc10847d2306d0a44e81d756f2187cd312eb02895b09d7418ebc7fd08cfdedf", wayback_url: "https://web.archive.org/web/20050326112644/http://fyreshyft.mysticsoftware.net/files/about.html"}
 ---

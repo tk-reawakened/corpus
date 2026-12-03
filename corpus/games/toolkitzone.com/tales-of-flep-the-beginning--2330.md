@@ -16,8 +16,7 @@ f_description: "This is a really fun game and has a few things that will blow yo
 f_led_by: "Normit08"
 f_rating: "1 vote cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__game_2330", captured: "20061006224459", sha256: "daf9d861b501d33b6a604319429d179fbb9f57af7c0c0bb995d7b6269cc530a7", wayback_url: "https://web.archive.org/web/20061006224459/http://toolkitzone.com:80/games.php?game=2330&PHPSESSID=a820148b616163a5ea1de7ec3d784861"}
 ---
@@ -27,7 +26,7 @@ source_captures:
 This is a really fun game and has a few things that will blow you away like a well designed never before seen bank.It is still currently in development but a demo will soon be realeased
 **Tales of Flep:The Beginning**
 October 4 2006, 9:08 am
-I am trying to create a custom menu but the tutorials supplied do not help me at all.Any help will be greatly appreciated.One last thing.How do you add files to the resources section.... **[ ] [more](games.php?news=3914)**
+I am trying to create a custom menu but the tutorials supplied do not help me at all.Any help will be greatly appreciated.One last thing.How do you add files to the resources section.... **[ [more](games.php?news=3914)]**
 [![To NewForest town](games/phpThumb.php?src=../mygames/images/2330/7598.JPG&w=110)](games.php?image=7598)
 [![Outside flep\'s moms house](games/phpThumb.php?src=../mygames/images/2330/7584.JPG&w=110)](games.php?image=7584)
 [![WorldMap](games/phpThumb.php?src=../mygames/images/2330/7583.JPG&w=110)](games.php?image=7583)

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=7690"
 written: "2004-08-25T13:35:00"
 last_post: "2004-08-27T08:28:00"
 date_confidence: "exact"
-captured: ["20041224170508", "20050330235537", "20050330235648"]
+captured: ["20041224170508", "20041224175541", "20050330235537", "20050330235648"]
 author: "Dragonmaster"
 repliers: ["muffinman"]
 authors: ["Dragonmaster", "muffinman"]
@@ -20,13 +20,14 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_81365_amp_", captured: "20050330235648", sha256: "58ecfce833706feafae4128dee94350100cbcb9a8bc59efa7a1ce8461d3104c0", wayback_url: "https://web.archive.org/web/20050330235648/http://www.toolkitzone.com/forums/viewtopic.php?p=81365&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_82679", captured: "20050330235537", sha256: "f757fb69be6d8e87ebf4c1df68472ad0c2ec9c8901870fb6414e5e397aacb2a9", wayback_url: "https://web.archive.org/web/20050330235537/http://www.toolkitzone.com/forums/viewtopic.php?p=82679"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_82679_amp_", captured: "20041224170508", sha256: "a319a157879d2c160d869fb12b8541d091b42adc027017ccccd366cc8738ded0", wayback_url: "https://web.archive.org/web/20041224170508/http://www.toolkitzone.com/forums/viewtopic.php?p=82679&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_7690_amp_", captured: "20041224175541", sha256: "be83f67b7862a54a0960adf27bdb4a1fd1aa6740122fd567292df3db1995c308", wayback_url: "https://web.archive.org/web/20041224175541/http://www.toolkitzone.com/forums/viewtopic.php?t=7690&amp="}
 links: []
 ---
 

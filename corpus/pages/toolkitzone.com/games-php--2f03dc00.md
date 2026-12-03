@@ -14,12 +14,10 @@ authors: ["Khin"]
 comments_present: 0
 f_description: "The first from the the four-volume HERALDRY series. The game promises to raise the standards of RPG TOOLKIT games--graphically, and gameplay-wise. You play the role of Freija Moonault, a highschool kickout and daughter of the great Moonault carthographers. As Freija, your goal is to rediscover the world and disprove of the historical lies that your government has fed to the people."
 f_led_by: "Khin"
-f_other_members: ", , ashe Frei angelis"
 f_rating: "141 votes cast"
 f_status: "Demo"
-f_toolkit_version: "3.x"
 f_website: "Pigments Arts Company"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_2025", captured: "20051226162739", sha256: "933d9c28c95e156e404fc911c33f3d4c062f666dd3dcbccf43b1260f4a075871", wayback_url: "https://web.archive.org/web/20051226162739/http://www.toolkitzone.com/games.php?image=2025"}
 ---
@@ -42,7 +40,9 @@ The drawings are okay... it's noting compared to the actual game.
 March 14 2005, 1:42 pm
 With all of the TK people in here, it makes us all wish we were in the game. People like G_Dragon and CyberWolf truly are lucky.
 May 26 2005, 10:03 am
-;P I am in the next version of heraldry...... ..... you don't belive me.... XD Your right... I have no clue if I would be in the next heraldry or not. I was joking... :P :P
+;P I am in the next version of heraldry......
+..... you don't belive me.... XD Your right... I have no clue if I would be in the next heraldry or not.
+I was joking... :P :P
 October 7 2005, 1:46 pm
 I have to change the comment I made earlier, to tell you the truth, some of the faces SUCK really bad.(-.-;)
 November 20 2005, 4:47 pm

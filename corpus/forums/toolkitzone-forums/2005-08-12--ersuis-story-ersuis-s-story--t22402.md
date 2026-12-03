@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=22402"
 written: "2005-08-12T07:33:00"
 last_post: "2005-08-12T07:33:00"
 date_confidence: "exact"
-captured: ["20060111122923"]
+captured: ["20051029102236", "20060111122923"]
 author: "Raven Ryan"
 repliers: []
 authors: ["Raven Ryan"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_244705_amp_3Bsid_61fddb88fd88115492953c3667427522", captured: "20060111122923", sha256: "b3bc756c3c3e9182c7e0f90d5b2a76761bfda0cc0493b3252cd608c516864c1f", wayback_url: "https://web.archive.org/web/20060111122923/http://www.toolkitzone.com/forums/viewtopic.php?p=244705&amp%3Bsid=61fddb88fd88115492953c3667427522"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_22402_amp_3Bsid_702f0057493fe7116bccd33a0c130177", captured: "20051029102236", sha256: "d3ace5a9412fe25a3c989a8fbc5b93f19f75ec9e49c4f3dbb8c51595052cdabf", wayback_url: "https://web.archive.org/web/20051029102236/http://www.toolkitzone.com/forums/viewtopic.php?t=22402&amp%3Bsid=702f0057493fe7116bccd33a0c130177"}
 links: []
 ---
 

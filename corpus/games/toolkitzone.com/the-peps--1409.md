@@ -3,7 +3,7 @@ kind: game
 id: "toolkitzone.com/1409"
 site: "toolkitzone.com"
 title: "The Peps"
-original_url: "http://www.toolkitzone.com/games.php?mode=images&view=3&game=1409"
+original_url: "http://www.toolkitzone.com/games.php?mode=about&game=1409&bm=true"
 written: "2006-06-11T09:15:00"
 date_confidence: "day"
 updated: "2006-06-11T09:15:00"
@@ -16,8 +16,7 @@ f_description: "This is a mix of the sims and gta."
 f_led_by: "metalboss"
 f_rating: "2 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__mode_about_game_1409", captured: "20060612025909", sha256: "05f9df91460dc7feb1b7cba314b28cd6955cebacfd7227e6909b1bbfac660af0", wayback_url: "https://web.archive.org/web/20060612025909/http://www.toolkitzone.com/games.php?mode=about&game=1409"}
   - {path: "wayback/toolkitzone.com/games.php__mode_images_game_1409", captured: "20060612025930", sha256: "46025d945b6ae8115f25937823962fa1a74cf44386f11f81769f592d373a62e5", wayback_url: "https://web.archive.org/web/20060612025930/http://www.toolkitzone.com/games.php?mode=images&game=1409"}
@@ -39,10 +38,23 @@ source_captures:
 
 This is a mix of the sims and gta.
 **The Peps**
-(2) **Sprites Gallery**
-thumbnails per page
-4 8 12 16 20 24
-thumbnail size
-small large
-June 11, 2006
-June 11, 2006
+**The Story**
+Last Updated: June 11 2006, 3:54 am
+It's a short and not imaginative, but I like it.
+Your mother, since your father died, always asks you for some money, she has important financial problems because your father has passed on a gigantic house to her but no money to maintain it. So you left your small quiet apartment to support her morally and a little bit financially. One evening your mother asks you for 10,000 peplars. Thats when you were at the end of your patience! "10,000 peplars, 10,000 peplars? BUT WHAT FOR?!?" You got very angry, that you said: " STOP! Mom, I'm getting outta here! I'm going back to my old apartment! I HATE YOU! " And you run out of the room and too your apartment...
+**The Characters**
+Last Updated: June 11 2006, 3:57 am
+YOU! You are a young man/woman. You have a friend at the beginning called Mike, he's your only friend at the beginning.
+Mike! He is supposed to be your best friend at the beginning. You can also get other friends and drop him.
+Your mother, she has many financial problems since your father died and gave this enormous house to her. But he did not give her any money to maintain it, which is the reason for all her demandes of Peplars.
+
+## Feedback
+
+**Provide Feedback - Error(s) Encountered**
+You must login to provide feedback.
+Please wait while you are taken back to the feedback page...
+
+## Overview
+
+June 11 2006, 9:15 am
+Do you guys think it would be a good idea to have a mini-demo of the game which is just basically a pub simulation.

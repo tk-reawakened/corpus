@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/ls.mysticsoftware.net/archives/anime/makai_senki_disgaea/index", captured: "20060807181824", sha256: "7c61c5587be72ba5eb3662afc778110faa4446aa7654df4070da1d2c96ddde5a", wayback_url: "https://web.archive.org/web/20060807181824/http://ls.mysticsoftware.net/archives/anime/makai_senki_disgaea/"}
 ---

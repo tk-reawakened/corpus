@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12223"
 written: "2004-12-06T08:36:00"
 last_post: "2004-12-18T03:04:00"
 date_confidence: "exact"
-captured: ["20050117155217"]
+captured: ["20050117155217", "20050125050523"]
 author: "khin"
 repliers: ["eternal gladiator"]
 authors: ["khin", "eternal gladiator"]
@@ -20,13 +20,14 @@ pages_present: [1]
 pages_total: 3
 posts_per_page: 15
 complete: false
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps:
   - {page: 2, start: 16, end: 30, url: "http://toolkitzone.com/forums/viewtopic.php?t=12223&start=15", reason: "never-captured"}
   - {page: 3, start: 31, end: 45, url: "http://toolkitzone.com/forums/viewtopic.php?t=12223&start=30", reason: "never-captured"}
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_137827_amp_", captured: "20050117155217", sha256: "1798c52dc7b03196b761a4504d974bf48fa193ef4e25ba197a57a82e06a3c631", wayback_url: "https://web.archive.org/web/20050117155217/http://www.toolkitzone.com/forums/viewtopic.php?p=137827&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12223_amp_", captured: "20050125050523", sha256: "94df62cd6dea0f4ccbebd87c1ca30daeeb8e5f6dd1a1aca02e52d55729c6a0d3", wayback_url: "https://web.archive.org/web/20050125050523/http://www.toolkitzone.com/forums/viewtopic.php?t=12223&amp="}
 links: []
 ---
 

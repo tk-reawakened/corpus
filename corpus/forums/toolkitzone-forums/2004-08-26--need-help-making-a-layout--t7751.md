@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=7751"
 written: "2004-08-26T20:09:00"
 last_post: "2004-08-26T21:35:00"
 date_confidence: "exact"
-captured: ["20050120115825"]
+captured: ["20050120115825", "20050130235736"]
 author: "Ross L."
 repliers: ["joao_foscarini"]
 authors: ["Ross L.", "joao_foscarini"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_82281_amp_", captured: "20050120115825", sha256: "c3ca052cb50039b02c2db5d8dca2bb297a5bef0e79381b4e0322336db30af56f", wayback_url: "https://web.archive.org/web/20050120115825/http://www.toolkitzone.com/forums/viewtopic.php?p=82281&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_7751_amp_", captured: "20050130235736", sha256: "9b9bd95711404befa2b72ff59aa1618cca1432c3a65bb604efe5258fea398fbc", wayback_url: "https://web.archive.org/web/20050130235736/http://www.toolkitzone.com/forums/viewtopic.php?t=7751&amp="}
 links: []
 ---
 

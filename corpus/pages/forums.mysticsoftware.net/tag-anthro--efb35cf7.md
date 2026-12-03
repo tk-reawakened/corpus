@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/tag/anthro"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Tag: anthro"
 original_url: "http://forums.mysticsoftware.net/tag/anthro"
 written: null
 date_confidence: "unknown"
@@ -12,15 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/tag/anthro", captured: "20220123114619", sha256: "a80671b5234abeed1879f668c8df74534f15c9ced8751c629a95afeede4b74e3", wayback_url: "https://web.archive.org/web/20220123114619/http://forums.mysticsoftware.net/tag/anthro"}
 ---
 
-# - Menu ☰
+# Tag: anthro
 
-Tag: anthro
-Page: 1 2 3 4 5 6 7 8
 [![](/i/thumb/size_test.png)](/art/size_test)
 [![](/i/thumb/choices.png)](/art/choices)
 [![](/i/thumb/wireless_transfer.png)](/art/wireless_transfer)
@@ -56,4 +54,3 @@ Page: 1 2 3 4 5 6 7 8
 [![](/i/thumb/cheesecake.png)](/art/cheesecake)
 [![](/i/thumb/shrinking_apple.png)](/art/shrinking_apple)
 [![](/i/thumb/free_upgrade.png)](/art/free_upgrade)
-Page: 1 2 3 4 5 6 7 8

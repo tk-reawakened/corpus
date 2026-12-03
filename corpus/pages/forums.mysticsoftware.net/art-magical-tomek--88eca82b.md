@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/magical_tomek"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Magical Tomek"
 original_url: "http://forums.mysticsoftware.net/art/magical_tomek"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/magical_tomek", captured: "20220123121115", sha256: "ea2912acbe72ce16941b4c47351c319afa9593fb1c0ebc710f95d6b17788a89f", wayback_url: "https://web.archive.org/web/20220123121115/http://forums.mysticsoftware.net/art/magical_tomek"}
 ---
 
-# - Menu ☰
+# Magical Tomek
 
-Magical Tomek
 [![](/i/standard/magical_tomek.png)](/art/magical_tomek?size=big)
-| [Big Version](/art/magical_tomek?size=big) [Download Hi-Res](/i/full/magical_tomek.png)
-Magical Tomek
+[Big Version](/art/magical_tomek?size=big) | [Download Hi-Res](/i/full/magical_tomek.png)
 Drawn **November 27th, 2015**
 These things are just lying around everywhere.
 [url=https://art.by.virmir.com/art/magical_tomek][img]https://art.by.virmir.com/i/thumb/magical_tomek.png[/img][/url]

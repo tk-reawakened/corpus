@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/tag/sequence"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Tag: sequence"
 original_url: "http://forums.mysticsoftware.net/tag/sequence"
 written: null
 date_confidence: "unknown"
@@ -12,15 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/tag/sequence", captured: "20210615033918", sha256: "8bc694b0b1fc53d4c20064f38bbe8d723dec51a381cf34e233a05c32343979ed", wayback_url: "https://web.archive.org/web/20210615033918/http://forums.mysticsoftware.net/tag/sequence"}
 ---
 
-# - Menu ☰
+# Tag: sequence
 
-Tag: sequence
-Page: 1 2 3 4
 [![](/i/thumb/snowy_meets_mara.png)](/art/snowy_meets_mara)
 [![](/i/thumb/full_incense.png)](/art/full_incense)
 [![](/i/thumb/inflatable_dinosaur_problems.png)](/art/inflatable_dinosaur_problems)
@@ -57,4 +55,3 @@ Page: 1 2 3 4
 [![](/i/thumb/two_chu_goop.png)](/art/two_chu_goop)
 [![](/i/thumb/deciding.png)](/art/deciding)
 [![](/i/thumb/two_chu_goop_sketch.png)](/art/two_chu_goop_sketch)
-Page: 1 2 3 4

@@ -2,7 +2,7 @@
 kind: page
 id: "toolkitzone.com/toolkitzone.com/spriteoff.php?round=16"
 site: "toolkitzone.com"
-title: "Password:"
+title: "Submission Deadline:"
 original_url: "http://www.toolkitzone.com/spriteoff.php?round=16"
 written: null
 date_confidence: "unknown"
@@ -12,23 +12,23 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/spriteoff.php__round_16", captured: "20080128182807", sha256: "bdfc4471b60ed69a096df67ece0349d6ccda98796e851f139368b39103275acf", wayback_url: "https://web.archive.org/web/20080128182807/http://www.toolkitzone.com/spriteoff.php?round=16"}
 ---
 
-# Password:
+# Submission Deadline:
 
 Round Two
-: Crimelord **Sprite Concept**
-22nd January, 10pm GMT **Submission Deadline:**
-24th January, 10pm GMT **Voting Deadline:**
+**Sprite Concept**:
+Crimelord
+**Submission Deadline:**
+22nd January, 10pm GMT
+**Voting Deadline:**
+24th January, 10pm GMT
 Sprite Offs
 ![](vault/spriteoff/1201037471.gif)
 Moo Of Doom
-(0)
-(0)
-bye
 ![](vault/spriteoff/twat.png)
 ![](vault/spriteoff/1200975024.png)
 G_Dragon
@@ -57,18 +57,15 @@ Palladium
 ![](vault/spriteoff/1201015608.PNG)
 Anatomy
 (69)
-(4)
 DrakeLord
 ![](vault/spriteoff/1200885935.png)
 ![](vault/spriteoff/1201038772.PNG)
 Ryukenshen
 (71)
-(2)
 TK Game Boy
 ![](vault/spriteoff/1201028608.gif)
 ![](vault/spriteoff/1200888143.PNG)
 fantom
-(4)
 (69)
 Montai
 ![](vault/spriteoff/1200986167.PNG)

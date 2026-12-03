@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11656"
 written: "2004-11-22T19:50:00"
 last_post: "2004-11-27T21:52:00"
 date_confidence: "exact"
-captured: ["20050112162003"]
+captured: ["20050112162003", "20050123145148"]
 author: "mr picso"
 repliers: ["Willy Wonka", "Mike", "eternal gladiator", "Seafroggys", "Moonews", "Rabbi May Cry"]
 authors: ["mr picso", "Willy Wonka", "Mike", "eternal gladiator", "Seafroggys", "Moonews", "Rabbi May Cry"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_130983_amp_", captured: "20050112162003", sha256: "e87bc8ae499ab984c2314d02e154e1b2b219b21c0c0d1c07beb628c0b108962e", wayback_url: "https://web.archive.org/web/20050112162003/http://www.toolkitzone.com/forums/viewtopic.php?p=130983&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11656_amp_", captured: "20050123145148", sha256: "340f6e7fb058349f11fd979500ea4b54c80af3155bf9185f428bec83a2c25248", wayback_url: "https://web.archive.org/web/20050123145148/http://www.toolkitzone.com/forums/viewtopic.php?t=11656&amp="}
 links: []
 ---
 

@@ -20,8 +20,8 @@ pages_present: []
 pages_total: null
 posts_per_page: null
 complete: null
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forum/viewtopic.php__p_381835", captured: "20070302171026", sha256: "344b7f41a6100089525ef4c612a2bd035818266840106b9d6321394e719d0420", wayback_url: "https://web.archive.org/web/20070302171026/http://www.toolkitzone.com/forum/viewtopic.php?p=381835"}
@@ -47,6 +47,7 @@ heres what i have so far code wise:
 **Code:**
 
 ```
+
 rendernow("on")
 
 Info! = createcanvas(250, 130)
@@ -278,6 +279,7 @@ its probally wrong... help Crying or Very sad Very Happy
 **Code:**
 
 ```
+
 Method distance(x1!, y1!, x2!, y2!)
 
 {
@@ -536,6 +538,7 @@ i think this is done... please check...
 **Code:**
 
 ```
+
 Method distance(x1!, y1!, x2!, y2!)
 
 {

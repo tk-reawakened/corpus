@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=5705"
 written: "2004-07-14T02:17:00"
 last_post: "2004-07-16T17:24:00"
 date_confidence: "exact"
-captured: ["20040920063119"]
+captured: ["20040920063119", "20040929152803"]
 author: "Master Tamer"
 repliers: ["seveneternal", "Marc", "Woozy", "KSNiloc", "Asimir", "gcn_zelda"]
 authors: ["Master Tamer", "seveneternal", "Marc", "Woozy", "KSNiloc", "Asimir", "gcn_zelda"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_60061_amp_", captured: "20040920063119", sha256: "cf22044bbb669666ab113a8a92d2258fa1a299fc4ebf5eae822ce0f129433917", wayback_url: "https://web.archive.org/web/20040920063119/http://www.toolkitzone.com/forums/viewtopic.php?p=60061&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_5705_amp_", captured: "20040929152803", sha256: "99e766215942bf6518462c6d88726548aac3fb4a3c7376aa9792c5bb9b4dcf7a", wayback_url: "https://web.archive.org/web/20040929152803/http://www.toolkitzone.com:80/forums/viewtopic.php?t=5705&amp"}
 links:
   - {url: "http://cywh.com/ot/", status: "external", local: null}
   - {url: "http://img.photobucket.com/albums/v491/Diddums/banner.png", status: "external", local: null}

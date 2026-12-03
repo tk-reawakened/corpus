@@ -13,7 +13,7 @@ repliers: []
 authors: ["default.zip"]
 comments_present: 0
 f_submitted_by: "default.zip"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.com/gamedev.html", captured: "20000817213010", sha256: "32118c42c79de8c7fda53528ffcd9f1128324bf93302fe7e31f3516ac2ec4706", wayback_url: "https://web.archive.org/web/20000817213010/http://rpgtoolkit.com/gamedev.html"}
 ---
@@ -25,7 +25,7 @@ source_captures:
 Home of the RPG Toolkit Development System for the Creation and Play of your own RPG Games
 >Game Dev<
 **Game Dev Section**
-This section of the site is devoted to helping one another design better games. Here you can find tilesets, enemy and character sets as well as articles specific to proper development. So, go ahead and navigate your way though. Also, I welcome submissions to this section. Just email any articles you have written or any tilesets you have compiled to -- we need to help each other to make the best games possible, so come on and do your part!(redacted: email)
+This section of the site is devoted to helping one another design better games. Here you can find tilesets, enemy and character sets as well as articles specific to proper development. So, go ahead and navigate your way though. Also, I welcome submissions to this section. Just email any articles you have written or any tilesets you have compiled to (redacted: email) -- we need to help each other to make the best games possible, so come on and do your part!
 ***Tilesets***
 **Filename**
 **Size/Type**
@@ -88,11 +88,9 @@ Martin
 [rpg95mon.zip](dev_repo/rpg95mon.zip)
 53 KB/tst
 RPGMaker95 Monsters, Ripped
-Eph
 [chrono1p.zip](dev_repo/chronop1.zip)
 71 KB/tst
 Some more great tiles by Eph
-Eph
 [Orcs.zip](dev_repo/Orcs.zip)
 2 KB/tst
 Orc enemy set

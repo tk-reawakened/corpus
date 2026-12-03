@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 f_about: "The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects."
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/library.php__user_5726", captured: "20060614023418", sha256: "4d584da78bf843c5a810a7c40ae02dd2c4ee6c2eb695f8977291ddce9617f4a3", wayback_url: "https://web.archive.org/web/20060614023418/http://www.toolkitzone.com/library.php?user=5726"}
 ---
@@ -26,8 +26,8 @@ Ryukenshen delves through some of the popular commercial games of years gone by,
 The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects.
 **Single Keyword**
 **Search In**
-keywords author
+keywordsauthor
 **Results per Page**
-5 10 20 30 40 50
+51020304050
 **Sort By**
-author date added title type
+authordate addedtitletype

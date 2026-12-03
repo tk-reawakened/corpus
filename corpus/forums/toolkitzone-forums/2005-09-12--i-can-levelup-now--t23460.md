@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=23460"
 written: "2005-09-12T20:38:00"
 last_post: "2005-09-21T13:25:00"
 date_confidence: "exact"
-captured: ["20051018074540", "20060108230313", "20060108232808", "20060109011916"]
+captured: ["20051018074540", "20051018102141", "20051030005754", "20060108230313", "20060108232808", "20060109011916", "20060109041408", "20060109044908"]
 author: "Caliber Mengsk"
 repliers: ["Khin"]
 authors: ["Caliber Mengsk", "Khin"]
@@ -20,14 +20,18 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_256627_amp_3Bsid_208ad103513e70dbd36b95db5ed479d0", captured: "20060108232808", sha256: "52df164c6f8ac206e3c42a8158b100966e2038fdf2a6de3208f329acf57b0bb4", wayback_url: "https://web.archive.org/web/20060108232808/http://www.toolkitzone.com/forums/viewtopic.php?p=256627&amp%3Bsid=208ad103513e70dbd36b95db5ed479d0"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_259019_amp_3Bsid_208ad103513e70dbd36b95db5ed479d0", captured: "20060108230313", sha256: "2efe7b59f126d45f5ee498c901cb2fe3420c711efc203ee670c5407b62358f63", wayback_url: "https://web.archive.org/web/20060108230313/http://www.toolkitzone.com/forums/viewtopic.php?p=259019&amp%3Bsid=208ad103513e70dbd36b95db5ed479d0"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_259091", captured: "20060109011916", sha256: "a96e75c8a9f428805520538206d4fdba3244dbbcb038a79868c1a2e7690746d4", wayback_url: "https://web.archive.org/web/20060109011916/http://www.toolkitzone.com/forums/viewtopic.php?p=259091"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_259091_amp_3Bsid_1c851afe37ccbb9fb1374d4ef5cd908a", captured: "20051018074540", sha256: "930913b3c89ca4d25825e900e11869d9d9a37fa80f886f237cb1ceef20e30a6f", wayback_url: "https://web.archive.org/web/20051018074540/http://www.toolkitzone.com/forums/viewtopic.php?p=259091&amp%3Bsid=1c851afe37ccbb9fb1374d4ef5cd908a"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_23460_amp_3Bhighlight__amp_3Bsid_2d4b9306af6d1b871ab294752492fbe1", captured: "20051018102141", sha256: "b0a265ff93080e411174dc19f73f12cec0cb24658849e5fabc9834a21cb2b58a", wayback_url: "https://web.archive.org/web/20051018102141/http://www.toolkitzone.com/forums/viewtopic.php?t=23460&amp%3Bhighlight=&amp%3Bsid=2d4b9306af6d1b871ab294752492fbe1"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_23460_amp_3Bsid_1c851afe37ccbb9fb1374d4ef5cd908a", captured: "20051030005754", sha256: "de2fc9b88a5afadf782b1099d7ebdc7651963ef04ec9c058a06864c833d671b8", wayback_url: "https://web.archive.org/web/20051030005754/http://www.toolkitzone.com/forums/viewtopic.php?t=23460&amp%3Bsid=1c851afe37ccbb9fb1374d4ef5cd908a"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_23460_amp_3Bview_next_amp_3Bsid_208ad103513e70dbd36b95db5ed479d0", captured: "20060109041408", sha256: "2127c53a106a7d1514d169a32943d64c01a8619f41766b7a661979584a84cd1d", wayback_url: "https://web.archive.org/web/20060109041408/http://www.toolkitzone.com/forums/viewtopic.php?t=23460&amp%3Bview=next&amp%3Bsid=208ad103513e70dbd36b95db5ed479d0"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_23460_amp_3Bview_previous_amp_3Bsid_208ad103513e70dbd36b95db5ed479d0", captured: "20060109044908", sha256: "f42b42a9afb235f1ced38657a567fc70208222b7c0468c9265f9cf012d040677", wayback_url: "https://web.archive.org/web/20060109044908/http://www.toolkitzone.com/forums/viewtopic.php?t=23460&amp%3Bview=previous&amp%3Bsid=208ad103513e70dbd36b95db5ed479d0"}
 links:
   - {url: "http://www.toolkitzone.com/games.php?image=4404", status: "captured", local: "wayback/toolkitzone.com/games.php__image_4404"}
   - {url: "http://www.toolkitzone.com/games/phpThumb.php?src=../mygames/images/289/4404.gif&w=200&bw=2&bg=000000", status: "captured", local: "wayback/toolkitzone.com/games/phpThumb.php__src_.._2Fmygames_2Fimages_2F289_2F4404.gif_w_200_bw_2_bg_000000"}

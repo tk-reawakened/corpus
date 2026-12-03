@@ -14,9 +14,12 @@ authors: ["Ersuis"]
 comments_present: 0
 handle: "Ersuis"
 f_joined: "January 28th, 2004"
+f_last_visit: "January 1st 2010"
 f_name: "Curt"
+f_rank: "Member"
+f_rankings: "No rankings."
 f_username: "Ersuis"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/community.php__user_34", captured: "20100101155625", sha256: "6953941aa49ef0296d78dfa9e48b5d21556b4b64170d71077aa939c57d3e72b7", wayback_url: "https://web.archive.org/web/20100101155625/http://toolkitzone.com/community.php?user=34"}
   - {path: "wayback/toolkitzone.com/community.php__user_34_view_comments", captured: "20100101212423", sha256: "af9a9460f3b1f187b6247bd745f1dff3ce60f8986dc23b64f29058b5331b6435", wayback_url: "https://web.archive.org/web/20100101212423/http://toolkitzone.com/community.php?user=34&view=comments"}
@@ -25,7 +28,6 @@ source_captures:
 
 # Ersuis
 
-Blogs
 Ersuis's Entries (78) - Page 1
 *Friday 5.05am, June 15th, 2007, 6 comments*
 Three new pieces by me, plus a new view on an older piece. This was taken last fall, but it was only recently I revisited it. Using some new techniques, the image is a lot stronger than it was originally. Still needs a curves adjustment. A new piece. Interior shot of an abandoned Chevy truck near the above building. Derivative of a Cole Thompson piece, but I still like it. Exterior shot. I used an action given to me by a friend to try to emulate the look of infrared film. Bal...
@@ -49,8 +51,28 @@ In preparation for an article I'm thinking about writing, I've written a script 
 http://www.nytimes.com/2006/12/04/us/04detain.html?ex=1322888400&en=accb01df2436f791&ei=5090&partner=rssuserland&emc=rss I'm starting to have trouble telling who the good guys are and who the bad guys are. Bitch, Ph.D. writes more. On an unrelated note, I apologize to anyone who enjoyed reading this blog in the past; I quit writing for a while, then summer hit, and then fall semester hit. I hope to once again write here, but I'm maintaining a separate blog as well, The Whatever From Hig...
 About Ersuis
 Site:
-Settings
-Entries per Page
-5 10 15 20 25
-Preview X Characters
-All 100 200 300 400 500
+
+## Comments
+
+Posted on Thursday 10.24pm, April 16th, 2009
+I made it, but there was no prize at the end. But, I have some thoughts you might like to consider. Exploration, while not entirely unused before 2000, has seriously fallen out of use, with terrible consequences to game design. First - games like Pokemon where the challenge is all but handed to y... [more ![More](templates/default/images/icons/more.gif)](library.php?doc=429#c49885)
+Posted on Tuesday 9.42pm, February 24th, 2009
+Posted on Saturday 8.55pm, January 10th, 2009
+Congratulations to Xavier, top library contributor! Maybe this will be my year to finally get down to writing that article I've been wanting to do. [more ![More](templates/default/images/icons/more.gif)](library.php?doc=411#c49022)
+Posted on Thursday 5.25pm, December 25th, 2008
+Funny stuff. Bagel and Spyder pull it off with some style. The rest of them just scare the hell out of me. [more ![More](templates/default/images/icons/more.gif)](library.php?doc=406#c48778)
+Posted on Tuesday 2.03am, December 16th, 2008
+This article loses all credibility with me due to the glaring omission of Mini Cars. [more ![More](templates/default/images/icons/more.gif)](library.php?doc=398#c48631)
+
+## Overview
+
+Added on Friday 5.05am, June 15th, 2007
+Three new pieces by me, plus a new view on an older piece. This was taken last fall, but it was only recently I revisited it. Using some new techniques, the image is a lot stronger than it was originally. Still needs a curves adjustment. A new piece. Interior shot of an abandoned Chevy tru... [more ![More](templates/default/images/icons/more.gif)](community.php?blog=5375)
+Added on Friday 2.00am, June 1st, 2007
+Some time ago I came across an article online telling how to create black and white film developer using items you could get at the grocery store. I mulled it over for a few months, and finally on Tuesday I set into motion the steps necessary to experiment with coffee developer. This evening I final... [more ![More](templates/default/images/icons/more.gif)](community.php?blog=5357)
+Added on Monday 8.58pm, May 28th, 2007
+These were actually taken a little closer to 1am, but who's counting? "Maple Street Bridge", 30" at f/14, ISO 400 Shot of the bridge in my town. I like the colors and the reflection of the bridge in the water. "Under the Bridge I", 30" at f/16, ISO 400 Not quite sure where I'm going wi... [more ![More](templates/default/images/icons/more.gif)](community.php?blog=5351)
+Added on Thursday 5.36am, May 24th, 2007
+I took a break from shooting for a while, for really no particular reason. But, I came back to it. Here's four shots I took in a cemetery Monday evening. ISO 80, f/22, 1/8 sec I like the verticalness. That and it wouldn't fit in a square format. ISO 80, f/22, 1/20 sec What was I thinking... [more ![More](templates/default/images/icons/more.gif)](community.php?blog=5346)
+Added on Sunday 7.56pm, January 7th, 2007
+I was reading this contest topic when it reminded me that the division between traditional chemical-based photography and digital photography is basically arbitrary. The topic tries to create a division between digital photography and traditional photography, deciding that only straight digital phot... [more ![More](templates/default/images/icons/more.gif)](community.php?blog=5093)

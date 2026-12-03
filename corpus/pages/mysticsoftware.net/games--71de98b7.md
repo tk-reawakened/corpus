@@ -13,7 +13,7 @@ repliers: []
 authors: []
 comments_present: 0
 duplicate_of: "mysticsoftware.net/mysticsoftware.net/games/"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/games__C_S_3BO_3DA", captured: "20210518164537", sha256: "9c8d2e1d2cb72789ee7a1c30f55847c8f8788387a98bf4752b48b470abde2a30", wayback_url: "https://web.archive.org/web/20210518164537/http://mysticsoftware.net/games/?C=S%3BO%3DA"}
 ---
@@ -570,86 +570,66 @@ source_captures:
 ![[ ]](/icons/compressed.gif)
 <CoM(demo).zip>
 2008-10-05 01:00
-10M
 ![[ ]](/icons/compressed.gif)
 <crystal_of_immortality.zip>
 2008-10-05 01:00
-10M
 ![[ ]](/icons/compressed.gif)
 <ultimatestory.zip>
 2008-10-05 01:00
-11M
 ![[ ]](/icons/compressed.gif)
 <incred_cock_fighter.zip>
 2008-10-05 01:00
-12M
 ![[ ]](/icons/binary.gif)
 <godiva.exe>
 2008-10-05 01:00
-12M
 ![[ ]](/icons/compressed.gif)
 <killer_action.zip>
 2008-10-05 01:00
-12M
 ![[ ]](/icons/compressed.gif)
+[le_légendaire_alexio.zip](le_l%c3%a9gendaire_alexio.zip)
 2008-10-05 01:00
-14M
 ![[ ]](/icons/compressed.gif)
 <LunarQuestP1.zip>
 2008-10-05 01:00
-14M
 ![[ ]](/icons/compressed.gif)
 [TBW2 Demo 1.zip](TBW2%20Demo%201.zip)
 2008-10-05 01:00
-15M
 ![[ ]](/icons/compressed.gif)
 <blobs_xmas.zip>
 2008-10-05 01:00
-15M
 ![[ ]](/icons/compressed.gif)
 <Schooloutdemo.zip>
 2008-10-05 01:00
-17M
 ![[ ]](/icons/binary.gif)
 <cos.exe>
 2008-10-05 01:00
-19M
 ![[ ]](/icons/binary.gif)
 <Vii.exe>
 2008-10-05 01:00
-20M
 ![[ ]](/icons/compressed.gif)
 <dragonofzadran.zip>
 2008-10-05 01:00
-20M
 ![[ ]](/icons/compressed.gif)
 <ToD.zip>
 2008-10-05 01:00
-26M
 ![[ ]](/icons/binary.gif)
 <WarriorLegends.exe>
 2008-10-05 01:00
-26M
 ![[ ]](/icons/compressed.gif)
+[la liberté.zip](la%20libert%c3%a9.zip)
 2008-10-05 01:00
-30M
 ![[ ]](/icons/compressed.gif)
 <ForgottenLegends.zip>
 2008-10-05 01:00
-32M
 ![[ ]](/icons/binary.gif)
 <ffsos.exe>
 2008-10-05 01:00
-36M
 ![[ ]](/icons/compressed.gif)
 <blade_of_champion.zip>
 2008-10-05 01:00
-38M
 ![[ ]](/icons/compressed.gif)
 <blobs_annialation.zip>
 2008-10-05 01:00
-43M
 ![[ ]](/icons/compressed.gif)
 <dandc_ch1.zip>
 2008-10-05 01:00
-45M

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=22647"
 written: "2005-08-19T00:36:00"
 last_post: "2005-08-27T00:28:00"
 date_confidence: "exact"
-captured: ["20051107041423", "20051231085440"]
+captured: ["20051030230708", "20051031022523", "20051107032706", "20051107041423", "20051231085440"]
 author: "ddl2829"
 repliers: ["RPGOtaku", "p90m16mp5a4", "drcrazy4"]
 authors: ["ddl2829", "RPGOtaku", "p90m16mp5a4", "drcrazy4"]
@@ -20,12 +20,15 @@ pages_present: [1, 2]
 pages_total: 2
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_248062_amp_3Bsid_e17fa422e9d087d9cfa2c188b393f318", captured: "20051231085440", sha256: "2d806fb88bfc9c89888cac15dbdc463b9f775b60761f27396af9cf815a8aee5a", wayback_url: "https://web.archive.org/web/20051231085440/http://www.toolkitzone.com/forums/viewtopic.php?p=248062&amp%3Bsid=e17fa422e9d087d9cfa2c188b393f318"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_250646_amp_3Bsid_7cde889a94523dc3911efb6795047320", captured: "20051107041423", sha256: "6ccf8da91b8e10f175ad26af5ef79533f9d9cefb551589c22d95ac920ba04e22", wayback_url: "https://web.archive.org/web/20051107041423/http://www.toolkitzone.com/forums/viewtopic.php?p=250646&amp%3Bsid=7cde889a94523dc3911efb6795047320"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_22647_amp_3Bsid_7cde889a94523dc3911efb6795047320", captured: "20051030230708", sha256: "ea03ea47adca43cacf7e65b14952f445adfaa91f6df39ebb03f7e425530f2a22", wayback_url: "https://web.archive.org/web/20051030230708/http://www.toolkitzone.com/forums/viewtopic.php?t=22647&amp%3Bsid=7cde889a94523dc3911efb6795047320"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_22647_amp_3Bstart_0_amp_3Bsid_7cde889a94523dc3911efb6795047320", captured: "20051107032706", sha256: "432f95e6e4d260b9f92748268bbf8bb831871c69249744bbfc3d2e89cc0f69bb", wayback_url: "https://web.archive.org/web/20051107032706/http://www.toolkitzone.com/forums/viewtopic.php?t=22647&amp%3Bstart=0&amp%3Bsid=7cde889a94523dc3911efb6795047320"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_22647_amp_3Bstart_15_amp_3Bsid_7cde889a94523dc3911efb6795047320", captured: "20051031022523", sha256: "151169fdf9e0998964aee11669b89a75f7ee57c45dc40d397bea8232fbf121eb", wayback_url: "https://web.archive.org/web/20051031022523/http://www.toolkitzone.com/forums/viewtopic.php?t=22647&amp%3Bstart=15&amp%3Bsid=7cde889a94523dc3911efb6795047320"}
 links: []
 ---
 
@@ -38,6 +41,7 @@ how do i make a prompt appear at the beggining of the game, asking the players n
 **Code:**
 
 ```
+
 prompt("what is your name?",dest$)
 
 dest$ == playerhandle[0]

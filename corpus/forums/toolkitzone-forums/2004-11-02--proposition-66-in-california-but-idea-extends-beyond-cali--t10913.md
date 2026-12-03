@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=10913"
 written: "2004-11-02T04:18:00"
 last_post: "2004-11-06T22:43:00"
 date_confidence: "exact"
-captured: ["20050110143005"]
+captured: ["20050110143005", "20050121203912"]
 author: "ForeverNoobish"
 repliers: ["Haraldur", "Willy Wonka", "QuickCat", "Spyder", "Randy"]
 authors: ["ForeverNoobish", "Haraldur", "Willy Wonka", "QuickCat", "Spyder", "Randy"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_122039_amp_", captured: "20050110143005", sha256: "a0e9430d3d4d16ac2ef5cf79a130fdd2ef9ef88334fba9b50d601829225aa22b", wayback_url: "https://web.archive.org/web/20050110143005/http://www.toolkitzone.com/forums/viewtopic.php?p=122039&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_10913_amp_", captured: "20050121203912", sha256: "64418ca010916349bc571237d449bcb9a6a4af0b49a80d2d350b95e592565789", wayback_url: "https://web.archive.org/web/20050121203912/http://www.toolkitzone.com/forums/viewtopic.php?t=10913&amp="}
 links:
   - {url: "http://www.Keep3Strikes.org", status: "external", local: null}
   - {url: "http://www.keep3strikes.org/images/home_report_2.gif", status: "external", local: null}

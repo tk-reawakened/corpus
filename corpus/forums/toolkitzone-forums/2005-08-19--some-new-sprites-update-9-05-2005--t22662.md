@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=22662"
 written: "2005-08-19T04:46:00"
 last_post: "2005-08-24T00:54:00"
 date_confidence: "exact"
-captured: ["20051031003847"]
+captured: ["20051031003847", "20051105130408"]
 author: "Data 1"
 repliers: ["Ross L.", "tc"]
 authors: ["Data 1", "Ross L.", "tc"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "utf-8"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_249541_amp_3Bsid_0303a14d5c3df7baace12a78a8459c7f", captured: "20051031003847", sha256: "3c53f7e38800e8c29228a4379e10f5848f5d5421b6f81baed8aa7aa5a3d15c31", wayback_url: "https://web.archive.org/web/20051031003847/http://www.toolkitzone.com/forums/viewtopic.php?p=249541&amp%3Bsid=0303a14d5c3df7baace12a78a8459c7f"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_22662_amp_3Bsid_0303a14d5c3df7baace12a78a8459c7f", captured: "20051105130408", sha256: "c8f5825c70f67d1ca9cc0d67775257f7520f020feed20e86701347f54abf8417", wayback_url: "https://web.archive.org/web/20051105130408/http://www.toolkitzone.com/forums/viewtopic.php?t=22662&amp%3Bsid=0303a14d5c3df7baace12a78a8459c7f"}
 links:
   - {url: "http://img.photobucket.com/albums/v487/oldone/Elf-Technicians.gif", status: "external", local: null}
   - {url: "http://img.photobucket.com/albums/v487/oldone/Santacrew01.gif", status: "external", local: null}

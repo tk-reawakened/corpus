@@ -14,7 +14,7 @@ authors: []
 comments_present: 0
 path: "Library > Community > The Meridian Weekly"
 f_about: "The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects."
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/library.php__mode_browse_sec_8", captured: "20051218080145", sha256: "4431c63c8023bccb38fbf22290427f87a9ae5e311ae94bb07062e7e31f2de5d0", wayback_url: "https://web.archive.org/web/20051218080145/http://toolkitzone.com:80/library.php?mode=browse&sec=8&PHPSESSID=d41d80fa3f3a3bbcf8de2df172ec3afb"}
 ---
@@ -22,11 +22,11 @@ source_captures:
 # The Meridian Weekly
 
 **Library > Community > The Meridian Weekly**
-(20) **Documents**
+**Documents** (20)
 results per page
-5 10 20 30 40 50
+51020304050
 sort by
-author date added title type
+authordate addedtitletype
 Library > Community > The Meridian Weekly
 December 16 2005, 10:16 am
 Another week, another article, with the Temple of Rija being the focus for Acra this time around.
@@ -45,8 +45,8 @@ Acra continues his articles on the community online game Meridian with the first
 The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects.
 **Single Keyword**
 **Search In**
-keywords author
+keywordsauthor
 **Results per Page**
-5 10 20 30 40 50
+51020304050
 **Sort By**
-author date added title type
+authordate addedtitletype

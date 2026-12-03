@@ -3,7 +3,7 @@ kind: game
 id: "toolkitzone.com/79"
 site: "toolkitzone.com"
 title: "TheBlobs:Christmas Catastrophe"
-original_url: "http://www.toolkitzone.com/games.php?mode=images&view=0&game=79"
+original_url: "http://www.toolkitzone.com/games.php?game=79&bm=true"
 written: "2005-05-24T11:34:00"
 date_confidence: "day"
 updated: "2005-05-24T11:34:00"
@@ -12,13 +12,13 @@ author: "Blob Dude"
 repliers: []
 authors: ["Blob Dude"]
 comments_present: 0
+f_about: "No information added."
 f_description: "The evil Blue Blob has taken over Santa's mind and made him deliver bombs in all the presents to try blow everyone up and ruin Christmas for the world!"
 f_led_by: "Blob Dude"
 f_rating: "3 votes cast"
 f_status: "Full Game"
-f_toolkit_version: "2.x"
 f_website: "Impossible Productions"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__game_79", captured: "20051018044518", sha256: "3f9f74948d07dc865c2f3f183e989e7a80f0a617781dfc39ba871d2f1ceb6bce", wayback_url: "https://web.archive.org/web/20051018044518/http://www.toolkitzone.com/games.php?game=79"}
   - {path: "wayback/toolkitzone.com/games.php__mode_files_game_79", captured: "20051018074921", sha256: "4ce65345a46cde44e912447bae0c48bc822081f3a41d30fc6247bcc931339f92", wayback_url: "https://web.archive.org/web/20051018074921/http://www.toolkitzone.com:80/games.php?mode=files&game=79&PHPSESSID=aa6c3d6115c2980370fefc8c0f2a5072"}
@@ -51,11 +51,14 @@ source_captures:
 
 The evil Blue Blob has taken over Santa's mind and made him deliver bombs in all the presents to try blow everyone up and ruin Christmas for the world!
 **TheBlobs:Christmas Catastrophe**
-(5) **In-Game Gallery**
-thumbnails per page
-4 8 12 16 20 24
-thumbnail size
-small large
+November 25 2004, 8:16 am
+Here are 2 reviews of this game I found by Rueben and TKGB:
+~~~~~~~~~~~~~~~
+Blobs:Christmas Catastrophe, The
+Review by Rueben
+Blob Dude (aka Luke Wilson) holds the dubious pleasure of being possibly... **[ [more](games.php?news=952)]**
+February 11 2005, 9:18 am
+The evil Blue Blob has taken over Santa's mind and made him deliver bombs in all the presents to everyone, to try blow everyone up and ruin Christmas for the world!... **[ [more](games.php?file=139)]**
 [![Christmas Catastrophe Picture5](games/phpThumb.php?src=../mygames/images/79/96.png&w=110)](games.php?image=96)
 [![Christmas Catastrophe Picture4](games/phpThumb.php?src=../mygames/images/79/95.png&w=110)](games.php?image=95)
 [![Christmas Catastrophe Picture](games/phpThumb.php?src=../mygames/images/79/92.png&w=110)](games.php?image=92)
@@ -64,6 +67,18 @@ May 11, 2004
 May 11, 2004
 May 11, 2004
 May 11, 2004
+[![Christmas Catastrophe Picture5](games/phpThumb.php?src=../mygames/images/79/96.png&w=175)](games.php?image=96)
+
+## News
+
+**News Items** (1)
+Blob Dude (aka Luke Wilson) holds the dubious pleasure of being possibly...
+
+## Media
+
+Found a media item for this game? Then click [here](games.php?mode=media&view=report&game=79) and tell us about it!
+
+## mode=images, view=0
+
+**In-Game Gallery** (5)
 [![Christmas Catastrophe Picture2](games/phpThumb.php?src=../mygames/images/79/93.png&w=110)](games.php?image=93)
-May 11, 2004
-[![Christmas Catastrophe Picture](games/phpThumb.php?src=../mygames/images/79/92.png&w=175)](games.php?image=92)

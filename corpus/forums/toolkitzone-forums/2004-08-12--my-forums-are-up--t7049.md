@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=7049"
 written: "2004-08-12T08:04:00"
 last_post: "2004-08-13T23:50:00"
 date_confidence: "exact"
-captured: ["20040915043503"]
+captured: ["20040915043503", "20040917185112"]
 author: "Gnarf"
 repliers: ["-*khaos*-", "seveneternal", "serpentine lord", "Asimir"]
 authors: ["Gnarf", "-*khaos*-", "seveneternal", "serpentine lord", "Asimir"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_73866_amp_", captured: "20040915043503", sha256: "fb0ae6a7a332cb3cfeed8dce21c7aa26f6205c2bccde9dc66e2ca7cf89b40be3", wayback_url: "https://web.archive.org/web/20040915043503/http://www.toolkitzone.com/forums/viewtopic.php?p=73866&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_7049_amp_", captured: "20040917185112", sha256: "e31261974e578c48b44e864c0c24065d49598544b28219b23a98ebbbc9b6e380", wayback_url: "https://web.archive.org/web/20040917185112/http://www.toolkitzone.com/forums/viewtopic.php?t=7049&amp="}
 links:
   - {url: "http://free.hostdepartment.com/t/tk_cafe/", status: "external", local: null}
   - {url: "http://mars.walagata.com/w/asimir/monkeys.gif", status: "external", local: null}

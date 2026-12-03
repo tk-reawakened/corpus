@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11864"
 written: "2004-11-28T15:32:00"
 last_post: "2004-11-29T02:43:00"
 date_confidence: "exact"
-captured: ["20050112162107"]
+captured: ["20050112162107", "20050124025346"]
 author: "Hippy17"
 repliers: ["sivart", "J_Dogg"]
 authors: ["Hippy17", "sivart", "J_Dogg"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_131390_amp_", captured: "20050112162107", sha256: "c0dddd4495f3fc6e6934554125a7e7b16b694e1da62826d29eda483be63f8cbc", wayback_url: "https://web.archive.org/web/20050112162107/http://www.toolkitzone.com/forums/viewtopic.php?p=131390&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11864_amp_", captured: "20050124025346", sha256: "ad9bb18c7553c428e5e7fb927b5b05963fc6de2fcd662790328d9551e8e85fcd", wayback_url: "https://web.archive.org/web/20050124025346/http://www.toolkitzone.com/forums/viewtopic.php?t=11864&amp="}
 links:
   - {url: "http://www.gamingw.net/forums/index.php?act=ST&f=66&t=80753&st=0#entry1281351", status: "external", local: null}
 ---

@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_279989_amp_3Bsid_60cfce32d76fe84825cecbbcfebb5aa5", captured: "20051230033845", sha256: "988654a614eb0192af3ef5cd2319826120b488ffe9ac28c340a717049896e128", wayback_url: "https://web.archive.org/web/20051230033845/http://toolkitzone.com/forums/viewtopic.php?p=279989&amp%3Bsid=60cfce32d76fe84825cecbbcfebb5aa5"}
@@ -37,6 +37,7 @@ I'm not sure if these codes would work for treasure chests. What I want to do is
 **Code:**
 
 ```
+
 if(pChestAC1!==0)
 
 {
@@ -52,6 +53,7 @@ else()
     createitem("ACchestOpen", x,y,l)
 
 }
+
 ```
 
 and on the item:
@@ -59,6 +61,7 @@ and on the item:
 **Code:**
 
 ```
+
 giveitem("[random item]")
 
 mwin("You got [random item]")

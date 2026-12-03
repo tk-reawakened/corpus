@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=15594"
 written: "2005-02-23T01:04:00"
 last_post: "2005-04-03T00:33:00"
 date_confidence: "exact"
-captured: ["20050406052701", "20051018063909", "20051018063941", "20051030234622", "20051031041100", "20051101023619", "20051101030138", "20051105131755", "20051105131820", "20051112082659", "20060109174854", "20060109175739", "20060109191427", "20060109200409"]
+captured: ["20050406052701", "20050408222010", "20051018063909", "20051018063941", "20051018104550", "20051030234622", "20051031041100", "20051101023619", "20051101030138", "20051101031100", "20051105131755", "20051105131820", "20051112082659", "20060109174854", "20060109175739", "20060109191427", "20060109200409", "20060109215024"]
 author: "Pearljammin"
 repliers: ["Dominea", "Skitchy", "Rhodes."]
 authors: ["Pearljammin", "Dominea", "Skitchy", "Rhodes."]
@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_171087", captured: "20060109200409", sha256: "7b1d036e14b5fecd9768c8b70d8359ef471b0e1f024c48c7d19b160ae5a936dd", wayback_url: "https://web.archive.org/web/20060109200409/http://www.toolkitzone.com/forums/viewtopic.php?p=171087"}
@@ -38,6 +38,10 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_189495", captured: "20051031041100", sha256: "1ab5151b426eada9a5512542f629e002090b705e7b93dedf84bc0f76ab69f2e5", wayback_url: "https://web.archive.org/web/20051031041100/http://www.toolkitzone.com/forums/viewtopic.php?p=189495"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_189495_amp_", captured: "20050406052701", sha256: "54a5d54c7dd0154e08a057b1e84a79c77a307a609d451a356f61ce6bbce51ac5", wayback_url: "https://web.archive.org/web/20050406052701/http://www.toolkitzone.com/forums/viewtopic.php?p=189495&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_189495_amp_3Bsid_4c1abed71b6091b0e94f5e8eabcd4a40", captured: "20060109175739", sha256: "97da5bc26646a29c5d711c9be803e86a3392ac76034031769d1d8c55aac97ab4", wayback_url: "https://web.archive.org/web/20060109175739/http://www.toolkitzone.com/forums/viewtopic.php?p=189495&amp%3Bsid=4c1abed71b6091b0e94f5e8eabcd4a40"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_15594_amp_", captured: "20050408222010", sha256: "877d10f900996fce20c30daea8ca657f80ef6c654afac3f6d9b9d142da2b533f", wayback_url: "https://web.archive.org/web/20050408222010/http://www.toolkitzone.com/forums/viewtopic.php?t=15594&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_15594_amp_3Bsid_449c10c09957d2bf6d96a471419c3784", captured: "20051101031100", sha256: "fb38a5323ba27e30898482603a27cb589b12a0d31010fb0410cc5087043d671c", wayback_url: "https://web.archive.org/web/20051101031100/http://www.toolkitzone.com/forums/viewtopic.php?t=15594&amp%3Bsid=449c10c09957d2bf6d96a471419c3784"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_15594_amp_3Bview_next_amp_3Bsid_329a100043ad4b32afb88838ede7aaf0", captured: "20060109215024", sha256: "aa18c92d630a146bb79f5e4617bf792fdda2c2bc04318e6d42997aeeedb0265c", wayback_url: "https://web.archive.org/web/20060109215024/http://www.toolkitzone.com/forums/viewtopic.php?t=15594&amp%3Bview=next&amp%3Bsid=329a100043ad4b32afb88838ede7aaf0"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_15594_amp_3Bview_previous_amp_3Bsid_3e963058af96ff380c421ead8667ee5e", captured: "20051018104550", sha256: "b1305893bd3151c80639be80b875502e76478585fddb9d86bd76ac7a3926cdaf", wayback_url: "https://web.archive.org/web/20051018104550/http://www.toolkitzone.com/forums/viewtopic.php?t=15594&amp%3Bview=previous&amp%3Bsid=3e963058af96ff380c421ead8667ee5e"}
 links:
   - {url: "http://www.blackartstudios.com/thespoilers/micra.mp3", status: "external", local: null}
   - {url: "http://www.blackartstudios.com/thespoilers/tallaghtfornialove.mp3", status: "external", local: null}
@@ -93,11 +97,11 @@ Sorry just have to post some of thier lyrics... its too funny. Its just, they're
 Well Im back now, one line more than wreck the gaff
 How ya like that? Why not try and shove it up yer ass
 Hole diggin, is what its like, working on the doll mine
-Doing nothing is a task, why not try, dont believe me? Fine!
+Doing nothing is a task, why not try, don’t believe me? Fine!
 Me micra, it is gold, like me sov rings and me chains
 That I nicked from someones flats by climbing up the drains
 Through the window where went in the bedroom and its spent
-They didnt see it coming fucked their daughter stole her rent
+They didn’t see it coming fucked their daughter stole her rent
 Gotta love the way they cleverly made asshole not a swear Razz And the play on words with Doll Line to Doll Mine... man, must have taken the whole "Krew" hours to come up with that line Razz
 
 ### Skitchy · 2005-02-23 18:55 · #B171373

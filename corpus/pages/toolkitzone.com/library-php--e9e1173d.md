@@ -14,7 +14,7 @@ authors: []
 comments_present: 0
 path: "Library > RPG Code > RPG Code Class 101"
 f_about: "The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects."
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/library.php__mode_browse_sec_29", captured: "20051218063717", sha256: "2253cf75d7f4908f69af0f9365f7596f700fb40169745d7a6b59bdd2eae8320d", wayback_url: "https://web.archive.org/web/20051218063717/http://toolkitzone.com:80/library.php?mode=browse&sec=29&PHPSESSID=22af9c29bceeb94dce4bcfc8b732692e"}
 ---
@@ -22,11 +22,11 @@ source_captures:
 # RPG Code Class 101
 
 **Library > RPG Code > RPG Code Class 101**
-(2) **Documents**
+**Documents** (2)
 results per page
-5 10 20 30 40 50
+51020304050
 sort by
-author date added title type
+authordate addedtitletype
 Library > RPG Code > RPG Code Class 101
 January 8 2005, 2:37 pm
 It's another class from Matt72186 on object-orientated programming with the Toolkit, concentrating on references and encapsulation this time around.
@@ -36,8 +36,8 @@ Brand new series of weekly columns from Matt72186 all about using the new object
 The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects.
 **Single Keyword**
 **Search In**
-keywords author
+keywordsauthor
 **Results per Page**
-5 10 20 30 40 50
+51020304050
 **Sort By**
-author date added title type
+authordate addedtitletype

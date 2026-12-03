@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.com/dev.mysticsoftware.com/PlanningWebSite.htm", captured: "20020604230656", sha256: "aa1e009e040b8de72b63d17f43ce8dba2fd4091a1e80015dee98b6e8ae07b4e7", wayback_url: "https://web.archive.org/web/20020604230656/http://dev.mysticsoftware.com/PlanningWebSite.htm"}
 ---
@@ -28,7 +28,8 @@ Mystic Software has developed a proven process to plan, build, host, manage and 
 **8-Step Quote Worksheet**
 We will develop a quote based on the 8-Step process, the 8-step Quote Worksheet is divided into 8 sections representing each of the 8 steps, each of the steps have line items which represent specific actions and deliverables within a specific step. A Mystic Software WWW strategic planner will produce a 8-Step Quote Worksheet based on initial discovery meetings
 **Project Tracking**
-Each of the individual items in the 8-step Quote worksheet represents a specific assignment or a series of assignments. The Project Manager will send these as assignments to the appropriate team member. Each member responsible for each line item completes the task, they will record notes and time spent on that task As the project progresses, the Project Manager will track the actual time required to the quoted time for each line item and provide upper management with a report and recommendations for adjustment if there are any large deviations.
+Each of the individual items in the 8-step Quote worksheet represents a specific assignment or a series of assignments. The Project Manager will send these as assignments to the appropriate team member. Each member responsible for each line item completes the task, they will record notes and time spent on that task
+As the project progresses, the Project Manager will track the actual time required to the quoted time for each line item and provide upper management with a report and recommendations for adjustment if there are any large deviations.
 ![](images/Web%20Site%20_PlanningIcon.gif)
 **The 8 Step Planning Process**
 ![](images/Step_One.gif)

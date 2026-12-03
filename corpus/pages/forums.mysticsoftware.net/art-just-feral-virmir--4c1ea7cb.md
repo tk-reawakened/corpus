@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/just_feral_virmir"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Just Feral Virmir"
 original_url: "http://forums.mysticsoftware.net/art/just_feral_virmir"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/just_feral_virmir", captured: "20220123113810", sha256: "f038916cbb009a7ab4580b4e2e85bbc1280712189ca54607f3d949c02482188e", wayback_url: "https://web.archive.org/web/20220123113810/http://forums.mysticsoftware.net/art/just_feral_virmir"}
 ---
 
-# - Menu ☰
+# Just Feral Virmir
 
-Just Feral Virmir
 [![](/i/standard/just_feral_virmir.png)](/art/just_feral_virmir?size=big)
-| [Big Version](/art/just_feral_virmir?size=big) [Download Hi-Res](/i/full/just_feral_virmir.png)
-Just Feral Virmir
+[Big Version](/art/just_feral_virmir?size=big) | [Download Hi-Res](/i/full/just_feral_virmir.png)
 Drawn **April 29th, 2019**
 Just feral Virmir.
 [url=https://art.by.virmir.com/art/just_feral_virmir][img]https://art.by.virmir.com/i/thumb/just_feral_virmir.png[/img][/url]

@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.com/NewIdeas/Main.html", captured: "20010306131816", sha256: "671e5e6a87a374278787d3a3620de1fab5725b4c429dcfb94de98e634428247e", wayback_url: "https://web.archive.org/web/20010306131816/http://www.mysticsoftware.com/NewIdeas/Main.html"}
 ---
@@ -26,3 +26,4 @@ source_captures:
 > ***We have a proven track record of success where others have failed !***
 >
 (redacted: email)
+(redacted: phone number)

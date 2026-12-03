@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12594"
 written: "2004-12-14T15:36:00"
 last_post: "2004-12-15T14:33:00"
 date_confidence: "exact"
-captured: ["20041228072701"]
+captured: ["20041228072701", "20050107060751"]
 author: "kahless"
 repliers: ["Rabbi May Cry", "Brad", "Metallic Ego"]
 authors: ["kahless", "Rabbi May Cry", "Brad", "Metallic Ego"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_139684_amp_", captured: "20041228072701", sha256: "3302f7268b3a1f246c19c83db0d0851ab7651f78b8df66a8808de5b158c02060", wayback_url: "https://web.archive.org/web/20041228072701/http://www.toolkitzone.com/forums/viewtopic.php?p=139684&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12594_amp_", captured: "20050107060751", sha256: "7c6180da01b71a3435c60d8a756b9fde7cca2de57b0b5ba8e0a0b113db4b03de", wayback_url: "https://web.archive.org/web/20050107060751/http://www.toolkitzone.com/forums/viewtopic.php?t=12594&amp="}
 links: []
 ---
 

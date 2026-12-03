@@ -16,8 +16,7 @@ f_description: "A short game (half hour play?) about one mans quest to undo his 
 f_led_by: "thing"
 f_rating: "9 votes cast"
 f_status: "Completed"
-f_toolkit_version: "2.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__file_129", captured: "20060315053511", sha256: "0b4a6be0e2318ee41eb0868f6a4c037d0d84faca7b0d1f4e6dd6897350f0166e", wayback_url: "https://web.archive.org/web/20060315053511/http://www.toolkitzone.com:80/games.php?file=129&PHPSESSID=08324c50999ce563216639a359033ab8"}
 ---
@@ -31,7 +30,7 @@ A short game (half hour play?) about one mans quest to undo his stupid accident.
 February 5 2005, 3:38 pm
 The music from the horse racing minigame, and it's another song i composed.
 No votes cast
-(0) **Download Tracker**
+**Download Tracker** (0)
 v = has voted on file | f = given project feedback | c = commented on file
 No comments.
 [![Sewer](games/phpThumb.php?src=../mygames/images/429/899.gif&w=175)](games.php?image=899)

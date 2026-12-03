@@ -16,7 +16,7 @@ f_interests: "Computer Gaming, lucid dreaming, Computer Game Design, Sound Desig
 f_joined: "January 28, 2004"
 f_location: "(redacted: location)"
 f_username: "Isolocis"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/blog.php__mode_view_entry_4471", captured: "20060709105204", sha256: "107425b655abc82b680052f7f57da4da8b67aef4e35d2642cfa33e8fb5603d1f", wayback_url: "https://web.archive.org/web/20060709105204/http://toolkitzone.com:80/blog.php?mode=view&entry=4471&PHPSESSID=791c6df67d51ddcefe299c1fee2b9cdd"}
 ---
@@ -33,3 +33,6 @@ June 5 2006, 12:23 pm
 dude i hate that when this stuff happens to games...
 ![](forums/images/avatars/4153985714457fd9c26d1c.gif)
 Jul 6, 2006
+Jun 11, 2006
+Jun 11, 2006
+Jun 2, 2006

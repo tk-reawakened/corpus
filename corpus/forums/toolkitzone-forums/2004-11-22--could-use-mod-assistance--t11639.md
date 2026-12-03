@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11639"
 written: "2004-11-22T07:34:00"
 last_post: "2004-11-22T11:12:00"
 date_confidence: "exact"
-captured: ["20050111163131"]
+captured: ["20050111163131", "20050123145124"]
 author: "AvatharsAccount"
 repliers: ["Caliber Mengsk Unlogged", "Guest", "Xavier"]
 authors: ["AvatharsAccount", "Caliber Mengsk Unlogged", "Guest", "Xavier"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_128335_amp_", captured: "20050111163131", sha256: "cafb9a0ad2ab00af1e2e021f3b220e5ba845661ca82564b642356226f5106ce2", wayback_url: "https://web.archive.org/web/20050111163131/http://www.toolkitzone.com/forums/viewtopic.php?p=128335&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11639_amp_", captured: "20050123145124", sha256: "49eaf4771e6c7ce4c079a144a388ac1b2e82c999f74ccc89c9a8a65ab0d1d9a9", wayback_url: "https://web.archive.org/web/20050123145124/http://www.toolkitzone.com/forums/viewtopic.php?t=11639&amp="}
 links:
   - {url: "http://www.toolkitzone.com/uber.php?mode=about&view=me", status: "never-captured", local: null}
 ---

@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=15153"
 written: "2005-02-12T10:26:00"
 last_post: "2005-02-18T06:33:00"
 date_confidence: "exact"
-captured: ["20050326002540", "20050326002559", "20050326002918", "20050326002955", "20050326003003", "20050326003008", "20050326003011", "20050326003016", "20050326003027", "20050326003031", "20050326003034", "20050326003040", "20050326003043", "20050326003048", "20050326003107"]
+captured: ["20050320051025", "20050326002540", "20050326002559", "20050326002918", "20050326002955", "20050326003003", "20050326003008", "20050326003011", "20050326003016", "20050326003027", "20050326003031", "20050326003034", "20050326003040", "20050326003043", "20050326003048", "20050326003107", "20050330235659"]
 author: "angelis"
 repliers: ["Pearljammin", "Ross L.", "Cesque", "codenothing", "blackpanther6389", "matt72186", "Indy"]
 authors: ["angelis", "Pearljammin", "Ross L.", "Cesque", "codenothing", "blackpanther6389", "matt72186", "Indy"]
@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 3
 posts_per_page: 15
 complete: false
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps:
   - {page: 2, start: 16, end: 30, url: "http://toolkitzone.com/forums/viewtopic.php?t=15153&start=15", reason: "never-captured"}
   - {page: 3, start: 31, end: 45, url: "http://toolkitzone.com/forums/viewtopic.php?t=15153&start=30", reason: "never-captured"}
@@ -41,6 +41,8 @@ source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_168617_amp_", captured: "20050326003043", sha256: "4962b8d091b3472c84ab359750193aaf1aa389d87dc41cba3e9f397fef77e0a8", wayback_url: "https://web.archive.org/web/20050326003043/http://www.toolkitzone.com/forums/viewtopic.php?p=168617&amp="}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_168618_amp_", captured: "20050326003048", sha256: "a63301b858d63d86b7d5b062db234bd47c56a2cf36a7eb2173f998697ad2f287", wayback_url: "https://web.archive.org/web/20050326003048/http://www.toolkitzone.com:80/forums/viewtopic.php?p=168618&amp"}
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_168670_amp_", captured: "20050326003107", sha256: "6ef57435cce895898769664bf60d0bc6ea853f7c52f700d2719216df7750cb9d", wayback_url: "https://web.archive.org/web/20050326003107/http://www.toolkitzone.com/forums/viewtopic.php?p=168670&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_15153", captured: "20050320051025", sha256: "051de27d777a1d506e76fd5b70abd4738831980f051901d0fc0d896d31574cd8", wayback_url: "https://web.archive.org/web/20050320051025/http://www.toolkitzone.com/forums/viewtopic.php?t=15153"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_15153_amp_", captured: "20050330235659", sha256: "b007e3bd41f4d5dd0bc32428351a2d12446b42ac5f3a4ecf6e3ffcc028349b33", wayback_url: "https://web.archive.org/web/20050330235659/http://www.toolkitzone.com/forums/viewtopic.php?t=15153&amp="}
 links:
   - {url: "http://www.geocities.com/tridagger21/HF_fanart3.jpg", status: "external", local: null}
   - {url: "http://www.geocities.com/tridagger21/lexus4.jpg", status: "external", local: null}

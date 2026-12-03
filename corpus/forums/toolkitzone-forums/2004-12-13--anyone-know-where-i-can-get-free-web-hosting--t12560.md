@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12560"
 written: "2004-12-13T16:14:00"
 last_post: "2004-12-21T21:16:00"
 date_confidence: "exact"
-captured: ["20041228072413"]
+captured: ["20041228072413", "20050107060735"]
 author: "arcticsalem"
 repliers: ["kahless", "Kurt Cobain", "Brad", "andrew133", "nova11", "ericdog18", "the_slasher07"]
 authors: ["arcticsalem", "kahless", "Kurt Cobain", "Brad", "andrew133", "nova11", "ericdog18", "the_slasher07"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_139055_amp_", captured: "20041228072413", sha256: "8e402f9ff4e70875ffaaa065eef97bf230c7d2d6e71be587797b971950b63f5b", wayback_url: "https://web.archive.org/web/20041228072413/http://www.toolkitzone.com/forums/viewtopic.php?p=139055&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12560_amp_", captured: "20050107060735", sha256: "ae43597692c1fb288b3d13fcd1fd37997777073d56a0eebc0366e6c0cb3b13d6", wayback_url: "https://web.archive.org/web/20050107060735/http://www.toolkitzone.com/forums/viewtopic.php?t=12560&amp="}
 links:
   - {url: "http://WWW.PICSO.COM", status: "external", local: null}
   - {url: "http://freeprohost.com", status: "external", local: null}

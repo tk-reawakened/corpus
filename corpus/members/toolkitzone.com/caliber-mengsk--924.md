@@ -20,7 +20,7 @@ f_location: "(redacted: location)"
 f_occupation: "Student/Graphics and Publications"
 f_rank: "Member"
 f_username: "Caliber Mengsk"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/community.php__user_924", captured: "20070314110602", sha256: "55052bf8899676db7d9503fd73704844f1eb110da115751b44acf06bb1177362", wayback_url: "https://web.archive.org/web/20070314110602/http://www.toolkitzone.com/community.php?user=924"}
 ---
@@ -28,14 +28,8 @@ source_captures:
 # Caliber Mengsk
 
 ![Avatar](forum/images/avatars/2053419127443d4a33d6016.gif)
-**Awards:**
 Total of 16 places and 47 users.
-**AIM:**
-**YIM:**
-**MSN:**
-(redacted: email)
 ![Box](templates/default/images/icons/more.gif) **Awards (3)**
-My Awards
 [![Thumb](../thumb.php?src=vault/contests/36.png&iar=1&aoe=1&bw=1&h=80)](../community.php?award=15)
 Runner-Up
 [![Thumb](../thumb.php?src=vault/contests/32.png&iar=1&aoe=1&bw=1&h=80)](../community.php?award=11)

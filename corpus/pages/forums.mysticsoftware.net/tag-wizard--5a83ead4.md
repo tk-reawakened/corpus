@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/tag/wizard"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Tag: wizard"
 original_url: "http://forums.mysticsoftware.net/tag/wizard"
 written: null
 date_confidence: "unknown"
@@ -12,15 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/tag/wizard", captured: "20220812121333", sha256: "284b69dbf30358282209b4b82d764f96c506b21917db59804554ad5b2ede2302", wayback_url: "https://web.archive.org/web/20220812121333/http://forums.mysticsoftware.net/tag/wizard"}
 ---
 
-# - Menu ☰
+# Tag: wizard
 
-Tag: wizard
-Page: 1 2
 [![](/i/thumb/elliot.png)](/art/elliot)
 [![](/i/thumb/epidemic,_page_26.png)](/art/epidemic%2C_page_26)
 [![](/i/thumb/epidemic,_page_25.png)](/art/epidemic%2C_page_25)
@@ -48,4 +46,3 @@ Page: 1 2
 [![](/i/thumb/striking_the_root_cover_draftsketch.png)](/art/striking_the_root_cover_draftsketch)
 [![](/i/thumb/simple_inks_trask.png)](/art/simple_inks_trask)
 [![](/i/thumb/spatula_mage.png)](/art/spatula_mage)
-Page: 1 2

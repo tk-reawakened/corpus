@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/charisma_sword%2C_page_6"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Charisma Sword, Page 6"
 original_url: "http://forums.mysticsoftware.net/art/charisma_sword%2C_page_6"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/charisma_sword%2C_page_6", captured: "20210725061207", sha256: "ff38f68a5e74a885d2fffcb5a8b13d3ecdbbce713a366fef979baf82cd54d603", wayback_url: "https://web.archive.org/web/20210725061207/http://forums.mysticsoftware.net/art/charisma_sword%2C_page_6"}
 ---
 
-# - Menu ☰
+# Charisma Sword, Page 6
 
-Charisma Sword, Page 6
 [![](/i/standard/charisma_sword,_page_6.png)](/art/charisma_sword%2C_page_6?size=big)
-| [Big Version](/art/charisma_sword%2C_page_6?size=big) [Download Hi-Res](/i/full/charisma_sword,_page_6.png)
-Charisma Sword, Page 6
+[Big Version](/art/charisma_sword%2C_page_6?size=big) | [Download Hi-Res](/i/full/charisma_sword,_page_6.png)
 Drawn **July 6th, 2020**
 There's always a catch.
 [url=https://art.by.virmir.com/art/charisma_sword,_page_6][img]https://art.by.virmir.com/i/thumb/charisma_sword,_page_6.png[/img][/url]

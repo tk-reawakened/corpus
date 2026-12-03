@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/reviews/platinumblade_youngknight.htm", captured: "20021105200410", sha256: "56dac98d22f7b8be9aee90e61ff73fe6661646003631e5a75121c916449f9777", wayback_url: "https://web.archive.org/web/20021105200410/http://www.mysticsoftware.net/reviews/platinumblade_youngknight.htm"}
 ---
@@ -32,6 +32,7 @@ source_captures:
 ![](../images/top-ne.gif)
 ![](../images/top-w.gif)
 Plug-ins
+- Savage
 ![](../images/top-e.gif)
 ![](../images/top-sw.gif)
 ![](../images/top-s.gif)
@@ -41,7 +42,8 @@ Plug-ins
 ![](../images/top-ne.gif)
 ![](../images/top-w.gif)
 **Platinum Blade**
-Reviewer: Young Knight Game Author: Composition Software
+Reviewer: Young Knight
+Game Author: Composition Software
 **Graphics: 20/20**
 Wow! The graphics in Platinum Blade are absolutely astounding! The original tiles are great, but they are the norm coming from Compsition Sofware. The dialogue took a lot of work, because it is color coded for each character.
 **Gameplay: 20/20**

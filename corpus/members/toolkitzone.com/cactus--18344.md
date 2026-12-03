@@ -18,18 +18,14 @@ f_last_visit: "November 16th 2007"
 f_rank: "Member"
 f_rankings: "No rankings."
 f_username: "Cactus"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/community.php__user_18344", captured: "20071117092844", sha256: "fc34b9d44cd832990ae31a8a1d1bd03972f70f822303abe186e7b05b84b325ff", wayback_url: "https://web.archive.org/web/20071117092844/http://www.toolkitzone.com/community.php?user=18344"}
 ---
 
 # Cactus
 
-**Sex:**
-Male
-**E-Mail:**
 ![Box](templates/default/images/icons/more.gif) **Have Your Say (1)**
-Recent Says
-[View All Says By User](games.php?search&mode=say&user=18344)![View All](templates/default/images/icons/more.gif)
+[View All Says By User](games.php?search&mode=say&user=18344) ![View All](templates/default/images/icons/more.gif)
 Said on Friday 1.08am, November 16th, 2007
-I liked the layout of the boards. The sprites looke pretty good. [more![More](templates/default/images/icons/more.gif)](games.php?say=333)
+I liked the layout of the boards. The sprites looke pretty good. [more ![More](templates/default/images/icons/more.gif)](games.php?say=333)

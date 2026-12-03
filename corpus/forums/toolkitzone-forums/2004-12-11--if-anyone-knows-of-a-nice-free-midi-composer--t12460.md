@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12460"
 written: "2004-12-11T17:27:00"
 last_post: "2004-12-28T14:55:00"
 date_confidence: "exact"
-captured: ["20050119034118"]
+captured: ["20050119034118", "20050128064852"]
 author: "Slasher"
 repliers: ["Night_Elf", "Akura_TheDragonBlader", "DarkwinterDreams", "Rueben", "seveneternal"]
 authors: ["Slasher", "Night_Elf", "Akura_TheDragonBlader", "DarkwinterDreams", "Rueben", "seveneternal"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_139272_amp_", captured: "20050119034118", sha256: "47bd85cd3dad99c40a7ec539098badf8d5e05a60328577c8f63d3c20041a26e4", wayback_url: "https://web.archive.org/web/20050119034118/http://www.toolkitzone.com/forums/viewtopic.php?p=139272&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12460_amp_", captured: "20050128064852", sha256: "8befdde172b7bc23c03c77a7c20e5af75d61bd7ee517dd41cd607e7730698c17", wayback_url: "https://web.archive.org/web/20050128064852/http://www.toolkitzone.com/forums/viewtopic.php?t=12460&amp="}
 links:
   - {url: "http://www.anvilstudio.com", status: "external", local: null}
   - {url: "http://www.jazzware.com", status: "external", local: null}

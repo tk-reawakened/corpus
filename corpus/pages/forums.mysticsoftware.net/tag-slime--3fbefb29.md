@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/tag/slime"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Tag: slime"
 original_url: "http://forums.mysticsoftware.net/tag/slime"
 written: null
 date_confidence: "unknown"
@@ -12,15 +12,13 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/tag/slime", captured: "20211024101151", sha256: "9c5ce23295470059489ed88d762ba7f7f5095806b54e787510992e940ebf56e4", wayback_url: "https://web.archive.org/web/20211024101151/http://forums.mysticsoftware.net/tag/slime"}
 ---
 
-# - Menu ☰
+# Tag: slime
 
-Tag: slime
-Page: 1
 [![](/i/thumb/goo_potion.png)](/art/goo_potion)
 [![](/i/thumb/goodra_enchantment.png)](/art/goodra_enchantment)
 [![](/i/thumb/artistic_influence.png)](/art/artistic_influence)
@@ -37,4 +35,3 @@ Page: 1
 [![](/i/thumb/gray_goo.png)](/art/gray_goo)
 [![](/i/thumb/more_incoherent_sketches.png)](/art/more_incoherent_sketches)
 [![](/i/thumb/maia.png)](/art/maia)
-Page: 1

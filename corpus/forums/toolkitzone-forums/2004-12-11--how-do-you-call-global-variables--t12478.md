@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12478"
 written: "2004-12-11T22:07:00"
 last_post: "2004-12-11T22:30:00"
 date_confidence: "exact"
-captured: ["20041227215000"]
+captured: ["20041227215000", "20050106135123"]
 author: "stanleywuu"
 repliers: ["Dont_Think_So"]
 authors: ["stanleywuu", "Dont_Think_So"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_138171_amp_", captured: "20041227215000", sha256: "da92376fe464b165ef6845fb134a0fe1fd760c6e28b3669440d1a0791c75080e", wayback_url: "https://web.archive.org/web/20041227215000/http://www.toolkitzone.com/forums/viewtopic.php?p=138171&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12478_amp_", captured: "20050106135123", sha256: "c1b7a498edc0785a4efb8ac666abb28dbaa27552977dce7fcd936ecd80515ffa", wayback_url: "https://web.archive.org/web/20050106135123/http://www.toolkitzone.com/forums/viewtopic.php?t=12478&amp="}
 links: []
 ---
 
@@ -38,6 +39,7 @@ and I did this
 **Code:**
 
 ```
+
 playerStatsGraph[0]$="polarboystats.jpg"
 ```
 
@@ -47,6 +49,7 @@ I tried include and I don't think the program recognized it as a global variable
 **Code:**
 
 ```
+
 SetImage(playerStatsGraph[0]$,66,145,394,129)
 ```
 
@@ -55,6 +58,7 @@ Then I tried
 **Code:**
 
 ```
+
 msgbox(playerStatsGraph[0]$)
 ```
 

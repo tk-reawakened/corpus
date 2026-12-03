@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11754"
 written: "2004-11-25T04:02:00"
 last_post: "2004-12-02T03:01:00"
 date_confidence: "exact"
-captured: ["20050113181826"]
+captured: ["20050113181826", "20050123145408"]
 author: "ViperCat"
 repliers: ["Metallic Ego", "Tetsuo"]
 authors: ["ViperCat", "Metallic Ego", "Tetsuo"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_133398_amp_", captured: "20050113181826", sha256: "0a3fe14bd5e38b443599b715a3eec41be7cef705c27801d974c6634212fe35f8", wayback_url: "https://web.archive.org/web/20050113181826/http://www.toolkitzone.com:80/forums/viewtopic.php?p=133398&amp"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11754_amp_", captured: "20050123145408", sha256: "a4ac8136c2b117d04f2e16df3291904e8dfabdfb58fd14dcef07f6fee6d3dab7", wayback_url: "https://web.archive.org/web/20050123145408/http://www.toolkitzone.com/forums/viewtopic.php?t=11754&amp="}
 links:
   - {url: "http://www.gamingw.net", status: "external", local: null}
 ---

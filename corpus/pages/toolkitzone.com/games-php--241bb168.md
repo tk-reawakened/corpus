@@ -17,9 +17,8 @@ f_description: "A man cast into an exile. A curse to live with. Revenge is sweet
 f_led_by: "the_person_to_your_left"
 f_rating: "0 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
 f_website: "Blah Gaming"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_6545", captured: "20060612023222", sha256: "1fb256f589b2fb85ae59031377d66d2831980ca59dba9b10154a82ca7e98bc1b", wayback_url: "https://web.archive.org/web/20060612023222/http://www.toolkitzone.com/games.php?image=6545"}
 ---

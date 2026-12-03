@@ -16,8 +16,7 @@ f_description: "Eternal Sphere project."
 f_led_by: "EB"
 f_rating: "51 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_4223", captured: "20060108020441", sha256: "3efe60758098eb4584317affce4ac7b5ea29e020e700570003e2a0a8b8933219", wayback_url: "https://web.archive.org/web/20060108020441/http://www.toolkitzone.com/games.php?image=4223"}
 ---
@@ -32,7 +31,8 @@ August 26 2005, 8:38 pm
 Omg shot of the new battle system.
 ![Battle System 01.](/mygames/images/313/4223.PNG)
 August 26 2005, 8:43 pm
-OMG is the word(s)! Hell this looks excellent and hey, long time no update.
+OMG is the word(s)!
+Hell this looks excellent and hey, long time no update.
 August 27 2005, 8:57 am
 Unreal, im puking im so happy to see something look so professional.
 August 27 2005, 8:50 pm
@@ -42,9 +42,16 @@ o_o......... ****ing awesome
 September 6 2005, 10:03 pm
 where do people get the character portraits from?? drawn??
 September 10 2005, 10:58 pm
-Hmm... EB have to say you did very wonderful job with your programing and the map design is very nice as well. But, I have to clear up things with the character design/sprites. They are all very much ripped from Namco's RPG:Tales of Destiny for the playstation. Many did not see it since it bombed when it was ported to English. But do not get me wrong ripping is fine in my view along as you make up quality of gameplay and story. Seems you got the system down. I just hate seeing people being lead on in thinking you made these. - Venn Graphics Map Layout - 4/5 (You put some thought into it, shows) Charater Design/sprite - 0/0 (Can not rate since they are 100% riped) Tiles - 3/5 (some are ripped so could not give high score) Over All appearance 5/5 (All come together very nicly)
+Hmm... EB have to say you did very wonderful job with your programing and the map design is very nice as well. But, I have to clear up things with the character design/sprites. They are all very much ripped from Namco's RPG:Tales of Destiny for the playstation. Many did not see it since it bombed when it was ported to English. But do not get me wrong ripping is fine in my view along as you make up quality of gameplay and story. Seems you got the system down. I just hate seeing people being lead on in thinking you made these. - Venn
+Graphics
+Map Layout - 4/5 (You put some thought into it, shows)
+Charater Design/sprite - 0/0 (Can not rate since they are 100% riped)
+Tiles - 3/5 (some are ripped so could not give high score)
+Over All appearance 5/5 (All come together very nicly)
 October 2 2005, 10:48 am
-"Tiles - 3/5 (some are ripped so could not give high score)" Some? I don't see any original tiles there. Nice job with the battle system EB. I really like how you got that translucent look in that one menu space by just erasing every other pixel (forget the term for it :P), I never though to do that before.
+"Tiles - 3/5 (some are ripped so could not give high score)"
+Some? I don't see any original tiles there.
+Nice job with the battle system EB. I really like how you got that translucent look in that one menu space by just erasing every other pixel (forget the term for it :P), I never though to do that before.
 November 18 2005, 6:10 pm
 I like the look. I usually don't go for ripped tiles but this looks to be shaping up nicely. I'd really like to try the battle system. Keep it up :).
 December 18 2005, 11:46 am

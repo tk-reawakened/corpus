@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/markofdragon.mysticsoftware.net/main.php__page_progress.php", captured: "20030215235620", sha256: "ce918765e01d2a52850b38d0be902d0010c541d9ee34f714f3ed645149be15f1", wayback_url: "https://web.archive.org/web/20030215235620/http://markofdragon.mysticsoftware.net/main.php?page=progress.php"}
 ---

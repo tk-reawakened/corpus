@@ -17,9 +17,8 @@ f_led_by: "Z"
 f_other_members: "lavarock09"
 f_rating: "16 votes cast"
 f_status: "Design"
-f_toolkit_version: "3.x"
 f_website: "Z Studios"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_4423", captured: "20051031043543", sha256: "fbf9ba9dda671ffe4024a81400965127116a8302bfd7169dda0f505668cf324a", wayback_url: "https://web.archive.org/web/20051031043543/http://www.toolkitzone.com/games.php?image=4423"}
 ---
@@ -35,5 +34,7 @@ The crappy bland title screen
 Voting Disabled
 ![Title screen](/mygames/images/347/4423.gif)
 September 23 2005, 2:28 pm
-I Like it. Simple isn't always bland! In fact I prefer it to a title screen w/too many graphics. I would put your "New Game, Load Game, Options" etc in the black portion to the left. Maybe when each selection is hi-lighted have some details on the selection show up in the red pane on the right. Great works nevertheless!! 3.75 bubs from me :P (rounding up to 4.)
+I Like it. Simple isn't always bland! In fact I prefer it to a title screen w/too many graphics.
+I would put your "New Game, Load Game, Options" etc in the black portion to the left. Maybe when each selection is hi-lighted have some details on the selection show up in the red pane on the right.
+Great works nevertheless!! 3.75 bubs from me :P (rounding up to 4.)
 [![Axile Sword](games/phpThumb.php?src=../mygames/images/347/4697.PNG&w=175)](games.php?image=4697)

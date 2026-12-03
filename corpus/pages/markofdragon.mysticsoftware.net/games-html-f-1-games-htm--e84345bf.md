@@ -8,14 +8,13 @@ written: null
 date_confidence: "unknown"
 updated: null
 captured: ["20031214200725", "20031214200725"]
-author: "N/A"
+author: "Company:"
 repliers: []
-authors: ["N/A"]
+authors: ["Company:"]
 comments_present: 0
-f_author: "N/A"
-f_rating: "N/A"
+f_author: "Company:"
 f_title: "Fantasy Forever"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/markofdragon.mysticsoftware.net/games_html/f_1_games.htm", captured: "20031214200725", sha256: "f879283d28dec542df7727e8ed294bc403d93932ffa90bf0bdc1e767f1152dcf", wayback_url: "https://web.archive.org/web/20031214200725/http://markofdragon.mysticsoftware.net/games_html/f_1_games.htm"}
   - {path: "wayback/mysticsoftware.net/markofdragon.mysticsoftware.net/games_html/f_1_games.htm-2693dd", captured: "20031214200725", sha256: "f879283d28dec542df7727e8ed294bc403d93932ffa90bf0bdc1e767f1152dcf", wayback_url: "https://web.archive.org/web/20031214200725/http://markofdragon.mysticsoftware.net/games_html/f_1_games.htm"}
@@ -36,3 +35,4 @@ Demo 1 (6.72 MB)
 Company:
 Release:
 Demo 1 (608 KB)
+*Rating is based on public feedback and not the sole opinion of MS.

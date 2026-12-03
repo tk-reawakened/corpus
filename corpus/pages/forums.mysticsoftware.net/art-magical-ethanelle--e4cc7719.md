@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/magical_ethanelle"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Magical Ethanielle"
 original_url: "http://forums.mysticsoftware.net/art/magical_ethanelle"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/magical_ethanelle", captured: "20220123122038", sha256: "6197c76daa87c35f806fc4fa650ab198095a6924515f76edb46874abec3ab51a", wayback_url: "https://web.archive.org/web/20220123122038/http://forums.mysticsoftware.net/art/magical_ethanelle"}
 ---
 
-# - Menu ☰
+# Magical Ethanielle
 
-Magical Ethanielle
 [![](/i/standard/magical_ethanelle.png)](/art/magical_ethanelle?size=big)
-| [Big Version](/art/magical_ethanelle?size=big) [Download Hi-Res](/i/full/magical_ethanelle.png)
-Magical Ethanielle
+[Big Version](/art/magical_ethanelle?size=big) | [Download Hi-Res](/i/full/magical_ethanelle.png)
 Drawn **July 5th, 2015**
 The most difficult part of my recovery has been resisting the urge to break daily drawing quota and turn everyone I know into magical girls.
 [url=https://art.by.virmir.com/art/magical_ethanelle][img]https://art.by.virmir.com/i/thumb/magical_ethanelle.png[/img][/url]

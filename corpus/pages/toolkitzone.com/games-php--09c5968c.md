@@ -14,12 +14,10 @@ authors: ["joenorton"]
 comments_present: 0
 f_description: "Well This is a game thats going to be set in the present day.You start by getting mugged by a couple of jerks and some comes to save you.So if you wanna know more read the Story."
 f_led_by: "joenorton"
-f_other_members: ", , FZ Z Flamencos"
 f_rating: "17 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
 f_website: "D-Fi Studios"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_5192", captured: "20060321031701", sha256: "131599e31e672a0228ffbd9e0e5f2aeea31bf9ecdf2601eb0804c19937043cf7", wayback_url: "https://web.archive.org/web/20060321031701/http://www.toolkitzone.com/games.php?image=5192"}
 ---

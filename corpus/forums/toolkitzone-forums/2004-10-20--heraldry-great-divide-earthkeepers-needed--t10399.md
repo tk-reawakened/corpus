@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=10399"
 written: "2004-10-20T18:23:00"
 last_post: "2004-10-25T13:06:00"
 date_confidence: "exact"
-captured: ["20050109194100"]
+captured: ["20050109194100", "20050121023425"]
 author: "machsprinter"
 repliers: ["eternal gladiator", "Ross L.", "Frei", "ligayasu", "Sevat Syvalluis", "khin"]
 authors: ["machsprinter", "eternal gladiator", "Ross L.", "Frei", "ligayasu", "Sevat Syvalluis", "khin"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_116704_amp_", captured: "20050109194100", sha256: "c15766c71741fefda21690a295494837cafca73d22465e73971daf27644fe0b7", wayback_url: "https://web.archive.org/web/20050109194100/http://www.toolkitzone.com/forums/viewtopic.php?p=116704&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_10399_amp_", captured: "20050121023425", sha256: "1c2a67646d9f842ab6c5abc4dd5492614e48767819bec07ab99275f7e27a0d02", wayback_url: "https://web.archive.org/web/20050121023425/http://www.toolkitzone.com/forums/viewtopic.php?t=10399&amp="}
 links:
   - {url: "http://www.icestormcity.com/piarts/heraldry/GD/GreatDivide.htm", status: "external", local: null}
   - {url: "http://www.toolkitzone.com/forums/viewtopic.php?t=3912&postdays=0&postorder=asc&start=0", status: "never-captured", local: null}

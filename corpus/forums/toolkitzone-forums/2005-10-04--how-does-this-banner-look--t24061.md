@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=24061"
 written: "2005-10-04T19:02:00"
 last_post: "2005-10-07T00:04:00"
 date_confidence: "exact"
-captured: ["20060114221609"]
+captured: ["20060114213959", "20060114221609"]
 author: "frostbitestudios"
 repliers: ["Doc_Wellsy", "Talyn", "Ryukenshen", "Charlie"]
 authors: ["frostbitestudios", "Doc_Wellsy", "Talyn", "Ryukenshen", "Charlie"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_262982_amp_3Bsid_318e5628a327bc98c54adec11a0a9a3e", captured: "20060114221609", sha256: "67975e10900c2572b8dcb63f2af4ae02ee3412feb9001e2ff19b6d98c2fe8f69", wayback_url: "https://web.archive.org/web/20060114221609/http://www.toolkitzone.com/forums/viewtopic.php?p=262982&amp%3Bsid=318e5628a327bc98c54adec11a0a9a3e"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_24061_amp_3Bsid_318e5628a327bc98c54adec11a0a9a3e", captured: "20060114213959", sha256: "9b26d44e7145c280152527211692d4fc3bf6a3a0b11eface2eb8a4017c9c5125", wayback_url: "https://web.archive.org/web/20060114213959/http://www.toolkitzone.com/forums/viewtopic.php?t=24061&amp%3Bsid=318e5628a327bc98c54adec11a0a9a3e"}
 links:
   - {url: "http://img206.imageshack.us/img206/2162/fbsbanner8rb.gif", status: "external", local: null}
 ---

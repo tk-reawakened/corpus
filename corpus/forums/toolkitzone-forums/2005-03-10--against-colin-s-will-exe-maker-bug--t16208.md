@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=16208"
 written: "2005-03-10T02:58:00"
 last_post: "2005-03-10T03:20:00"
 date_confidence: "exact"
-captured: ["20050325131840"]
+captured: ["20050325131840", "20050326002614"]
 author: "Allan@Aljo"
 repliers: ["Colin"]
 authors: ["Allan@Aljo", "Colin"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_178446_amp_", captured: "20050325131840", sha256: "96b0f1e656a672f0357ac07f7b256d0b3960242f32e72dae4c67c30b195bbd2f", wayback_url: "https://web.archive.org/web/20050325131840/http://toolkitzone.com/forums/viewtopic.php?p=178446&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_16208_amp_", captured: "20050326002614", sha256: "42a414437f88b17a325b11c8abaa8ae597cac0f73cf12e6ada23ac4b17474a74", wayback_url: "https://web.archive.org/web/20050326002614/http://toolkitzone.com/forums/viewtopic.php?t=16208&amp="}
 links: []
 ---
 
@@ -36,9 +37,9 @@ Ok I've compiled my game into an exe but I have one plugin, and the commands tha
 
 **MSN wrote:**
 
-> Colin  "Some are just more equal": Yeah, just stick with Install Creator.
-> Colin  "Some are just more equal": It's superior to the TK's exe maker. Razz
-> Colin  "Some are just more equal": For now, at least. Wink
+> Colin — "Some are just more equal": Yeah, just stick with Install Creator.
+> Colin — "Some are just more equal": It's superior to the TK's exe maker. Razz
+> Colin — "Some are just more equal": For now, at least. Wink
 
 ### Colin · 2005-03-10 03:20 · #B178446
 

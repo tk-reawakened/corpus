@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/theoretical_crimson_flag_book_back_cover"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Theoretical Crimson Flag Book Back Cover"
 original_url: "http://forums.mysticsoftware.net/art/theoretical_crimson_flag_book_back_cover"
 written: null
 date_confidence: "unknown"
@@ -12,19 +12,18 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/theoretical_crimson_flag_book_back_cover", captured: "20210615035818", sha256: "58192109f95f8f70f74b184757e71c0f289567ef8ed1f7ef38114229faa1c30c", wayback_url: "https://web.archive.org/web/20210615035818/http://forums.mysticsoftware.net/art/theoretical_crimson_flag_book_back_cover"}
 ---
 
-# - Menu ☰
+# Theoretical Crimson Flag Book Back Cover
 
-Theoretical Crimson Flag Book Back Cover
 [![](/i/standard/theoretical_crimson_flag_book_back_cover.png)](/art/theoretical_crimson_flag_book_back_cover?size=big)
-| [Big Version](/art/theoretical_crimson_flag_book_back_cover?size=big) [Download Hi-Res](/i/full/theoretical_crimson_flag_book_back_cover.png)
-Theoretical Crimson Flag Book Back Cover
+[Big Version](/art/theoretical_crimson_flag_book_back_cover?size=big) | [Download Hi-Res](/i/full/theoretical_crimson_flag_book_back_cover.png)
 Drawn **March 20th, 2017**
-Just goofing around, going to send some pages in for a test printing. High probability I'm going to make that blurb official.
+Just goofing around, going to send some pages in for a test printing.
+High probability I'm going to make that blurb official.
 [url=https://art.by.virmir.com/art/theoretical_crimson_flag_book_back_cover][img]https://art.by.virmir.com/i/thumb/theoretical_crimson_flag_book_back_cover.png[/img][/url]
 <a href="https://art.by.virmir.com/art/theoretical_crimson_flag_book_back_cover" target="_blank"><img src="https://art.by.virmir.com/i/thumb/theoretical_crimson_flag_book_back_cover.png" border="0" title="Theoretical Crimson Flag Book Back Cover" /></a>
 [virart]theoretical_crimson_flag_book_back_cover.png[/virart]

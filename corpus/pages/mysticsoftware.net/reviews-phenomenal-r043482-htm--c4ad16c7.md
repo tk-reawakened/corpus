@@ -14,7 +14,7 @@ authors: []
 comments_present: 0
 f_description: "You are a girl named Britney, and you essentially move around, and interact many village folks. You are to venture through strange places such as houses with enemies, and are to fight enemies with ridiculously high life, with high attack status."
 f_rating: "Story/Plot: 1.5/5"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/reviews/phenomenal_r043482.htm", captured: "20020818191058", sha256: "b07659a54f895efa2f5d5ac0c483fd052b9db69d20c5f9f04d3a44374ded6976", wayback_url: "https://web.archive.org/web/20020818191058/http://www.mysticsoftware.net/reviews/phenomenal_r043482.htm"}
 ---
@@ -34,6 +34,7 @@ source_captures:
 ![](../images/top-ne.gif)
 ![](../images/top-w.gif)
 Plug-ins
+- Savage
 ![](../images/top-e.gif)
 ![](../images/top-sw.gif)
 ![](../images/top-s.gif)
@@ -43,7 +44,9 @@ Plug-ins
 ![](../images/top-ne.gif)
 ![](../images/top-w.gif)
 **Phenomenal**
-Reviewer: R043482 Game Author: Dug Web Site: None
+Reviewer: R043482
+Game Author: Dug
+Web Site: None
 **Reviewed Based on the standards of TK games at: Friday December 14th, 2001**
 You are a girl named Britney, and you essentially move around, and interact many village folks. You are to venture through strange places such as houses with enemies, and are to fight enemies with ridiculously high life, with high attack status.
 **Strong Point:**
@@ -60,7 +63,8 @@ Sound/Sound Effects: 2.5/5
 I noticed the upbeat music from the very old demo of The Jewel of Destiny. That's pretty much it! The only good song was the intro shown at the beginning of the game. The game pretty much heads down to a down-wards spiral afterwards. Pretty much ordinary music, at best exists in this game. Expect no sound effects, and no extra music feature from this game.
 Originality: 1/5
 It's a cliché: Everything is predictable, and seems to be like any other rpgtoolkit game, yet worse as a half decent effort (maybe a quarter decent effort) is put into this game. Sadly to say, the only original graphics was the one profile of the protagonist (hero) Britney. The stats, and hp the heroes and monsters has is original compared to the rest of the game, but it isn't much.
-Overall Score: 9.5/25 Percentage: 38%
+Overall Score: 9.5/25
+Percentage: 38%
 Reviewers Comments:
 Even though it was made about a year ago, I based my judgement upon today's standards of Rpgtoolkit game as indicated above to reveal the standards I base the toolkit game on. Even for this game, based on the day it was finished, it was still a very poor rpgtoolkit game, as it seems to have little effort put into this. Unfortunately no news has been heard of him, and his site had disappeared altogether. Recent news had revealed that Dug gave up his Rpgtoolkit gaming creation, as he said "it sucks" referring it to the rpgtoolkit (found cnet.com reviews of Rpgtoolkit). With a little more effort, and time, the game would've been more of a success than it would today. If you are very bored, and want to know what not to do, check this game out.
 Robert Dang (R043482)

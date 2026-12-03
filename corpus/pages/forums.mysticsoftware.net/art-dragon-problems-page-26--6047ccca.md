@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/dragon_problems,_page_26"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Dragon Problems, page 26"
 original_url: "http://forums.mysticsoftware.net/art/dragon_problems,_page_26"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/dragon_problems,_page_26", captured: "20220123122849", sha256: "4978dc4c698e2ffe460c15a458c55dca10b448fb0adbd5eb29daa37b15fb7ace", wayback_url: "https://web.archive.org/web/20220123122849/http://forums.mysticsoftware.net/art/dragon_problems,_page_26"}
 ---
 
-# - Menu ☰
+# Dragon Problems, page 26
 
-Dragon Problems, page 26
 [![](/i/standard/dragon_problems,_page_26.png)](/art/dragon_problems%2C_page_26?size=big)
-| [Big Version](/art/dragon_problems%2C_page_26?size=big) [Download Hi-Res](/i/full/dragon_problems,_page_26.png)
-Dragon Problems, page 26
+[Big Version](/art/dragon_problems%2C_page_26?size=big) | [Download Hi-Res](/i/full/dragon_problems,_page_26.png)
 Drawn **July 2nd, 2017**
 We don't even have a walkthrough.
 [url=https://art.by.virmir.com/art/dragon_problems,_page_26][img]https://art.by.virmir.com/i/thumb/dragon_problems,_page_26.png[/img][/url]

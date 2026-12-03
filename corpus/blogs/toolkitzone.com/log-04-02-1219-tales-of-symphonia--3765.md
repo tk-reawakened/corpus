@@ -16,7 +16,7 @@ f_interests: "3D Art/Rendering, Composing, Game Development, Gaming, Ladies"
 f_joined: "February 20, 2005"
 f_location: "(redacted: location)"
 f_username: "UltimaWizard"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/blog.php__mode_view_entry_3765-84589a", captured: "20060612032858", sha256: "b4abcbfe1a3b97a887ccbedfcd780c60045be83fafec1d2d13f50d79ce746f00", wayback_url: "https://web.archive.org/web/20060612032858/http://www.toolkitzone.com/blog.php?mode=view&entry=3765"}
   - {path: "wayback/toolkitzone.com/blog.php__mode_view_entry_3765", captured: "20060618193017", sha256: "b4abcbfe1a3b97a887ccbedfcd780c60045be83fafec1d2d13f50d79ce746f00", wayback_url: "https://web.archive.org/web/20060618193017/http://toolkitzone.com/blog.php?mode=view&entry=3765"}
@@ -25,9 +25,11 @@ source_captures:
 # Log 04.02.1219 (Tales of Symphonia)
 
 by UltimaWizard on December 19, 2005
-Well, I bought Tales of Symphonia on Amazon.com, and it finally got here! \/\/007! I love this game ^^ That's all, except that I haven't been working on the stuff for Elites for the last few days. That's cool though, as I'll probably start piecing the story together again tonight.
+Well, I bought Tales of Symphonia on Amazon.com, and it finally got here! \/\/007! I love this game ^^
+That's all, except that I haven't been working on the stuff for Elites for the last few days. That's cool though, as I'll probably start piecing the story together again tonight.
 December 21 2005, 9:13 am
-Tales of Symphonia is awesome... Although I haven't played it in weeks... months...
+Tales of Symphonia is awesome...
+Although I haven't played it in weeks... months...
 ![](forums/images/avatars/1541612188441ce7f5dfedc.gif)
 Dec 19, 2005
 [Log 04.01.1204 (Oi. =( ) [Begin Cycle 4]](blog.php?mode=view&entry=3718)

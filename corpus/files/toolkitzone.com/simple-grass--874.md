@@ -15,8 +15,7 @@ comments_present: 0
 f_author_source: "Caliber Mengsk"
 f_name: "Simple Grass"
 f_submitted_by: "Caliber Mengsk"
-f_version: "2.1"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/fileman.php__id_3_file_874", captured: "20060222182238", sha256: "703052c09d2708fee3c1fcfc8fb2867c1bec5ba46c61e22e0baf453dbacd95ea", wayback_url: "https://web.archive.org/web/20060222182238/http://www.toolkitzone.com:80/fileman.php?id=3&file=874&PHPSESSID=79ba73a0799d4c1be6b0501c1d869e37"}
 ---
@@ -35,4 +34,3 @@ not that good but i like
 Updating again. I noticed I missed 2 tiles for the water. I only added them, so that you can have bends and such.
 09 April, 2005
 Huh!? The water's... purple!? Methinks its polluted, so I won't be drinking it anytime soon.
-**Browse Sections**

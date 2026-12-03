@@ -20,8 +20,8 @@ pages_present: []
 pages_total: null
 posts_per_page: null
 complete: null
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/mysticsoftware.net/darkage.mysticsoftware.net/viewmessage.php__id_1590", captured: "20050425200702", sha256: "4edc83540917f4aae0e4e9106a9ae2f7ac50f9aa5b486c986a983b9e0aa55efb", wayback_url: "https://web.archive.org/web/20050425200702/http://darkage.mysticsoftware.net/viewmessage.php?id=1590"}
@@ -50,7 +50,8 @@ source_captures:
   - {path: "wayback/mysticsoftware.net/darkage.mysticsoftware.net/viewmessage.php__id_1613", captured: "20050427195423", sha256: "dca5b7a5ea19c302e0ee2deb5233bd48d2e2ee933427f5b215a1e3c38fcb55b6", wayback_url: "https://web.archive.org/web/20050427195423/http://darkage.mysticsoftware.net/viewmessage.php?id=1613"}
   - {path: "wayback/mysticsoftware.net/darkage.mysticsoftware.net/viewmessage.php__id_1614", captured: "20050427195428", sha256: "cedd2ae56561fb2c1903d2ee5c33793fd3991d379049faae234ada890738bbbc", wayback_url: "https://web.archive.org/web/20050427195428/http://darkage.mysticsoftware.net/viewmessage.php?id=1614"}
   - {path: "wayback/mysticsoftware.net/darkage.mysticsoftware.net/viewmessage.php__id_1615", captured: "20050427195420", sha256: "d700b5c50d7772f729500440f4360f49ac0d76c88efa6f5a95415334718d81b4", wayback_url: "https://web.archive.org/web/20050427195420/http://darkage.mysticsoftware.net/viewmessage.php?id=1615"}
-links: []
+links:
+  - {url: "http://dict.die.net", status: "external", local: null}
 ---
 
 # Dark Age Message Board, 2005-02
@@ -59,25 +60,28 @@ links: []
 
 **Dude Man**
 
-*(no text captured)*
+Evil women hater! *:P*
 
 ### Dude Man · 2005-02-01 13:50 · #M-1591
 
 **I knew it...**
 
-*(no text captured)*
+I knew he was makeing DAX! And I knew he was makeing DA3! Why? Because I read Xorlak's mind! :p
+Kidding, but it seems like it some times...
+But of course he would, I have planed a series of 5 games for The Black Walkway, and I have yet to make one...
 
 ### dreammakermaster · 2005-02-01 17:52 · #M-1592
 
 **Update! Update! Update!**
 
-*(no text captured)*
+C'mon Xorlak. You could at least Test Play Dark Age EX,
+and just a quick picture, and show it us!
 
 ### dreammakermaster · 2005-02-01 17:53 · #M-1593
 
 **Look...**
 
-*(no text captured)*
+If you have anything to say, PM TMFE at Mystic Software!
 
 ### Xorlak · 2005-02-01 22:32 · #M-1594
 
@@ -89,7 +93,8 @@ links: []
 
 **Just...**
 
-*(no text captured)*
+Make sure you have another screen shot ready for us next month!
+We're sick of this, and you know it!
 
 ### KSNiloc · 2005-02-02 19:42 · #M-1596
 
@@ -101,13 +106,14 @@ links: []
 
 **ok I don't want you to show us screenshots -nt-**
 
-*(no text captured)*
+Maybe if I pretend to put -nt- he won't click here now hoping he puts up screenshots.
 
 ### Cesque · 2005-02-03 14:32 · #M-1598
 
 **yeah... -nt-**
 
-*(no text captured)*
+Is it just me who doesn't understand you're brilliant plan?
+Where is any relation between putting -nt- at end of point, Xorlak not noticing us actually posting something, and him putting up screenshots?
 
 ### Montai · 2005-02-03 15:08 · #M-1599
 
@@ -119,7 +125,11 @@ links: []
 
 **Then...**
 
-*(no text captured)*
+You're all opposite of me! It's not the screenshots, it's
+about there being no updates!!!!
+And KSNiloc, if you so much, then how do you know?
+I don't think Xorlak has Instant Messangers, and I
+don't think he would send you an e-mail saying that...
 
 ### KSNiloc · 2005-02-03 17:18 · #M-1601
 
@@ -131,82 +141,109 @@ links: []
 
 **Or...**
 
-*(no text captured)*
+You read that interview where I said "DA3 was likely".  Heh...
 
 ### Cesque · 2005-02-04 10:40 · #M-1603
 
 **lol...**
 
-*(no text captured)*
+So, you're imagining Xorlak as asocial guy sitting in his basement with his computer and claymations?
+WHY should you think he has no IM?
 
 ### dreammakermaster · 2005-02-04 15:23 · #M-1604
 
 **Well...**
 
-*(no text captured)*
+It never said anywhere that he has IM, and yeah,
+I think of him as that...
 
 ### (unknown) · 2005-02-06 09:55 · #M-1605
 
 **No!**
 
-*(no text captured)*
+I wan't men to fall in love with soda!
 
 ### dreammakermaster · 2005-02-10 12:46 · #M-1606
 
 **UCI site updated!**
 
-*(no text captured)*
+Xorlak, I hope it's okay with you if I post this here.
+For those of you here that don't visit my forum at MS, I shall post it here you.
+I just updated my new website with cool new sections!
+Enjoy!
+http://www.ultimatecreations.mysticsoftware.net
 
 ### Xorlak · 2005-02-10 17:45 · #M-1607
 
 **Hmmm...**
 
-*(no text captured)*
+I just get a file list when I go to your site.  Renaming "Index.htm" to "index.htm" should fix that (The server doesn't like the capital 'I').
+Also, love this character bio:
+*Name: ????
+Age: Unknown
+Weapon(s): Unknown
+Birthday: Unknown
+Hometown: Unknown
+Description: The REAL mastermind behind this all.
+Ha!
 
 ### dreammakermaster · 2005-02-10 18:14 · #M-1608
 
 **Thanks!**
 
-*(no text captured)*
+I'll try that out.
+And as for the character bio, if you thought that was you, it not sadly.
+I'm planning I doing the MS bios soon, but for now, if you wan't, here's you're bio.
+Name: Xorlak
+Age: Unknown
+Weapon: Black Magic
+Birthday: Unknown
+Hometown: Unknown
+Description: None as of now.(Sorry, I still need to think up one. lol)
+EDIT: I tried renaming "Index" "index", and it worked! Thanks! I was wondering how you do that!
 
 ### Number Eight · 2005-02-10 22:06 · #M-1609
 
 **Hmm**
 
-*(no text captured)*
+I think this may be a mis-understood word or perhaps I am not getting it...
+But evil's bane would be something that would destroy evil. If that's what you meant, than it's fine, but generally when people have ominous text ending with three periods its about evil, not good.
 
 ### dreammakermaster · 2005-02-11 10:04 · #M-1610
 
 **Nope!**
 
-*(no text captured)*
+Evil's bane means the bane that belongs to the power of evil...
 
 ### Number Eight · 2005-02-12 22:10 · #M-1611
 
 **Well**
 
-*(no text captured)*
+You should probably make it more clear. Like, change it to "Evil's  ultimate weapon" or something.
 
 ### KSNiloc · 2005-02-12 23:02 · #M-1612
 
 **Actually...**
 
-*(no text captured)*
+"Evil's Bane" would mean something that could defeat evil, not something that is evil.
+Click [lexis](http://dict.die.net) in my signature. :p
 
 ### dreammakermaster · 2005-02-13 09:21 · #M-1613
 
 **Dammit!**
 
-*(no text captured)*
+Now I have to fix a whole bunch of crap in my game!
 
 ### (unknown) · 2005-02-21 19:22 · #M-1614
 
 **Meh.**
 
-*(no text captured)*
+Meh.  It's alright.  Could be oodles better. For a low price of $2-3 a month, I can get you a domain and design the site for you. I will also update it. email me if you are interested...
+(redacted: email)
+It's probably hard for a 14-year-old to get cash, but w/e.
 
 ### dreammakermaster · 2005-02-22 11:51 · #M-1615
 
 **No thanks.**
 
-*(no text captured)*
+But you can always post at the site forums(check my signature.)if you have any questions, comments, etc. about my site.

@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/gallery/10002"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Miscellaneous"
 original_url: "http://forums.mysticsoftware.net/gallery/10002"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,16 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/gallery/10002", captured: "20210510182838", sha256: "3f021448860424102cfb12cda707ff30785e1453fc5b71618e7567f6ec24d396", wayback_url: "https://web.archive.org/web/20210510182838/http://forums.mysticsoftware.net/gallery/10002"}
 ---
 
-# - Menu ☰
+# Miscellaneous
 
-[Gallery Feed![](/images/feed-icon-14x14.png)](/feed/10002)
+[Gallery Feed ![](/images/feed-icon-14x14.png)](/feed/10002)
 Miscellaneous
 Random things!
-Page: 1
 [![](/i/thumb/proto_crimson_flag_take_2_-_flash_animatic_from_2007.png)](/art/proto_crimson_flag_take_2_-_flash_animatic_from_2007)
 [![](/i/thumb/pink_zekrom.png)](/art/pink_zekrom)
 [![](/i/thumb/mario_paint_virmir.jpg)](/art/mario_paint_virmir)
@@ -47,7 +46,6 @@ Page: 1
 [![](/i/thumb/insanity_comic_2.png)](/art/insanity_comic_2)
 [![](/i/thumb/insanity_comic_1.png)](/art/insanity_comic_1)
 [![](/i/thumb/insanity_comic_1_blank.png)](/art/insanity_comic_1_blank)
-Page: 1
 [![](/i/thumb/black_joker.png)](/art/black_joker)
 [![](/i/thumb/red_joker.png)](/art/red_joker)
 [![](/i/thumb/four_of_hearts.png)](/art/four_of_hearts)

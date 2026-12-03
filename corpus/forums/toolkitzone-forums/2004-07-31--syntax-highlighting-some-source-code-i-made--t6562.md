@@ -20,8 +20,8 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_68948_amp_", captured: "20040921165435", sha256: "288dfb955e7e7d1a48e2a035d25dfd78f596fe732c80c2a6e17e458bbb1d2c40", wayback_url: "https://web.archive.org/web/20040921165435/http://www.toolkitzone.com/forums/viewtopic.php?p=68948&amp="}
@@ -241,6 +241,7 @@ Ahh the source code is..... its okay. If you need help with it why don't you go 
 **Code:**
 
 ```
+
 Function ColorSyntax(Source As String)
 
 If Replace(Source, " ", "") = "" Then Exit Function

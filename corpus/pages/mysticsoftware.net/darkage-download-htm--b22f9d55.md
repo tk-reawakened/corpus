@@ -14,14 +14,14 @@ authors: []
 comments_present: 0
 f_downloads: "Please let me know if a link does not work. If one download is slow, try another mirror!"
 f_size: "Dark Age 2"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/darkage/download.htm", captured: "20031027015258", sha256: "2a9b33a2e6edadd18f3dfc3331c5cd1505b058508622e5998a376f8dd43bcc46", wayback_url: "https://web.archive.org/web/20031027015258/http://www.mysticsoftware.net/darkage/download.htm"}
 ---
 
 # Game
 
-<p>Inline frames are not supported by your browser! Use Internet Explorer for the best results. (Or click <a href="menu.htm">here</a> for the menu that should have appeared on the left.)
+&lt;p&gt;Inline frames are not supported by your browser! Use Internet Explorer for the best results. (Or click &lt;a href="menu.htm"&gt;here&lt;/a&gt; for the menu that should have appeared on the left.)
 Please let me know if a link does not work. If one download is slow, try another mirror!
 **Game**
 Dark Age 2
@@ -58,7 +58,12 @@ Dark Age 2 (Demo B)
 Dark Age
 56.2 MB
 Both games have been tested on the following computer systems:
-Windows XP 256 MB RAM 2.00 GHz Pentium 4M Processor **Computer A****
-**
-Windows ME 128 MB RAM 677 MHz Celeron Processor **Computer B**
+**Computer A****
+Windows XP**
+256 MB RAM
+2.00 GHz Pentium 4M Processor
+**Computer B**
+Windows ME
+128 MB RAM
+677 MHz Celeron Processor
 Dark Age 2 runs very well on computer A. It's a little slow on computer B, but still playable. Dark Age runs well on both.

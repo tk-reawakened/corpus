@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=10282"
 written: "2004-10-18T05:33:00"
 last_post: "2004-10-21T04:19:00"
 date_confidence: "exact"
-captured: ["20050109004625"]
+captured: ["20050109004625", "20050121023758"]
 author: "RDemusX"
 repliers: ["Marc", "Akura_TheDragonBlader", "Dont_Think_So", "Alex0Xander", "Colin", "matt72186"]
 authors: ["RDemusX", "Marc", "Akura_TheDragonBlader", "Dont_Think_So", "Alex0Xander", "Colin", "matt72186"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_114232_amp_", captured: "20050109004625", sha256: "1d37739cb2c0814c367a2311a9fde611937406c35efd5c8eb5da360a752960ff", wayback_url: "https://web.archive.org/web/20050109004625/http://www.toolkitzone.com/forums/viewtopic.php?p=114232&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_10282_amp_", captured: "20050121023758", sha256: "185f4c80070553c84c6b7427530214b1aa1e33f532ffeb31a82d416ed2f09d05", wayback_url: "https://web.archive.org/web/20050121023758/http://www.toolkitzone.com/forums/viewtopic.php?t=10282&amp="}
 links: []
 ---
 
@@ -37,6 +38,7 @@ In MOTM the exp you gain can be alloted to certain stats to increase those stats
 **Code:**
 
 ```
+
 *This is the code for you to move the cursor around a calculator type image and select certain numbers*
 
 ***************** *Custom For MOTM*
@@ -509,6 +511,7 @@ Then this is another code ... The "actualallocate()":
 **Code:**
 
 ```
+
 *I have shortened it ... it only shows one working stat.
 
 ***************** *Custom For MOTM*
@@ -593,6 +596,7 @@ Hey thanx anyways guys. I figured it out I will post the code so you guys can se
 **Code:**
 
 ```
+
 *This is when your allocating the exp. To make the numbers go side by side and actually work correctly I had to change the variables to literal and call for them as so. Then at the bottom of the program I had to #castnum(code$,code!) and it worked perfect.
 
 *Here is the num prompt code:

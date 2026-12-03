@@ -14,7 +14,7 @@ authors: []
 comments_present: 0
 path: "Library > Creativity"
 f_about: "The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects."
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/library.php__mode_browse_sec_25_page_3", captured: "20060612052706", sha256: "939dc31df2f87054a4a3e772c9d970b0444fec65416d7873aa25ab5adcf7ddb8", wayback_url: "https://web.archive.org/web/20060612052706/http://www.toolkitzone.com/library.php?mode=browse&sec=25&page=3"}
 ---
@@ -23,11 +23,11 @@ source_captures:
 
 **Library > Creativity**
 **Sub-Categories**
-(19) **Documents**
+**Documents** (19)
 results per page
-5 10 20 30 40 50
+51020304050
 sort by
-author date added title type
+authordate addedtitletype
 Library > Creativity > Khin's Desk
 November 30 2004, 6:58 pm
 Menu systems are very important in most applications such as database programs and games, allowing high-level interaction between the user and the program. In this weeks discussion, Khin takes you through creating a menu system in C.
@@ -46,8 +46,8 @@ Suspension of disbelief is the topic for the latest installment of Cyrus Martin'
 The library contains a wide range of articles, tutorials, interviews and columns on all manner of Toolkit and other subjects.
 **Single Keyword**
 **Search In**
-keywords author
+keywordsauthor
 **Results per Page**
-5 10 20 30 40 50
+51020304050
 **Sort By**
-author date added title type
+authordate addedtitletype

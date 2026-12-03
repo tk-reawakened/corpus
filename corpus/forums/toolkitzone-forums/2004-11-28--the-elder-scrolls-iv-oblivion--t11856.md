@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11856"
 written: "2004-11-28T12:16:00"
 last_post: "2004-12-07T20:03:00"
 date_confidence: "exact"
-captured: ["20050116234852"]
+captured: ["20050116234852", "20050124025309"]
 author: "Spyder"
 repliers: ["Akura_TheDragonBlader", "Gnarf", "ahriman", "Slasher", "Colosseus"]
 authors: ["Spyder", "Akura_TheDragonBlader", "Gnarf", "ahriman", "Slasher", "Colosseus"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_136101_amp_", captured: "20050116234852", sha256: "97ce9d95024c846f8c3a7dedfe36624f40c1b0132137bcb30f935e98aa491735", wayback_url: "https://web.archive.org/web/20050116234852/http://www.toolkitzone.com/forums/viewtopic.php?p=136101&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11856_amp_", captured: "20050124025309", sha256: "17a6e621c890b85b5d50fe7ca5e41843e843d068e086631fcc1cd356633ae658", wayback_url: "https://web.archive.org/web/20050124025309/http://www.toolkitzone.com/forums/viewtopic.php?t=11856&amp="}
 links:
   - {url: "http://pc.gamespy.com/pc/the-elder-scrolls-iv-oblivion/558955p1.html?fromint=1", status: "external", local: null}
 ---

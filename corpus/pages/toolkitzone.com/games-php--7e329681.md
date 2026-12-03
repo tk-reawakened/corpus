@@ -12,11 +12,11 @@ author: "the_celestial_kid"
 repliers: []
 authors: ["the_celestial_kid"]
 comments_present: 0
+f_description: "After two brothers are appointed the new leaders of their guild faction, they must travel the country of Ferok doing jobs to make a living for them and their employees."
 f_led_by: "the_celestial_kid"
 f_rating: "1 vote cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_6868", captured: "20060718025542", sha256: "35f3aaf181f2412f3d90d3e23f515341de5325f72f3c2e1d5fe9ba04cd08c017", wayback_url: "https://web.archive.org/web/20060718025542/http://toolkitzone.com/games.php?image=6868"}
 ---
@@ -25,7 +25,9 @@ source_captures:
 
 July 14, 2006, 4:45 pm
 Development
-After two brothers are appointed the new leaders of their guild faction, they must travel the country of Ferok doing jobs to make a living for them and their employees. While on a normal routine mission, they uncover a phrophecy of Oblivion... yet it was supposed to have already happened. What does this mean? As an unknown menace is terrorizing the country of Ferok and Iona, the picture becomes more clear. Over 50 playable chars and large locations!
+After two brothers are appointed the new leaders of their guild faction, they must travel the country of Ferok doing jobs to make a living for them and their employees.
+While on a normal routine mission, they uncover a phrophecy of Oblivion... yet it was supposed to have already happened. What does this mean? As an unknown menace is terrorizing the country of Ferok and Iona, the picture becomes more clear.
+Over 50 playable chars and large locations!
 **Omen of Oblivion**
 July 14 2006, 4:33 pm
 This is how a normal battle will look...

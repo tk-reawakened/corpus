@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12372"
 written: "2004-12-09T20:55:00"
 last_post: "2004-12-13T18:45:00"
 date_confidence: "exact"
-captured: ["20041228072641"]
+captured: ["20041228072641", "20050106135451"]
 author: "MrMe"
 repliers: ["Gnarf", "zeno", "dragcash", "Mr.Me", "Mr..Me", "the_slasher07", "Caliber Mengsk", "arcticsalem"]
 authors: ["MrMe", "Gnarf", "zeno", "dragcash", "Mr.Me", "Mr..Me", "the_slasher07", "Caliber Mengsk", "arcticsalem"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_139079_amp_", captured: "20041228072641", sha256: "3d06f4d0616ea72d310ee1f152fdbbe1845a7b6cea1b2220b97afc3c1b6ea664", wayback_url: "https://web.archive.org/web/20041228072641/http://www.toolkitzone.com/forums/viewtopic.php?p=139079&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12372_amp_", captured: "20050106135451", sha256: "831d719bc8a2042584d492c21172c468d9363fa6be40bf7f6ab18d6ac4cf5f98", wayback_url: "https://web.archive.org/web/20050106135451/http://www.toolkitzone.com/forums/viewtopic.php?t=12372&amp="}
 links:
   - {url: "http://www.rpgstudio.mysticsoftware.net.", status: "external", local: null}
 ---
@@ -51,7 +52,7 @@ why did it ever get a 5 as a rating
 ### dragcash · 2004-12-10 06:26 · #B137463
 
 There has been a lot of fuss about Dragbattle. Dragbattle in itself is old, it was made for TK2. More so, since its release TK2 has changed.
-I dont recommend using it as your battle system, but I do recommend using it as an example and a reference for coding your own battle system. Wink
+I don’t recommend using it as your battle system, but I do recommend using it as an example and a reference for coding your own battle system. Wink
 The COMDLG32.OCX problem is one of file dependency. The program, more specifically the editor, needs to use the file COMDLG32.OCX in order to work properly.
 COMDLG32.OCX is a common file used by a lot of programs developed in VB, so it should not be too hard to find if you Google it. But since Dragbattle only works with TK2, I recommend not wasting your time, just use the code as an example and reference.
 Sorry for any inconvenience Confused

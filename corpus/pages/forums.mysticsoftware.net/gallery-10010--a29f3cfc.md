@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/gallery/10010"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Sequences"
 original_url: "http://forums.mysticsoftware.net/gallery/10010"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,16 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/gallery/10010", captured: "20220626043106", sha256: "afae9436110dd5de8cecd197c09a4d5c1826f94392836819405370b458ddbad5", wayback_url: "https://web.archive.org/web/20220626043106/http://forums.mysticsoftware.net/gallery/10010"}
 ---
 
-# - Menu ☰
+# Sequences
 
-[Gallery Feed![](/images/feed-icon-14x14.png)](/feed/10010)
+[Gallery Feed ![](/images/feed-icon-14x14.png)](/feed/10010)
 Sequences
 Sequential drawings of three or more frames.
-Page: 1 2 3 4 5
 [![](/i/thumb/used_cap_for_sale.png)](/art/used_cap_for_sale)
 [![](/i/thumb/virmir_comb.png)](/art/virmir_comb)
 [![](/i/thumb/water_magic.png)](/art/water_magic)
@@ -59,4 +58,3 @@ Page: 1 2 3 4 5
 [![](/i/thumb/fattening_fox.png)](/art/fattening_fox)
 [![](/i/thumb/cant_eat_just_one.png)](/art/cant_eat_just_one)
 [![](/i/thumb/probably_safe_treasure.png)](/art/probably_safe_treasure)
-Page: 1 2 3 4 5

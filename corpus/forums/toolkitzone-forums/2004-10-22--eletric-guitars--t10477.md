@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=10477"
 written: "2004-10-22T00:12:00"
 last_post: "2004-10-25T22:35:00"
 date_confidence: "exact"
-captured: ["20050109194107"]
+captured: ["20050109194107", "20050121203549"]
 author: "Tao-Kun"
 repliers: ["tacofernandez", "DarkwinterDreams", "Grant", "nova11", "ArchGaden"]
 authors: ["Tao-Kun", "tacofernandez", "DarkwinterDreams", "Grant", "nova11", "ArchGaden"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_116951_amp_", captured: "20050109194107", sha256: "d7a9700d22a3f7ad20f74c74eb6728249aa7fe0d3f7647967c0c6ffdc3bb02e4", wayback_url: "https://web.archive.org/web/20050109194107/http://www.toolkitzone.com/forums/viewtopic.php?p=116951&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_10477_amp_", captured: "20050121203549", sha256: "3673546113bcf25e2d0dbc4106a9b61384cb78ac72382392d3f04f92c97ecaf1", wayback_url: "https://web.archive.org/web/20050121203549/http://www.toolkitzone.com/forums/viewtopic.php?t=10477&amp="}
 links:
   - {url: "http://img82.exs.cx/img82/3847/Untitled-1copy75.jpg", status: "external", local: null}
   - {url: "http://www.musichouseshop.com/store/media/akKAC60.jpg", status: "external", local: null}

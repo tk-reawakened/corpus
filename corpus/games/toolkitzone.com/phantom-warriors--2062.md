@@ -12,12 +12,12 @@ author: "Gooseboy"
 repliers: []
 authors: ["Gooseboy"]
 comments_present: 0
-f_description: "You play as the bodyguard of the king of Grolands. After being sent one year to the past by a misterious being from an invading force, you struggle to figure out where are you and trying to get to your homeworld within one year to avoid the same thing to happen again, and save your king. More description on the news."
+f_about: "No information added."
+f_description: "You play as the bodyguard of the king of Grolands. After being sent one year to the past by a misterious being from an invading force, you struggle to figure out where are you and trying to get to your homeworld within one year to avoid the same thing to happen again, and save your king."
 f_led_by: "Gooseboy"
 f_rating: "0 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__game_2062", captured: "20060615084237", sha256: "17f5146bcdcc84542fc10326c4fa282cc052bf65dd31a920f915dab2159a32b2", wayback_url: "https://web.archive.org/web/20060615084237/http://toolkitzone.com:80/games.php?game=2062&PHPSESSID=791c6df67d51ddcefe299c1fee2b9cdd"}
   - {path: "wayback/toolkitzone.com/games.php__mode_news_game_2062", captured: "20060615085533", sha256: "b8e0762e4b2644013b9a4d6393f563f876d7d47de448873e07270005eead93f3", wayback_url: "https://web.archive.org/web/20060615085533/http://toolkitzone.com:80/games.php?mode=news&game=2062&PHPSESSID=791c6df67d51ddcefe299c1fee2b9cdd"}
@@ -34,13 +34,25 @@ source_captures:
 
 # Phantom Warriors
 
-You play as the bodyguard of the king of Grolands. After being sent one year to the past by a misterious being from an invading force, you struggle to figure out where are you and trying to get to your homeworld within one year to avoid the same thing to happen again, and save your king. More description on the news.
+You play as the bodyguard of the king of Grolands. After being sent one year to the past by a misterious being from an invading force, you struggle to figure out where are you and trying to get to your homeworld within one year to avoid the same thing to happen again, and save your king.
+More description on the news.
 **Phantom Warriors**
-(1) **In-Game Gallery**
-thumbnails per page
-4 8 12 16 20 24
-thumbnail size
-small large
+**In-Game Gallery** (1)
 [![Title screen](games/phpThumb.php?src=../mygames/images/2062/6503.jpg&w=110)](games.php?image=6503)
 June 8, 2006
 [![Title screen](games/phpThumb.php?src=../mygames/images/2062/6503.jpg&w=175)](games.php?image=6503)
+
+## News
+
+**News Items** (1)
+June 8 2006, 11:42 pm
+The story of the game goes as follows:
+You play as the bodyguard of the king of Grolands. As the civilisation from the closest planet, Paradoxx, misteruously began to invade your planet and thus causing a blind war between the two pla...
+
+## Media
+
+Found a media item for this game? Then click [here](games.php?mode=media&view=report&game=2062) and tell us about it!
+
+## Overview
+
+You play as the bodyguard of the king of Grolands. As the civilisation from the closest planet, Paradoxx, misteruously began to invade your planet and thus causing a blind war between the two pla... **[ [more](games.php?news=3396)]**

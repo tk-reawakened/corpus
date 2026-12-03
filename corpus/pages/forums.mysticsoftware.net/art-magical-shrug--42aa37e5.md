@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/magical_shrug"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Magical Shrug"
 original_url: "http://forums.mysticsoftware.net/art/magical_shrug"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/magical_shrug", captured: "20210922082010", sha256: "61bb317e72ac46cda1b0a004a9254e93cff95f7730489738d00bcc4d314a641f", wayback_url: "https://web.archive.org/web/20210922082010/http://forums.mysticsoftware.net/art/magical_shrug"}
 ---
 
-# - Menu ☰
+# Magical Shrug
 
-Magical Shrug
 [![](/i/standard/magical_shrug.png)](/art/magical_shrug?size=big)
-| [Big Version](/art/magical_shrug?size=big) [Download Hi-Res](/i/full/magical_shrug.png)
-Magical Shrug
+[Big Version](/art/magical_shrug?size=big) | [Download Hi-Res](/i/full/magical_shrug.png)
 Drawn **February 14th, 2016**
 For potential reference purposes. (And Pontos.)
 [url=https://art.by.virmir.com/art/magical_shrug][img]https://art.by.virmir.com/i/thumb/magical_shrug.png[/img][/url]

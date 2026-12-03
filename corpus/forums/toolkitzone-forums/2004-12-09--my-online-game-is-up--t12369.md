@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=12369"
 written: "2004-12-09T16:43:00"
 last_post: "2004-12-10T19:48:00"
 date_confidence: "exact"
-captured: ["20050117155137"]
+captured: ["20050117155137", "20050125194955"]
 author: "0001"
 repliers: ["andrew133", "Colosseus", "eternal gladiator", "rpgmaster24", "Lancet", "Nih", "Rabbi May Cry"]
 authors: ["0001", "andrew133", "Colosseus", "eternal gladiator", "rpgmaster24", "Lancet", "Nih", "Rabbi May Cry"]
@@ -20,12 +20,13 @@ pages_present: [1]
 pages_total: 2
 posts_per_page: 15
 complete: false
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps:
   - {page: 2, start: 16, end: 30, url: "http://toolkitzone.com/forums/viewtopic.php?t=12369&start=15", reason: "never-captured"}
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_137619_amp_", captured: "20050117155137", sha256: "fd2b005dcae12302028244a46f0df15273f904b85752c9bfaa9daed6eac1020b", wayback_url: "https://web.archive.org/web/20050117155137/http://www.toolkitzone.com/forums/viewtopic.php?p=137619&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_12369_amp_", captured: "20050125194955", sha256: "79e7b0098212d02a51f8165cbe61f6fbf9ef7005edcf463355f099d7f5d3da9d", wayback_url: "https://web.archive.org/web/20050125194955/http://www.toolkitzone.com/forums/viewtopic.php?t=12369&amp="}
 links:
   - {url: "http://www.freepgs.com/0001", status: "external", local: null}
   - {url: "http://www.freepgs.com/0001/login.html", status: "external", local: null}

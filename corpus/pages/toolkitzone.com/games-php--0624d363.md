@@ -14,11 +14,9 @@ authors: ["catwhowalksbyhimself"]
 comments_present: 0
 f_description: "A superhero rpg in which a group of teenagers are kidnapped and supjected to experiments which give them various superpowers. Escaping, they join a secret government strike force to stop their former captors."
 f_led_by: "catwhowalksbyhimself"
-f_other_members: ", , , Mikeman RPGLand2000 mad_matty VIperX21"
 f_rating: "2 votes cast"
 f_status: "Development"
-f_toolkit_version: "3.x"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__gpage_204", captured: "20060306211508", sha256: "d05af557d4721fbfd29d58947e4ff17d5d37124a8917568b4c1bd03df160f5b4", wayback_url: "https://web.archive.org/web/20060306211508/http://www.toolkitzone.com:80/games.php?gpage=204&PHPSESSID=08324c50999ce563216639a359033ab8"}
 ---
@@ -29,7 +27,7 @@ July 21, 2005, 10:48 am
 Development
 A superhero rpg in which a group of teenagers are kidnapped and supjected to experiments which give them various superpowers. Escaping, they join a secret government strike force to stop their former captors.
 **Labrinth 13**
-by catwhowalksbyhimself **Game Features**
+**Game Features** by catwhowalksbyhimself
 January 3 2005, 4:46 pm
 Game flow Features.
 >

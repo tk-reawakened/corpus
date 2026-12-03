@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=11447"
 written: "2004-11-17T14:44:00"
 last_post: "2004-11-17T21:56:00"
 date_confidence: "exact"
-captured: ["20041226222809"]
+captured: ["20041226222809", "20050102201237"]
 author: "Willy Wonka"
 repliers: ["Spyder", "Randy", "matt72186", "Nick", "Akura_TheDragonBlader", "Michael J. Hill"]
 authors: ["Willy Wonka", "Spyder", "Randy", "matt72186", "Nick", "Akura_TheDragonBlader", "Michael J. Hill"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_126446_amp_", captured: "20041226222809", sha256: "cd41bfacaf4abf0f85301ba423a3930d5e10589d2282cde6e1efd1f5532e131c", wayback_url: "https://web.archive.org/web/20041226222809/http://www.toolkitzone.com/forums/viewtopic.php?p=126446&amp="}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_11447_amp_", captured: "20050102201237", sha256: "faebaacd455a0b50e3750614bd6257909207a93912a07f1ecb2f7d5cb111dfb2", wayback_url: "https://web.archive.org/web/20050102201237/http://www.toolkitzone.com/forums/viewtopic.php?t=11447&amp="}
 links:
   - {url: "http://212.213.255.72/keepthls/pics/samsung/sae105_00.jpg", status: "external", local: null}
 ---

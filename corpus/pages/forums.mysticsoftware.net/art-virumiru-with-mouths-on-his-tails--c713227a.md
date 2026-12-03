@@ -2,7 +2,7 @@
 kind: page
 id: "forums.mysticsoftware.net/forums.mysticsoftware.net/art/virumiru_with_mouths_on_his_tails"
 site: "forums.mysticsoftware.net"
-title: "- Menu ☰"
+title: "Virumiru With Mouths On His Tails"
 original_url: "http://forums.mysticsoftware.net/art/virumiru_with_mouths_on_his_tails"
 written: null
 date_confidence: "unknown"
@@ -12,17 +12,15 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/forums.mysticsoftware.net/art/virumiru_with_mouths_on_his_tails", captured: "20211205171729", sha256: "e46122403d82b5345082beb68ef211433ad5be386c35417d23e8634c3550a0df", wayback_url: "https://web.archive.org/web/20211205171729/http://forums.mysticsoftware.net/art/virumiru_with_mouths_on_his_tails"}
 ---
 
-# - Menu ☰
+# Virumiru With Mouths On His Tails
 
-Virumiru With Mouths On His Tails
 [![](/i/standard/virumiru_with_mouths_on_his_tails.png)](/art/virumiru_with_mouths_on_his_tails?size=big)
-| [Big Version](/art/virumiru_with_mouths_on_his_tails?size=big) [Download Hi-Res](/i/full/virumiru_with_mouths_on_his_tails.png)
-Virumiru With Mouths On His Tails
+[Big Version](/art/virumiru_with_mouths_on_his_tails?size=big) | [Download Hi-Res](/i/full/virumiru_with_mouths_on_his_tails.png)
 Drawn **October 29th, 2018**
 This was mentioned while I was doing the other picture and it had to be drawn.
 [url=https://art.by.virmir.com/art/virumiru_with_mouths_on_his_tails][img]https://art.by.virmir.com/i/thumb/virumiru_with_mouths_on_his_tails.png[/img][/url]

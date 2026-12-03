@@ -16,9 +16,8 @@ f_description: "The first from the the four-volume HERALDRY series. The game pro
 f_led_by: "khin"
 f_rating: "41 votes cast"
 f_status: "Demo"
-f_toolkit_version: "3.x"
 f_website: "Pigments Arts Company"
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/toolkitzone.com/games.php__image_381", captured: "20050324220520", sha256: "11b74452599d4cefc36185d5652d8105b3dfbd031afce81efb503fde71f0a432", wayback_url: "https://web.archive.org/web/20050324220520/http://www.toolkitzone.com/games.php?image=381"}
 ---
@@ -33,7 +32,8 @@ June 6 2004, 8:40 am
 Get your stocks of magical spells, scrolls, and accessories!
 ![Skyra Magic Shop](/mygames/images/69/381.jpg)
 June 6 2004, 8:52 am
-I was thinking, if and when isometric becomes completely stable...it would suit many of your boards more in terms of character movement. (Like the inn reception). Hopefully isometric in both the editor and trans3 will be fully stable sometime in the summer.
+I was thinking, if and when isometric becomes completely stable...it would suit many of your boards more in terms of character movement. (Like the inn reception).
+Hopefully isometric in both the editor and trans3 will be fully stable sometime in the summer.
 September 28 2004, 12:10 pm
 woah! tthese are good
 [![Dialog Boxes](games/phpThumb.php?src=../mygames/images/69/83.jpg&w=175)](games.php?image=83)

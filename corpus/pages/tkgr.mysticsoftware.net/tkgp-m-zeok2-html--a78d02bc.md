@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/mysticsoftware.net/tkgr.mysticsoftware.net/tkgp/m/zeok2.html", captured: "20021011233308", sha256: "bf8a4829e915287523c4202c58c6cf82bb5e43ee1607f850d2052b96f71c83f4", wayback_url: "https://web.archive.org/web/20021011233308/http://tkgr.mysticsoftware.net/tkgp/m/zeok2.html"}
 ---
@@ -20,10 +20,10 @@ source_captures:
 # Special Preview Coverage
 
 **[![](zeok/banner_b.gif)](zeok/banner.gif)**
-(note: lots of infos found here can also be found in the of MrG) [interview](http://tkgr.mysticsoftware.net/tkgp/i/mrg.html)
+(note: lots of infos found here can also be found in the [interview](http://tkgr.mysticsoftware.net/tkgp/i/mrg.html) of MrG)
 > **General Game Info**
-- Name : **Zeo-K**
-- RPGCode, Game Director : **MrG**
+- Name :**Zeo-K**
+- RPGCode, Game Director :
 - Tiles : **Sophia**
 - Release Dates : **Winter 2002 (demo)**
 [![](zeok/prettyboat_b.gif)](zeok/prettyboat.png)

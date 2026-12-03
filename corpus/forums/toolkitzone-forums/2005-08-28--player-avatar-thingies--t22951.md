@@ -11,7 +11,7 @@ original_url: "http://toolkitzone.com/forums/viewtopic.php?t=22951"
 written: "2005-08-28T02:02:00"
 last_post: "2005-08-29T14:42:00"
 date_confidence: "exact"
-captured: ["20051105123655"]
+captured: ["20051030231352", "20051105123655"]
 author: "Tooks"
 repliers: ["Tao-Kun"]
 authors: ["Tooks", "Tao-Kun"]
@@ -20,11 +20,12 @@ pages_present: [1]
 pages_total: 1
 posts_per_page: 15
 complete: true
-encoding: latin-1
-converter_version: "1"
+encoding: "windows-1252"
+converter_version: "2"
 gaps: []
 source_captures:
   - {path: "wayback/toolkitzone.com/forums/viewtopic.php__p_251690_amp_3Bsid_d58ca4aab337d78ed78a3edff9a74f43", captured: "20051105123655", sha256: "006c55d16099b53a60e18cbed7de02fd6dbc1bee48736cd21572891b63e1fce9", wayback_url: "https://web.archive.org/web/20051105123655/http://www.toolkitzone.com/forums/viewtopic.php?p=251690&amp%3Bsid=d58ca4aab337d78ed78a3edff9a74f43"}
+  - {path: "wayback/toolkitzone.com/forums/viewtopic.php__t_22951_amp_3Bsid_d58ca4aab337d78ed78a3edff9a74f43", captured: "20051030231352", sha256: "fbf4b18c651422fdb92a768d38fe2608cd9239cce9b7b82b6dd258389c23977b", wayback_url: "https://web.archive.org/web/20051030231352/http://www.toolkitzone.com/forums/viewtopic.php?t=22951&amp%3Bsid=d58ca4aab337d78ed78a3edff9a74f43"}
 links:
   - {url: "http://charas-project.net", status: "external", local: null}
 ---

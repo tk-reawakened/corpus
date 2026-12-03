@@ -12,19 +12,19 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/extend/utilities/c-plugin-sdk/like/index", captured: "20120617010809", sha256: "febb2f87e29155f2f4c46b48eb919791b7bbfdd0bbf41f7b68ef9abd2f95c8ad", wayback_url: "https://web.archive.org/web/20120617010809/http://rpgtoolkit.net/extend/utilities/c-plugin-sdk/like/"}
 ---
 
 # May 31st, 2011
 
-there are currently online [five members](community/members/)
+there are [five members](community/members/) currently online
 Released
 **May 31st, 2011**
-Viewed times **2,037**
-Downloaded times **233**
-Developed by onion
+Viewed **2,037** times
+Downloaded **233** times
 C++ Plugin SDK
+Developed by onion
 **An SDK for creating plugins with C++, allowing you to add extra commands to the RPG Toolkit.**
 Recommended for those well versed in programming with C++ and comes with documentation explaining what's what.

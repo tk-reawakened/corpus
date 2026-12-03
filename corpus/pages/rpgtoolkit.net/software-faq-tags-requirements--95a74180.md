@@ -12,7 +12,7 @@ author: null
 repliers: []
 authors: []
 comments_present: 0
-converter_version: "1"
+converter_version: "2"
 source_captures:
   - {path: "wayback/rpgtoolkit.net/software/faq/tags/requirements/index", captured: "20150920184115", sha256: "21f1377fffd4e63b0d602fa2ef966a79088881f54ac4062d59b1705654045677", wayback_url: "https://web.archive.org/web/20150920184115/http://rpgtoolkit.net/software/faq/tags/requirements/"}
 ---
