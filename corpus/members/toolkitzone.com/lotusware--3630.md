@@ -42,4 +42,3 @@ Who's Online: [jackyboy](community.php?user=17184), [Prism](community.php?user=2
 
 Total of 16 places and 41 users.
 ![Box](templates/default/images/icons/more.gif) **Awards (3)**
-Runner-Up

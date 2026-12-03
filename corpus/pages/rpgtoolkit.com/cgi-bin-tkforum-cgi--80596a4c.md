@@ -24,4 +24,4 @@ source_captures:
 From Dallas, Tx
 **Subject:** Hmm...looks like its there to me... *nt*
 nt
-- [tkforum.cgi?mode=1&msg=1174](tkforum.cgi?mode=1&msg=1174) - **Ah...the IP address is not showing!This beats server.com!** November 2, 2001 (19:49) at 209.71.222.37
+- [tkforum.cgi?mode=1&msg=1174](tkforum.cgi?mode=1&msg=1174) - **Ah...the IP address is not showing!This beats server.com!** November 2, 2001 (19:49) at (redacted: IP address)

@@ -28,4 +28,3 @@ source_captures:
 ![Avatar](forum/images/avatars/191157489143bbb37c2b0c5.jpg)
 Total of 16 places and 41 users.
 ![Box](templates/default/images/icons/more.gif) **Awards (1)**
-Runner-Up

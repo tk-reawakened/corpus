@@ -38,6 +38,7 @@ The published corpus is de-identified. These are removed from every file, with a
 | Email addresses | `(redacted: email)` |
 | Phone numbers | `(redacted: phone number)` |
 | Street addresses | `(redacted: address)` |
+| IP addresses, outside a URL (not private ranges) | `(redacted: IP address)` |
 | The `f_location` field | `(redacted: location)` |
 | The `f_age` field | dropped entirely |
 

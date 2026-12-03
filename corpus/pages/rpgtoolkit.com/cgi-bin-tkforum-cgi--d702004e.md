@@ -23,4 +23,4 @@ source_captures:
 From
 **Subject:** Castle Freak looks kewl -nt-
 Hey Hey,..... I forgot the rest
-- [WOOHOO!! GOOD NEWS!!!](tkforum.cgi?mode=1&msg=1143) - **WeenieGuy** October 29, 2001 (12:57) at 209.86.130.150
+- [WOOHOO!! GOOD NEWS!!!](tkforum.cgi?mode=1&msg=1143) - **WeenieGuy** October 29, 2001 (12:57) at (redacted: IP address)

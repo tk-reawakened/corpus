@@ -58,7 +58,6 @@ Esther closed her last email with "love ya". Lucky me :) Sorry Chen Yue, but Est
 Wow, I really am a stud with these overseas girls :-D I now have a penpal in China...I'll upload a piccie soon :-D
 About Mark_of_the_Dragon
 [![Mark_of_the_Dragon](forum/images/avatars/10153756344177f94b57e57.jpg)](community.php?user=58)
-Site:
 
 ## Files
 

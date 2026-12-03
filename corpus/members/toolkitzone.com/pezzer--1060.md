@@ -31,7 +31,6 @@ source_captures:
 Total of 16 places and 47 users.
 ![Box](templates/default/images/icons/more.gif) **Awards (3)**
 [![Thumb](../thumb.php?src=vault/contests/7.jpg&iar=1&aoe=1&bw=1&h=80)](../community.php?award=6)
-Runner-Up
 First Place
 [![Thumb](../thumb.php?src=vault/contests/31.png&iar=1&aoe=1&bw=1&h=80)](../community.php?award=10)
 Who's Online: [7LegionArmy](community.php?user=7614), [Chicken_Of_Doom](community.php?user=16072), [Desh](community.php?user=11101), [Icbim](community.php?user=3770), [Juice](community.php?user=7931), [Lawck](community.php?user=2988), [Marz](community.php?user=33), [Montai](community.php?user=39), [Night_Elf](community.php?user=69), [Piper730](community.php?user=15602), [RainboKat](community.php?user=9667), [SuperIsoRPG](community.php?user=9987), [Z](community.php?user=3094)

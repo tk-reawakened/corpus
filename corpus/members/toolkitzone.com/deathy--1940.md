@@ -88,5 +88,4 @@ Deathy's Entries (1)
 This would be the fourth time(i think) Ive said this in the past Two Days......
 About Deathy
 [![Deathy](forum/images/avatars/1378766256457bde26aee91.png)](community.php?user=1940)
-Site:
 Who's Online: [cadc](community.php?user=16058), [Colin](community.php?user=226), [Devastation](community.php?user=4234), [Moo Of Doom](community.php?user=334), [Oyerth](community.php?user=37), [RainboKat](community.php?user=9667), [Shinn](community.php?user=16052)

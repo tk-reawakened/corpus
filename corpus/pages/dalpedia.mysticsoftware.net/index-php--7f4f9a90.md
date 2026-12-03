@@ -106,7 +106,6 @@ Include the following information in your DALpedia article/signup post:
 **Gender:**
 **Race:** Can be pretty much anything
 **Specialization(s):** See above
-**Job:**
 **Weapon(s):** plus a description, if necessary
 **Alliance:** Could be a kingdom, tribe, cult, etc. (or no one at all!)
 **Description:** Physical appearance

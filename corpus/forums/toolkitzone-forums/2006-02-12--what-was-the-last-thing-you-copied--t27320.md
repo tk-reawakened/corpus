@@ -52,7 +52,7 @@ Uh - nothing. I guess I didn't copy anything since I loaded the system...
 > >
 > > **CTRL+V wrote:**
 > >
-> > > 66.35.205.121
+> > > (redacted: IP address)
 > > >
 > >
 > > A cookie to whoever figures out what the hell I was doing!

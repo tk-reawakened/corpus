@@ -40,4 +40,3 @@ You can download it at my website: http://darkage.mysticsoftware.net [more ![Mor
 
 Total of 16 places and 41 users.
 ![Box](templates/default/images/icons/more.gif) **Awards (5)**
-Runner-Up

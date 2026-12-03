@@ -50,7 +50,6 @@ In preparation for an article I'm thinking about writing, I've written a script 
 *Tuesday 11.18pm, December 5th, 2006, 4 comments*
 http://www.nytimes.com/2006/12/04/us/04detain.html?ex=1322888400&en=accb01df2436f791&ei=5090&partner=rssuserland&emc=rss I'm starting to have trouble telling who the good guys are and who the bad guys are. Bitch, Ph.D. writes more. On an unrelated note, I apologize to anyone who enjoyed reading this blog in the past; I quit writing for a while, then summer hit, and then fall semester hit. I hope to once again write here, but I'm maintaining a separate blog as well, The Whatever From Hig...
 About Ersuis
-Site:
 
 ## Comments
 

@@ -29,5 +29,4 @@ source_captures:
 
 Total of 16 places and 41 users.
 ![Box](templates/default/images/icons/more.gif) **Awards (1)**
-Runner-Up
 Who's Online: [Acra](community.php?user=5400), [Colin](community.php?user=226), [EB](community.php?user=84), [Greg](community.php?user=24), [Marz](community.php?user=33), [Moo Of Doom](community.php?user=334), [Mr Picso](community.php?user=3699), [Occasionally_Correct](community.php?user=94), [Oyerth](community.php?user=37), [riryoku](community.php?user=15092), [seveneternal](community.php?user=1377), [zyrshnikashnu](community.php?user=254), [zzz](community.php?user=428)

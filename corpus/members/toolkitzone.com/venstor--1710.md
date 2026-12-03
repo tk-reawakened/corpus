@@ -29,5 +29,4 @@ source_captures:
 Total of 23 places and 66 users.
 ![Box](templates/default/images/icons/more.gif) **Awards (1)**
 [![Thumb](../thumb.php?src=vault/contests/8.jpg&iar=1&aoe=1&bw=1&h=80)](../community.php?award=7)
-Runner-Up
 Who's Online: [7LegionArmy](community.php?user=7614), [Acra](community.php?user=5400), [algiz](community.php?user=27929), [boatinglifeontheocean](community.php?user=27962), [jackyboy](community.php?user=17184), [TK Game Boy](community.php?user=304), [Zappy](community.php?user=18194)

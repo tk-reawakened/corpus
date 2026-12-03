@@ -35,4 +35,4 @@ links: []
 
 I cant use the commands needed to use the multiplayerplug, the rpgcode debugger keeps saying my code is wrong is this normal or have i done something wrong
 this is where it says its wrong, did i make a typ0?
-#WSConnect(213.10.53.45, 100 [, 0])
+#WSConnect((redacted: IP address), 100 [, 0])

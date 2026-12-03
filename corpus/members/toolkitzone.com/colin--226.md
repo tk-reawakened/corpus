@@ -132,7 +132,6 @@ Let us define a "possibility" as a list of the position of each elementary parti
 *Tuesday 3.35pm, June 14th, 2005, 8 comments*
 I recently had a chance to watch this film, and I was unimpressed. I've missed the main topic, so here are my thoughts. (This is similar to what I posted on Thanian Nation; I accidentally wrote a more comprehensive post than I meant to.) First, the actors. Palpatine is quite good. He should have played every character. Obi-wan is better than last time, but that really doesn't mean much; that man could say any line and I'd never get closer to understanding his character's personality. It's all...
 About Colin
-Site:
 
 ## Search
 

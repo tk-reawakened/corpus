@@ -23,4 +23,4 @@ source_captures:
 "AOL sucks!"
 From United States
 **Subject:** ok nm. i have to regester :)
-- [ok. just wondering. when are we going to have to use passwords? -nt-](tkforum.cgi?mode=1&msg=1152) - **Cyranoid** October 30, 2001 (10:33) at 64.170.24.254
+- [ok. just wondering. when are we going to have to use passwords? -nt-](tkforum.cgi?mode=1&msg=1152) - **Cyranoid** October 30, 2001 (10:33) at (redacted: IP address)

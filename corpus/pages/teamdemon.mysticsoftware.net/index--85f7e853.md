@@ -27,5 +27,5 @@ source_captures:
 Welcome to the -=E@S=- Clan Website
 We are current recruiting 5 medium skilled players, if you are interested please post on the recruitment forum, thx–DarK
 31st October 2005: Website and Server both up and we are now recruiting for details look in the recruitment forum.
-Server IP: 86.29.221.213:27015
+Server IP: (redacted: IP address):27015
 ![](rightbg.jpg)

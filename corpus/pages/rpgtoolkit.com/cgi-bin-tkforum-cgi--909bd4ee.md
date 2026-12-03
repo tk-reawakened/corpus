@@ -24,5 +24,5 @@ From Hades
 **Subject:** Umm... (more)
 Is it just this comp or is the board too slow to update?
 [acheronsoft.cjb.net
-- [Hehehe, I like your quote. Pukahontas was such a great movie...^-^](tkforum.cgi?mode=1&msg=1147) - **G-Dog** October 29, 2001 (18:53) at 142.165.70.20
+- [Hehehe, I like your quote. Pukahontas was such a great movie...^-^](tkforum.cgi?mode=1&msg=1147) - **G-Dog** October 29, 2001 (18:53) at (redacted: IP address)
 - [It works perfectly with mine...](tkforum.cgi?mode=1&msg=1142) - **Martin** October 29, 2001 (12:16) at remote system

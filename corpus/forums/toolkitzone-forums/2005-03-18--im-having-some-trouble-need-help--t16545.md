@@ -40,19 +40,19 @@ links:
 
 ### YSayianZ IIXII · 2005-03-18 04:34 · #B182107
 
-205.188.116.21---- can anyone figure out who this IP Adress belongs to aparently he has been hacking into my admin name and doing stupid crap if you find out who this person is just post the info here
+(redacted: IP address)---- can anyone figure out who this IP Adress belongs to aparently he has been hacking into my admin name and doing stupid crap if you find out who this person is just post the info here
 
 ### Colin · 2005-03-18 04:40 · #B182110
 
 I was about to find a map with just three seconds of googling.
-[Here](http://tiger.census.gov/cgi-bin/mapgen?lon=-73.9846&lat=40.7488&wid=.45&ht=.3&iht=300&iwd=450&mark=-73.9846,40.7488,redball,205.188.116.21%20services%20this%20area%20-%20New%20York,%20NY;).
+[Here](http://tiger.census.gov/cgi-bin/mapgen?lon=-73.9846&lat=40.7488&wid=.45&ht=.3&iht=300&iwd=450&mark=-73.9846,40.7488,redball,(redacted: IP address)%20services%20this%20area%20-%20New%20York,%20NY;).
 
 ### YSayianZ IIXII · 2005-03-18 04:42 · #B182111
 
 **Colin wrote:**
 
 > I was about to find a map with just three seconds of googling.
-> [Here](http://tiger.census.gov/cgi-bin/mapgen?lon=-73.9846&lat=40.7488&wid=.45&ht=.3&iht=300&iwd=450&mark=-73.9846,40.7488,redball,205.188.116.21%20services%20this%20area%20-%20New%20York,%20NY;).
+> [Here](http://tiger.census.gov/cgi-bin/mapgen?lon=-73.9846&lat=40.7488&wid=.45&ht=.3&iht=300&iwd=450&mark=-73.9846,40.7488,redball,(redacted: IP address)%20services%20this%20area%20-%20New%20York,%20NY;).
 >
 
 I had found out his Email but I think ill just ban the IP lol heres the email...
@@ -68,8 +68,8 @@ City: Sterling
 StateProv: VA
 PostalCode: 20166
 Country: US
-NetRange: 205.188.0.0 - 205.188.255.255
-CIDR: 205.188.0.0/16
+NetRange: (redacted: IP address) - (redacted: IP address)
+CIDR: (redacted: IP address)/16
 NetName: AOL-DTC
 NetHandle: NET-205-188-0-0-1
 Parent: NET-205-0-0-0-0

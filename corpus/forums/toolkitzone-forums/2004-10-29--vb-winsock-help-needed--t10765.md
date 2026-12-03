@@ -90,7 +90,7 @@ End Sub
 
 Private Sub cmdConnect_Click()
 
-Winsock1.RemoteHost = "81.145.234.68" 'Change this to your host IP
+Winsock1.RemoteHost = "(redacted: IP address)" 'Change this to your host IP
 
 Winsock1.RemotePort = 1007
 

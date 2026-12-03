@@ -67,5 +67,4 @@ Last updated on Thursday 6.15am, June 15th, 2006
 ## Overview
 
 ![Box](templates/default/images/icons/more.gif) **Awards (1)**
-Runner-Up
 Who's Online: [7LegionArmy](community.php?user=7614), [Gooseboy](community.php?user=4937), [Joe the Outlaw](community.php?user=13032), [jpsmtm](community.php?user=2476), [Mephare](community.php?user=15477), [Moo Of Doom](community.php?user=334), [OBCT](community.php?user=412), [Oyerth](community.php?user=37), [rpg gamer 17](community.php?user=12066), [Sephy](community.php?user=4390), [seveneternal](community.php?user=1377), [spialot2](community.php?user=15780), [yaim0310](community.php?user=14246), [Z](community.php?user=3094)

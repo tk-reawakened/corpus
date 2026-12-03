@@ -71,6 +71,7 @@ stay is the material that points at somebody outside the forum:
 | Email addresses | Everywhere, in every file. |
 | Phone numbers | Everywhere, in the formats these forums used. |
 | Street addresses | Everywhere. |
+| IP addresses | Everywhere outside a link: the old forums printed the poster's address beside each post, some pages were visitor logs, and some posts named whose address was whose. A site that was served from a bare IP keeps its link. |
 | Location | The member profile's *Location* field (`f_location`) is blanked. |
 | Age | The member profile's age band (`f_age`) is dropped entirely. |
 

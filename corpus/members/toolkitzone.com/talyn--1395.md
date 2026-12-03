@@ -39,4 +39,3 @@ Currently studying for a degree in Digital and Photographic Imaging at the Unive
 Total of 15 places and 38 users.
 ![Box](templates/default/images/icons/more.gif) **Awards (1)**
 [![Thumb](../thumb.php?src=vault/contests/31.png&iar=1&aoe=1&bw=1&h=80)](../community.php?award=10)
-Runner-Up

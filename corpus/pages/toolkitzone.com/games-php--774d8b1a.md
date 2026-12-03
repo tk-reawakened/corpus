@@ -59,7 +59,6 @@ bordom
 anger
 vigor
 health
-skills
 *wieght
 *hieght
 Tasks to help each of these

@@ -30,9 +30,7 @@ source_captures:
 Total of 16 places and 47 users.
 ![Box](templates/default/images/icons/more.gif) **Awards (4)**
 [![Thumb](../thumb.php?src=vault/contests/23.png&iar=1&aoe=1&bw=1&h=80)](../community.php?award=16)
-Runner-Up
 [![Thumb](../thumb.php?src=vault/contests/29.png&iar=1&aoe=1&bw=1&h=80)](../community.php?award=18)
-Runner-Up
 [![Thumb](../thumb.php?src=vault/contests/22.png&iar=1&aoe=1&bw=1&h=80)](../community.php?award=27)
 [![Thumb](../thumb.php?src=vault/contests/20.png&iar=1&aoe=1&bw=1&h=80)](../community.php?award=25)
 Who's Online: [Acra](community.php?user=5400), [Bagel](community.php?user=4798), [Colin](community.php?user=226), [Diinn](community.php?user=15882), [EB](community.php?user=84), [gcn_zelda](community.php?user=18), [Grandpa](community.php?user=5182), [G_Dragon](community.php?user=2147), [joenorton](community.php?user=1452), [Occasionally_Correct](community.php?user=94), [Reck](community.php?user=536), [Rydath](community.php?user=5633), [seveneternal](community.php?user=1377), [slipknot42388](community.php?user=9204), [Whist](community.php?user=2233), [zeryx28](community.php?user=14920)

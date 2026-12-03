@@ -31,7 +31,5 @@ source_captures:
 Total of 16 places and 41 users.
 ![Box](templates/default/images/icons/more.gif) **Awards (2)**
 [![Thumb](../thumb.php?src=vault/contests/40.gif&iar=1&aoe=1&bw=1&h=80)](../community.php?award=39)
-Runner-Up
 [![Thumb](../thumb.php?src=vault/contests/4.jpg&iar=1&aoe=1&bw=1&h=80)](../community.php?award=3)
-Runner-Up
 Who's Online: [greckel](community.php?user=11576), [Lawck](community.php?user=2988), [Occasionally_Correct](community.php?user=94), [Sephy](community.php?user=4390), [yaim0310](community.php?user=14246), [Z](community.php?user=3094), [zyrshnikashnu](community.php?user=254)

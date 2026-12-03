@@ -92,14 +92,14 @@ The 2 users are called Pip668 and Szander. I dont know they exact IP's but I hav
 > i've got a list of 4 ips
  ill tell you when your right
  ok say them
-> 203.111.5.226
+> (redacted: IP address)
  no
  next
-> 204.39.209.88
+> (redacted: IP address)
  its not 200 up at all
  no
  down
-> 105.86.20.236
+> (redacted: IP address)
  nop
  here try this, if your good....
  ill give you the binary of the code
@@ -158,17 +158,17 @@ The 2 users are called Pip668 and Szander. I dont know they exact IP's but I hav
 Along with general floding and spamming this guy insulted users in chat and incited people.
 both Pip and Szander caused general chaos in the chat and they did not stop untill they had both left chat, no other users in chat tried to agrovate them.
 IPs to ban:
-204.39.209.88
-203.111.5.226
-105.86.20.236
-208.30.181.86
+(redacted: IP address)
+(redacted: IP address)
+(redacted: IP address)
+(redacted: IP address)
 those cover all possible IPs of the users. Its better to ban all these and then unban if its wrong person than allow the users to contiune abusing chat.
 Geoff,
 Composition Software Member
 
 ### Geoff · 2002-02-03 20:47 · #A1000-15890
 
-**Dont ban 204.39.209.88 thats Ersuis'**
+**Dont ban (redacted: IP address) thats Ersuis'**
 
 Composition Software Member
 

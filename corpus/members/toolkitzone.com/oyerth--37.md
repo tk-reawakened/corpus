@@ -33,11 +33,6 @@ Total of 15 places and 38 users.
 ![Box](templates/default/images/icons/more.gif) **Awards (6)**
 [![Thumb](../thumb.php?src=vault/contests/23.png&iar=1&aoe=1&bw=1&h=80)](../community.php?award=16)
 [![Thumb](../thumb.php?src=vault/contests/22.png&iar=1&aoe=1&bw=1&h=80)](../community.php?award=27)
-Runner-Up
 [![Thumb](../thumb.php?src=vault/contests/17.png&iar=1&aoe=1&bw=1&h=80)](../community.php?award=22)
-Runner-Up
 [![Thumb](../thumb.php?src=vault/contests/20.png&iar=1&aoe=1&bw=1&h=80)](../community.php?award=25)
-Runner-Up
 [![Thumb](../thumb.php?src=vault/contests/19.png&iar=1&aoe=1&bw=1&h=80)](../community.php?award=24)
-Runner-Up
-Runner-Up

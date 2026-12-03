@@ -32,4 +32,3 @@ source_captures:
 Total of 16 places and 47 users.
 ![Box](templates/default/images/icons/more.gif) **Awards (1)**
 [![Thumb](../thumb.php?src=vault/contests/18.png&iar=1&aoe=1&bw=1&h=80)](../community.php?award=23)
-Runner-Up

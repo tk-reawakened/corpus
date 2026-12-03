@@ -55,7 +55,6 @@ Music: These Are The Days - The Exies Mood: Unsure First off, I graduated from h
 Well, I don't know what to say. On Thursday, we had a 2-hour lockdown at school because of a bomb threat. Then, I found out yesterday that one of my classmates died in a car crash Friday afternoon. Every year, a Senior has died right before graduation at my school in a car crash. It's just sort of creepy. I didn't really know the girl who was killed but she was in a couple of my classes. I don't know. It all just seems like some sort of dream or something.
 About Bagel
 [![Bagel](forum/images/avatars/197574015647bb62fd9d5a9.png)](community.php?user=4798)
-Site:
 
 ## Posts
 

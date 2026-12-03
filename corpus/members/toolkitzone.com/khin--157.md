@@ -34,11 +34,7 @@ me me me me me and me!
 Total of 15 places and 38 users.
 ![Box](templates/default/images/icons/more.gif) **Awards (6)**
 [![Thumb](../thumb.php?src=vault/contests/9.jpg&iar=1&aoe=1&bw=1&h=80)](../community.php?award=8)
-Runner-Up
 [![Thumb](../thumb.php?src=vault/contests/6.jpg&iar=1&aoe=1&bw=1&h=80)](../community.php?award=5)
-Runner-Up
 [![Thumb](../thumb.php?src=vault/contests/33.png&iar=1&aoe=1&bw=1&h=80)](../community.php?award=12)
 [![Thumb](../thumb.php?src=vault/contests/35.png&iar=1&aoe=1&bw=1&h=80)](../community.php?award=14)
-Runner-Up
 [![Thumb](../thumb.php?src=vault/contests/17.png&iar=1&aoe=1&bw=1&h=80)](../community.php?award=22)
-Runner-Up

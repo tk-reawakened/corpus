@@ -54,7 +54,6 @@ Well, I'm done with TKZ. Nothing against anyone, but I got some personal things 
 Okay, well, I woke up today and decided, "I'm going to buy Star Fox Command." Well, my only form of transportation was my piece of trash on wheels...my bike. Gamestop is about 3 miles away from my house, and my bike, as I mentioned before, is a piece of trash. Well, I arrive safely, get out, browse for some nice deals, end up buying SF:Command, and leave. On my way home, about half a mile away from Gamestop, my tire goes flat. Did I mention this is a piece of trash? This isn't the first ti...
 About Gnarf
 [![Gnarf](forum/images/avatars/4775541494679cb82c03f9.png)](community.php?user=374)
-Site:
 Who's Online: [Acra](community.php?user=5400), [cuthalion](community.php?user=14019), [jackyboy](community.php?user=17184), [Jon](community.php?user=16904), [Mr. 404](community.php?user=27782), [Rust-o](community.php?user=18882), [zzz](community.php?user=428)
 
 ## Comments

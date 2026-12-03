@@ -23,4 +23,4 @@ source_captures:
 From Forbes
 **Subject:** Testing my pic, probably wont work....
 -Cyan-
-- [Testing again....](tkforum.cgi?mode=1&msg=1184) - **Cyan** November 17, 2001 (16:55) at 208.63.171.113
+- [Testing again....](tkforum.cgi?mode=1&msg=1184) - **Cyan** November 17, 2001 (16:55) at (redacted: IP address)

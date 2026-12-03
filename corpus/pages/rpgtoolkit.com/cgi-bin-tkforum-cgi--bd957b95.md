@@ -23,4 +23,4 @@ source_captures:
 From
 **Subject:** Hehehe, I like your quote. Pukahontas was such a great movie...^-^
 The Hawkman cometh, and he's bringing Doomsday
-- [Umm... (more)](tkforum.cgi?mode=1&msg=1141) - **Ares** October 29, 2001 (12:14) at 139.134.224.251
+- [Umm... (more)](tkforum.cgi?mode=1&msg=1141) - **Ares** October 29, 2001 (12:14) at (redacted: IP address)

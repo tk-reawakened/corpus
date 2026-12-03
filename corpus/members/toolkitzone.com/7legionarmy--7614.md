@@ -48,7 +48,6 @@ Allright sign me up for some part time with TKG. And for future refrence their n
 
 ![Box](templates/default/images/icons/more.gif) **Awards (3)**
 Joint Winner
-Runner-Up
 Who's Online: [Colin](community.php?user=226), [g.rios](community.php?user=15859), [JaK](community.php?user=5741), [Juice](community.php?user=7931), [Montai](community.php?user=39), [Night_Elf](community.php?user=69), [Piper730](community.php?user=15602), [Ryukenshen](community.php?user=5726), [slipknot42388](community.php?user=9204)
 
 ## Comments
