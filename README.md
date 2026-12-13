@@ -6,7 +6,7 @@ community: **toolkitzone.com**, **mysticsoftware.net**, **rpgtoolkit.net**,
 gone. This repository holds what the Wayback Machine still has of it, written out as
 Markdown so it can be read and searched instead of being a pile of captured HTML.
 
-**Browse it:** <https://tk-reawakened.github.io/corpus/>
+**Browse it:** <https://corpus.tk-reawakened.com/>
 
 ```
 corpus/            the archive itself: one Markdown file per page, thread, profile or download

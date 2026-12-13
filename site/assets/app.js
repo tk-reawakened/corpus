@@ -23,12 +23,20 @@
     if (ms) return Promise.resolve(ms);
     if (loading) return loading;
     stat.textContent = "loading the index…";
-    loading = fetch("index.json")
-      .then(function (r) {
+    // index.json names the parts the index was written in (see
+    // build-index.mjs); fetch them all and join them back into one text.
+    function get(url, as) {
+      return fetch(url).then(function (r) {
         if (!r.ok) throw new Error("index " + r.status);
-        return r.text();
+        return as === "json" ? r.json() : r.text();
+      });
+    }
+    loading = get("index.json", "json")
+      .then(function (manifest) {
+        return Promise.all(manifest.parts.map(function (p) { return get(p); }));
       })
-      .then(function (text) {
+      .then(function (pieces) {
+        var text = pieces.join("");
         var MiniSearch = window.MiniSearch;
         ms = MiniSearch.loadJSON(text, { fields: FIELDS, storeFields: STORE_FIELDS });
         stat.textContent = "";

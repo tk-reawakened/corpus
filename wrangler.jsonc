@@ -1,0 +1,17 @@
+// Cloudflare Worker that serves the built site (_site/) as static assets at
+// https://corpus.tk-reawakened.com. There is no Worker script: every request is
+// answered from the uploaded files. Deployed by .github/workflows/pages.yml.
+{
+  "name": "tk-corpus",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./_site",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "none"
+  },
+  // Cloudflare creates the DNS record and certificate for this hostname on
+  // deploy; tk-reawakened.com must be a zone on the same Cloudflare account.
+  "routes": [{ "pattern": "corpus.tk-reawakened.com", "custom_domain": true }],
+  "workers_dev": false,
+  "preview_urls": false
+}
